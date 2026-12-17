@@ -68,8 +68,8 @@ chantMusic = {
  a'4 ( a'4) a'4 a'4 a'4 ( b'4) b'4 ( a'4 gis'4 e'4) fis'4 ( a'4 gis'4 e'4) fis'4 ( a'4) \divisioMinima \forceBreak
 
  gis'4 ( b'4 cis''4 a'4 fis'4) fis'4 fis'4 ( a'4 fis'4 e'4) fis'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima
- d'4 e'4 ( fis'4) fis'4 a'4 ( gis'4 fis'4 gis'4) e'4 ( fis'4)  a'4 ( fis'4) a'4 ( b'4 \forceBreak
-) b'4 ( cis''4 a'4 gis'4) a'4 ( b'4) \divisioMinima
+ d'4 e'4 ( fis'4) fis'4 a'4 ( gis'4 fis'4 gis'4) e'4 ( fis'4)  a'4 ( fis'4) a'4 ( b'4 ) \forceBreak
+b'4 ( cis''4 a'4 gis'4) a'4 ( b'4) \divisioMinima
  e'4 ( fis'4 a'4) ~ a'4 ( cis''4 b'4 a'4 gis'4 fis'4 gis'\prall a'4 fis'4) \finalis
 
 }

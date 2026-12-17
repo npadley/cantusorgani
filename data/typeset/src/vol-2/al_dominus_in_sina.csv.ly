@@ -46,19 +46,19 @@ ca -- pti -- vi -- tá -- _ tem. _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   f'4 ( g'4 a'4) a'4 ( g'4) a'4 ( b'\prall c''4 b'4) a'4 ( c''4) ~ c''4 ( c''4) c''4 ( d''4 c''4 a'4) ~ a'4 ( g'4) \divisioMaior
- b'4 ( c''4.) g'4 ( a'4 g'4 f'4.) a'4 ( b'\prall c''4) ~ c''4 ( b'4. \forceBreak
-) g'4 ( c''4 a'4) b'4 ( a'4) ~ a'4 ( g'4) \finalis
+ b'4 ( c''4.) g'4 ( a'4 g'4 f'4.) a'4 ( b'\prall c''4) ~ c''4 ( b'4. ) \forceBreak
+g'4 ( c''4 a'4) b'4 ( a'4) ~ a'4 ( g'4) \finalis
  c''4. b'4 ( d''4 c''4) c''4 c''4 c''4 c''4 c''4 ( b'4) \divisioMinima
  b'4 b'4 ( c''4 d''4) ~ d''4 ( c''4 a'4) c''4 ( a'4) b'4 ( c''4) b'4 \divisioMaior \forceBreak
 
  b'4 ( a'4) c''4 ( e''4 d''4) c''4 b'4 ( c''4) a'4 ( g'4) c''4 ( c''4 b'4 g'4.)  a'4 ( bes'4 a'4 f'4.) g'4 ( bes'4 a'4 g'4) a'4 ( g'4) g'4 \divisioMaxima
  g'4 a'4 ( g'4 c''4) c''4 \forceBreak
  c''4 ( a'4 c''4 b'4 g'4.) a'4 ( c''4 a'4 f'4.)  bes'4 ( a'4 g'4 a'4) c''4 ( c''4 c''4) d''4 ( e''4 c''4 a'4) \divisioMinima
- bes'4 ( d''4 bes'4) d''4 ( c''4 bes'4) c''4 ( g'4.)  a'4 ( g'4) bes'4 ( g'4. \forceBreak
-) bes'4 ( a'4 g'4) a'4 ( f'4) f'4 \divisioMaior
+ bes'4 ( d''4 bes'4) d''4 ( c''4 bes'4) c''4 ( g'4.)  a'4 ( g'4) bes'4 ( g'4. ) \forceBreak
+bes'4 ( a'4 g'4) a'4 ( f'4) f'4 \divisioMaior
  a'4 ( f'4) g'4 ( a'4) a'4 c''4 ( b'4) c''4 ( a'4 c''4) b'4 ( c''4 a'4 g'4) \divisioMinima
- f'4 ( a'4) c''4 ( a'4 g'4.) f'4 ( a'4 b'\prall c''4 b'4 \forceBreak
-) c''4 ( b'4 a'4 b'4.) g'4 ( b'4 a'4) b'4 ( g'4 f'4) g'4 ( a'4 g'4) \divisioMinima
+ f'4 ( a'4) c''4 ( a'4 g'4.) f'4 ( a'4 b'\prall c''4 b'4 ) \forceBreak
+c''4 ( b'4 a'4 b'4.) g'4 ( b'4 a'4) b'4 ( g'4 f'4) g'4 ( a'4 g'4) \divisioMinima
   c''4 ( c''4 a'4 g'4) a'4 ( bes'4 g'4 f'4.)  c''4 ( c''4 a'4 g'4) a'4 ( b'4 a'4) ~ a'4 ( g'4) \finalis
 
 }

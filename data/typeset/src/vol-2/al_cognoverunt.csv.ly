@@ -47,8 +47,8 @@ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   e'4 e'4 ( g'4 f'4) e'4 ( f'4 e'4 d'4) e'4 ( e'4 d'4) g'4 ( a'\prall b'4 c''4) b'4 ( a'4) \divisioMinima
- e'4 e'4 ( g'4 f'4) e'4 ( f'4 e'4 d'4) e'4 ( e'4 d'4 \forceBreak
-) g'4 ( a'\prall b'4 c''4) b'4 ( a'4) \divisioMinima
+ e'4 e'4 ( g'4 f'4) e'4 ( f'4 e'4 d'4) e'4 ( e'4 d'4 ) \forceBreak
+g'4 ( a'\prall b'4 c''4) b'4 ( a'4) \divisioMinima
  c''4 ( b'4 a'4) c''4 ( c''4 b'4) g'4 ( a'4) b'4 ( a'4) ~ a'4 ( g'4) \divisioMaior
  g'4 ( a'4) c''4 ( c''4 b'4 g'4) a'4 ( a'4) g'4 ( a'4) b'4 ( g'4) \divisioMaior \forceBreak
 
@@ -56,10 +56,10 @@ chantMusic = {
  e'4 ( f'4 e'4 d'4) g'4 a'4 ( c''4) b'4 ( a'4) c''4 ( d''4 c''4 a'4 g'4) a'4 ( a'4 g'4) \divisioMinima \forceBreak
 
  a'4 ( b'4 a'4) b'4 ( c''4 b'4) a'4 ( g'4) a'4 ( b'\prall c''4 b'4) d''4 ( c''4) ~ c''4 ( b'4) \divisioMaior
- g'4 c''4 ( c''4) c''4 ( c''4) b'4 ( a'4) b'4 g'4 a'4 ( a'4 f'4) g'4 ( g'4 \forceBreak
-) e'4 ( g'4 e'4) ~ e'4 ( d'4) e'4 ( f'4 e'4) \divisioMaxima
- e'4 e'4 ( g'4 f'4) e'4 ( f'4 g'4) a'4 ( b'4 a'4 g'4) g'4 ( a'4 c''4)  c''4 b'4 ( a'4) c''4 ( b'4 a'4) c''4 ( c''4 b'4) g'4 ( a'4 \forceBreak
-) b'4 ( a'4) ~ a'4 ( g'4) \divisioMaior
+ g'4 c''4 ( c''4) c''4 ( c''4) b'4 ( a'4) b'4 g'4 a'4 ( a'4 f'4) g'4 ( g'4 ) \forceBreak
+e'4 ( g'4 e'4) ~ e'4 ( d'4) e'4 ( f'4 e'4) \divisioMaxima
+ e'4 e'4 ( g'4 f'4) e'4 ( f'4 g'4) a'4 ( b'4 a'4 g'4) g'4 ( a'4 c''4)  c''4 b'4 ( a'4) c''4 ( b'4 a'4) c''4 ( c''4 b'4) g'4 ( a'4 ) \forceBreak
+b'4 ( a'4) ~ a'4 ( g'4) \divisioMaior
  g'4 ( a'4) c''4 ( c''4 b'4 g'4) a'4 ( a'4) g'4 ( a'4) b'4 ( g'4) \divisioMinima
  g'4 ( a'4) c''4 ( c''4 b'4 g'4) a'4 ( a'4 g'4 f'4.) g'4 ( a'4 g'4) a'4 ( g'4) ~ g'4 ( e'4) \finalis
 

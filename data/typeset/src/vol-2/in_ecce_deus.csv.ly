@@ -51,8 +51,8 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
 \tieDown   c''4 a'4 a'4 c''4 ( c''4 a'4 f'4) f'4   a'4 ( bes'4) g'4 ( f'4) f'4 ( g'4 f'4) f'4 \divisioMaior
- a'4 a'4 ( b'\prall c''4 \forceBreak
-) g'4 ( f'4) f'4 \divisioMinima
+ a'4 a'4 ( b'\prall c''4 ) \forceBreak
+g'4 ( f'4) f'4 \divisioMinima
  g'4 ( f'4 g'4) a'4 ( g'4 a'4) f'4 ( g'4 f'4) f'4 a'4 ( c''4) c''4 c''4 c''4 ( c''4 c''4) d''4 ( c''4 a'4) a'4 \divisioMaxima \forceBreak
 
  a'4 c''4 ( \once \tweak #'font-size #-4 d'' ) c''4 c''4 ( c''4) ~ c''4 ( a'4) a'4 \divisioMinima

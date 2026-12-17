@@ -49,11 +49,11 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
 \tieDown    d'4 ( a'4 bes'4) a'4 a'4  a'4 g'4 ( f'4) f'4 \divisioMaior
- f'4 g'4 ( a'4) a'4 a'4 c''4 ( c''4) g'4 ( f'4 \forceBreak
-) a'4 ( f'4 a'4) a'4 ( b'\prall c''4 a'4) a'4 \divisioMaxima
+ f'4 g'4 ( a'4) a'4 a'4 c''4 ( c''4) g'4 ( f'4 ) \forceBreak
+a'4 ( f'4 a'4) a'4 ( b'\prall c''4 a'4) a'4 \divisioMaxima
  a'4 c''4 d''4 ( c''4 d''4) d''4 d''4 d''4 ( e''4) \divisioMinima
- c''4 a'4 ( c''4) c''4 ( c''4) ~ c''4 ( a'4 \forceBreak
-) f'4 g'4 f'4 ( e'4) f'4 ( a'4 g'4) f'4 g'4 ( f'4) ~ f'4 ( e'4) d'4 ( e'4 f'4 e'4 d'4 e'4) e'4 ( d'4) \finalis
+ c''4 a'4 ( c''4) c''4 ( c''4) ~ c''4 ( a'4 ) \forceBreak
+f'4 g'4 f'4 ( e'4) f'4 ( a'4 g'4) f'4 g'4 ( f'4) ~ f'4 ( e'4) d'4 ( e'4 f'4 e'4 d'4 e'4) e'4 ( d'4) \finalis
  f'4 g'4 ( a'4) a'4 a'4 \forceBreak
  a'4 a'4 a'4 ( c''4) a'4 a'4 a'4 ( g'4) g'4 ( a'4) \divisioMaxima
  g'4 ( f'4) g'4 ( a'4) a'4 a'4 a'4 a'4 ( c''4 a'4) g'4 f'4 \forceBreak

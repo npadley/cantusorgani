@@ -44,16 +44,16 @@ ad -- _ vér -- sus e -- _ _ _ _ um. }
 
 chantMusic = {
 \tieDown   g'4 ( g'4) g'4 ( b'4 a'4) b'4 ( g'4) e'4 ( a'4 g'4 fis'4) fis'4 \divisioMinima
- a'4 ( fis'4) a'4 ( b'4 a'4) b'4  b'4. a'4 ( c''4 b'4 \forceBreak
-) c''4 ( a'4 g'4) ~ g'4 ( a'4 b'4 c''4 b'4 a'4) c''4 ( b'4) b'4 \divisioMaior
+ a'4 ( fis'4) a'4 ( b'4 a'4) b'4  b'4. a'4 ( c''4 b'4 ) \forceBreak
+c''4 ( a'4 g'4) ~ g'4 ( a'4 b'4 c''4 b'4 a'4) c''4 ( b'4) b'4 \divisioMaior
  d''4 ( d''4) a'4 ( b'4) g'4 ( g'4) fis'4 a'4 ( fis'4) a'4 ( b'4 a'4) a'4 ( g'4) ~ g'4 ( fis'4 e'4) fis'4 ( e'4) \divisioMinima \forceBreak
 
  g'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( a'4) d''4 ( d''4) ~ d''4 ( a'4 fis'4.) a'4 ( g'4) a'4 ( b'4 a'4 g'4) a'4 ( g'4 fis'4) fis'4 \divisioMaxima
- fis'4 ( g'4) a'4 ( b'4 a'4) a'4 ( b'4) a'4 ( b'4 a'4 g'4 \forceBreak
-) a'4 ( b'4) b'4 d''4 ( d''4) ~ d''4 ( cis''4 b'4) \divisioMinima
+ fis'4 ( g'4) a'4 ( b'4 a'4) a'4 ( b'4) a'4 ( b'4 a'4 g'4 ) \forceBreak
+a'4 ( b'4) b'4 d''4 ( d''4) ~ d''4 ( cis''4 b'4) \divisioMinima
  b'4 a'4 ( b'4 a'4) b'4 d''4 ( d''4) ~ d''4 ( cis''4 b'4) a'4 ( b'4) fis'4 ( a'4 g'4 fis'4) g'4 ( g'4 g'4) \divisioMaior
- e'4 ( fis'4 d'4) g'4. ~ g'4 ( g'4 g'4 \forceBreak
-) e'4 ( d'4) d'4 ( d'4 d'4) ~ d'4 ( b4) \divisioMaior
+ e'4 ( fis'4 d'4) g'4. ~ g'4 ( g'4 g'4 ) \forceBreak
+e'4 ( d'4) d'4 ( d'4 d'4) ~ d'4 ( b4) \divisioMaior
  d'4 ( g'4) e'4 ( \once \tweak #'font-size #-4 fis' ) fis'4 ( fis'4 g'4) e'4 ( fis'\prall g'4) g'4 ( g'4 g'4) a'4 ( b'4 a'4 e'4) g'4 ( g'4 g'4) b'4 ( a'4 g'4) a'4 ( g'4 fis'4) fis'4 \finalis
 
 }

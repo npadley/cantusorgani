@@ -54,13 +54,13 @@ chantMusic = {
  g'4 ( g'4 e'4 fis'4.) g'4 ( a'4 e'4) fis'4 ( e'4 d'4) e'4 ( d'4) \divisioMaior
  g'4 ( a'4) g'4 \forceBreak
  g'4 ( b'4 a'4 b'4)  b'4 ( c''4 b'4) ~ b'4 ( a'4) g'4 g'4 ( fis'4 e'4) e'4 fis'4 ( g'4 a'4 g'4 fis'4 e'4.) g'4 ( a'4 g'4) a'4 ( g'4 fis'4 e'4) \divisioMaxima
- e'4 ( d'4 g'4) b'4 ( g'4 b'4 \forceBreak
-) b'4 d''4 ( d''4 b'4) d''4 ( a'4) ~ a'4 ( g'4) \divisioMinima
+ e'4 ( d'4 g'4) b'4 ( g'4 b'4 ) \forceBreak
+b'4 d''4 ( d''4 b'4) d''4 ( a'4) ~ a'4 ( g'4) \divisioMinima
  g'4 b'4 ( g'4 b'4 a'4 g'4.) b'4 ( g'4) a'4 ( b'4) d''4 ( d''4) b'4 ( d''4) a'4 ( g'4) g'4. fis'4 ( a'4 g'4) ~ g'4 ( fis'4 e'4) e'4 ( g'4) \divisioMinima \forceBreak
 
  d'4 ( e'4 g'4) b'4 ( g'4 b'4.) a'4 ( b'4 g'4) ~ g'4 ( a'4 g'4) a'4 ( g'4) ~ g'4 ( fis'4) \divisioMaior
- g'4 ( e'4) g'4 ( a'\prall b'4 a'4 b'4) b'4 ( a'4) g'4 ( g'4 e'4) g'4 ( g'4)  b'4 ( c''4 a'4 g'4) b'4 ( a'4 g'4 \forceBreak
-) a'4 ( g'4) ~ g'4 ( e'4 d'4) g'4 ( g'4 d'4) \divisioMinima
+ g'4 ( e'4) g'4 ( a'\prall b'4 a'4 b'4) b'4 ( a'4) g'4 ( g'4 e'4) g'4 ( g'4)  b'4 ( c''4 a'4 g'4) b'4 ( a'4 g'4 ) \forceBreak
+a'4 ( g'4) ~ g'4 ( e'4 d'4) g'4 ( g'4 d'4) \divisioMinima
  g'4 ( a'4 g'4 a'4)  b'4 ( a'4) b'4 ( c''4 a'4 g'4) a'4 ( b'4 a'4 b'4.) d''4 ( b'4 a'4) b'4 ( g'4 e'4.) g'4 ( g'4 g'4) e'4 ( fis'4 e'4) \finalis \forceBreak
 
  d'4 ( e'4)  e'4 ( b'4 c''4) b'4 b'4 b'4 ( a'4) b'4 ( b'4 a'4) b'4 ( b'4) \divisioMinima
@@ -69,13 +69,13 @@ chantMusic = {
  e'4 ( b'4) b'4 d''4 ( d''4 b'4) b'4 d''4 ( d''4 b'4) b'4 b'4 ( a'4 b'4) d''4 ( d''4) ~ d''4 ( a'4) cis''4 ( b'4) ~ b'4 ( a'4) a'4 cis''4 d''4 ( cis''4 b'4) b'4 ( cis''4 b'4) \divisioMaxima \forceBreak
 
  b'4 ( d''4) b'4 ( g'4) a'4 b'4 ( g'4) a'4 ( b'4) d''4. cis''4 ( d''4 b'4) \divisioMinima
-  d''4 ( d''4 b'4 a'4) b'4 ( c''4 a'4 g'4.) a'4 ( b'4 g'4 e'4) g'4. fis'4 ( a'\prall b'4 a'4 b'4 \forceBreak
-)  b'4 ( g'4) b'4 ( c''4 a'4) g'4 ( g'4) e'4 ( fis'4 e'4) \divisioMaxima
+  d''4 ( d''4 b'4 a'4) b'4 ( c''4 a'4 g'4.) a'4 ( b'4 g'4 e'4) g'4. fis'4 ( a'\prall b'4 a'4 b'4 ) \forceBreak
+b'4 ( g'4) b'4 ( c''4 a'4) g'4 ( g'4) e'4 ( fis'4 e'4) \divisioMaxima
  e'4 ( g'4 fis'4 e'4) g'4 ( fis'4 e'4.) ~ e'4 ( fis'4 g'4 a'4) b'4 ( d''4 cis''4 b'4) ~ b'4 ( a'4 b'4) \divisioMinima \forceBreak
 
   g'4 ( b'4 c''4 a'4 g'4 fis'4.) g'4 ( a'\prall b'4 c''4 b'4 a'4) b'4 ( a'4) a'4 \divisioMaior
- a'4 a'4 ( b'4)  d''4 ( b'4 c''4 a'4 g'4.) b'4 d''4 ( d''4 b'4 a'4 \forceBreak
-) b'4 ( a'4 b'4 g'4 fis'4) g'4 ( a'4) \divisioMinima
+ a'4 a'4 ( b'4)  d''4 ( b'4 c''4 a'4 g'4.) b'4 d''4 ( d''4 b'4 a'4 ) \forceBreak
+b'4 ( a'4 b'4 g'4 fis'4) g'4 ( a'4) \divisioMinima
  e'4 ( fis'\prall g'4 a'4.) g'4 ( b'4 a'4 g'4 fis'4 e'4 fis'\prall g'4 e'4) \finalis
 
 }

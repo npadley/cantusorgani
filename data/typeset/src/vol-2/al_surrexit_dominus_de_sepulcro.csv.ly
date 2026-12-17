@@ -59,8 +59,8 @@ chantMusic = {
  b'4 ( cis''4 a'4 gis'4) b'4 ( cis''4 a'4 a'4) ~ a'4 ( fis'4 a'4 gis'4 fis'4) a'4 ( b'4 cis''4) b'4 ( a'4 b'\prall cis''4 b'4 a'4 b'4) cis''4 ( b'4) b'4 \divisioMaior \forceBreak
 
  a'4 a'4 ( cis''4) ~ cis''4 ( b'4) cis''4 ( b'4 a'4) b'4 ( a'4 gis'4) fis'4 ( a'4 gis'4 a'4.) gis'4 ( a'4 cis''4 b'4 gis'4) a'4 ( fis'4) fis'4 \divisioMaxima
- e'4 fis'4 fis'4 ( a'4) ~ a'4 ( fis'4) a'4 gis'4 fis'4. ~ fis'4 ( gis'4 a'4 b'4 \forceBreak
-) b'4 ( cis''4) ~ cis''4 ( b'4) \divisioMaior
+ e'4 fis'4 fis'4 ( a'4) ~ a'4 ( fis'4) a'4 gis'4 fis'4. ~ fis'4 ( gis'4 a'4 b'4 ) \forceBreak
+b'4 ( cis''4) ~ cis''4 ( b'4) \divisioMaior
  a'4 ( cis''4) ~ cis''4 ( b'4) cis''4 ( b'4 a'4) b'4 ( a'4 gis'4) fis'4 ( a'4 gis'4 a'4.) gis'4 ( a'4 cis''4 b'4 gis'4) a'4 ( fis'4) fis'4 \divisioMaxima
  e'4 ( fis'4) g'4 ( fis'4)  cis''4 ( d''4) cis''4 \divisioMinima \forceBreak
 
