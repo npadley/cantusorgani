@@ -15,7 +15,10 @@ def source_hashes(data):
                 'index-*.yml', 'sections/*.yml', 'corrections.yml', 'rubrics-1962.yml',
                 'vespers/*.yml', 'ordinary-form/*.yml', 'hymn-pairings.yml', 'good-friday.json',
                 'typeset/src/**/*', 'typeset/mei/records/*.json', 'items.json', 'catalog.json']
-    files = {p for pat in patterns for p in data.glob(pat) if p.is_file()}
+    # `index-*.proposed.yml` are gitignored review drafts: hashing them would make
+    # the tracked report depend on the machine that wrote it.
+    files = {p for pat in patterns for p in data.glob(pat)
+             if p.is_file() and not p.name.endswith('.proposed.yml')}
     result = {'data/' + p.relative_to(data).as_posix(): sha(p) for p in sorted(files)}
     root = Path(__file__).resolve().parents[2]
     for p in sorted((root / 'pipeline/identities').glob('*.py')):

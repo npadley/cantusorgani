@@ -32681,7 +32681,40 @@
       "label": "S. Ambrosii Episcopi Confessoris et Ecclesi\u00e6 Doctoris",
       "title": "S. Ambrosii Episcopi Confessoris et Ecclesi\u00e6 Doctoris",
       "incipit": null,
-      "reference": "Introitus. in m\u00e9dio Eccl\u00e9sie, Pars IV, p. 71.",
+      "reference": "Introitus. In m\u00e9dio Eccl\u00e9si\u00e6, Pars IV, p. 71. Graduale. Ecce sac\u00e9rdos magnus, ibid., p. 62. Allel\u00faia, allel\u00faia. V. Jur\u00e1vit, ibid., p. 69. Offertorium. V\u00e9ritas mea, ibid., p. 9. Communio. Semel jur\u00e1vi, ibid., p. 10.",
+      "genre": "proper",
+      "mode": null,
+      "mass": null,
+      "printed_pages": [
+        13,
+        13
+      ],
+      "pdf_pages": [
+        46,
+        46
+      ],
+      "systems": [],
+      "system_assets": [],
+      "system_aspect": [],
+      "movements": [],
+      "sections": [],
+      "jgabc_url": "https://bbloomf.github.io/jgabc/propers.html#saint=Dec7",
+      "chant": [],
+      "review_status": "review",
+      "hymns": [],
+      "linked_days": []
+    },
+    {
+      "id": "noh3-in-vigilia-immaculatae-conceptionis-b-m-v",
+      "volume": "noh3",
+      "slug": "in-vigilia-immaculatae-conceptionis-b-m-v",
+      "section": "Proprium Sanctorum",
+      "division": "sanctorale",
+      "days": [],
+      "label": "In Vigilia Immaculat\u00e6 Conceptionis B.M.V.",
+      "title": "In Vigilia Immaculat\u00e6 Conceptionis B.M.V.",
+      "incipit": null,
+      "reference": null,
       "genre": "proper",
       "mode": null,
       "mass": null,
@@ -32826,62 +32859,8 @@
         ]
       ],
       "movements": [],
-      "sections": [
-        {
-          "kind": "introit",
-          "variant": "",
-          "gregobase_id": 233,
-          "borrowed_volume": "noh4",
-          "borrowed_page": 71,
-          "borrowed_from": "commune-doctorum",
-          "borrowed_ref": "noh4/0102/000"
-        },
-        {
-          "kind": "gradual",
-          "variant": "",
-          "system": 7,
-          "ref": "noh3/0047/004",
-          "gregobase_id": 235,
-          "placed": "label",
-          "score": 1.0,
-          "label": "Grad.",
-          "title": "Ecce sacerdos"
-        },
-        {
-          "kind": "alleluia",
-          "variant": "",
-          "system": 11,
-          "ref": "noh3/0048/002",
-          "gregobase_id": 1187,
-          "placed": "inferred",
-          "score": 0.0,
-          "title": "Juravit Dominus",
-          "why": "the one chant start between the Gradual and the Offertory"
-        },
-        {
-          "kind": "offertory",
-          "variant": "",
-          "system": 15,
-          "ref": "noh3/0049/000",
-          "gregobase_id": 630,
-          "placed": "label",
-          "score": 1.0,
-          "label": "Offert.",
-          "title": "Veritas mea"
-        },
-        {
-          "kind": "communion",
-          "variant": "",
-          "system": 18,
-          "ref": "noh3/0049/003",
-          "gregobase_id": 317,
-          "placed": "label",
-          "score": 1.0,
-          "label": "Comm. VIII",
-          "title": "Semel juravi"
-        }
-      ],
-      "jgabc_url": "https://bbloomf.github.io/jgabc/propers.html#saint=Dec7",
+      "sections": [],
+      "jgabc_url": null,
       "chant": [],
       "review_status": "verified",
       "hymns": [],
@@ -60864,6 +60843,7 @@
         "sancti:06-18",
         "sancti:08-20",
         "sancti:11-24",
+        "sancti:12-07",
         "sancti:01-27",
         "sancti:01-29",
         "sancti:02-23r",
@@ -61178,6 +61158,7 @@
         "sancti:06-18",
         "sancti:08-20",
         "sancti:11-24",
+        "sancti:12-07",
         "sancti:01-27",
         "sancti:01-29",
         "sancti:02-23r",
@@ -93977,11 +93958,11 @@
       "mass": null,
       "printed_pages": [
         157,
-        162
+        163
       ],
       "pdf_pages": [
         186,
-        191
+        192
       ],
       "systems": [
         "noh7/0186/000",
@@ -94019,7 +94000,12 @@
         "noh7/0191/003",
         "noh7/0191/004",
         "noh7/0191/005",
-        "noh7/0191/006"
+        "noh7/0191/006",
+        "noh7/0192/000",
+        "noh7/0192/001",
+        "noh7/0192/002",
+        "noh7/0192/003",
+        "noh7/0192/004"
       ],
       "system_assets": [
         "systems/noh7/0186/000-988c36523c07",
@@ -94057,7 +94043,12 @@
         "systems/noh7/0191/003-eea38ddeafa6",
         "systems/noh7/0191/004-646c3d19e9af",
         "systems/noh7/0191/005-9f04a6b5cb09",
-        "systems/noh7/0191/006-46b0c47fface"
+        "systems/noh7/0191/006-46b0c47fface",
+        "systems/noh7/0192/000-21528a366532",
+        "systems/noh7/0192/001-4be613afeba2",
+        "systems/noh7/0192/002-a981e4e77ed4",
+        "systems/noh7/0192/003-fdca1d538726",
+        "systems/noh7/0192/004-6ccdbcc6ba10"
       ],
       "system_aspect": [
         [
@@ -94203,6 +94194,26 @@
         [
           1985,
           435
+        ],
+        [
+          1261,
+          216
+        ],
+        [
+          2083,
+          414
+        ],
+        [
+          1010,
+          218
+        ],
+        [
+          1414,
+          388
+        ],
+        [
+          1786,
+          390
         ]
       ],
       "movements": [],
@@ -94229,54 +94240,48 @@
       "mass": null,
       "printed_pages": [
         163,
-        163
+        164
       ],
       "pdf_pages": [
         192,
-        192
+        193
       ],
       "systems": [
-        "noh7/0192/000",
-        "noh7/0192/001",
-        "noh7/0192/002",
-        "noh7/0192/003",
-        "noh7/0192/004",
         "noh7/0192/005",
-        "noh7/0192/006"
+        "noh7/0192/006",
+        "noh7/0193/000",
+        "noh7/0193/001",
+        "noh7/0193/002",
+        "noh7/0193/003"
       ],
       "system_assets": [
-        "systems/noh7/0192/000-21528a366532",
-        "systems/noh7/0192/001-4be613afeba2",
-        "systems/noh7/0192/002-a981e4e77ed4",
-        "systems/noh7/0192/003-fdca1d538726",
-        "systems/noh7/0192/004-6ccdbcc6ba10",
         "systems/noh7/0192/005-afbe2bb306e6",
-        "systems/noh7/0192/006-3a426cd6be21"
+        "systems/noh7/0192/006-3a426cd6be21",
+        "systems/noh7/0193/000-e2c6ab589e34",
+        "systems/noh7/0193/001-78019e430f07",
+        "systems/noh7/0193/002-15b031f53a25",
+        "systems/noh7/0193/003-3d53522eb800"
       ],
       "system_aspect": [
         [
-          1261,
-          216
-        ],
-        [
-          2083,
-          414
-        ],
-        [
-          1010,
-          218
-        ],
-        [
-          1414,
-          388
-        ],
-        [
-          1786,
-          390
-        ],
-        [
           2185,
           606
+        ],
+        [
+          1973,
+          456
+        ],
+        [
+          2094,
+          556
+        ],
+        [
+          1972,
+          437
+        ],
+        [
+          2104,
+          408
         ],
         [
           1973,
@@ -94307,45 +94312,27 @@
       "mass": null,
       "printed_pages": [
         164,
-        164
+        165
       ],
       "pdf_pages": [
         193,
-        193
+        194
       ],
       "systems": [
-        "noh7/0193/000",
-        "noh7/0193/001",
-        "noh7/0193/002",
-        "noh7/0193/003",
         "noh7/0193/004",
-        "noh7/0193/005"
+        "noh7/0193/005",
+        "noh7/0194/000",
+        "noh7/0194/001",
+        "noh7/0194/002"
       ],
       "system_assets": [
-        "systems/noh7/0193/000-e2c6ab589e34",
-        "systems/noh7/0193/001-78019e430f07",
-        "systems/noh7/0193/002-15b031f53a25",
-        "systems/noh7/0193/003-3d53522eb800",
         "systems/noh7/0193/004-00588a732211",
-        "systems/noh7/0193/005-b3d7a8387bc9"
+        "systems/noh7/0193/005-b3d7a8387bc9",
+        "systems/noh7/0194/000-22a457545685",
+        "systems/noh7/0194/001-5929e91e5e92",
+        "systems/noh7/0194/002-a659ecf1cf3f"
       ],
       "system_aspect": [
-        [
-          2094,
-          556
-        ],
-        [
-          1972,
-          437
-        ],
-        [
-          2104,
-          408
-        ],
-        [
-          1973,
-          456
-        ],
         [
           2133,
           577
@@ -94353,6 +94340,18 @@
         [
           1970,
           456
+        ],
+        [
+          2084,
+          555
+        ],
+        [
+          2081,
+          426
+        ],
+        [
+          1961,
+          444
         ]
       ],
       "movements": [],
@@ -94386,9 +94385,6 @@
         195
       ],
       "systems": [
-        "noh7/0194/000",
-        "noh7/0194/001",
-        "noh7/0194/002",
         "noh7/0194/003",
         "noh7/0194/004",
         "noh7/0194/005",
@@ -94397,9 +94393,6 @@
         "noh7/0195/002"
       ],
       "system_assets": [
-        "systems/noh7/0194/000-22a457545685",
-        "systems/noh7/0194/001-5929e91e5e92",
-        "systems/noh7/0194/002-a659ecf1cf3f",
         "systems/noh7/0194/003-12ecf8767603",
         "systems/noh7/0194/004-2e65be41065f",
         "systems/noh7/0194/005-cbf26e6c9cfd",
@@ -94408,18 +94401,6 @@
         "systems/noh7/0195/002-99863eae9a74"
       ],
       "system_aspect": [
-        [
-          2084,
-          555
-        ],
-        [
-          2081,
-          426
-        ],
-        [
-          1961,
-          444
-        ],
         [
           1862,
           542
@@ -95729,14 +95710,29 @@
         215,
         215
       ],
-      "systems": [],
-      "system_assets": [],
-      "system_aspect": [],
+      "systems": [
+        "noh7/0215/000",
+        "noh7/0215/001"
+      ],
+      "system_assets": [
+        "systems/noh7/0215/000-281c0f67e9da",
+        "systems/noh7/0215/001-6ad07c498411"
+      ],
+      "system_aspect": [
+        [
+          1916,
+          536
+        ],
+        [
+          1960,
+          530
+        ]
+      ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
       "chant": [],
-      "review_status": "review",
+      "review_status": "verified",
       "hymns": [],
       "linked_days": []
     },
@@ -95763,28 +95759,16 @@
         215
       ],
       "systems": [
-        "noh7/0215/000",
-        "noh7/0215/001",
         "noh7/0215/002",
         "noh7/0215/003",
         "noh7/0215/004"
       ],
       "system_assets": [
-        "systems/noh7/0215/000-281c0f67e9da",
-        "systems/noh7/0215/001-6ad07c498411",
         "systems/noh7/0215/002-13f94418c418",
         "systems/noh7/0215/003-f2ef63202676",
         "systems/noh7/0215/004-60d90a22d717"
       ],
       "system_aspect": [
-        [
-          1916,
-          536
-        ],
-        [
-          1960,
-          530
-        ],
         [
           1783,
           580
@@ -97154,14 +97138,41 @@
         244,
         244
       ],
-      "systems": [],
-      "system_assets": [],
-      "system_aspect": [],
+      "systems": [
+        "noh7/0244/000",
+        "noh7/0244/001",
+        "noh7/0244/002",
+        "noh7/0244/003"
+      ],
+      "system_assets": [
+        "systems/noh7/0244/000-0248298d2c0f",
+        "systems/noh7/0244/001-5ed229072a90",
+        "systems/noh7/0244/002-e04c3f485645",
+        "systems/noh7/0244/003-a9c733a03e2d"
+      ],
+      "system_aspect": [
+        [
+          2108,
+          535
+        ],
+        [
+          2107,
+          485
+        ],
+        [
+          2108,
+          483
+        ],
+        [
+          2108,
+          500
+        ]
+      ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
       "chant": [],
-      "review_status": "review",
+      "review_status": "verified",
       "hymns": [],
       "linked_days": []
     },
@@ -97188,10 +97199,6 @@
         245
       ],
       "systems": [
-        "noh7/0244/000",
-        "noh7/0244/001",
-        "noh7/0244/002",
-        "noh7/0244/003",
         "noh7/0244/004",
         "noh7/0245/000",
         "noh7/0245/001",
@@ -97201,10 +97208,6 @@
         "noh7/0245/005"
       ],
       "system_assets": [
-        "systems/noh7/0244/000-0248298d2c0f",
-        "systems/noh7/0244/001-5ed229072a90",
-        "systems/noh7/0244/002-e04c3f485645",
-        "systems/noh7/0244/003-a9c733a03e2d",
         "systems/noh7/0244/004-d2801ecaed6c",
         "systems/noh7/0245/000-a9f71900cf45",
         "systems/noh7/0245/001-0c621b8dcdc3",
@@ -97214,22 +97217,6 @@
         "systems/noh7/0245/005-6ab935f1340b"
       ],
       "system_aspect": [
-        [
-          2108,
-          535
-        ],
-        [
-          2107,
-          485
-        ],
-        [
-          2108,
-          483
-        ],
-        [
-          2108,
-          500
-        ],
         [
           2114,
           574
@@ -98339,11 +98326,11 @@
       "mass": null,
       "printed_pages": [
         239,
-        241
+        240
       ],
       "pdf_pages": [
         268,
-        270
+        269
       ],
       "systems": [
         "noh7/0268/002",
@@ -98354,10 +98341,7 @@
         "noh7/0269/002",
         "noh7/0269/003",
         "noh7/0269/004",
-        "noh7/0269/005",
-        "noh7/0270/000",
-        "noh7/0270/001",
-        "noh7/0270/002"
+        "noh7/0269/005"
       ],
       "system_assets": [
         "systems/noh7/0268/002-1d4d1c23665a",
@@ -98368,10 +98352,7 @@
         "systems/noh7/0269/002-8e73314dcf01",
         "systems/noh7/0269/003-2ca5b739dfe9",
         "systems/noh7/0269/004-0769508572f3",
-        "systems/noh7/0269/005-a141b94c4f71",
-        "systems/noh7/0270/000-f61a7dd92eea",
-        "systems/noh7/0270/001-4cda6a2dc3e2",
-        "systems/noh7/0270/002-944af2c1985a"
+        "systems/noh7/0269/005-a141b94c4f71"
       ],
       "system_aspect": [
         [
@@ -98409,18 +98390,6 @@
         [
           1793,
           511
-        ],
-        [
-          2098,
-          552
-        ],
-        [
-          2097,
-          448
-        ],
-        [
-          2101,
-          446
         ]
       ],
       "movements": [],
@@ -98442,7 +98411,6 @@
       "title": "Benedic anima mea (Psalmus 102)",
       "incipit": null,
       "reference": null,
-      "source_note": "The book prints the psalm text here, without an organ accompaniment.",
       "genre": "psalm",
       "mode": null,
       "mass": null,
@@ -98454,14 +98422,35 @@
         270,
         270
       ],
-      "systems": [],
-      "system_assets": [],
-      "system_aspect": [],
+      "systems": [
+        "noh7/0270/000",
+        "noh7/0270/001",
+        "noh7/0270/002"
+      ],
+      "system_assets": [
+        "systems/noh7/0270/000-f61a7dd92eea",
+        "systems/noh7/0270/001-4cda6a2dc3e2",
+        "systems/noh7/0270/002-944af2c1985a"
+      ],
+      "system_aspect": [
+        [
+          2098,
+          552
+        ],
+        [
+          2097,
+          448
+        ],
+        [
+          2101,
+          446
+        ]
+      ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
       "chant": [],
-      "review_status": "review",
+      "review_status": "verified",
       "hymns": [],
       "linked_days": []
     },

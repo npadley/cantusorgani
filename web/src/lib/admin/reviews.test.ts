@@ -47,12 +47,20 @@ describe("settled", () => {
   });
 });
 
+// The live queue can be clear of suspect starts. Give one real part an inferred start.
+function inferredStart() {
+  const piece = pieceBySlug("dominica-i-adventus")!;
+  const parts = piece.parts.map((p) => p.kind === "printed" && p.part === "introit"
+    ? { ...p, placed: "inferred" as const } : p);
+  return reviewEntries([], {}, [{ ...piece, parts }]).find((e) => e.target === "part:dominica-i-adventus/introit");
+}
+
 describe("reviewEntries", () => {
   const entries = reviewEntries();
 
   it("should leave out a Proper's missing chant as a whole, and give each kind its confirming words", () => {
     expect(entries.some((e) => e.kind === "unpaired" && e.group === "info")).toBe(false);
-    expect(entries.find((e) => e.kind === "part_to_check")?.confirm).toBe("Starts here: right");
+    expect(inferredStart()?.confirm).toBe("Starts here: right");
     expect(entries.every((e) => e.confirm.length > 0)).toBe(true);
   });
 
@@ -108,7 +116,7 @@ describe("reviewIndex", () => {
 
   it("should link an item about where a part starts to its piece's Sections screen, and no other", () => {
     const entries = reviewEntries();
-    const part = entries.find((e) => e.kind === "part_to_check");
+    const part = inferredStart();
     expect(part?.sections).toMatch(/^\/admin\/sections\/\?piece=[a-z0-9-]+$/);
     expect(entries.filter((e) => e.kind === "unpaired").every((e) => e.sections === null)).toBe(true);
   });

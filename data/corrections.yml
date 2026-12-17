@@ -1,5 +1,5 @@
 # Hand corrections over the generated catalogue. Applied by `noh catalog` and
-# `noh apply-corrections`; see docs/EDITING.md.
+# `noh apply-corrections`; see cantusorgani-docs/EDITING.md.
 #
 # Do not hand-write entries: `uv run noh correct <target> <field> <value>` fills
 # in `id`, `was` and the date, and checks the value. `was` is what the pipeline
@@ -2737,3 +2737,461 @@
   source: editor
   date: '2026-10-04'
   editor_email: nick@padley.com
+- id: c-0309
+  target: part:dominica-xxiii-post-pentecosten/offertory
+  field: start_system
+  was: 23
+  value: 27
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH II, p. 259: Offert. II begins on the fifth system. The first four finish the Alleluia verse.'
+- id: c-0310
+  target: review:noh4/starts_mid_page/1b274aab
+  field: reviewed
+  was: 1bd13256d9a5
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH IV, p. 300: S. Joannae de Arc Virginis, 30 Maii begins on system 4 below its heading. The
+    preceding system belongs to the previous piece.'
+- id: c-0311
+  target: review:noh7/segmentation_fallback/f754d354
+  field: reviewed
+  was: b979c076ae7a
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 163: systems 1 and 3 are single-staff versicles. The responses and the opening of
+    O quam suavis est have both staves.'
+- id: c-0312
+  target: review:noh7/starts_mid_page/061cf5e8
+  field: reviewed
+  was: 59461ef712a1
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 3: Ave Regina caelorum begins on system 3 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0313
+  target: review:noh7/starts_mid_page/7a409e3d
+  field: reviewed
+  was: a4a77e465df6
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 6: Salve Regina begins on system 4 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0314
+  target: review:noh7/starts_mid_page/261d281e
+  field: reviewed
+  was: e669c82a840b
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 10: Jesu Redemptor omnium begins on system 5 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0315
+  target: review:noh7/starts_mid_page/5c1e7991
+  field: reviewed
+  was: e8d434f08edc
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 12: Deus tuorum militum (pro S. Stephano) begins on system 3 below its heading. The
+    preceding system belongs to the previous piece.'
+- id: c-0316
+  target: review:noh7/starts_mid_page/deabc2ec
+  field: reviewed
+  was: d1cb22e65e4a
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 15: Salvete flores Martyrum begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0317
+  target: review:noh7/starts_mid_page/573fe176
+  field: reviewed
+  was: fa8ec4b82e32
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 22: Crudelis Herodes begins on system 3 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0318
+  target: review:noh7/starts_mid_page/a65be513
+  field: reviewed
+  was: b7f99f00cc2e
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 25: O lux beata Caelitum begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0319
+  target: review:noh7/starts_mid_page/1157da52
+  field: reviewed
+  was: 092bb1d683eb
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 27: Audi benigne Conditor begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0320
+  target: review:noh7/starts_mid_page/a5b96f1f
+  field: reviewed
+  was: 3a5948c8e33b
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 30: Victimae paschali laudes begins on system 4 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0321
+  target: review:noh7/starts_mid_page/4c57af90
+  field: reviewed
+  was: bbbc0ce4b96d
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 49: Veni Creator Spiritus begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0322
+  target: review:noh7/starts_mid_page/6611777d
+  field: reviewed
+  was: f4d662583082
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 52: Lucis Creator optime begins on system 3 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0323
+  target: review:noh7/starts_mid_page/a64a59ad
+  field: reviewed
+  was: 6c5e7f9795af
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 62: Pange lingua gloriosi Corporis (alter tonus) begins on system 5 below its heading.
+    The preceding system belongs to the previous piece.'
+- id: c-0324
+  target: review:noh7/starts_mid_page/03c7d84b
+  field: reviewed
+  was: 20c36edeafda
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 64: Sacris solemniis begins on system 4 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0325
+  target: review:noh7/starts_mid_page/cdeb3638
+  field: reviewed
+  was: f7dcd80256a8
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 66: Sacris solemniis (alter tonus) begins on system 3 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0326
+  target: review:noh7/starts_mid_page/5961f977
+  field: reviewed
+  was: 37070cc1ea0f
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 73: Auctor beate saeculi begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0327
+  target: review:noh7/starts_mid_page/278a4944
+  field: reviewed
+  was: ea9f61b31f61
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 80: Exsultet orbis gaudiis (alter tonus) begins on system 3 below its heading. The
+    preceding system belongs to the previous piece.'
+- id: c-0328
+  target: review:noh7/starts_mid_page/b3c5734e
+  field: reviewed
+  was: 795500da433a
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 82: Deus tuorum militum begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0329
+  target: review:noh7/starts_mid_page/941ecb2e
+  field: reviewed
+  was: 38a6a7362986
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 84: Tristes erant Apostoli begins on system 2 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0330
+  target: review:noh7/starts_mid_page/1f9ad322
+  field: reviewed
+  was: d283c48ed4c1
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 86: Deus tuorum militum (tempore paschali) begins on system 4 below its heading.
+    The preceding system belongs to the previous piece.'
+- id: c-0331
+  target: review:noh7/starts_mid_page/9e92128a
+  field: reviewed
+  was: 7a4f2507abe1
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 88: Rex gloriose Martyrum begins on system 5 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0332
+  target: review:noh7/starts_mid_page/769167a5
+  field: reviewed
+  was: 4a90223c4cf9
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 95: Iste Confessor (alius tonus 4) begins on system 4 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0333
+  target: review:noh7/starts_mid_page/8bc46697
+  field: reviewed
+  was: f38f6564c23c
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 99: Iste Confessor (alius tonus 7) begins on system 5 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0334
+  target: review:noh7/starts_mid_page/8e25c480
+  field: reviewed
+  was: def0fbcc9b18
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 103: Jesu corona Virginum (tempore paschali) begins on system 2 below its heading.
+    The preceding system belongs to the previous piece.'
+- id: c-0335
+  target: review:noh7/starts_mid_page/726c37ef
+  field: reviewed
+  was: b4feca446f17
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 105: Fortem virili pectore begins on system 3 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0336
+  target: review:noh7/starts_mid_page/9a002142
+  field: reviewed
+  was: 687e46f7718a
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 107: Caelestis urbs Jerusalem begins on system 3 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0337
+  target: review:noh7/starts_mid_page/0f15f5cc
+  field: reviewed
+  was: 0ed7b13c7c98
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 111: Ave maris stella (alius tonus) begins on system 2 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0338
+  target: review:noh7/starts_mid_page/8a445261
+  field: reviewed
+  was: e353176427eb
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 133: Quicumque Christum quaeritis begins on system 3 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0339
+  target: review:noh7/starts_mid_page/de7f5252
+  field: reviewed
+  was: 909eefe59436
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 146: Te gestientem gaudiis begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0340
+  target: review:noh7/starts_mid_page/8fa5b632
+  field: reviewed
+  was: 98168547a783
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 148: Te saeculorum Principem begins on system 3 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0341
+  target: review:noh7/starts_mid_page/254674cc
+  field: reviewed
+  was: 68f40612f772
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 150: Placare Christe servulis begins on system 3 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0342
+  target: review:noh7/segmentation_fallback/b7a726a2
+  field: reviewed
+  was: 2c6056403f3c
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 162: the sixth system is a single-staff versicle (Benedicamus Patrem). The other
+    six have both staves.'
+- id: c-0343
+  target: review:noh7/starts_mid_page/68d8c29b
+  field: reviewed
+  was: 15ab8a8f1af1
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 163: O quam suavis est begins on system 6 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0344
+  target: review:noh7/starts_mid_page/7e29f673
+  field: reviewed
+  was: e1a25c01c5e9
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 164: O sacrum convivium begins on system 5 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0345
+  target: review:noh7/starts_mid_page/6ee19547
+  field: reviewed
+  was: 307938012e8c
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 165: Christum Regem begins on system 4 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0346
+  target: review:noh7/starts_mid_page/d5dc6fce
+  field: reviewed
+  was: d573281a2808
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 166: Ecce panis Angelorum begins on system 4 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0347
+  target: review:noh7/starts_mid_page/2b264e93
+  field: reviewed
+  was: c19370026430
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 168: Panis angelicus begins on system 2 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0348
+  target: review:noh7/starts_mid_page/52bbab5f
+  field: reviewed
+  was: b6b01c6d44d3
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 169: Panis angelicus (alter tonus) begins on system 2 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0349
+  target: review:noh7/starts_mid_page/f1e30c7c
+  field: reviewed
+  was: 6d573afe27ac
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 170: O salutaris Hostia begins on system 2 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0350
+  target: review:noh7/starts_mid_page/fb7524d8
+  field: reviewed
+  was: bbde945288f1
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 182: Tantum ergo begins on system 4 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0351
+  target: review:noh7/starts_mid_page/d420ef47
+  field: reviewed
+  was: 47ddf5673380
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 183: Tantum ergo (alio modo) begins on system 4 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0352
+  target: review:noh7/starts_mid_page/5d79a5ef
+  field: reviewed
+  was: c8f84bbef8b5
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 186: Cor Jesu sacratissimum begins on system 3 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0353
+  target: review:noh7/starts_mid_page/e55a097d
+  field: reviewed
+  was: 52a93b3506ed
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 208: O gloriosa Virginum begins on system 2 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0354
+  target: review:noh7/starts_mid_page/6ddd2fed
+  field: reviewed
+  was: 055995d006a7
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 211: Stabat Mater dolorosa (hymnus) begins on system 4 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0355
+  target: review:noh7/starts_mid_page/3041c2d4
+  field: reviewed
+  was: 1df8a677349b
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 215: Tota pulchra es begins on system 5 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0356
+  target: review:noh7/starts_mid_page/5c425228
+  field: reviewed
+  was: 1aab85f3bd16
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 224: Adeste fideles begins on system 4 below its heading. The preceding system belongs
+    to the previous piece.'
+- id: c-0357
+  target: review:noh7/starts_mid_page/32811dba
+  field: reviewed
+  was: 6a713d4a7c72
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 232: Salve festa dies begins on system 3 below its heading. The preceding system
+    belongs to the previous piece.'
+- id: c-0358
+  target: review:noh7/starts_mid_page/41b90182
+  field: reviewed
+  was: 160b07b6eac6
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH VII, p. 239: O amator castitatis (S. Rumoldi) begins on system 3 below its heading. The preceding
+    system belongs to the previous piece.'
+- id: c-0359
+  target: review:noh3/part_missing/ee5a6812
+  field: reviewed
+  was: 0b59c2d7a9cb
+  value: 'yes'
+  source: editor
+  date: '2026-12-17'
+  note: 'NOH III, p. 108: Amavit eum is a Paschal citation to IV, p. 73, already linked. Only the Communion
+    is printed here.'

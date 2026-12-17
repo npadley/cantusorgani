@@ -19,7 +19,9 @@ const edit = (target: string, from: string) =>
   `/admin/edit/?target=${encodeURIComponent(target)}&from=review&item=${encodeURIComponent(from)}`;
 const count = (group: string) => entries.filter((e) => e.group === group).length;
 const volumes = [...new Set(entries.map((e) => e.volume))].sort();
-const kinds = [...new Map(entries.map((e) => [e.kind, e.label])).entries()];
+// The legacy /admin/parts/ link must still show an empty list when all starts are checked.
+const kinds = new Map(entries.map((e) => [e.kind, e.label]));
+kinds.set("part_to_check", "Part to check");
 const anchor = (target: string) => `h-${target.replace(/[^a-z0-9]/gi, "-")}`;
 ---
 
@@ -48,7 +50,7 @@ const anchor = (target: string) => `h-${target.replace(/[^a-z0-9]/gi, "-")}`;
         <select name="volume"><option value="">All</option>{volumes.map((v) => <option value={v}>{v}</option>)}</select>
       </label>
       <label class="small">Kind
-        <select name="kind"><option value="">All</option>{kinds.map(([k, l]) => <option value={k} data-label={l}>{l}</option>)}</select>
+        <select name="kind"><option value="">All</option>{[...kinds].map(([k, l]) => <option value={k} data-label={l}>{l}</option>)}</select>
       </label>
       <label class="choice small"><input type="checkbox" name="done" /> Show what is already done</label>
     </form>
@@ -197,7 +199,7 @@ const anchor = (target: string) => `h-${target.replace(/[^a-z0-9]/gi, "-")}`;
     const volume = String(data.get("volume") ?? "");
     let kind = String(data.get("kind") ?? "");
     // A kind belongs to one group: choosing another group shows all of its kinds.
-    if (kind && !all.some((el) => el.dataset["group"] === group && el.dataset["kind"] === kind)) {
+    if (kind && !(kind === "part_to_check" && group === "fix") && !all.some((el) => el.dataset["group"] === group && el.dataset["kind"] === kind)) {
       (form.elements.namedItem("kind") as HTMLSelectElement).value = "";
       kind = "";
     }
@@ -304,7 +306,7 @@ const anchor = (target: string) => `h-${target.replace(/[^a-z0-9]/gi, "-")}`;
   // Opened at a list: /admin/review/?group=check, or ?kind=part_to_check (its group follows).
   const params = new URLSearchParams(location.search);
   const askedKind = params.get("kind") ?? "";
-  const kindGroup = all.find((el) => el.dataset["kind"] === askedKind)?.dataset["group"];
+  const kindGroup = askedKind === "part_to_check" ? "fix" : all.find((el) => el.dataset["kind"] === askedKind)?.dataset["group"];
   const askedGroup = kindGroup ?? params.get("group") ?? "";
   const radio = [...(form?.querySelectorAll<HTMLInputElement>("input[name=group]") ?? [])].find((r) => r.value === askedGroup);
   if (radio) radio.checked = true;
