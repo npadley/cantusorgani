@@ -49,7 +49,7 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
 \tieDown   a'4 g'4 ( a'4 g'4)  a'4  a'4 ( g'4) a'4 ( bes'4 a'4) f'4 ( g'4 a'4) f'4 d'4 ( e'\prall f'4 e'4 c'4) \divisioMaior
- f'4 ( f'4) ~ f'4 ( d'4) f'4 ( g'4 a'4) d'4 ( e'\prall f'4 d'4) d'4 \divisioMinima
+ f'4 ( f'4) f'4 ( d'4) f'4 ( g'4 a'4) d'4 ( e'\prall f'4 d'4) d'4 \divisioMinima
  d'4 d'4 f'4 ( g'4 a'4) g'4 f'4 ( g'4 f'4 f'4) d'4 ( e'4 d'4) \divisioMaior
  d'4 f'4 e'4 ( f'4) d'4 ( \once \tweak #'font-size #-4 c' ) f'4 ( a'4) g'4 ( a'4) g'4 ( \once \tweak #'font-size #-4 a' ) f'4 ( g'4) a'4 ( g'4 f'4 g'4) g'4 ( f'4) \divisioMinima
  g'4 ( f'4) ~ f'4 ( e'4 c'4) d'4 ( e'\prall f'4) g'4 ( a'4) f'4 ( \once \tweak #'font-size #-4 d' ) f'4 d'4 ( e'4 d'4) d'4 \finalis
