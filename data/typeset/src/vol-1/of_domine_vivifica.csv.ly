@@ -42,8 +42,8 @@ ut sci -- _ am te -- _ sti -- mó -- ni -- a _ _ _ tu -- a. }
 
 chantMusic = {
 \tieDown   bes'4 g'4 g'4 ( a'\prall bes'4 c''4 bes'4) ~ bes'4 ( bes'4 g'4) ~ g'4 ( f'4) a'4 ( c''4 a'4) \divisioMinima
- d'4 ( f'4 d'4) f'4 ( g'4) f'4 g'4 ( bes'4 g'4) ~ g'4 ( f'4 \forceBreak
-) g'4 ( a'\prall bes'4 a'4 bes'4) bes'4 ( a'4) \divisioMaior
+ d'4 ( f'4 d'4) f'4 ( g'4) f'4 g'4 ( bes'4 g'4) ~ g'4 ( f'4 ) \forceBreak
+g'4 ( a'\prall bes'4 a'4 bes'4) bes'4 ( a'4) \divisioMaior
  a'4 ( c''4 bes'4) bes'4 ( bes'4 bes'4) g'4 ( f'4) f'4 ( g'4 d'4) f'4 f'4 ( a'4 g'4) ~ g'4 ( f'4) f'4 ees'4 ees'4 ( f'4 ees'4 ees'4) c'4 ( d'4 c'4) \divisioMaxima \forceBreak
 
  f'4 g'4 ( f'4) g'4 ( a'\prall bes'4 a'4) bes'4 \divisioMinima

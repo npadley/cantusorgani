@@ -47,11 +47,11 @@ Mi -- se -- ré -- re. }
 
 chantMusic = {
 \tieDown   e'4 ( f'4) d'4 ( g'4) a'4 g'4 ( b'4 a'4) b'4 g'4 ( b'4 a'4)  b'4 g'4 ( b'4 a'4) c''4 \divisioMaior
- c''4 c''4 ( b'4 c''4 a'4 \forceBreak
-) c''4 ( b'4 c''4 a'4 g'4 a'4) \divisioMinima
+ c''4 c''4 ( b'4 c''4 a'4 ) \forceBreak
+c''4 ( b'4 c''4 a'4 g'4 a'4) \divisioMinima
  g'4 a'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( b'4 c''4) a'4 ( \once \tweak #'font-size #-4 g' ) a'4 ( b'4) a'4. g'4 ( a'4 g'4) e'4 \divisioMaxima
- a'4 a'4 ( g'4 \forceBreak
-) a'4 ( b'4 g'4 a'4) e'4 f'4 ( g'4 e'4 f'4) d'4 \divisioMaior
+ a'4 a'4 ( g'4 ) \forceBreak
+a'4 ( b'4 g'4 a'4) e'4 f'4 ( g'4 e'4 f'4) d'4 \divisioMaior
  f'4 ( e'4) f'4 ( g'4) g'4 ( a'4 f'4 g'4.) e'4 ( f'4 g'4) a'4 ( f'4 g'4) e'4 ( f'\prall g'4 f'4 e'4) e'4 \finalis \forceBreak
 
  g'4 a'4 ( c''4) c''4 c''4 c''4 c''4 c''4 c''4 c''4 c''4 c''4 c''4 d''4 c''4 b'4 ( a'4) c''4 ( c''4 c''4) \divisioMaxima \forceBreak

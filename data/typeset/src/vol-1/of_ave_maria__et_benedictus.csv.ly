@@ -47,17 +47,17 @@ fru -- _ _ ctus ven -- _ _ tris tu -- _ i. }
 
 chantMusic = {
 \tieDown   f'4 ( g'4) a'4 ( g'4 a'4) f'4 ( a'4 f'4) g'4 ( f'4 e'4.) d'4 ( e'4 f'4 g'4 a'4) f'4 ( a'4 f'4) g'4 ( a'4) g'4 \divisioMaior
- a'4 c''4 ( c''4) ~ c''4 ( c''4) ~ c''4 ( a'4 g'4 f'4) g'4 ( a'4 \forceBreak
-) c''4 ( a'4 f'4 g'4) g'4 \divisioMaxima
+ a'4 c''4 ( c''4) ~ c''4 ( c''4) ~ c''4 ( a'4 g'4 f'4) g'4 ( a'4 ) \forceBreak
+c''4 ( a'4 f'4 g'4) g'4 \divisioMaxima
  g'4 ( d'4) f'4. e'4 ( f'4 d'4) ~ d'4 ( e'4 f'4 g'4) f'4 ( g'4) g'4 g'4 ( a'4) ~ a'4 ( g'4) g'4 \divisioMaxima
- c''4 ( b'4 a'4) d''4 ( c''4.) b'4 ( c''4 a'4 \forceBreak
-) b'4 ( g'4.) a'4 ( b'4) c''4 ( g'4) \divisioMinima
+ c''4 ( b'4 a'4) d''4 ( c''4.) b'4 ( c''4 a'4 ) \forceBreak
+b'4 ( g'4.) a'4 ( b'4) c''4 ( g'4) \divisioMinima
  c''4 ( b'4 a'4) d''4 ( c''4.) b'4 ( c''4 a'4) b'4 ( g'4.) a'4 ( b'4) c''4 ( g'4) f'4 ( g'4) g'4 \divisioMinima
- g'4 ( g'4 g'4) a'4 ( g'4 f'4 \forceBreak
-) g'4 ( d'4.) g'4 ( c''4 a'4 b'4) a'4 ( g'4) \divisioMaxima
+ g'4 ( g'4 g'4) a'4 ( g'4 f'4 ) \forceBreak
+g'4 ( d'4.) g'4 ( c''4 a'4 b'4) a'4 ( g'4) \divisioMaxima
  a'4 c''4 ( c''4) c''4 ( d''4 e''4) ~ e''4 ( d''4) c''4 ( d''4) ~ d''4 ( c''4) c''4 ( b'4) c''4 ( d''4 a'4) ~ a'4 ( g'4) \divisioMaior
- g'4 g'4 ( c''4) ~ c''4 ( b'4 a'4 \forceBreak
-) a'4 ( d''4 c''4) c''4 ( c''4 b'4 a'4) c''4 ( b'4 a'4) b'4 ( c''4) b'4 \divisioMaxima
+ g'4 g'4 ( c''4) ~ c''4 ( b'4 a'4 ) \forceBreak
+a'4 ( d''4 c''4) c''4 ( c''4 b'4 a'4) c''4 ( b'4 a'4) b'4 ( c''4) b'4 \divisioMaxima
  g'4 b'4 c''4 ( d''4 c''4) a'4 ( c''4 g'4 a'4) f'4 ( g'4 a'4) ~ a'4 ( g'4) \divisioMaior \forceBreak
 
  g'4 ( f'4) g'4 ( a'4 f'4) ~ f'4 ( e'4) d'4 d'4 ( e'4 f'4 g'4) a'4 ( f'4 e'4 d'4) \divisioMinima
