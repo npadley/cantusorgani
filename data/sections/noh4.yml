@@ -147,7 +147,7 @@ commune-unius-martyris-pontificis:
 - {kind: alleluia, title: Tu es sacerdos, ref: noh4/0037/003, chant: 477}
 - {kind: tract, title: Desiderium, ref: noh4/0038/003, chant: 176}
 - {kind: offertory, title: Veritas mea, ref: noh4/0040/004, chant: none}
-- {kind: communion, title: Posuisti Domine, ref: noh4/0041/002, chant: none}
+- {kind: communion, label: Comm. IV, title: Semel juravi, ref: noh4/0041/002, chant: none}
 commune-virginum-pro-virgine-tantum:
 - {kind: introit, label: Intr. VIII, title: Dilexisti, ref: noh4/0138/000, chant: 629}
 - {kind: gradual, label: Grad. V, title: Specie tua, ref: noh4/0139/003, chant: 174}
@@ -488,3 +488,13 @@ commune-martyrum-tempore-paschali-de-uno-martyre:
 - {kind: alleluia, variant: paschal, ref: noh4/0061/005, chant: 762, title: Confitebuntur caeli}
 - {kind: offertory, label: Offert. VII, title: Confitebuntur, ref: noh4/0064/002, chant: 1382}
 - {kind: communion, label: Comm. V, title: Laetabitur justus, ref: noh4/0065/002, chant: 617}
+missa-pro-vitanda-mortalitate:
+- {kind: introit, label: Intr. IV, title: Recordare, ref: noh4/0247/002, chant: 535}
+- {kind: gradual, borrowed_volume: noh1, borrowed_page: 120, borrowed_from: dominica-ii-post-epiphaniam, borrowed_ref: noh1/0147/001,
+  chant: 932}
+- {kind: alleluia, title: Salvum me fac, ref: noh4/0249/000, chant: 134}
+- {kind: tract, borrowed_volume: noh1, borrowed_page: 160, borrowed_from: feria-iv-cinerum, borrowed_ref: noh1/0187/002,
+  chant: 425}
+- {kind: offertory, label: Offert. I, title: Stetit Pontifex, ref: noh4/0251/002, chant: 723}
+- {kind: communion, title: Multitudo languentium, borrowed_volume: noh3, borrowed_page: 42,
+  borrowed_from: ss-fabiani-et-sebastiani-martyrum, borrowed_ref: noh3/0075/000, chant: 902}

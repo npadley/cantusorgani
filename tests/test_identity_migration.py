@@ -1,4 +1,5 @@
 """Corpus migration and unchanged replay/publication boundaries."""
+import json
 from pathlib import Path
 
 import pytest
@@ -11,7 +12,7 @@ DATA = Path(__file__).resolve().parents[1] / 'data'
 def test_all_noh_containers_and_exact_lender():
     result = build(DATA, out=None, write=False)
     s, a = result['snapshot.json'], result['aliases.json']
-    assert len(a['legacy_ids']) == 576
+    assert set(a['legacy_ids']) == {p['id'] for p in json.loads((DATA / 'catalog.json').read_text())['pieces']}
     assert len(s['editions']) == 7
     target = 'part:dominica-iv-adventus/introit'
     lender = a['targets'][target]['entity_id']
@@ -175,7 +176,7 @@ def test_every_of_slot_preserves_its_exact_lender_or_missing_state():
                    for evidence in relation['evidence'])
 
 
-def test_bootstrap_and_initial_ledger_have_no_retired_allocations(tmp_path):
+def test_bootstrap_matches_active_allocations_without_cleanup_tombstones(tmp_path):
     """Duplicate import routes must share a seed, without cleanup tombstones."""
     import json
     import shutil
@@ -183,7 +184,10 @@ def test_bootstrap_and_initial_ledger_have_no_retired_allocations(tmp_path):
     from pipeline.identities import bootstrap
 
     current = json.loads((DATA / 'identities/ledger.json').read_text())
-    assert all(entry['state'] == 'active' for entry in current['entries'])
+    for entry in current['entries']:
+        if entry['state'] == 'retired':
+            assert entry['changes'][-1]['new']['state'] == 'retired'
+            assert entry['changes'][-1]['reason']
     target = tmp_path / 'data'
     def ignore(path, names):
         if Path(path).name == 'identities':
@@ -195,7 +199,16 @@ def test_bootstrap_and_initial_ledger_have_no_retired_allocations(tmp_path):
     bootstrap(target)
     fresh = json.loads((target / 'identities/ledger.json').read_text())
     assert all(entry['state'] == 'active' for entry in fresh['entries'])
-    assert fresh == current
+    # Later allocations have random IDs. Compare the complete active records by
+    # birth seed, including links, without rewriting any permanent IDs.
+    def active_records(ledger):
+        keys = {e['id']: (e['kind'], e['birth_seed']) for e in ledger['entries']}
+        return {keys[e['id']]: {
+            **e, 'id': keys[e['id']],
+            'links': [{**link, 'id': keys[link['id']]} for link in e['links']],
+        } for e in ledger['entries'] if e['state'] == 'active'}
+
+    assert active_records(fresh) == active_records(current)
     result = build(target)
     assert result['aliases.json']['targets'][
         'vespers-source:vespers/vespers-noh8.yml:/sunday_office/hymn']['entity_id'] == (

@@ -88,3 +88,29 @@ def test_reviewed_faint_pages_preserve_every_braced_staff(page, count):
     assert a.system_count == count
     assert len(a.staves) == count * 2
     assert all(s.staff_count == 2 for s in a.systems)
+
+
+@pytest.mark.parametrize("slug,page,count", [
+    ("varia-christus-vincit", 215, 2),
+    ("varia-ave-maria", 244, 4),
+    ("varia-benedic-anima-mea-psalmus-102", 270, 3),
+])
+def test_varia_opening_music_belongs_to_its_heading(slug, page, count):
+    pieces = json.loads((DATA / "catalog.json").read_text())["pieces"]
+    piece = next(p for p in pieces if p["slug"] == slug)
+    assert piece["systems"] == [f"noh7/{page:04d}/{i:03d}" for i in range(count)]
+
+
+def test_te_deum_versicles_end_before_o_quam_suavis():
+    pieces = {p["slug"]: p for p in json.loads((DATA / "catalog.json").read_text())["pieces"]}
+    assert pieces["varia-te-deum-laudamus-juxta-morem-romanum"]["systems"][-1] == "noh7/0192/004"
+    assert pieces["varia-o-quam-suavis-est"]["systems"][0] == "noh7/0192/005"
+
+
+@pytest.mark.parametrize("slug,ref", [
+    ("varia-o-sacrum-convivium", "noh7/0193/004"),
+    ("varia-christum-regem", "noh7/0194/003"),
+])
+def test_sacrament_antiphons_start_below_their_headings(slug, ref):
+    pieces = json.loads((DATA / "catalog.json").read_text())["pieces"]
+    assert next(p for p in pieces if p["slug"] == slug)["systems"][0] == ref
