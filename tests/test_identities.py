@@ -426,6 +426,15 @@ def test_input_hash_tracks_post_replay_catalog(model):
     assert before['data/catalog.json'] != after['data/catalog.json']
 
 
+def test_input_hash_untracked_proposed_index_ignored(model):
+    """Ignored `index-*.proposed.yml` drafts must not make the tracked report machine-specific."""
+    from pipeline.identities.projection import source_hashes
+
+    before = source_hashes(model)
+    (model / 'index-noh1.proposed.yml').write_text('pieces: []\n')
+    assert source_hashes(model) == before
+
+
 def test_addresses_use_explicit_fixture_root(model, tmp_path):
     from pipeline.identities.addresses import addresses
 
@@ -435,3 +444,28 @@ def test_addresses_use_explicit_fixture_root(model, tmp_path):
     aliases = {'legacy_slugs': {}}
     addresses(model, {'source_items': [], 'settings': []}, aliases, root=root)
     assert aliases['redirects'] == [{'from': '/old/', 'to': '/new/', 'status': 301}]
+
+
+def test_reviewed_retirement_and_new_scan_allocate_together(model):
+    from pipeline.identities.ledger import load_ledger, retire
+
+    bootstrap(model)
+    data = catalog(model)
+    hymn = next(p for p in data['pieces'] if p['genre'] == 'hymn')
+    new = copy.deepcopy(hymn)
+    new.update(slug='new-hymn', id='noh7-new-hymn')
+    data['pieces'].append(new)
+    hymn.update(systems=[], system_assets=[], system_aspect=[])
+    save(model, data)
+    seeds = {'piece:' + hymn['slug'], 'scan:piece:' + hymn['id']}
+    ids = {e['id'] for e in load_ledger(model)['entries'] if e['birth_seed'] in seeds}
+    assert len(ids) == 3
+    path = model / 'identities/ledger.json'
+    before = path.read_bytes()
+    with pytest.raises(ValueError, match='unallocated'):
+        retire(model, ids, reason='Scan belongs to the next hymn')
+    assert path.read_bytes() == before
+    retire(model, ids, reason='Scan belongs to the next hymn', allocate_new=True)
+    assert {e['id'] for e in load_ledger(model)['entries'] if e['state'] == 'retired'} == ids
+    build(model)
+    check(model)

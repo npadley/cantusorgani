@@ -512,18 +512,21 @@ sections:
     genre: antiphon
     page: 163
     status: verified
+    first_system: 5
   - slug: varia-o-sacrum-convivium
     label: O sacrum convivium
     title: O sacrum convivium
     genre: antiphon
     page: 164
     status: verified
+    first_system: 4
   - slug: varia-christum-regem
     label: Christum Regem
     title: Christum Regem
     genre: antiphon
     page: 165
     status: verified
+    first_system: 3
   - slug: varia-ecce-panis-angelorum
     label: Ecce panis Angelorum
     title: Ecce panis Angelorum
@@ -634,12 +637,14 @@ sections:
     genre: responsory
     page: 186
     status: verified
+    first_system: 0
   - slug: varia-cor-jesu-sacratissimum
     label: Cor Jesu sacratissimum
     title: Cor Jesu sacratissimum
     genre: versicle
     page: 186
     status: verified
+    first_system: 2
   - slug: varia-parce-domine-ne-in-aeternum
     label: Parce Domine (ne in aeternum)
     title: Parce Domine (ne in aeternum)
@@ -709,12 +714,14 @@ sections:
     genre: antiphon
     page: 215
     status: verified
+    first_system: 0
   - slug: varia-tota-pulchra-es
     label: Tota pulchra es
     title: Tota pulchra es
     genre: antiphon
     page: 215
     status: verified
+    first_system: 4
   - slug: varia-haec-est-praeclarum-vas
     label: Haec est praeclarum vas
     title: Haec est praeclarum vas
@@ -779,7 +786,7 @@ sections:
     genre: psalm
     page: 241
     status: verified
-    source_note: The book prints the psalm text here, without an organ accompaniment.
+    first_system: 0
   - slug: varia-parce-domine-et-ne-des
     label: Parce Domine (et ne des)
     title: Parce Domine (et ne des)

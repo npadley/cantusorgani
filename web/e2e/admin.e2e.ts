@@ -145,6 +145,11 @@ test.describe("Parts to check", () => {
     await page.goto("/admin/parts/");
     await expect(page).toHaveURL(/\/admin\/review\/\?kind=part_to_check$/);
     await expect(page.getByLabel("Kind")).toHaveValue("part_to_check");
+    if (await page.locator('#items article[data-kind="part_to_check"]').count() === 0) {
+      await expect(page.locator("#shown")).toHaveText("0 shown");
+      await expect(page.locator("#none-clear")).toBeVisible();
+      return;
+    }
     const item = page.locator("#items article:visible").first();
     await expect(item.getByRole("link", { name: "Edit the sections" })).toHaveAttribute("href", /^\/admin\/sections\/\?piece=/);
     const first = item.getByRole("link", { name: "Correct" });
@@ -240,7 +245,9 @@ test.describe.serial("Reviewing", () => {
     const self = page.locator(`#items article[data-review-target="${target}"]`);
     await expect(item.locator(".scan img").first()).toBeVisible();
     // The confirming button says what it confirms: "Not printed here" for a part not found.
-    await expect(item.locator("[data-act=looks-right]")).toHaveText("Not printed here");
+    const kind = await item.getAttribute("data-kind");
+    await expect(item.locator("[data-act=looks-right]")).toHaveText(
+      kind === "part_missing" ? "Not printed here" : "The staves are right");
     await item.locator("[data-act=looks-right]").click();
     await expect(page.locator("#status")).toHaveText(`${heading}: marked as looking right.`);
     await expect(page.locator("[data-count=check]")).toHaveText(String(before - 1));
@@ -275,8 +282,8 @@ test.describe.serial("Reviewing", () => {
     await expect(again.locator("[data-act=looks-right]")).toBeVisible();
   });
 
-  test("should mark a part to check as looking right", async ({ page }) => {
-    await page.goto("/admin/review/?kind=part_to_check");
+  test("should confirm a start and undo the review", async ({ page }) => {
+    await page.goto("/admin/review/?kind=starts_mid_page");
     const target = (await page.locator("#items article:visible").first().getAttribute("data-review-target")) ?? "";
     const part = page.locator(`#items article[data-review-target="${target}"]`);
     await part.getByRole("button", { name: "Starts here: right" }).click();
@@ -299,7 +306,7 @@ test.describe.serial("Reviewing", () => {
   });
 
   test("should open a correction from Review and come back to the next item", async ({ page }) => {
-    await page.goto("/admin/review/?kind=part_to_check");
+    await page.goto("/admin/review/?group=fix");
     const items = page.locator("#items article:visible");
     const first = (await items.first().getAttribute("data-review-target")) ?? "";
     const second = (await items.nth(1).getAttribute("data-review-target")) ?? "";

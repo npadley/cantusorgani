@@ -204,6 +204,11 @@ def _allocate(data, initial):
     if initial and previous and previous.get('entries'):
         raise ValueError('bootstrap refuses a nonempty ledger')
     ledger = {'schema_version': 1, 'namespace': NAMESPACE, 'entries': []} if initial else load_ledger(data)
+    return _allocate_requested(data, ledger, wanted, initial)
+
+
+def _allocate_requested(data, ledger, wanted, initial):
+    path = data / 'identities/ledger.json'
     bound = bind(ledger, wanted, data, allow_new=True)
     before = len(ledger['entries'])
     for w in wanted:
@@ -289,8 +294,8 @@ def rebind(data, ident, to, *, reason):
     (data / 'identities/ledger.json').write_bytes(ledger_bytes(ledger))
 
 
-def retire(data, ids, *, reason):
-    """Record reviewed tombstones as one transaction; never delete allocations."""
+def retire(data, ids, *, reason, allocate_new=False):
+    """Record reviewed tombstones, optionally allocating replacements in the same validated write."""
     if not reason.strip():
         raise ValueError('retirement requires a reason')
     data = Path(data)
@@ -306,6 +311,9 @@ def retire(data, ids, *, reason):
             e['changes'].append({'old': {'state': 'active'}, 'new': {'state': 'retired'}, 'reason': reason})
             e['state'] = 'retired'
     validate_ledger(ledger, data)
+    if allocate_new:
+        _allocate_requested(data, ledger, requests(data), initial=False)
+        return
     from .projection import project
     project(data, ledger)
     (data / 'identities/ledger.json').write_bytes(ledger_bytes(ledger))

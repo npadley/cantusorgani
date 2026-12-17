@@ -9,6 +9,7 @@ import pytest
 from pipeline import sections
 from pipeline.catalog import SCHEMA_VERSION
 from pipeline.offset import PageMap, Segment
+from pipeline.volumes import load_volumes
 
 CAT = json.loads(Path("data/catalog.json").read_text(encoding="utf-8"))
 REVIEW = json.loads(Path("data/review-queue.json").read_text(encoding="utf-8"))
@@ -200,8 +201,7 @@ def test_review_entries_name_their_piece(kind):
 
 
 def _duplicate_scans(vol: str) -> set[int]:
-    """PDF pages that repeat a printed page already scanned (NOH1 prints 96 twice,
-    NOH3 375-376): the first scan is the one catalogued."""
+    """Exclude repeated scans, keeping explicitly catalogued inserted leaves."""
     page_map = PAGE_MAPS[vol]
     twice = {pdf for seg in page_map.segments for pdf in range(seg.first_pdf, seg.last_pdf + 1)
              if page_map.to_pdf(pdf - seg.offset, seg.pagination) != pdf}
@@ -209,7 +209,9 @@ def _duplicate_scans(vol: str) -> set[int]:
     recorded = {tuple(r["pdf_pages"]) for r in REVIEW if r["kind"] == "unmapped_pages"
                 and r["volume"] == vol}
     inserts = {pdf for gap in page_map.gaps if gap in recorded for pdf in range(gap[0], gap[1] + 1)}
-    return twice | inserts
+    leaves = {pdf for leaf in load_volumes()[vol].inserts
+              for pdf in range(leaf.first_pdf, leaf.last_pdf + 1)}
+    return (twice | inserts) - leaves
 
 
 def _sliced(vol: str) -> set[str]:
@@ -462,3 +464,41 @@ def test_ash_wednesday_is_one_piece_the_blessing_then_the_mass():
 def test_a_merged_piece_redirects_its_old_address():
     redirects = Path("web/public/_redirects").read_text(encoding="utf-8")
     assert "/piece/noh1-p156/ /piece/feria-iv-cinerum/ 301" in redirects
+
+
+def test_de_profundis_offertory_follows_the_alleluia_verse():
+    pieces = {p["slug"]: p for p in PIECES}
+    for sunday, field in [("xxiii", "ref"), ("xxiv", "borrowed_ref")]:
+        piece = pieces[f"dominica-{sunday}-post-pentecosten"]
+        offertory = next(s for s in piece["sections"] if s["kind"] == "offertory")
+        assert offertory[field] == "noh2/0291/004"  # II, p. 259, Offert. II
+
+
+def test_mass_against_pestilence_borrows_multitudo_after_the_offertory():
+    piece = next(p for p in PIECES if p["slug"] == "missa-pro-vitanda-mortalitate")
+    communion = next(s for s in piece["sections"] if s["kind"] == "communion")
+    assert communion.get("borrowed_ref") == "noh3/0075/000"  # IV, p. 219 cites III, p. 42
+    assert [s["ref"] for s in piece["sections"] if "ref" in s][-1] == "noh4/0251/002"
+
+
+def test_ambrose_cites_the_common_and_the_vigil_keeps_its_music():
+    pieces = {p["slug"]: p for p in PIECES}
+    ambrose = pieces["s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris"]
+    assert not ambrose["systems"]
+    assert [s["borrowed_ref"] for s in ambrose["sections"]] == [
+        "noh4/0102/000", "noh4/0093/000", "noh4/0100/003", "noh4/0040/004", "noh4/0041/002",
+    ]
+    vigil = pieces["in-vigilia-immaculatae-conceptionis-b-m-v"]
+    assert not vigil["days"]
+    assert [s["ref"] for s in vigil["sections"]] == [
+        "noh3/0046/000", "noh3/0047/004", "noh3/0049/000", "noh3/0049/003",
+    ]
+
+
+def test_common_of_one_martyr_names_the_communion_on_page_ten():
+    common = next(p for p in PIECES if p["slug"] == "commune-unius-martyris-pontificis")
+    assert common["sections"][-1]["title"] == "Semel juravi"
+
+
+def test_rosary_insert_is_counted_as_music_despite_repeated_page_numbers():
+    assert _duplicate_scans("noh3").isdisjoint({410, 411})

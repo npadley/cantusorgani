@@ -2,6 +2,15 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0309",
+      "target": "part:dominica-xxiii-post-pentecosten/offertory",
+      "field": "start_system",
+      "was": 23,
+      "value": 27,
+      "date": "2026-12-17",
+      "by": "editor"
+    },
+    {
       "id": "c-0304",
       "target": "part:dominica-v-post-pascha/alleluia:2",
       "field": "start_system",
