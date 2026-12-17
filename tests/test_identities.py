@@ -426,6 +426,15 @@ def test_input_hash_tracks_post_replay_catalog(model):
     assert before['data/catalog.json'] != after['data/catalog.json']
 
 
+def test_input_hash_untracked_proposed_index_ignored(model):
+    """Ignored `index-*.proposed.yml` drafts must not make the tracked report machine-specific."""
+    from pipeline.identities.projection import source_hashes
+
+    before = source_hashes(model)
+    (model / 'index-noh1.proposed.yml').write_text('pieces: []\n')
+    assert source_hashes(model) == before
+
+
 def test_addresses_use_explicit_fixture_root(model, tmp_path):
     from pipeline.identities.addresses import addresses
 
