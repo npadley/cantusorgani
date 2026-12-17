@@ -8170,18 +8170,19 @@
     melody: 0.328
     words: 0.232
 - file: vol-3/co_quae_est_ista.csv.ly
-  target: part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/communion
-  status: melody-differs
+  target: part:in-vigilia-immaculatae-conceptionis-b-m-v/communion
+  status: matched
   evidence:
     by: page
     incipit: Quæ est ista quæ progréditur quasi auróra consúrgens
     page: 16
     candidates:
-    - target: part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/communion
-      melody: 0.574
-      words: 0.369
-    melody: 0.574
-    words: 0.369
+    - target: part:in-vigilia-immaculatae-conceptionis-b-m-v/communion
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Quae est ista
 - file: vol-3/co_quae_mihi_fuerunt.csv.ly
   target: part:s-joannis-leonardi-confessoris/communion
   status: matched
@@ -9652,27 +9653,19 @@
     words: 0.982
     name: Veni de Libano
 - file: vol-3/in_venite_audite.csv.ly
-  target: part:s-joannis-leonardi-confessoris/introit
-  status: proposed
+  target: part:in-vigilia-immaculatae-conceptionis-b-m-v/introit
+  status: matched
   evidence:
-    by: kind
+    by: page
     incipit: Veni te audíte et narrábo omnes qui timétis
     page: 13
     candidates:
-    - target: part:s-joannis-leonardi-confessoris/introit
-      melody: 0.795
-      words: 0.532
-    - target: part:ss-cyriaci-largi-et-smaragdi-martyrum/introit
-      melody: 0.773
-      words: 0.536
-    - target: part:s-marii-et-soc-mart/introit
-      melody: 0.761
-      words: 0.577
-    - target: part:in-vigilia-ss-petri-et-pauli-apostolorum/introit
-      melody: 0.727
-      words: 0.581
-    melody: 0.795
-    words: 0.532
+    - target: part:in-vigilia-immaculatae-conceptionis-b-m-v/introit
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Venite audite
 - file: vol-3/in_venite_filii.csv.ly
   target: part:s-josephi-calasanctii-confessoris/introit
   status: matched
@@ -9838,18 +9831,19 @@
     words: 1.0
     name: Ego autem
 - file: vol-3/of_ego_dilecto.csv.ly
-  target: part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/offertory
-  status: melody-differs
+  target: part:in-vigilia-immaculatae-conceptionis-b-m-v/offertory
+  status: matched
   evidence:
     by: page
     incipit: Ego dilécto me o et diléctus me us
     page: 16
     candidates:
-    - target: part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/offertory
-      melody: 0.235
-      words: 0.442
-    melody: 0.235
-    words: 0.442
+    - target: part:in-vigilia-immaculatae-conceptionis-b-m-v/offertory
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Ego dilecto meo
 - file: vol-3/of_gloriabuntur.csv.ly
   target: part:ss-joannis-et-pauli-martyrum/offertory
   status: matched

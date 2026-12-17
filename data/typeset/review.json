@@ -933,23 +933,6 @@
    ]
   },
   {
-   "file": "vol-3/co_quae_est_ista.csv.ly",
-   "status": "melody-differs",
-   "target": "part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/communion",
-   "hash": "ba7c777813ac63c0e2ce4803064fde9e",
-   "melody": 0.574,
-   "words": 0.369,
-   "incipit": "Quæ est ista quæ progréditur quasi auróra consúrgens",
-   "page": 16,
-   "candidates": [
-    {
-     "target": "part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/communion",
-     "melody": 0.574,
-     "words": 0.369
-    }
-   ]
-  },
-  {
    "file": "vol-3/co_signa_eos.csv.ly",
    "status": "proposed",
    "target": "part:ss-cyriaci-largi-et-smaragdi-martyrum/communion",
@@ -1114,38 +1097,6 @@
    ]
   },
   {
-   "file": "vol-3/in_venite_audite.csv.ly",
-   "status": "proposed",
-   "target": "part:s-joannis-leonardi-confessoris/introit",
-   "hash": "01923e72bad8d11dcde9aa3f64308e23",
-   "melody": 0.795,
-   "words": 0.532,
-   "incipit": "Veni te audíte et narrábo omnes qui timétis",
-   "page": 13,
-   "candidates": [
-    {
-     "target": "part:s-joannis-leonardi-confessoris/introit",
-     "melody": 0.795,
-     "words": 0.532
-    },
-    {
-     "target": "part:ss-cyriaci-largi-et-smaragdi-martyrum/introit",
-     "melody": 0.773,
-     "words": 0.536
-    },
-    {
-     "target": "part:s-marii-et-soc-mart/introit",
-     "melody": 0.761,
-     "words": 0.577
-    },
-    {
-     "target": "part:in-vigilia-ss-petri-et-pauli-apostolorum/introit",
-     "melody": 0.727,
-     "words": 0.581
-    }
-   ]
-  },
-  {
    "file": "vol-3/of_calix_benedictionis.csv.ly",
    "status": "broken",
    "target": null,
@@ -1182,23 +1133,6 @@
      "r2 d2 ees2*3/2 d4 c2*3/4 ~ c2*3/2 ~ c2*4/2 bes,2 ~ bes,2 ~ bes,2*4/2 g,2*3/2 \\finalis"
     ]
    }
-  },
-  {
-   "file": "vol-3/of_ego_dilecto.csv.ly",
-   "status": "melody-differs",
-   "target": "part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/offertory",
-   "hash": "fb246410c2536611711a6970d5d8698d",
-   "melody": 0.235,
-   "words": 0.442,
-   "incipit": "Ego dilécto me o et diléctus me us",
-   "page": 16,
-   "candidates": [
-    {
-     "target": "part:s-ambrosii-episcopi-confessoris-et-ecclesi-doctoris/offertory",
-     "melody": 0.235,
-     "words": 0.442
-    }
-   ]
   },
   {
    "file": "vol-3/of_lauda_jerusalem.csv.ly",
