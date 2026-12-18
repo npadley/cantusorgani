@@ -261,7 +261,11 @@ under `.claude/worktrees/` for Claude and Codex alike, branched from
 once. Codex's `workspace-write` sandbox cannot write a worktree's git metadata,
 so Codex leaves its changes uncommitted and the coordinator commits them.
 Worktrees have no `.venv`; run Python with `uv run` there (it creates one), or
-with the main checkout's `.venv/bin/python`.
+with the main checkout's `.venv/bin/python`. `scripts/check.sh` also needs the
+gitignored GregoBase dump. Claude Code copies it into the worktrees it makes
+(`.worktreeinclude`). In a worktree made any other way, copy
+`vendor/gregobase_online.sql` from the main checkout into the worktree's own
+`vendor/` folder, or run `uv run noh gregobase-fetch`.
 
 **Treat reports as claims.** Before acting on a finding, the coordinator
 spot-checks it against the code; on 2026-10-22 a spot check caught an agent
