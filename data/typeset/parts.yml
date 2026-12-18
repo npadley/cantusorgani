@@ -10308,17 +10308,17 @@
     words: 0.998
 - file: vol-5/ad-libitum/gloria_ad_libitum_IV.ly
   target: piece:alii-cantus-ad-libitum-gloria-ambr
-  status: proposed
+  status: matched
   evidence:
     by: page
     incipit: Glória in excélsis Déo Et in térra pax
     page: 152
     candidates:
     - target: piece:alii-cantus-ad-libitum-gloria-ambr
-      melody: null
-      words: null
-    melody: null
-    words: null
+      melody: 1.0
+      words: 0.998
+    melody: 1.0
+    words: 0.998
 - file: vol-5/ad-libitum/kyrie_ad_libitum_I.ly
   target: piece:cantus-ad-libitum-kyrie-i
   status: matched

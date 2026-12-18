@@ -114,3 +114,25 @@ def test_te_deum_versicles_end_before_o_quam_suavis():
 def test_sacrament_antiphons_start_below_their_headings(slug, ref):
     pieces = json.loads((DATA / "catalog.json").read_text())["pieces"]
     assert next(p for p in pieces if p["slug"] == slug)["systems"][0] == ref
+
+
+@pytest.mark.parametrize("slug,ref", [
+    ("varia-litaniae-ssmi-nominis-jesu", "noh7/0049/004"),
+    ("varia-haec-dies", "noh7/0063/004"),
+    ("varia-veni-sancte-spiritus", "noh7/0077/003"),
+    ("varia-litaniae-sacratissimi-cordis-jesu", "noh7/0104/002"),
+    ("varia-stabat-mater-sequentia", "noh7/0166/004"),
+    ("varia-te-deum-laudamus-juxta-morem-romanum", "noh7/0186/003"),
+    ("varia-homo-quidam", "noh7/0202/004"),
+    ("varia-respexit-elias", "noh7/0205/002"),
+    ("varia-coenantibus-illis", "noh7/0206/004"),
+    ("varia-ego-sum-panis-vitae", "noh7/0209/001"),
+    ("varia-qui-manducat", "noh7/0210/003"),
+    ("varia-sub-tuum-praesidium-confugimus", "noh7/0235/001"),
+    ("varia-virgo-parens-christi", "noh7/0239/002"),
+    ("varia-haec-est-praeclarum-vas", "noh7/0246/001"),
+    ("varia-confirma-hoc-in-confirmatione", "noh7/0273/002"),
+])
+def test_varia_chants_start_below_their_headings(slug, ref):
+    pieces = json.loads((DATA / "catalog.json").read_text())["pieces"]
+    assert next(p for p in pieces if p["slug"] == slug)["systems"][0] == ref

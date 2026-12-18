@@ -554,6 +554,11 @@ def test_piece_movements_an_ordinary_has_only_what_is_printed_or_paired():
     assert corrections.piece_movements({"genre": "asperges"}) == ["chant"]
 
 
+@pytest.mark.parametrize("genre", ["antiphon", "sequence", "responsory", "versicle", "canticle", "psalm"])
+def test_varia_single_chant_genres_can_be_paired(genre):
+    assert corrections.piece_movements({"genre": genre}) == ["chant"]
+
+
 def test_problems_pairing_movement_must_suit_the_genre():
     found = problems(ordinary(), [entry(target="pairing:missa-ix/credo", field="chant", was=None, value=1),
                                   entry(id="c-0002", target="pairing:dominica-i-adventus/chant", field="chant", was=None, value=1),
