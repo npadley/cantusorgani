@@ -6,7 +6,7 @@
     "legacy_slugs": 577,
     "of_lenders": 1016,
     "redirects": 2,
-    "targets": 7607
+    "targets": 7623
   },
   "entity_counts": {
     "relations": 727,
@@ -20,8 +20,8 @@
     "works": 1645
   },
   "input_sha256": {
-    "data/catalog.json": "35fcf8f7ca85f4ddf2e867adc2f26043c4c8c1040b86296fb503a9f19b2fd467",
-    "data/corrections.yml": "a291af494f3f55b2536b44b547fff7003dd6a475729abf3d6a5cfa9bd0495c83",
+    "data/catalog.json": "956a6bb0337f0d87ec99dd7dd82d010f79d01da716e65b555da75110af26ef70",
+    "data/corrections.yml": "3132ddf438bd3a83ffe803c86c319a123d3a68876c3e4328fcaf9eafa4d283b8",
     "data/good-friday.json": "12bc7c317bb22c81a9e12e6230332f0c24de61555ff047236bb5cfbf3e6e6a9c",
     "data/hymn-pairings.yml": "0ba6636862adf3253a0b4bff5502759a87bf7b4ecd01a6a94232f0bcfa9d59d2",
     "data/identities/aliases.yml": "4af67d5a5ad088d8f43393c732574e27c1fe274a666f367ed04c494f852ae3c2",
@@ -33,7 +33,7 @@
     "data/index-noh3.yml": "93d99795dc1d305caa46f22e7a381c3198293ba908955ee3a9ca7886b199e891",
     "data/index-noh4.yml": "d97513b7d6eb97aa98c4bbb13672e7070733f7c9352c3bba84a32aa3282ca070",
     "data/index-noh5.yml": "30e88b34fe73f569d3b6feee2bee1421c9205081de56d493e407a8960b53b21a",
-    "data/index-noh7.yml": "44e7d6be0dc5e506bf869594228ccd1b4546d6c1e5ba382f39e0f14d487226b9",
+    "data/index-noh7.yml": "fea8ced7b6ac0800113313bb1f854d159aa6ba65d6fc15bd83b9d9c33eaaf25d",
     "data/index-noh8.yml": "10e6c5937ee5600622be635c174cf6df5c7cc772f7cab6d5dbc02292a354c696",
     "data/ordinary-form/occasions.yml": "eb5067a271b41b2bbeaed176eade6a45b59df2390a43fbf4e5bb40dfa6590cd6",
     "data/ordinary-form/overrides.yml": "df42cdf1ea3508a998e0ba3dc73d483145d0faa48354716e390f2327e67e021d",
@@ -1656,18 +1656,18 @@
   },
   "reference_counts": {
     "chants.json": 2,
-    "corrections-log.json": 36,
-    "corrections.yml": 348,
+    "corrections-log.json": 68,
+    "corrections.yml": 425,
     "good-friday.json": 3,
     "hymn-pairings": 130,
     "ordinary-form": 1016,
     "ordinary-form-coverage.json": 13,
-    "review-queue.json": 1187,
-    "reviewed.json": 312,
-    "typeset/manifest.json": 785,
+    "review-queue.json": 1202,
+    "reviewed.json": 357,
+    "typeset/manifest.json": 786,
     "typeset/mei/manifest.json": 728,
     "typeset/parts.yml": 1789,
-    "typeset/review.json": 186,
+    "typeset/review.json": 184,
     "vespers/vespers-lineup.json": 2121
   },
   "schema_version": 1,
