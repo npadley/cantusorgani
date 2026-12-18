@@ -85,6 +85,8 @@ const onlyKyrie = (page: Page): Promise<void> => tick(page, (label) => label ===
 
 test.describe("Customize export is lazy", () => {
   test("(b) opening the editor with Chant off requests no Exsurge and no chant, and (c) switching it on requests both", async ({ page }) => {
+    // This interaction serves the fixture MEI. Published scores have different asset URLs.
+    test.skip(process.env["E2E_DIST"] !== "dist-e2e", "Requires the fixture MEI manifest.");
     await page.route("**/gc.zgo.at/**", (route) => route.fulfill({ body: "", contentType: "application/javascript" }));
     const w = await kyrie(page);
     await onlyKyrie(page);

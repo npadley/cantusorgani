@@ -248,17 +248,19 @@ test.describe.serial("Reviewing", () => {
     await expect(page.locator("h1")).toHaveText("Review");
     await page.getByLabel(/^Check against the scan/).check();
     const before = Number((await page.locator("[data-count=check]").textContent()) ?? "0");
+    // Wait for the asynchronous filter to render the selected group.
     const item = page.locator("#items article:visible").first();
-    const heading = (await item.locator("h3").textContent()) ?? "";
-    // Two items can share a heading: find this one by its target.
+    await expect(item).toHaveAttribute("data-group", "check");
+    // Pin the card by its target so heading and action refer to the same record.
     const target = (await item.getAttribute("data-review-target")) ?? "";
     const self = page.locator(`#items article[data-review-target="${target}"]`);
-    await expect(item.locator(".scan img").first()).toBeVisible();
+    const heading = (await self.locator("h3").textContent()) ?? "";
+    await expect(self.locator(".scan img").first()).toBeVisible();
     // The confirming button says what it confirms: "Not printed here" for a part not found.
-    const kind = await item.getAttribute("data-kind");
-    await expect(item.locator("[data-act=looks-right]")).toHaveText(
+    const kind = await self.getAttribute("data-kind");
+    await expect(self.locator("[data-act=looks-right]")).toHaveText(
       kind === "part_missing" ? "Not printed here" : "The staves are right");
-    await item.locator("[data-act=looks-right]").click();
+    await self.locator("[data-act=looks-right]").click();
     await expect(page.locator("#status")).toHaveText(`${heading}: marked as looking right.`);
     await expect(page.locator("[data-count=check]")).toHaveText(String(before - 1));
     // Done items are hidden unless asked for; focus moved on to the next one.
