@@ -16,6 +16,8 @@ here. This section holds only what is specific to Claude Code.
 - **Worktrees** under `.claude/worktrees/` have no `web/.env`. `pnpm dev`
   still runs, using local image paths. `pnpm build` refuses without
   `PUBLIC_ASSET_BASE`; `scripts/check.sh` exports public defaults for it.
+  `.worktreeinclude` copies the GregoBase dump (`vendor/gregobase_online.sql`)
+  into each new worktree; one made before it existed needs the copy by hand.
 - **Usage.** Read the plan limits (usage tool) and `tools.codex_usage` before
   dispatching. While Claude's weekly limit is the tighter one, give executor
   cards to Codex and keep Claude to coordinating and short read-only reviews.
