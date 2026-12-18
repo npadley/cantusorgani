@@ -59,7 +59,9 @@ const CHANT = /exsurge|\/chant\//i;
 const chantRequests = (urls: Iterable<string>): string[] => [...urls].filter((u) => CHANT.test(u));
 
 /** The page has the button only in a build with the fixture manifest; elsewhere these tests have nothing to say. */
-async function kyrie(page: Page): Promise<{ urls: Set<string>; jsBytes: () => Promise<number> }> {
+async function kyrie(page: Page, needsFixture = true): Promise<{ urls: Set<string>; jsBytes: () => Promise<number> }> {
+  // Editor interactions serve the fixture MEI. Published scores use other asset URLs.
+  if (needsFixture) test.skip(process.env["E2E_DIST"] !== "dist-e2e", "Requires the fixture MEI manifest.");
   await page.route(`**${MEI_URL}`, (route) => route.fulfill({ contentType: "application/xml", body: readFileSync(`${FIXTURES}/kyrie-ix.mei`) }));
   // The typeset pictures are not served by the local preview, and a part whose picture fails to load is exported as
   // scans. Serve a stand-in so Kyrie stays a typeset part, as it is on the live site.
@@ -85,8 +87,6 @@ const onlyKyrie = (page: Page): Promise<void> => tick(page, (label) => label ===
 
 test.describe("Customize export is lazy", () => {
   test("(b) opening the editor with Chant off requests no Exsurge and no chant, and (c) switching it on requests both", async ({ page }) => {
-    // This interaction serves the fixture MEI. Published scores have different asset URLs.
-    test.skip(process.env["E2E_DIST"] !== "dist-e2e", "Requires the fixture MEI manifest.");
     await page.route("**/gc.zgo.at/**", (route) => route.fulfill({ body: "", contentType: "application/javascript" }));
     const w = await kyrie(page);
     await onlyKyrie(page);
@@ -173,7 +173,7 @@ test.describe("Customize export is lazy", () => {
   });
 
   test("the button follows the quick export's disabled rule", async ({ page }) => {
-    await kyrie(page);
+    await kyrie(page, false);
     const button = page.locator("#export-customize");
     await expect(button).toBeEnabled();
     await tick(page, () => false);
