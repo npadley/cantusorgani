@@ -69,7 +69,7 @@ chantMusic = {
  g'4 ( d''4) ~ d''4 ( c''4) d''4 ( c''4 bes'4) c''4 ( bes'4 a'4) \divisioMinima \forceBreak
 
  g'4 ( d''4) ~ d''4 ( c''4) d''4 ( c''4 bes'4) c''4 ( bes'4 a'4) \divisioMinima
- a'4 ( bes'4 c''4) ~ c''4 ( c''4 bes'4 g'4 f'4) g'4 ( g'4 a'4) \finalis
+ a'4 ( bes'4 c''4) c''4 ( c''4 bes'4 g'4 f'4) g'4 ( g'4 a'4) \finalis
 
 }
 

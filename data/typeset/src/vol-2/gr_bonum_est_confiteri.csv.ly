@@ -55,7 +55,7 @@ chantMusic = {
 ) a'4 ( b'4) a'4 ( a'4) \divisioMinima
  fis'4 ( a'4) b'4 ( a'4 b'4) a'4 gis'4 ( a'4) fis'4 ( e'4 fis'4) a'4 ( a'4) b'4 ( a'4 gis'4) a'4 \divisioMaior
  a'4 ( a'4) a'4 ( b'4 a'4 fis'4 \forceBreak
-) a'4 ( b'4 a'4 b'4) a'4 ( gis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 fis'4) \divisioMinima
+) a'4 ( b'4 a'4 b'4) a'4 ( gis'4) a'4 ( a'4) a'4 ( fis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 fis'4) \divisioMinima
  d'4 ( e'4 fis'4) a'4 ( a'4) b'4 ( cis''4 gis'4 a'4 fis'4.)  e'4 ( g'4 fis'4 d'4) \finalis \forceBreak
 
   d'4 fis'4 d'4 fis'4 a'4 b'4 ( cis''4 a'4) a'4 \divisioMinima
@@ -71,7 +71,7 @@ chantMusic = {
 
  gis'4 ( b'4 cis''4 a'4 fis'4) fis'4 ( a'4 fis'4 e'4) fis'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima
  a'4 ( a'4) a'4 ( b'4 a'4 fis'4) a'4 ( b'4 a'4 b'4 \forceBreak
-) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 fis'4) \divisioMinima
+) a'4 ( a'4) a'4 ( fis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 fis'4) \divisioMinima
  d'4 ( e'4 fis'4) a'4 ( a'4) b'4 ( cis''4 gis'4 a'4 fis'4.)  e'4 ( g'4 fis'4 d'4) \finalis
 
 }
