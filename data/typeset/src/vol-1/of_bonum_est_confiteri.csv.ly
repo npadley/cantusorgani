@@ -44,7 +44,7 @@ chantMusic = {
 \tieDown   ees'4 ( ees'4) ees'4 ( g'4 f'4) f'4 ( c'4) \divisioMinima
  c'4 ( f'4) g'4 g'4 bes'4 ( bes'4) ~ bes'4 ( g'4 f'4) f'4 ( ees'4 f'\prall g'4 f'4 ees'4 f'4) f'4 f'4 ( g'4 \forceBreak
 ) bes'4 ( g'4 a'4) g'4 ( f'4) \divisioMaxima
- ees'4 ( f'4) f'4 ( bes'4) ~ bes'4 ( bes'4 bes'4) c''4 ( d''4) bes'4 ( a'4) bes'4 ( bes'4) ~ bes'4 ( g'4) ~ g'4 ( f'4) \divisioMinima
+ ees'4 ( f'4) f'4 ( bes'4) bes'4 ( bes'4 bes'4) c''4 ( d''4) bes'4 ( a'4) bes'4 ( bes'4) bes'4 ( g'4) ~ g'4 ( f'4) \divisioMinima
  f'4 bes'4 ( bes'4 bes'4) bes'4 ( c''4 bes'4 a'4 g'4 a'4) g'4 \forceBreak
  f'4 ( g'4) bes'4 ( a'4 g'4 a'4) a'4 ( g'4) \divisioMaior
  ees'4 ( g'4 \once \tweak #'font-size #-4 bes' ) bes'4 bes'4 bes'4 ( a'4) bes'4 ( g'4 ees'4 f'\prall g'4 f'4 g'4) bes'4 c''4 ( bes'4) ~ bes'4 ( g'4) bes'4 ( bes'4 g'4) bes'4 ( bes'4 g'4 f'4) g'4 ( a'4 g'4) ~ g'4 ( f'4) \finalis

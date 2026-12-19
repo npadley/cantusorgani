@@ -53,7 +53,7 @@ chantMusic = {
 ) g'4 ( a'4 g'4 a'4) \divisioMaior
  a'4 a'4 ( b'4) b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4 a'4) b'4 ( g'4) fis'4 ( e'4) fis'4 ( a'4 \tiny g' e' 4) e'4 \divisioMaxima
  e'4 ( \once \tweak #'font-size #-4 d' ) g'4 \forceBreak
- a'4 ( b'4 a'4)  b'4 ( c''4 a'4 fis'4 a'4.) b'4 ( c''4 g'4 e'4) g'4 ( g'4) ~ g'4 ( e'4) a'4 ( g'4 fis'4) \divisioMinima
+ a'4 ( b'4 a'4)  b'4 ( c''4 a'4 fis'4 a'4.) b'4 ( c''4 g'4 e'4) g'4 ( g'4) g'4 ( e'4) a'4 ( g'4 fis'4) \divisioMinima
  e'4 ( g'4) b'4 ( g'4) a'4 ( fis'4) g'4. e'4 ( g'4 \forceBreak
 ) a'4 ( g'4 fis'4) g'4 ( fis'4) \divisioMaior
  g'4 ( \once \tweak #'font-size #-4 e' ) g'4 g'4 fis'4 ( g'4) a'4 ( fis'4) g'4. e'4 ( g'4 a'4 g'4 fis'4 g'4) g'4 ( fis'4) \divisioMaior
