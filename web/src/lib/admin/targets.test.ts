@@ -71,6 +71,10 @@ describe("chant pairings", () => {
     expect(describeTarget(P, "pairing:missa-ix/credo")).toBeNull();
     expect(describeTarget(P, "pairing:kyrie-i/kyrie")).not.toBeNull();
     expect(describeTarget(P, "pairing:proper-x/chant")).toBeNull();
+    for (const genre of ["antiphon", "sequence", "responsory", "versicle", "canticle", "psalm"]) {
+      expect(pairingMovements(genre)).toEqual(["chant"]);
+      expect(describeTarget(targets(piece("varia-example", { genre })), "pairing:varia-example/chant")).not.toBeNull();
+    }
     expect(pairingMovements("proper")).toEqual([]);
     expect(pairingMovements("mass_ordinary", ["kyrie", "sanctus", "agnus", "ite"])).toEqual(["kyrie", "sanctus", "agnus", "ite"]);
   });

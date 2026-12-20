@@ -48,7 +48,7 @@ _ _ _ _ _ á -- ni -- mæ me -- _ æ,
 al -- le -- _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
-\tieDown   bes'4 c'4  c'4 ( g'4 aes'4) g'4  g'4 ( bes'4 g'4) f'4 ( g'4 f'4) ~ f'4 ( ees'4) \divisioMaior
+\tieDown   bes4 c'4  c'4 ( g'4 aes'4) g'4  g'4 ( bes'4 g'4) f'4 ( g'4 f'4) ~ f'4 ( ees'4) \divisioMaior
  f'4 ( g'4 f'4) g'4 ( f'4) g'4. f'4 bes'4 ( bes'4 bes'4 ) \forceBreak
 ees'4 ( f'4)  ees'4 ( g'4) bes'4 ( g'4 f'4) aes'4 ( f'4) g'4 ( aes'4) g'4 \divisioMaxima
  g'4 g'4 bes'4 ( g'4 bes'4 f'4 ees'4) ~ ees'4 ( c'4 bes'4) \divisioMinima

@@ -89702,7 +89702,17 @@
       ],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2749,
+          "movement": "gloria",
+          "incipit": "Gloria (Ambrosian)",
+          "mode": "4",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -91173,7 +91183,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2238,
+          "movement": null,
+          "incipit": "Alma Redemptoris",
+          "mode": "5",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -91257,7 +91277,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2602,
+          "movement": null,
+          "incipit": "Ave Regina caelorum",
+          "mode": "6",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -91341,7 +91371,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 1976,
+          "movement": null,
+          "incipit": "Regina caeli",
+          "mode": "6",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -91455,7 +91495,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2715,
+          "movement": null,
+          "incipit": "Salve Regina",
+          "mode": "1",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -91896,23 +91946,31 @@
       "mass": null,
       "printed_pages": [
         17,
-        17
+        18
       ],
       "pdf_pages": [
         48,
-        48
+        49
       ],
       "systems": [
         "noh7/0048/000",
         "noh7/0048/001",
         "noh7/0048/002",
-        "noh7/0048/003"
+        "noh7/0048/003",
+        "noh7/0049/000",
+        "noh7/0049/001",
+        "noh7/0049/002",
+        "noh7/0049/003"
       ],
       "system_assets": [
         "systems/noh7/0048/000-ab2b4ea8fe68",
         "systems/noh7/0048/001-6f5726ab01fc",
         "systems/noh7/0048/002-84b2cd797cae",
-        "systems/noh7/0048/003-b56161b93e93"
+        "systems/noh7/0048/003-b56161b93e93",
+        "systems/noh7/0049/000-b3ae667fd454",
+        "systems/noh7/0049/001-cf8e8e5e38bc",
+        "systems/noh7/0049/002-4344a9c1162d",
+        "systems/noh7/0049/003-617021c56577"
       ],
       "system_aspect": [
         [
@@ -91930,6 +91988,22 @@
         [
           2125,
           636
+        ],
+        [
+          1944,
+          582
+        ],
+        [
+          1974,
+          445
+        ],
+        [
+          1969,
+          423
+        ],
+        [
+          1975,
+          463
         ]
       ],
       "movements": [],
@@ -91963,10 +92037,6 @@
         53
       ],
       "systems": [
-        "noh7/0049/000",
-        "noh7/0049/001",
-        "noh7/0049/002",
-        "noh7/0049/003",
         "noh7/0049/004",
         "noh7/0049/005",
         "noh7/0050/000",
@@ -91988,10 +92058,6 @@
         "noh7/0053/001"
       ],
       "system_assets": [
-        "systems/noh7/0049/000-b3ae667fd454",
-        "systems/noh7/0049/001-cf8e8e5e38bc",
-        "systems/noh7/0049/002-4344a9c1162d",
-        "systems/noh7/0049/003-617021c56577",
         "systems/noh7/0049/004-87f44153f55a",
         "systems/noh7/0049/005-515ce3e5a4e6",
         "systems/noh7/0050/000-d18896f3ec82",
@@ -92013,22 +92079,6 @@
         "systems/noh7/0053/001-91df4f9d84d5"
       ],
       "system_aspect": [
-        [
-          1944,
-          582
-        ],
-        [
-          1974,
-          445
-        ],
-        [
-          1969,
-          423
-        ],
-        [
-          1975,
-          463
-        ],
         [
           2074,
           561
@@ -92556,11 +92606,11 @@
       "mass": null,
       "printed_pages": [
         30,
-        31
+        32
       ],
       "pdf_pages": [
         61,
-        62
+        63
       ],
       "systems": [
         "noh7/0061/003",
@@ -92570,7 +92620,11 @@
         "noh7/0062/002",
         "noh7/0062/003",
         "noh7/0062/004",
-        "noh7/0062/005"
+        "noh7/0062/005",
+        "noh7/0063/000",
+        "noh7/0063/001",
+        "noh7/0063/002",
+        "noh7/0063/003"
       ],
       "system_assets": [
         "systems/noh7/0061/003-790d5cfe98c8",
@@ -92580,7 +92634,11 @@
         "systems/noh7/0062/002-427d57590b73",
         "systems/noh7/0062/003-53d944358e6f",
         "systems/noh7/0062/004-f53302ab509c",
-        "systems/noh7/0062/005-11f9d5a8ca04"
+        "systems/noh7/0062/005-11f9d5a8ca04",
+        "systems/noh7/0063/000-a4e1c7f67b38",
+        "systems/noh7/0063/001-e03ab0de91bf",
+        "systems/noh7/0063/002-cce6968fb275",
+        "systems/noh7/0063/003-3954c0901dee"
       ],
       "system_aspect": [
         [
@@ -92614,12 +92672,38 @@
         [
           2111,
           464
+        ],
+        [
+          1972,
+          593
+        ],
+        [
+          1427,
+          516
+        ],
+        [
+          1967,
+          503
+        ],
+        [
+          1971,
+          522
         ]
       ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 1086,
+          "movement": null,
+          "incipit": "Victimae paschali",
+          "mode": "1",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -92647,10 +92731,6 @@
         64
       ],
       "systems": [
-        "noh7/0063/000",
-        "noh7/0063/001",
-        "noh7/0063/002",
-        "noh7/0063/003",
         "noh7/0063/004",
         "noh7/0064/000",
         "noh7/0064/001",
@@ -92660,10 +92740,6 @@
         "noh7/0064/005"
       ],
       "system_assets": [
-        "systems/noh7/0063/000-a4e1c7f67b38",
-        "systems/noh7/0063/001-e03ab0de91bf",
-        "systems/noh7/0063/002-cce6968fb275",
-        "systems/noh7/0063/003-3954c0901dee",
         "systems/noh7/0063/004-b311a98b168f",
         "systems/noh7/0064/000-f0e38c8f2f77",
         "systems/noh7/0064/001-436659857969",
@@ -92673,22 +92749,6 @@
         "systems/noh7/0064/005-699ec1617208"
       ],
       "system_aspect": [
-        [
-          1972,
-          593
-        ],
-        [
-          1427,
-          516
-        ],
-        [
-          1967,
-          503
-        ],
-        [
-          1971,
-          522
-        ],
         [
           1933,
           618
@@ -92721,7 +92781,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2230,
+          "movement": null,
+          "incipit": "Haec dies",
+          "mode": "2",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -93179,25 +93249,31 @@
       "mass": null,
       "printed_pages": [
         45,
-        45
+        46
       ],
       "pdf_pages": [
         76,
-        76
+        77
       ],
       "systems": [
         "noh7/0076/000",
         "noh7/0076/001",
         "noh7/0076/002",
         "noh7/0076/003",
-        "noh7/0076/004"
+        "noh7/0076/004",
+        "noh7/0077/000",
+        "noh7/0077/001",
+        "noh7/0077/002"
       ],
       "system_assets": [
         "systems/noh7/0076/000-8cd566a79fd1",
         "systems/noh7/0076/001-80066045bbc3",
         "systems/noh7/0076/002-46aa31554383",
         "systems/noh7/0076/003-445502ab35e7",
-        "systems/noh7/0076/004-1bbf0fc6adb7"
+        "systems/noh7/0076/004-1bbf0fc6adb7",
+        "systems/noh7/0077/000-ac2e17d96437",
+        "systems/noh7/0077/001-515971c8289c",
+        "systems/noh7/0077/002-44f643b5687c"
       ],
       "system_aspect": [
         [
@@ -93219,6 +93295,18 @@
         [
           2107,
           480
+        ],
+        [
+          1970,
+          587
+        ],
+        [
+          1883,
+          452
+        ],
+        [
+          1698,
+          422
         ]
       ],
       "movements": [],
@@ -93252,9 +93340,6 @@
         80
       ],
       "systems": [
-        "noh7/0077/000",
-        "noh7/0077/001",
-        "noh7/0077/002",
         "noh7/0077/003",
         "noh7/0077/004",
         "noh7/0077/005",
@@ -93275,9 +93360,6 @@
         "noh7/0080/002"
       ],
       "system_assets": [
-        "systems/noh7/0077/000-ac2e17d96437",
-        "systems/noh7/0077/001-515971c8289c",
-        "systems/noh7/0077/002-44f643b5687c",
         "systems/noh7/0077/003-8d0eeb05e024",
         "systems/noh7/0077/004-5c2160dadf92",
         "systems/noh7/0077/005-fd9eaf20d912",
@@ -93298,18 +93380,6 @@
         "systems/noh7/0080/002-b7cd4dcc54a6"
       ],
       "system_aspect": [
-        [
-          1970,
-          587
-        ],
-        [
-          1883,
-          452
-        ],
-        [
-          1698,
-          422
-        ],
         [
           1895,
           560
@@ -93386,7 +93456,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 68,
+          "movement": null,
+          "incipit": "Veni Sancte Spiritus et emitte",
+          "mode": "1",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -93920,7 +94000,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 308,
+          "movement": null,
+          "incipit": "Lauda Sion",
+          "mode": "7",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -94570,11 +94660,11 @@
       "mass": null,
       "printed_pages": [
         73,
-        74
+        75
       ],
       "pdf_pages": [
         102,
-        103
+        104
       ],
       "systems": [
         "noh7/0102/003",
@@ -94584,7 +94674,9 @@
         "noh7/0103/002",
         "noh7/0103/003",
         "noh7/0103/004",
-        "noh7/0103/005"
+        "noh7/0103/005",
+        "noh7/0104/000",
+        "noh7/0104/001"
       ],
       "system_assets": [
         "systems/noh7/0102/003-00e1e06f1ead",
@@ -94594,7 +94686,9 @@
         "systems/noh7/0103/002-6750ff2500ff",
         "systems/noh7/0103/003-67f733408094",
         "systems/noh7/0103/004-fa0c4120716d",
-        "systems/noh7/0103/005-e218ec799ba5"
+        "systems/noh7/0103/005-e218ec799ba5",
+        "systems/noh7/0104/000-602f2fbef0d8",
+        "systems/noh7/0104/001-939aff2b4d0a"
       ],
       "system_aspect": [
         [
@@ -94628,6 +94722,14 @@
         [
           2112,
           488
+        ],
+        [
+          2120,
+          562
+        ],
+        [
+          1615,
+          502
         ]
       ],
       "movements": [],
@@ -94661,8 +94763,6 @@
         107
       ],
       "systems": [
-        "noh7/0104/000",
-        "noh7/0104/001",
         "noh7/0104/002",
         "noh7/0104/003",
         "noh7/0104/004",
@@ -94684,8 +94784,6 @@
         "noh7/0107/004"
       ],
       "system_assets": [
-        "systems/noh7/0104/000-602f2fbef0d8",
-        "systems/noh7/0104/001-939aff2b4d0a",
         "systems/noh7/0104/002-30a7469b9e1d",
         "systems/noh7/0104/003-3e163830d9c2",
         "systems/noh7/0104/004-eaa416e78ddf",
@@ -94707,14 +94805,6 @@
         "systems/noh7/0107/004-7b46f400eec9"
       ],
       "system_aspect": [
-        [
-          2120,
-          562
-        ],
-        [
-          1615,
-          502
-        ],
         [
           2121,
           562
@@ -97498,11 +97588,11 @@
       "mass": null,
       "printed_pages": [
         136,
-        136
+        137
       ],
       "pdf_pages": [
         165,
-        165
+        166
       ],
       "systems": [
         "noh7/0165/000",
@@ -97510,7 +97600,11 @@
         "noh7/0165/002",
         "noh7/0165/003",
         "noh7/0165/004",
-        "noh7/0165/005"
+        "noh7/0165/005",
+        "noh7/0166/000",
+        "noh7/0166/001",
+        "noh7/0166/002",
+        "noh7/0166/003"
       ],
       "system_assets": [
         "systems/noh7/0165/000-423fe1e7bf13",
@@ -97518,7 +97612,11 @@
         "systems/noh7/0165/002-ab0bbe1f8323",
         "systems/noh7/0165/003-71c758bb581f",
         "systems/noh7/0165/004-c4ae86250991",
-        "systems/noh7/0165/005-250cba8e6060"
+        "systems/noh7/0165/005-250cba8e6060",
+        "systems/noh7/0166/000-eac51351c795",
+        "systems/noh7/0166/001-98cc52070886",
+        "systems/noh7/0166/002-6c7ed44c9110",
+        "systems/noh7/0166/003-ccec17fe046d"
       ],
       "system_aspect": [
         [
@@ -97544,6 +97642,22 @@
         [
           2108,
           468
+        ],
+        [
+          2105,
+          583
+        ],
+        [
+          2093,
+          487
+        ],
+        [
+          2090,
+          496
+        ],
+        [
+          2093,
+          509
         ]
       ],
       "movements": [],
@@ -97577,10 +97691,6 @@
         171
       ],
       "systems": [
-        "noh7/0166/000",
-        "noh7/0166/001",
-        "noh7/0166/002",
-        "noh7/0166/003",
         "noh7/0166/004",
         "noh7/0167/000",
         "noh7/0167/001",
@@ -97614,10 +97724,6 @@
         "noh7/0171/005"
       ],
       "system_assets": [
-        "systems/noh7/0166/000-eac51351c795",
-        "systems/noh7/0166/001-98cc52070886",
-        "systems/noh7/0166/002-6c7ed44c9110",
-        "systems/noh7/0166/003-ccec17fe046d",
         "systems/noh7/0166/004-5fe28fb601a3",
         "systems/noh7/0167/000-b8c6b6024017",
         "systems/noh7/0167/001-9d6780cd7268",
@@ -97651,22 +97757,6 @@
         "systems/noh7/0171/005-3cae0a6c064f"
       ],
       "system_aspect": [
-        [
-          2105,
-          583
-        ],
-        [
-          2093,
-          487
-        ],
-        [
-          2090,
-          496
-        ],
-        [
-          2093,
-          509
-        ],
         [
           1871,
           577
@@ -97795,7 +97885,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 681,
+          "movement": null,
+          "incipit": "Stabat Mater",
+          "mode": "2",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -98278,11 +98378,11 @@
       "mass": null,
       "printed_pages": [
         152,
-        156
+        157
       ],
       "pdf_pages": [
         181,
-        185
+        186
       ],
       "systems": [
         "noh7/0181/000",
@@ -98313,7 +98413,10 @@
         "noh7/0185/002",
         "noh7/0185/003",
         "noh7/0185/004",
-        "noh7/0185/005"
+        "noh7/0185/005",
+        "noh7/0186/000",
+        "noh7/0186/001",
+        "noh7/0186/002"
       ],
       "system_assets": [
         "systems/noh7/0181/000-f74c4b6e80b0",
@@ -98344,7 +98447,10 @@
         "systems/noh7/0185/002-e46e8b9a5261",
         "systems/noh7/0185/003-f3ca0e882a13",
         "systems/noh7/0185/004-0a83d5d6c8df",
-        "systems/noh7/0185/005-0966a3d62286"
+        "systems/noh7/0185/005-0966a3d62286",
+        "systems/noh7/0186/000-988c36523c07",
+        "systems/noh7/0186/001-254f9b178718",
+        "systems/noh7/0186/002-86214aa5f439"
       ],
       "system_aspect": [
         [
@@ -98462,12 +98568,34 @@
         [
           1970,
           524
+        ],
+        [
+          1961,
+          570
+        ],
+        [
+          1956,
+          533
+        ],
+        [
+          1961,
+          497
         ]
       ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2809,
+          "movement": null,
+          "incipit": "Te Deum (Solemn tone)",
+          "mode": "3",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -98495,9 +98623,6 @@
         192
       ],
       "systems": [
-        "noh7/0186/000",
-        "noh7/0186/001",
-        "noh7/0186/002",
         "noh7/0186/003",
         "noh7/0186/004",
         "noh7/0187/000",
@@ -98538,9 +98663,6 @@
         "noh7/0192/004"
       ],
       "system_assets": [
-        "systems/noh7/0186/000-988c36523c07",
-        "systems/noh7/0186/001-254f9b178718",
-        "systems/noh7/0186/002-86214aa5f439",
         "systems/noh7/0186/003-902feda262ca",
         "systems/noh7/0186/004-3fd1bdd79629",
         "systems/noh7/0187/000-42d53c8c2307",
@@ -98581,18 +98703,6 @@
         "systems/noh7/0192/004-6ccdbcc6ba10"
       ],
       "system_aspect": [
-        [
-          1961,
-          570
-        ],
-        [
-          1956,
-          533
-        ],
-        [
-          1961,
-          497
-        ],
         [
           1871,
           579
@@ -98749,7 +98859,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 36,
+          "movement": null,
+          "incipit": "Te Deum (sec. mor. Rom.)",
+          "mode": "3",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -98821,7 +98941,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2826,
+          "movement": null,
+          "incipit": "O quam suavis",
+          "mode": "6",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -98887,7 +99017,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2299,
+          "movement": null,
+          "incipit": "O sacrum convivium",
+          "mode": "5",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -98959,7 +99099,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 8717,
+          "movement": null,
+          "incipit": "Christum Regem adoremus",
+          "mode": "4",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -99352,25 +99502,33 @@
       "mass": null,
       "printed_pages": [
         172,
-        172
+        173
       ],
       "pdf_pages": [
         201,
-        201
+        202
       ],
       "systems": [
         "noh7/0201/000",
         "noh7/0201/001",
         "noh7/0201/002",
         "noh7/0201/003",
-        "noh7/0201/004"
+        "noh7/0201/004",
+        "noh7/0202/000",
+        "noh7/0202/001",
+        "noh7/0202/002",
+        "noh7/0202/003"
       ],
       "system_assets": [
         "systems/noh7/0201/000-82374c42c4c7",
         "systems/noh7/0201/001-1107d9e2e035",
         "systems/noh7/0201/002-e3ac1ef0bc16",
         "systems/noh7/0201/003-717d72eb5ad1",
-        "systems/noh7/0201/004-ae5c4f5fc9ed"
+        "systems/noh7/0201/004-ae5c4f5fc9ed",
+        "systems/noh7/0202/000-9811ba35d8da",
+        "systems/noh7/0202/001-9ef625dfe89c",
+        "systems/noh7/0202/002-d69d20038f13",
+        "systems/noh7/0202/003-ead0a32b4550"
       ],
       "system_aspect": [
         [
@@ -99392,6 +99550,22 @@
         [
           2115,
           544
+        ],
+        [
+          2101,
+          548
+        ],
+        [
+          2096,
+          407
+        ],
+        [
+          2097,
+          455
+        ],
+        [
+          2092,
+          414
         ]
       ],
       "movements": [],
@@ -99425,10 +99599,6 @@
         203
       ],
       "systems": [
-        "noh7/0202/000",
-        "noh7/0202/001",
-        "noh7/0202/002",
-        "noh7/0202/003",
         "noh7/0202/004",
         "noh7/0202/005",
         "noh7/0203/000",
@@ -99439,10 +99609,6 @@
         "noh7/0203/005"
       ],
       "system_assets": [
-        "systems/noh7/0202/000-9811ba35d8da",
-        "systems/noh7/0202/001-9ef625dfe89c",
-        "systems/noh7/0202/002-d69d20038f13",
-        "systems/noh7/0202/003-ead0a32b4550",
         "systems/noh7/0202/004-b6a425aa86bd",
         "systems/noh7/0202/005-1a89ba779b9e",
         "systems/noh7/0203/000-caf59b3e6bc1",
@@ -99453,22 +99619,6 @@
         "systems/noh7/0203/005-be93dd6a270c"
       ],
       "system_aspect": [
-        [
-          2101,
-          548
-        ],
-        [
-          2096,
-          407
-        ],
-        [
-          2097,
-          455
-        ],
-        [
-          2092,
-          414
-        ],
         [
           2089,
           579
@@ -99505,7 +99655,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 3352,
+          "movement": null,
+          "incipit": "Homo quidam fecit coenam magnam",
+          "mode": "6",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -99526,11 +99686,11 @@
       "mass": null,
       "printed_pages": [
         175,
-        175
+        176
       ],
       "pdf_pages": [
         204,
-        204
+        205
       ],
       "systems": [
         "noh7/0204/000",
@@ -99538,7 +99698,9 @@
         "noh7/0204/002",
         "noh7/0204/003",
         "noh7/0204/004",
-        "noh7/0204/005"
+        "noh7/0204/005",
+        "noh7/0205/000",
+        "noh7/0205/001"
       ],
       "system_assets": [
         "systems/noh7/0204/000-6e96e8898822",
@@ -99546,7 +99708,9 @@
         "systems/noh7/0204/002-59ac01ef9931",
         "systems/noh7/0204/003-317da4d0e23e",
         "systems/noh7/0204/004-6494e4c60437",
-        "systems/noh7/0204/005-14c4e4459eb1"
+        "systems/noh7/0204/005-14c4e4459eb1",
+        "systems/noh7/0205/000-b6194569d650",
+        "systems/noh7/0205/001-297cd7108703"
       ],
       "system_aspect": [
         [
@@ -99572,12 +99736,30 @@
         [
           2079,
           462
+        ],
+        [
+          1968,
+          554
+        ],
+        [
+          2084,
+          416
         ]
       ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 10360,
+          "movement": null,
+          "incipit": "Comedetis carnes",
+          "mode": "2",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -99598,37 +99780,33 @@
       "mass": null,
       "printed_pages": [
         176,
-        176
+        177
       ],
       "pdf_pages": [
         205,
-        205
+        206
       ],
       "systems": [
-        "noh7/0205/000",
-        "noh7/0205/001",
         "noh7/0205/002",
         "noh7/0205/003",
         "noh7/0205/004",
-        "noh7/0205/005"
+        "noh7/0205/005",
+        "noh7/0206/000",
+        "noh7/0206/001",
+        "noh7/0206/002",
+        "noh7/0206/003"
       ],
       "system_assets": [
-        "systems/noh7/0205/000-b6194569d650",
-        "systems/noh7/0205/001-297cd7108703",
         "systems/noh7/0205/002-3530d2f1477f",
         "systems/noh7/0205/003-af920173408e",
         "systems/noh7/0205/004-d840b0fd2c76",
-        "systems/noh7/0205/005-f53162c232c0"
+        "systems/noh7/0205/005-f53162c232c0",
+        "systems/noh7/0206/000-4025b8721633",
+        "systems/noh7/0206/001-bb81ad368ecc",
+        "systems/noh7/0206/002-789c4abd197e",
+        "systems/noh7/0206/003-77c2efa72835"
       ],
       "system_aspect": [
-        [
-          1968,
-          554
-        ],
-        [
-          2084,
-          416
-        ],
         [
           2258,
           562
@@ -99644,12 +99822,38 @@
         [
           2078,
           473
+        ],
+        [
+          1968,
+          581
+        ],
+        [
+          1965,
+          458
+        ],
+        [
+          1967,
+          453
+        ],
+        [
+          1968,
+          443
         ]
       ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 10371,
+          "movement": null,
+          "incipit": "Respexit Elias",
+          "mode": "3",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -99677,10 +99881,6 @@
         207
       ],
       "systems": [
-        "noh7/0206/000",
-        "noh7/0206/001",
-        "noh7/0206/002",
-        "noh7/0206/003",
         "noh7/0206/004",
         "noh7/0206/005",
         "noh7/0207/000",
@@ -99690,10 +99890,6 @@
         "noh7/0207/004"
       ],
       "system_assets": [
-        "systems/noh7/0206/000-4025b8721633",
-        "systems/noh7/0206/001-bb81ad368ecc",
-        "systems/noh7/0206/002-789c4abd197e",
-        "systems/noh7/0206/003-77c2efa72835",
         "systems/noh7/0206/004-5e49e84a7673",
         "systems/noh7/0206/005-41de04065351",
         "systems/noh7/0207/000-f5b85c710798",
@@ -99703,22 +99899,6 @@
         "systems/noh7/0207/004-27dea18c3008"
       ],
       "system_aspect": [
-        [
-          1968,
-          581
-        ],
-        [
-          1965,
-          458
-        ],
-        [
-          1967,
-          453
-        ],
-        [
-          1968,
-          443
-        ],
         [
           1880,
           574
@@ -99751,7 +99931,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 3133,
+          "movement": null,
+          "incipit": "Coenantibus",
+          "mode": "5",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -99772,11 +99962,11 @@
       "mass": null,
       "printed_pages": [
         179,
-        179
+        180
       ],
       "pdf_pages": [
         208,
-        208
+        209
       ],
       "systems": [
         "noh7/0208/000",
@@ -99784,7 +99974,8 @@
         "noh7/0208/002",
         "noh7/0208/003",
         "noh7/0208/004",
-        "noh7/0208/005"
+        "noh7/0208/005",
+        "noh7/0209/000"
       ],
       "system_assets": [
         "systems/noh7/0208/000-818eca9a1168",
@@ -99792,7 +99983,8 @@
         "systems/noh7/0208/002-2acbb15aafbb",
         "systems/noh7/0208/003-22104d504570",
         "systems/noh7/0208/004-269ca1b195d4",
-        "systems/noh7/0208/005-e882e1ac2201"
+        "systems/noh7/0208/005-e882e1ac2201",
+        "systems/noh7/0209/000-008e90ee7a4e"
       ],
       "system_aspect": [
         [
@@ -99818,12 +100010,26 @@
         [
           1955,
           455
+        ],
+        [
+          2077,
+          589
         ]
       ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 10372,
+          "movement": null,
+          "incipit": "Accepit Jesus",
+          "mode": "6",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -99844,33 +100050,33 @@
       "mass": null,
       "printed_pages": [
         180,
-        180
+        181
       ],
       "pdf_pages": [
         209,
-        209
+        210
       ],
       "systems": [
-        "noh7/0209/000",
         "noh7/0209/001",
         "noh7/0209/002",
         "noh7/0209/003",
         "noh7/0209/004",
-        "noh7/0209/005"
+        "noh7/0209/005",
+        "noh7/0210/000",
+        "noh7/0210/001",
+        "noh7/0210/002"
       ],
       "system_assets": [
-        "systems/noh7/0209/000-008e90ee7a4e",
         "systems/noh7/0209/001-7ed02f2aa93b",
         "systems/noh7/0209/002-cbc45e1966e8",
         "systems/noh7/0209/003-6b2458d1c342",
         "systems/noh7/0209/004-00fcc113af2e",
-        "systems/noh7/0209/005-4e7167e2ade8"
+        "systems/noh7/0209/005-4e7167e2ade8",
+        "systems/noh7/0210/000-56400a7b22d8",
+        "systems/noh7/0210/001-000548a1921c",
+        "systems/noh7/0210/002-8f00c752f5f2"
       ],
       "system_aspect": [
-        [
-          2077,
-          589
-        ],
         [
           1899,
           548
@@ -99890,12 +100096,34 @@
         [
           1976,
           450
+        ],
+        [
+          1958,
+          536
+        ],
+        [
+          1959,
+          456
+        ],
+        [
+          1960,
+          453
         ]
       ],
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 10364,
+          "movement": null,
+          "incipit": "Ego sum panis vitae",
+          "mode": "7",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -99923,9 +100151,6 @@
         211
       ],
       "systems": [
-        "noh7/0210/000",
-        "noh7/0210/001",
-        "noh7/0210/002",
         "noh7/0210/003",
         "noh7/0210/004",
         "noh7/0210/005",
@@ -99934,9 +100159,6 @@
         "noh7/0211/002"
       ],
       "system_assets": [
-        "systems/noh7/0210/000-56400a7b22d8",
-        "systems/noh7/0210/001-000548a1921c",
-        "systems/noh7/0210/002-8f00c752f5f2",
         "systems/noh7/0210/003-67e74e36d279",
         "systems/noh7/0210/004-9cf7a497e59b",
         "systems/noh7/0210/005-ec2942924005",
@@ -99945,18 +100167,6 @@
         "systems/noh7/0211/002-138d8b13e3f6"
       ],
       "system_aspect": [
-        [
-          1958,
-          536
-        ],
-        [
-          1959,
-          456
-        ],
-        [
-          1960,
-          453
-        ],
         [
           1893,
           541
@@ -99985,7 +100195,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 3068,
+          "movement": null,
+          "incipit": "Qui manducat",
+          "mode": "7",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -100213,7 +100433,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 7832,
+          "movement": null,
+          "incipit": "Laudate Dominum omnes gentes (Psalmus 116)",
+          "mode": "5",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -100315,7 +100545,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 3993,
+          "movement": null,
+          "incipit": "Cor Jesu sacratissimum I",
+          "mode": "1",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -100387,7 +100627,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 3038,
+          "movement": null,
+          "incipit": "Parce Domine",
+          "mode": "1",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -100858,11 +101108,11 @@
       "mass": null,
       "printed_pages": [
         199,
-        205
+        206
       ],
       "pdf_pages": [
         228,
-        234
+        235
       ],
       "systems": [
         "noh7/0228/000",
@@ -100906,7 +101156,8 @@
         "noh7/0234/002",
         "noh7/0234/003",
         "noh7/0234/004",
-        "noh7/0234/005"
+        "noh7/0234/005",
+        "noh7/0235/000"
       ],
       "system_assets": [
         "systems/noh7/0228/000-b6c8b76f52f5",
@@ -100950,7 +101201,8 @@
         "systems/noh7/0234/002-a567aad9ce0f",
         "systems/noh7/0234/003-62bd81d9d784",
         "systems/noh7/0234/004-734078373f3f",
-        "systems/noh7/0234/005-85f5a8465c1e"
+        "systems/noh7/0234/005-85f5a8465c1e",
+        "systems/noh7/0235/000-8a99020f82ff"
       ],
       "system_aspect": [
         [
@@ -101120,6 +101372,10 @@
         [
           2074,
           464
+        ],
+        [
+          2083,
+          596
         ]
       ],
       "movements": [],
@@ -101153,24 +101409,18 @@
         235
       ],
       "systems": [
-        "noh7/0235/000",
         "noh7/0235/001",
         "noh7/0235/002",
         "noh7/0235/003",
         "noh7/0235/004"
       ],
       "system_assets": [
-        "systems/noh7/0235/000-8a99020f82ff",
         "systems/noh7/0235/001-ad06375a3391",
         "systems/noh7/0235/002-45e5af6ded80",
         "systems/noh7/0235/003-8d9242bfe5b9",
         "systems/noh7/0235/004-0f4259eda4ab"
       ],
       "system_aspect": [
-        [
-          2083,
-          596
-        ],
         [
           1913,
           554
@@ -101191,7 +101441,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2064,
+          "movement": null,
+          "incipit": "Sub tuum praesidium",
+          "mode": "7",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -101344,11 +101604,11 @@
       "mass": null,
       "printed_pages": [
         209,
-        209
+        210
       ],
       "pdf_pages": [
         238,
-        238
+        239
       ],
       "systems": [
         "noh7/0238/000",
@@ -101356,7 +101616,9 @@
         "noh7/0238/002",
         "noh7/0238/003",
         "noh7/0238/004",
-        "noh7/0238/005"
+        "noh7/0238/005",
+        "noh7/0239/000",
+        "noh7/0239/001"
       ],
       "system_assets": [
         "systems/noh7/0238/000-2739cf9c6a28",
@@ -101364,7 +101626,9 @@
         "systems/noh7/0238/002-d9a788028f5c",
         "systems/noh7/0238/003-e8b8867eb8bc",
         "systems/noh7/0238/004-033dcb90866d",
-        "systems/noh7/0238/005-580178c2631e"
+        "systems/noh7/0238/005-580178c2631e",
+        "systems/noh7/0239/000-5cf9968673bf",
+        "systems/noh7/0239/001-e3603a3fc8c4"
       ],
       "system_aspect": [
         [
@@ -101390,6 +101654,14 @@
         [
           2098,
           456
+        ],
+        [
+          1957,
+          587
+        ],
+        [
+          2110,
+          493
         ]
       ],
       "movements": [],
@@ -101423,8 +101695,6 @@
         240
       ],
       "systems": [
-        "noh7/0239/000",
-        "noh7/0239/001",
         "noh7/0239/002",
         "noh7/0239/003",
         "noh7/0239/004",
@@ -101434,8 +101704,6 @@
         "noh7/0240/002"
       ],
       "system_assets": [
-        "systems/noh7/0239/000-5cf9968673bf",
-        "systems/noh7/0239/001-e3603a3fc8c4",
         "systems/noh7/0239/002-aed1724efa84",
         "systems/noh7/0239/003-90ac342cdc5c",
         "systems/noh7/0239/004-8ae58cd5647e",
@@ -101445,14 +101713,6 @@
         "systems/noh7/0240/002-41109fff7eb7"
       ],
       "system_aspect": [
-        [
-          1957,
-          587
-        ],
-        [
-          2110,
-          493
-        ],
         [
           1903,
           555
@@ -101485,7 +101745,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 4072,
+          "movement": null,
+          "incipit": "Virgo parens Christi",
+          "mode": "6",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -101701,7 +101971,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 1860,
+          "movement": null,
+          "incipit": "Ave Maria (Salutatio Angelica)",
+          "mode": "1",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -101722,11 +102002,11 @@
       "mass": null,
       "printed_pages": [
         215,
-        216
+        217
       ],
       "pdf_pages": [
         244,
-        245
+        246
       ],
       "systems": [
         "noh7/0244/004",
@@ -101735,7 +102015,8 @@
         "noh7/0245/002",
         "noh7/0245/003",
         "noh7/0245/004",
-        "noh7/0245/005"
+        "noh7/0245/005",
+        "noh7/0246/000"
       ],
       "system_assets": [
         "systems/noh7/0244/004-d2801ecaed6c",
@@ -101744,7 +102025,8 @@
         "systems/noh7/0245/002-62453646d34b",
         "systems/noh7/0245/003-d655c74367be",
         "systems/noh7/0245/004-e367c5663f54",
-        "systems/noh7/0245/005-6ab935f1340b"
+        "systems/noh7/0245/005-6ab935f1340b",
+        "systems/noh7/0246/000-9fa9cb4a2163"
       ],
       "system_aspect": [
         [
@@ -101774,6 +102056,10 @@
         [
           1960,
           499
+        ],
+        [
+          2102,
+          590
         ]
       ],
       "movements": [],
@@ -101807,7 +102093,6 @@
         247
       ],
       "systems": [
-        "noh7/0246/000",
         "noh7/0246/001",
         "noh7/0246/002",
         "noh7/0246/003",
@@ -101819,7 +102104,6 @@
         "noh7/0247/004"
       ],
       "system_assets": [
-        "systems/noh7/0246/000-9fa9cb4a2163",
         "systems/noh7/0246/001-95a1f0f29a58",
         "systems/noh7/0246/002-fca8b252a11f",
         "systems/noh7/0246/003-60725d198756",
@@ -101831,10 +102115,6 @@
         "systems/noh7/0247/004-92e2148ddc5e"
       ],
       "system_aspect": [
-        [
-          2102,
-          590
-        ],
         [
           2264,
           579
@@ -102013,7 +102293,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2089,
+          "movement": null,
+          "incipit": "Da pacem Domine",
+          "mode": "2",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -102169,7 +102459,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2719,
+          "movement": null,
+          "incipit": "Rorate caeli desuper",
+          "mode": "1",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -102511,7 +102811,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 14256,
+          "movement": null,
+          "incipit": "Miserere mei Deus (cantus prior)",
+          "mode": null,
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []
@@ -103041,11 +103351,11 @@
       "mass": null,
       "printed_pages": [
         242,
-        243
+        244
       ],
       "pdf_pages": [
         271,
-        272
+        273
       ],
       "systems": [
         "noh7/0271/000",
@@ -103057,7 +103367,9 @@
         "noh7/0272/000",
         "noh7/0272/001",
         "noh7/0272/002",
-        "noh7/0272/003"
+        "noh7/0272/003",
+        "noh7/0273/000",
+        "noh7/0273/001"
       ],
       "system_assets": [
         "systems/noh7/0271/000-b98565637c58",
@@ -103069,7 +103381,9 @@
         "systems/noh7/0272/000-6c110f70f681",
         "systems/noh7/0272/001-50dbfda7b303",
         "systems/noh7/0272/002-88ccd17e55dc",
-        "systems/noh7/0272/003-accc7c7236c3"
+        "systems/noh7/0272/003-accc7c7236c3",
+        "systems/noh7/0273/000-361ad2cd98e1",
+        "systems/noh7/0273/001-f559553c55bd"
       ],
       "system_aspect": [
         [
@@ -103111,6 +103425,14 @@
         [
           2062,
           517
+        ],
+        [
+          1438,
+          576
+        ],
+        [
+          1002,
+          497
         ]
       ],
       "movements": [],
@@ -103144,30 +103466,18 @@
         273
       ],
       "systems": [
-        "noh7/0273/000",
-        "noh7/0273/001",
         "noh7/0273/002",
         "noh7/0273/003",
         "noh7/0273/004",
         "noh7/0273/005"
       ],
       "system_assets": [
-        "systems/noh7/0273/000-361ad2cd98e1",
-        "systems/noh7/0273/001-f559553c55bd",
         "systems/noh7/0273/002-ae5f4d95606c",
         "systems/noh7/0273/003-3ea59d8ced45",
         "systems/noh7/0273/004-84252845f739",
         "systems/noh7/0273/005-a4186973718a"
       ],
       "system_aspect": [
-        [
-          1438,
-          576
-        ],
-        [
-          1002,
-          497
-        ],
         [
           2052,
           567
@@ -103188,7 +103498,17 @@
       "movements": [],
       "sections": [],
       "jgabc_url": null,
-      "chant": [],
+      "chant": [
+        {
+          "source": "gregobase",
+          "id": 2456,
+          "movement": null,
+          "incipit": "Confirma hoc Deus",
+          "mode": "8",
+          "score": 1.0,
+          "status": "verified"
+        }
+      ],
       "review_status": "verified",
       "hymns": [],
       "linked_days": []

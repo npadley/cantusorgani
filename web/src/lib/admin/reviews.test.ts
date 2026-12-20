@@ -37,6 +37,25 @@ describe("settled", () => {
     expect(settled(item("part_missing", { part: "tract", variant: "9" }), piece("sabbato-temporum-adventus"))).toBe(false);
   });
 
+  it("should settle a whole hymn whose exact printed opening has a verified hymn pairing", () => {
+    const hymn = piece("varia-creator-alme-siderum");
+    const unpaired = item("unpaired", { genre: "hymn", piece: hymn.slug });
+    expect(settled(unpaired, hymn)).toBe(true);
+    expect(settled(unpaired, { ...hymn, systems: hymn.systems.slice(1) })).toBe(false);
+    expect(settled(unpaired, { ...hymn, slug: "another-setting" })).toBe(false);
+    expect(settled({ ...unpaired, movement: "kyrie" }, hymn)).toBe(false);
+    expect(settled(unpaired, piece("varia-en-ut-superba-criminum"))).toBe(false);
+    expect(settled(unpaired, piece("varia-o-amator-castitatis-s-rumoldi"))).toBe(false);
+  });
+
+  it("should omit verified hymn pairings from the actual review list and keep uncertain pairings", () => {
+    const targets = QUEUE.filter((q) => q.kind === "unpaired" && q.genre === "hymn");
+    // The reviewer may also have checked an unresolved pairing and confirmed no link.
+    const entries = reviewEntries(targets, {});
+    expect(entries.some((e) => e.href === "/piece/varia-creator-alme-siderum/")).toBe(false);
+    expect(entries.some((e) => e.href === "/piece/varia-en-ut-superba-criminum/")).toBe(true);
+  });
+
   it("should settle a piece with no music of its own whose page shows the music it cites", () => {
     const silvester = piece("s-silvestri");
     expect(settled(item("no_systems"), silvester)).toBe(true);
@@ -74,14 +93,15 @@ describe("reviewEntries", () => {
       && !(i.kind === "unpaired" && i.genre === "proper"));
     expect(open.length).toBeLessThan(QUEUE.length);
     expect(entries.filter((e) => e.target.startsWith("review:"))).toHaveLength(open.length);
-    const groups = entries.map((e) => e.group);
-    expect(groups.indexOf("check")).toBeGreaterThan(groups.lastIndexOf("fix"));
-    expect(groups.indexOf("info")).toBeGreaterThan(groups.lastIndexOf("check"));
+    const rank = { fix: 0, check: 1, info: 2 };
+    const groups = entries.map((e) => rank[e.group]);
+    expect(groups).toEqual([...groups].sort((a, b) => a - b));
   });
 
   it("should offer Correct only for targets the edit page can open", () => {
     const targets = buildTargets();
-    const correctable = entries.filter((e) => e.correct);
+    const fixture = reviewEntries([item("starts_mid_page", { piece: "varia-creator-alme-siderum" })], {});
+    const correctable = [...entries, ...fixture].filter((e) => e.correct);
     expect(correctable.length).toBeGreaterThan(0);
     for (const e of correctable) expect(describeTarget(targets, e.correct!), e.correct!).not.toBeNull();
   });
@@ -122,7 +142,7 @@ describe("reviewIndex", () => {
   });
 
   it("should give each item its fingerprint and piece, for the API to check a review against", () => {
-    const entries = reviewEntries();
+    const entries = reviewEntries([item("part_missing", { piece: "dominica-i-adventus", part: "tract" })], {});
     const index = reviewIndex(entries);
     const first = entries.find((e) => e.target.startsWith("review:") && e.href)!;
     expect(index.items[first.target]).toMatchObject({ fingerprint: first.fingerprint });

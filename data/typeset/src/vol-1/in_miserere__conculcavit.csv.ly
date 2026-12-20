@@ -57,7 +57,7 @@ a'4 ( b'4 g'4 a'4) e'4 f'4 ( g'4 e'4 f'4) d'4 \divisioMaior
  g'4 a'4 ( c''4) c''4 c''4 c''4 c''4 c''4 c''4 c''4 c''4 c''4 c''4 d''4 c''4 b'4 ( a'4) c''4 ( c''4 c''4) \divisioMaxima \forceBreak
 
  b'4 ( g'4) a'4 ( c''4) c''4 c''4 c''4 c''4 c''4 c''4 ( c''4 b'4) a'4 ( g'4) a'4 b'4 g'4 ( a'4) \finalis
- e'4 ( f'4) d'4 ( a'4) a'4 g'4 ( b'4 a'4) \finalis
+ e'4 ( f'4) d'4 ( g'4) a'4 g'4 ( b'4 a'4) \finalis
 
 }
 
