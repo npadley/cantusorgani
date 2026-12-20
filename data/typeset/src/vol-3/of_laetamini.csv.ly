@@ -45,10 +45,10 @@ chantMusic = {
 \tieDown   d'4 d'4 ( e'\prall f'4) g'4 ( f'4 d'4) d'4 ( e'\prall f'4 c'4) c'4 \divisioMinima
  f'4 ( g'4) g'4 ( c''4) d''4 ( c''4 a'4) a'4 a'4 c''4 ( c''4 c''4) a'4 ( b'4 a'4) \divisioMaior
  f'4 ( a'4) c''4 ( a'4 g'4) g'4 ( f'4) f'4 ( g'4) g'4 ( c''4 b'4 a'4) ~ a'4 ( g'4) g'4 ( f'4) g'4 ( f'4 f'4) d'4 ( e'4 d'4) \divisioMinima
-  d'4 ( f'4) ~ f'4 ( f'4 f'4) a'4 ( bes'4 g'4) a'4 ( f'4 d'4) d'4 ( f'4 d'4) ~ d'4 ( c'4) \divisioMaxima
+  d'4 ( f'4) f'4 ( f'4 f'4) a'4 ( bes'4 g'4) a'4 ( f'4 d'4) d'4 ( f'4 d'4) ~ d'4 ( c'4) \divisioMaxima
  d'4 ( f'4) ~ f'4 ( f'4 f'4) g'4 ( f'4 g'4) d'4 ( f'4 d'4 f'4) c'4 ( d'4) d'4 ( f'4) f'4 ( a'4 g'4) g'4 \divisioMaior
  f'4 a'4 ( c''4 g'4) f'4 ( a'4 c''4 g'4 f'4 e'4 d'4 e'\prall f'4) \divisioMinima
- d'4 ( e'\prall f'4) g'4 ( f'4) f'4 ( f'4 f'4) a'4 ( g'4) a'4 ( f'4) f'4 ( g'4.) f'4 ( f'4 g'4) f'4 ( f'4) g'4 ( f'4 e'4) d'4 f'4 ( f'4) ~ f'4 ( d'4) f'4 ( f'4 f'4) d'4 ( e'4 d'4) \finalis
+ d'4 ( e'\prall f'4) g'4 ( f'4) f'4 ( f'4 f'4) a'4 ( g'4) a'4 ( f'4) f'4 ( g'4.) f'4 ( f'4 g'4) f'4 ( f'4) g'4 ( f'4 e'4) d'4 f'4 ( f'4) f'4 ( d'4) f'4 ( f'4 f'4) d'4 ( e'4 d'4) \finalis
 
 }
 

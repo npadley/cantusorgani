@@ -45,7 +45,7 @@ ut scu -- to bo -- næ vo -- lun -- tá -- tis _ tu -- æ
 co -- ro -- _ ná -- sti nos. }
 
 chantMusic = {
-\tieDown   d'4 f'4 ( f'4 f'4) f'4 ( g'4 f'4 d'4) d'4 f'4 ( f'4 f'4) ~ f'4 ( g'4 f'4) c'4 ( d'4) f'4 ( f'4) g'4 ( f'4) ~ f'4 ( f'4) g'4 ( f'4) f'4 \divisioMinima
+\tieDown   d'4 f'4 ( f'4 f'4) f'4 ( g'4 f'4 d'4) d'4 f'4 ( f'4 f'4) f'4 ( g'4 f'4) c'4 ( d'4) f'4 ( f'4) g'4 ( f'4) ~ f'4 ( f'4) g'4 ( f'4) f'4 \divisioMinima
  f'4 f'4 ( g'4 a'4)  a'4 c''4 ( c''4 a'4.) g'4 ( bes'4 a'4 g'4 f'4) ~ f'4 ( g'4 f'4) f'4 \divisioMaior
  d'4 ( f'4) f'4 ( f'4 f'4) d'4 ( e'\prall f'4 e'4 d'4 c'4 d'4) d'4 ( c'4) \divisioMinima
  f'4 ( f'4 e'4) g'4 c''4 ( c''4 a'4 b'\prall c''4) f'4 ( g'4 f'4) f'4 \divisioMaxima
