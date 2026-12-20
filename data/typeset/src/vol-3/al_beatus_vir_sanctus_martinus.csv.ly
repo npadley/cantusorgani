@@ -49,7 +49,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ }
 chantMusic = {
 \tieDown   d'4 fis'4 ( g'4 a'4) b'4 ( a'4) b'4 ( cis''\prall d''4 cis''4 b'4) ~ b'4 ( \once \tweak #'font-size #-4 a' ) a'4 \divisioMaior
   d'4 fis'4 ( g'4 a'4) b'4 ( a'4) b'4 ( cis''\prall d''4 cis''4 b'4) ~ b'4 ( \once \tweak #'font-size #-4 a' ) a'4 \divisioMaior
- d'4 ( fis'4 g'4 a'4) b'4 ( a'4) b'4 ( cis''\prall d''4 cis''4 b'4 a'4.) d''4. ~ d''4 ( cis''4 b'4 a'4) cis''4 ( b'4 a'4) \divisioMinima
+ d'4 ( fis'4 g'4 a'4) b'4 ( a'4) b'4 ( cis''\prall d''4 cis''4 b'4 a'4.) d''4.  d''4 ( cis''4 b'4 a'4) cis''4 ( b'4 a'4) \divisioMinima
  d''4.  d''4 ( cis''4 b'4 a'4) cis''4 ( b'4 a'4.) fis'4 ( a'4 g'4 fis'4 e'4) fis'4 ( e'4 d'4) \divisioMinima
  d'4 ( e'4 fis'4 g'4 a'4) ~ a'4 ( g'4 e'4) fis'4 ( e'4) ~ e'4 ( d'4) \finalis
  d'4 fis'4 ( g'4 a'4) b'4 ( a'4) b'4 ( cis''\prall d''4 cis''4 b'4) ~ b'4 ( \once \tweak #'font-size #-4 a' ) a'4 \divisioMinima

@@ -50,7 +50,7 @@ quo -- ni -- am va -- _ _ næ sunt. _ _ _ _ _ _ _ _ _ _ _ _ }
 chantMusic = {
 \tieDown   c'4 ( \once \tweak #'font-size #-4 d' ) d'4 ( e'4 d'4) e'4 ( d'4 c'4) e'4 ( f'4) g'4 ( f'4 e'4 e'4) d'4 \divisioMaior
   c'4 ( \once \tweak #'font-size #-4 d' ) d'4 ( e'4 d'4) e'4 ( d'4 c'4) e'4 ( f'4) g'4 ( f'4 e'4 e'4) d'4 \divisioMaior
- d'4 ( a'4) ~ a'4 ( a'4 g'4 f'4) g'4 ( a'4 a'4) d'4 f'4 ( f'4) ~ f'4 ( e'4 d'4) e'4 ( d'4 c'4) e'4 ( e'4 d'4) \divisioMaior
+ d'4 ( a'4) a'4 ( a'4 g'4 f'4) g'4 ( a'4 a'4) d'4 f'4 ( f'4) ~ f'4 ( e'4 d'4) e'4 ( d'4 c'4) e'4 ( e'4 d'4) \divisioMaior
  d'4 ( c'4 d'4) f'4 ( e'4) f'4 ( g'4 f'4 e'4 d'4.) e'4 ( d'4 c'4) d'4 ( e'\prall f'4 d'4) \finalis
  c'4 c'4 c'4 ( \once \tweak #'font-size #-4 d' ) d'4 d'4 e'4 ( d'4) e'4 ( \tiny d' c' 4) c'4 e'4 ( f'4) g'4 ( f'4 e'4 e'4) d'4 \divisioMaior
   d'4 ( a'4) a'4 ( a'4 g'4 f'4) g'4 ( a'4) bes'4 ( a'4) g'4 ( a'4) a'4 ( g'4 f'4) ~ f'4 ( e'4 d'4) d'4 ( c'4) \divisioMinima
@@ -58,7 +58,7 @@ chantMusic = {
  a'4 g'4 a'4 c''4 c''4 ( d''4 c''4) \divisioMaior
  a'4 ( b'4) a'4 a'4 ( g'4) g'4 ( b'4 g'4) a'4 ( a'4 g'4) b'4 ( b'4 a'4) a'4 \divisioMinima
  a'4 a'4 ( g'4) g'4 ( c''4) c''4 ( b'4) c''4 ( d''4 c''4) a'4 ( g'4) a'4 g'4 f'4 ( e'4) c'4 ( d'4) d'4 ( e'4 d'4 c'4) \divisioMaior
- c'4 d'4 ( e'4) e'4 ( d'4) f'4 ( e'4) g'4 ( f'4 e'4 d'4) e'4 ( d'4) c'4 ( d'4) d'4. a'4 ( a'4) ~ a'4 ( g'4 f'4) g'4 ( a'4 a'4) d'4 f'4 ( f'4) ~ f'4 ( e'4 d'4) e'4 ( d'4 c'4) e'4 ( e'4 d'4) \divisioMinima
+ c'4 d'4 ( e'4) e'4 ( d'4) f'4 ( e'4) g'4 ( f'4 e'4 d'4) e'4 ( d'4) c'4 ( d'4) d'4. a'4 ( a'4) a'4 ( g'4 f'4) g'4 ( a'4 a'4) d'4 f'4 ( f'4) ~ f'4 ( e'4 d'4) e'4 ( d'4 c'4) e'4 ( e'4 d'4) \divisioMinima
  d'4 ( c'4 d'4) f'4 ( e'4) f'4 ( g'4 f'4 e'4 d'4.) e'4 ( d'4 c'4) d'4 ( e'\prall f'4 d'4) \finalis
 
 }
