@@ -1,7 +1,7 @@
 {
   "algorithm": "melody-audit-1",
   "algorithm_hash": "83dec6fe8378f73647f0acfe4ccaf8bf33a7e9def632d864353bba9856a31a6f",
-  "source_commit": "ae4a6fa2edf00ef93cf40cb3645c3801750632b8",
+  "source_commit": "5853831c941cd3b431ab26ed548f6b392c4b14e3",
   "lilypond": "2.26.0",
   "items": [
     {
@@ -711,9 +711,9 @@
     {
       "file": "vol-1/co_mirabantur_omnes.csv.ly",
       "target": "part:dominica-iii-post-epiphaniam/communion",
-      "hash": "aaf6007556f52ff12667a79534d90c7d",
-      "source_hash": "7c6c37a38d906a99ad32533552cbf6c16def7b0b0d122bbd84da1c8c04dff720",
-      "event_key": "4e6dc5aac681a001b6e3e0028e8d8d0daca0cedf76618f8444d3257d11eb3cf2",
+      "hash": "3e3677061579b90a44f14ed87d866d2a",
+      "source_hash": "ba581f3be08a58856899c75b05a208f0c0cc5cf03dd68e8bd0a07032f3ed9e87",
+      "event_key": "ad1603d34016641e009c96065b48baf6d1661d70e8bc3b84cb0bf9e871382e05",
       "chant_id": 1148,
       "gabc_hash": "31e8197e0451f037ee397ef019bdf317aa039e2f37e13e6c3dfb7d897786b35b",
       "status": "differences",
@@ -1628,9 +1628,9 @@
     {
       "file": "vol-1/in_dum_sanctificatus.csv.ly",
       "target": "part:feria-iv-infra-hebd-iv-quadragesim/introit",
-      "hash": "5be81640bfe087b312abbc78d047f72f",
-      "source_hash": "2bfc51ac2ae2cbf09f077b4566b95634287314ffac464bfe403507a402ee114f",
-      "event_key": "d8576768f98e5047f780b2b3395b5d948b01520102147f23f1996de5f0e026e2",
+      "hash": "7288e35931179a93ea8c811ce2551404",
+      "source_hash": "8aad50543ef4ebefb65e929b51332f62d03d235675defb371c5a56e45ad8cf32",
+      "event_key": "8b9571707f8e2ece88f7bc31fb7fb175b4436175e76bb4a5af7e97adb6312dc3",
       "chant_id": 418,
       "gabc_hash": "dcfe76a380be5287b4dd880a91782645855ebc3d1d17a85eb37dafd783168880",
       "status": "differences",
@@ -1909,13 +1909,12 @@
     {
       "file": "vol-1/in_miserere__conculcavit.csv.ly",
       "target": "part:feria-ii-infra-hebd-passionis/introit",
-      "hash": "4877fcef2e0e595c5112018fd5cccab1",
-      "source_hash": "47c213af461b08a031b7cf70d23e4be78c156289df2badafe5eb578b88e2c898",
-      "event_key": "7a611c3f1f380139ec9ccd880db3f11d504ff5cd20fcf574ced9d5499a69d89c",
+      "hash": "4505686db2f40fbca19b897f7bbfbd08",
+      "source_hash": "7b64a17a56277c6ad643189488e9ed99934fea1007261ecd905bcca86a00a5a9",
+      "event_key": "e1872d9a7dc7a1730cf1b95440d124c7fcb320ca80b08c7a102251d527141ee1",
       "chant_id": 138,
       "gabc_hash": "1af6058fc4e254aa26807482dd585c47b3acda19c5b2096f5dd7ff160077d191",
-      "status": "differences",
-      "difference_kind": "pitch-or-order"
+      "status": "melody-agrees"
     },
     {
       "file": "vol-1/in_miserere__tribulor.csv.ly",
@@ -2095,9 +2094,9 @@
     {
       "file": "vol-1/of_ave_maria__et_benedictus.csv.ly",
       "target": "part:dominica-iv-adventus/offertory",
-      "hash": "7816a8f5bb159f182895e07fda03f1da",
-      "source_hash": "edf1aa24fc8595e2df78724dc7a53a857c76c9193e10d31761eac90bd1f6e0ad",
-      "event_key": "e391fecee8e808ea2e1485bb5190e12bfe52d57cf7ae38c594f1ddbb5c98eb7f",
+      "hash": "1588d4a4ea3a49b660c7be6e4183d26a",
+      "source_hash": "1a2d157a82b9486d1e315e84b4e8cdd06550a93b6051cd2d1978429868431c43",
+      "event_key": "12bad61750b7958fa9e6639ef6d787c6f319935a6595f517fc3795adbe560377",
       "chant_id": 843,
       "gabc_hash": "650b0c729c9bd4a3658f431260f2f972186afa6813fd67408fd8b3f82f51be3f",
       "status": "differences",
@@ -2413,9 +2412,9 @@
     {
       "file": "vol-1/of_jubilate_deo_universa.csv.ly",
       "target": "part:dominica-ii-post-epiphaniam/offertory",
-      "hash": "f91aaef582f5777c69f3b8df48b83b67",
-      "source_hash": "9728284199105e8acfc3a8e0da04d01121bbec90d8e5843e298e0794fca13e4f",
-      "event_key": "ca05061f869c9fb3502947376344312d267c4e31d6cf12cd2a2faf6289084914",
+      "hash": "0bf97c81f2503e8f8e15f97b30e4c977",
+      "source_hash": "df3cecd0ed935ba4945c409cfeb46128c4915111cf03adb00d35957f2b42f89c",
+      "event_key": "8a09226bc96cfb379dbedb9829e0c032023f11c67387287ed3251b65e53b5bf3",
       "chant_id": 937,
       "gabc_hash": "39ba4e97f576629193d9e12b9de57d57c72bd884f5c2c064a6c436cc0158561a",
       "status": "differences",
@@ -2457,9 +2456,9 @@
     {
       "file": "vol-1/of_levabo_oculos.csv.ly",
       "target": "part:feria-ii-infra-hebd-i-quadragesim/offertory",
-      "hash": "69caf01fd8f921d73096be203414fec9",
-      "source_hash": "980400900e8c13680a5c940780911cee8bf77dfc981a284aa8c3b181255a6bf0",
-      "event_key": "7b59e576218145713274e393033a777f99422c222ad8c96ef9adbeb9953d5cb8",
+      "hash": "6502824ae938de1d8a7fb9f90254bbb5",
+      "source_hash": "0a6d93a92591a54f53786e28fd1ab126db95630df0ae59d834711c44d64b639e",
+      "event_key": "209d124854c8c69a118713199b85f502c163f96694eae7b3a9a79cba0aac422e",
       "chant_id": 1060,
       "gabc_hash": "93bf1fc84f8b6224ca7b6fe43fec095f5d0078358d93dc74988d7dafad61f0ac",
       "status": "differences",
@@ -2479,13 +2478,12 @@
     {
       "file": "vol-1/of_miserere_mihi.csv.ly",
       "target": "part:feria-iii-infra-hebd-ii-quadragesim/offertory",
-      "hash": "5a5aadb5d66bb22e321e836e6c4ff464",
-      "source_hash": "147d7a1694e80cdd51fd4de2f0432c9447e6d48a44e807679d425afc1dfda75c",
-      "event_key": "5e7f9821e9ced4d0a3e100a8aa16e648e99138f80b54e8100e3c13495c6b4605",
+      "hash": "d5dbcdb54338d8e2ae932412d2b07d59",
+      "source_hash": "a208278a753888caf1439ea2d4ade0d646c91d6ca6988e5f008b934f9e7db75f",
+      "event_key": "eaae6f75a86e5878d2b55bdb51bf1dc63a9ba476c97438efed57b645cae9dc99",
       "chant_id": 922,
       "gabc_hash": "3cd3a4ece77b5803852464fed5dd68acc95c174376d4c4a66517cddb59b9617e",
-      "status": "differences",
-      "difference_kind": "repeated-attacks"
+      "status": "melody-agrees"
     },
     {
       "file": "vol-1/of_perfice_gressus.csv.ly",
@@ -2523,9 +2521,9 @@
     {
       "file": "vol-1/of_scapulis_suis.csv.ly",
       "target": "part:dominica-i-in-quadragesim/offertory",
-      "hash": "c4a5ad725cc85e3df711b21bb00f3c79",
-      "source_hash": "b5521b508100b9c95be6869b7b8415d58d9ae1b73a523bf6deec2b524fe1ad05",
-      "event_key": "841c749712e80530a926434398c1161596eef059c0fbd83e34a9a08c3c5027e4",
+      "hash": "7c2be24a745aaced4af40e3574d0005c",
+      "source_hash": "1320b9cc2e050ad5dd26f65b54ee9a74f12f2f9232f78bfa26c9ce22aa601d9d",
+      "event_key": "3e2c18ba1fc170796373ee164cd95b85732fd6b80a46e83f121c6ee73dcd8227",
       "chant_id": 294,
       "gabc_hash": "099ec59e81f07a7139985ef44b7fc197e10071b0f8feffcae6c78f6cfb553216",
       "status": "differences",
@@ -3050,9 +3048,9 @@
     {
       "file": "vol-2/al_loquebantur.csv.ly",
       "target": "part:die-ii-infra-octavam-pentecostes/alleluia:1",
-      "hash": "31ca77959b19b2173b05c7274be4802a",
-      "source_hash": "ee83b82ddcdefa725cc94fdc6c9e4507522c09c6ae4f99edcf7caab3cff2f529",
-      "event_key": "71e9e53d2c220751215c05adb270c52bc93bd0c9c0675fbcbc106a04b4835908",
+      "hash": "1e59d77b55016221182be62a2f9afe21",
+      "source_hash": "7ba7813d24f7a9c4251fbb65f7c197344b03dda3e5a94af12ff8d028fcd22954",
+      "event_key": "52cfa61af6efbb91101d5e645ee177ae0426de87a5080bc984df1033667e02ea",
       "chant_id": 101,
       "gabc_hash": "4af59906e52f321c1c27535db03597c00aedcf47e475c6ddcf6a22c6027f6e45",
       "status": "differences",
@@ -4001,13 +3999,13 @@
     {
       "file": "vol-2/gr_haec_dies_v_lapidem.csv.ly",
       "target": "part:die-v-infra-octavam-pasch/gradual",
-      "hash": "42b5dbaa8ead3e595b8bcbe802d673fa",
-      "source_hash": "20aac0490d91778cb1c7cbd60736cd44f42b76d86cb4420312c902a69d6c6f7b",
-      "event_key": "2810292c7e7a8bc430cf5f7a64d42e6020f1de17eeec83769cfb6ec1ce4a3e64",
+      "hash": "1e87ccb09e6c28db9461bbf1153926eb",
+      "source_hash": "d544840d1ef4163ae420df984ed6bef2a3666751908585bf5c08ca60ad6fccb2",
+      "event_key": "df722ab5851dd1bc7153251854e95c8fe43e23eb518a58e60b519f520cc78cc9",
       "chant_id": 975,
       "gabc_hash": "4a745bfd0ce714182109fd46fc15a26c261f9f96a957c6da29154b6569726eae",
       "status": "differences",
-      "difference_kind": "pitch-or-order"
+      "difference_kind": "repeated-attacks"
     },
     {
       "file": "vol-2/gr_in_deo_speravit.csv.ly",
@@ -4210,9 +4208,9 @@
     {
       "file": "vol-2/in_dominus_fortitudio.csv.ly",
       "target": "part:dominica-vi-post-pentecosten/introit",
-      "hash": "0bf3316bdc641ec8d710de05278c256c",
-      "source_hash": "c8dc6847a5636e8628da1a35f5c75b7250d44f32e62d41960fe51f4a3b9edc70",
-      "event_key": "24d97ea86260d9c1f3e7703626e2394d6747bf0055400bbfe5664f02a908f792",
+      "hash": "a2c970afdb2f781346d8cabaeec7cb09",
+      "source_hash": "de7319e0b9eff47231fc4b57635ae27d74530aec45296322ffa3733ec721e275",
+      "event_key": "77b39c0f2370f09eb9d2af3a739c45f0adcf5ae0da02336764daae0a5d8f5b50",
       "chant_id": 522,
       "gabc_hash": "33ee955e2216d79d1e3fd1a3549d5e03d7536782381153eb7888ea51b9fc102c",
       "status": "differences",
@@ -4342,9 +4340,9 @@
     {
       "file": "vol-2/in_jubilate_deo.csv.ly",
       "target": "part:dominica-iii-post-pascha/introit",
-      "hash": "b9c4f29363662e642333a70f261a827c",
-      "source_hash": "1aac68c9744798e2a9027fece8b89b884a9903a01ec129f3e3272b2ebe472a20",
-      "event_key": "73bad015ba98018b9d35c00832fb00bf50a0024ee62d8677a0b8136294aafb5d",
+      "hash": "4e4250a7f371b383085744f22a53fc14",
+      "source_hash": "68a27ec63b272efabc332b8db2c5d81812a962d5e3ac4ee315d2f2f662d2f5d2",
+      "event_key": "6c6aa3e398fdbbf5a30b3394c1242503e0d9aa41b662302ab0058307221bdcb3",
       "chant_id": 536,
       "gabc_hash": "88a6058b92a31a6f632ac92e8ed72b2da05d96e0b1f8013b5b0faa751570df92",
       "status": "differences",
@@ -4364,9 +4362,9 @@
     {
       "file": "vol-2/in_miserere__ad_te.csv.ly",
       "target": "part:dominica-xvi-post-pentecosten/introit",
-      "hash": "341ae83d81a0ae553d62f6b343aec061",
-      "source_hash": "76bdc3f88d47d3bd85c87f11445846da07880453d1dadddea26b7739c11443e2",
-      "event_key": "4f01424a5be7ae4656ecd280e221820f88cbdd1f6835febd65f5eb8bbabfe228",
+      "hash": "1baba46a24d7265a99858836462cce01",
+      "source_hash": "bca2f293dc0b37983247ada206d76fb5cbac3b63b6d75ef73537dd04921dc816",
+      "event_key": "5a6ffa459a651d0463633b800267f97e730d28538e703198f84013b1eaed4cf2",
       "chant_id": 335,
       "gabc_hash": "dfef3c0454967bae14d36ddd4e775bb78a9f9eda775eb142488b847a1afa783f",
       "status": "differences",
@@ -4386,9 +4384,9 @@
     {
       "file": "vol-2/in_omnes_gentes.csv.ly",
       "target": "part:dominica-vii-post-pentecosten/introit",
-      "hash": "aa887fbc6afbc6b7c985993f29f7921c",
-      "source_hash": "ec6b000fc18ce6f0cbcff35f8a1b4bee39f731dc696dd3639429ac945cf8b59f",
-      "event_key": "fb15d1404ecb4ee8721709d0b1b31bf49918af0a441bf36e57c2ce930c07a68c",
+      "hash": "eb693681b9fa1d788b482ea0189ce8bd",
+      "source_hash": "4adfcf8f53c820d0c0eb82a5ab4f8385c42d3685d4e6faf4a13318ab859bd1bf",
+      "event_key": "f58896190369cd1d9f3d3343ca40f4de301cdec887e914d81562f0891a8c6c33",
       "chant_id": 1136,
       "gabc_hash": "3e03980c907de664266bdf089aa3123fad3dadd83f76485a6c0cff72bf1b34cb",
       "status": "differences",
@@ -4627,13 +4625,12 @@
     {
       "file": "vol-2/of_domine_deus_salutis_alleluia.csv.ly",
       "target": "part:sabbato-quattuor-temporum-pentecostes/offertory",
-      "hash": "b135d8b10715bc45eda065a36c47d81b",
-      "source_hash": "c8dc064ea77501c7dcd5bcac4e886c5bd0629e5fe490ca29cab2f5f1309c6557",
-      "event_key": "0f97e0378259721772b51ee5f7fcfb031c32999e27bc48b30f2b0c89997c7021",
+      "hash": "f57b365103684a2bd705c872dfcba66e",
+      "source_hash": "4a8d7ef2b98faad360c404a0e71da8ea5bba6ac01aeea879eff16ace9ee8b3e0",
+      "event_key": "e39535ad1ab7fe8cd0eed763a0454f574acf2e14fd57447dda149dbc8ddbcd08",
       "chant_id": 987,
       "gabc_hash": "8cb3fd4be41605a1218a21d68956dc6d22c75b0ae852c8971d00deef5b1fd3c9",
-      "status": "differences",
-      "difference_kind": "repeated-attacks"
+      "status": "melody-agrees"
     },
     {
       "file": "vol-2/of_domine_in_auxilium.csv.ly",
@@ -6174,9 +6171,9 @@
     {
       "file": "vol-3/gr_quemadmodum.csv.ly",
       "target": "part:s-francisci-caracciolo-confessoris/gradual",
-      "hash": "df18ff88193bdf2145dbcaf35f499f75",
-      "source_hash": "9c4270c2a7e9653cad4105733b517611a3451e1c235c2d2215781fc2a5270908",
-      "event_key": "2674b747a06205b2dc61ad43e1ec46ce1eca65b789fcdcf2e716186d1fe55ffe",
+      "hash": "53c5f24f8c55c02ac6e3633add2248b6",
+      "source_hash": "b5125d75e6a65b8364b8c5d2bea0a61d68b7160a134bb830a5a504cf99feab7a",
+      "event_key": "e1e9c5081fb0918253e5508794e93ef677a1e7a5dbc5254960c795c8fe2bc1d5",
       "chant_id": 398,
       "gabc_hash": "997056658dcab6d5d187faf7f4d6a0a09651deac98bc678d5cb8399f2a83cc6e",
       "status": "differences",
@@ -6258,9 +6255,9 @@
     {
       "file": "vol-3/in_de_ventre_matris.csv.ly",
       "target": "part:in-nativitate-s-joannis-baptist/introit",
-      "hash": "886e27b5a5ca5aaf0696798b383729a6",
-      "source_hash": "b85fcffd3f7e9d6a5ef1a53eac4ddb73db59861a2ab4311568414a75e31daecb",
-      "event_key": "1cd0aa8f3464b7652f608bd6d9a4b630a3e1e32fe5b6d9cdc178f4fb16eb0ac5",
+      "hash": "b12b7192520961ff2e7082204478309c",
+      "source_hash": "ad2755f5ff3bde133afaace2b39ca693af7285f82da5a182e0a129a7312854cf",
+      "event_key": "7372a4344660a1070ebfb57e405e78cad4ee7cbe358991e0be2c30cdc29da171",
       "chant_id": 659,
       "gabc_hash": "0669c8ba1e6c348aca624e7f974a50a9d461b2e564e2922127dcd8127d550b77",
       "status": "differences",
@@ -6382,9 +6379,9 @@
     {
       "file": "vol-3/in_exclamaverunt.csv.ly",
       "target": "part:ss-philippi-et-jacobi-apostolorum/introit",
-      "hash": "9fc7fdac261b0e39082090ce98d576b4",
-      "source_hash": "026bfbc3ca7512633c588230c1ca7fa5ef59788a589062a108ad1b495b331013",
-      "event_key": "239800e9bd4c1c248879a4e3c7483d1f36150fa495ecfddafc228c2889702c0b",
+      "hash": "d63eb2ec1c777972b49d99fec00242b2",
+      "source_hash": "c7eb2cd42e1d8b4a67c1749a484fa96dea0a6b1a10a1b3ebe5cd5e1de06419cf",
+      "event_key": "378ddce4acd6d925d1f2eb17710f325ef3188ad2a94a6f35a0d0bd1ece4b5fed",
       "chant_id": 469,
       "gabc_hash": "056995a9cd785fa82dec8e3be1236bed2d90c8d2cd65c056b31d17417ee3deee",
       "status": "differences",
@@ -6646,9 +6643,9 @@
     {
       "file": "vol-3/in_ne_timeas.csv.ly",
       "target": "part:in-vigilia-s-joannis-baptist/introit",
-      "hash": "52a16578492c3cb4678327b5eaabf05d",
-      "source_hash": "b8431abf1df03b9e9a1a89ccc9ac2e2306760afd047627b53a6f6cebd8753ee3",
-      "event_key": "08a79aa83f04e4f5013961cf1fdc7204c2cea8e9be0e9945fb1e1a3676e3f1af",
+      "hash": "34d853b9400c628f262a89d05037bc66",
+      "source_hash": "3e37a7d00aed8f47bf8279a4584d9923655aaad4fc452200d9a9aff192af19fd",
+      "event_key": "6d68e1d139fffb38c18153fe3d90e45b5703b344b64f00bbd49eacec8127fcf8",
       "chant_id": 1141,
       "gabc_hash": "2d03cc7b309331368114b95880805335c013a568e2890bf6ab422ed9b3152bb1",
       "status": "differences",
@@ -6686,9 +6683,9 @@
     {
       "file": "vol-3/in_scio_cui_credidi.csv.ly",
       "target": "part:in-conversione-s-pauli-apostoli/introit",
-      "hash": "f01cac7b16d0edf3f5ebf5737e8bbcdf",
-      "source_hash": "6c134c7739402ea7ab6c8f3e11243bfdf6a416824ef0556c5a67972f639466fc",
-      "event_key": "da96481874c695a74605a433865fea781f784a0fb6cfd11d60ee376a7c8e29a1",
+      "hash": "93d2e602c1a8989d1ef5d5f21ba62167",
+      "source_hash": "d2b993899cc66e25086096d6892d3c802e90fe17760cea2169e5e148add9b2d0",
+      "event_key": "63ab8303e50a3f4fe010a3c42e224a0602d545d20005c5efef825f70985d6d9d",
       "chant_id": 1179,
       "gabc_hash": "c40110361bec98b72d624e8feb9ee5fa926762dcd2ed34f568fcc6898c0b99d5",
       "status": "differences",
@@ -6719,9 +6716,9 @@
     {
       "file": "vol-3/in_spiritus_domini_super_me.csv.ly",
       "target": "part:s-alfonsi-mari-de-ligorio-episcopi-confessoris-et-ecclesi-doctor/introit",
-      "hash": "623c839905c4dd5cdff125f4aefffc48",
-      "source_hash": "bea7a825d048614e7b7145a0a69b687d5fbc12fc508e6d8fc1f2b060d145fc2b",
-      "event_key": "bec6d916d9c231dd4fc5be3a60bf06357dd2628ed4d71bb7a65e0f10468e085a",
+      "hash": "2da67b53e193ec1331fc70784ca92f93",
+      "source_hash": "1a176a98d5ed7d132b654de761874a17267a4cdb5335d6f4ba5efd2699a826c7",
+      "event_key": "039ba20ee07b6c9a9f7d75d0e3a55eb2efb029aa0d321593b42e7f2fdcaaffcb",
       "chant_id": 214,
       "gabc_hash": "7dec41edc299e21a7626500008b8cee482807e1980994a77d8bd38f17a2784f0",
       "status": "differences",
@@ -7139,6 +7136,16 @@
       "gabc_hash": "cf7f6bc225e1ea6552a01601957c51d6e56c80386b78b1741bd6b1f0e88e4eaa",
       "status": "differences",
       "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-5/ad-libitum/gloria_ad_libitum_IV.ly",
+      "target": "piece:alii-cantus-ad-libitum-gloria-ambr",
+      "hash": "a2b3210025220b2fe757142d4400bdc7",
+      "source_hash": "3d452132a9c4a2dbda0d846a33a5b6afdbd8809708c736d7c28d88596c7e6943",
+      "event_key": "70372352e95205f9c4c469448fe422b4e1351e58ef402509f675928354800ee5",
+      "chant_id": 2749,
+      "gabc_hash": "d500d662e9b82a67a19ef95d79a8954ce1e0cd03edd72a37467b45931c23dd80",
+      "status": "melody-agrees"
     },
     {
       "file": "vol-5/ad-libitum/kyrie_ad_libitum_I.ly",
@@ -8181,13 +8188,13 @@
     {
       "file": "vol-5/pro-defunctis/se_dies_irae.ly",
       "target": "part:missa-pro-defunctis-i/sequence",
-      "hash": "6380ea4d72b654111524b8284d1075f3",
-      "source_hash": "4a833729d1f9445d80ede254cff6c9d032da4b39fd29a5f41d9c53d4e0d3acd6",
-      "event_key": "f6a9c7372c3b61f6d757452c58512c7ea50f65cd300e9482566bb3348d8a0465",
+      "hash": "3c76ce44a29e74207679f60dc745c078",
+      "source_hash": "3fd08b115985ca667858f63868ab9093aff00e2a5c139afd12185447d64d0552",
+      "event_key": "cb7e3a51c91be6517e0d2ef7f70f22215ad17745898f581e731d926499d07fff",
       "chant_id": 1198,
       "gabc_hash": "544cf32c0d8b6746e23c4d3eb1930a24fb59c0a322d41a52cee99c81de2d0a30",
       "status": "differences",
-      "difference_kind": "pitch-or-order"
+      "difference_kind": "repeated-attacks"
     },
     {
       "file": "vol-5/pro-defunctis/tr_absolve.ly",

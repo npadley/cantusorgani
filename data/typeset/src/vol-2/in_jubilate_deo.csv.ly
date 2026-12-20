@@ -54,7 +54,7 @@ chantMusic = {
  bes'4 ( bes'4) f'4 g'4 f'4 \divisioMinima
  g'4 f'4 f'4 ( g'4 f'4) f'4 \divisioMaxima \forceBreak
 
- f'4 ( \once \tweak #'font-size #-4 bes' ) bes'4. ~ bes'4 ( bes'4) ~ bes'4 ( g'4) g'4 ( a'\prall bes'4) g'4 ( f'4) f'4 ( ees'4) g'4 ( a'\prall bes'4) g'4 ( f'4 ees'4) g'4 g'4 ( \once \tweak #'font-size #-4 a' ) f'4 \divisioMaior
+ f'4 ( \once \tweak #'font-size #-4 bes' ) bes'4. bes'4 ( bes'4) bes'4 ( g'4) g'4 ( a'\prall bes'4) g'4 ( f'4) f'4 ( ees'4) g'4 ( a'\prall bes'4) g'4 ( f'4 ees'4) g'4 g'4 ( \once \tweak #'font-size #-4 a' ) f'4 \divisioMaior
  f'4 ( \once \tweak #'font-size #-4 bes' ) bes'4. ~ bes'4 ( bes'4) ~ bes'4 ( g'4 \forceBreak
 ) g'4 ( bes'4 \tiny a' g' 4) g'4 \divisioMaxima
  a'4 ( a'4 bes'4) f'4 ( g'4 f'4 ees'4) g'4 ( a'\prall bes'4) g'4 ees'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( \once \tweak #'font-size #-4 ees' ) g'4 ( ees'4 g'4 f'4) f'4 ( g'4 f'4) f'4 \divisioMaxima \forceBreak

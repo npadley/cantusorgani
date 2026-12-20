@@ -48,7 +48,7 @@ vi -- vum. _ _ _ _ }
 
 chantMusic = {
 \tieDown   c'4 ees'4 ( ees'4 f'4) ees'4 ees'4 \divisioMinima
- ees'4 f'4 ( g'4 f'4 g'4) f'4 ( ees'4) ees'4 ( ees'4 g'4 f'4) ees'4 ( ees'4) ~ ees'4 ( c'4 bes4) c'4 ( ees'4 ees'4) g'4 ( f'4 g'4 ees'4) ees'4 \divisioMaior
+ ees'4 f'4 ( g'4 f'4 g'4) f'4 ( ees'4) ees'4 ( ees'4 g'4 f'4) ees'4 ( ees'4) ees'4 ( c'4 bes4) c'4 ( ees'4 ees'4) g'4 ( f'4 g'4 ees'4) ees'4 \divisioMaior
  g'4 bes'4 ( g'4) bes'4 ( bes'4 bes'4) bes'4 bes'4 c''4 ( bes'4.) a'4 ( bes'4 a'4 g'4.) c''4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( g'4 f'4) g'4 ( f'4) g'4 bes'4 ( bes'4) c''4 ( bes'4 a'4) a'4 \divisioMaxima
  g'4 bes'4 ( bes'4 c''4) bes'4 bes'4 bes'4 bes'4 bes'4 ( c''4 g'4) g'4 g'4 g'4 ( f'4 g'4)  g'4. ees'4 ( f'4 g'4 aes'4) g'4 ( f'4 g'4) \divisioMaior
  bes'4 ( bes'4 \once \tweak #'font-size #-4 g' ) bes'4 ( bes'4) g'4 ( f'4) ~ f'4 ( ees'4 f'4) ees'4 ( f'\prall g'4 f'4 g'4) bes'4 ( bes'4 g'4 ees'4 f'\prall g'4 f'4) g'4 ( bes'4 g'4 g'4) ees'4 ( f'4 ees'4) \finalis

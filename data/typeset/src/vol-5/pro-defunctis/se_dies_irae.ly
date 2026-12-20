@@ -121,7 +121,7 @@ fis'4 e'4
 b'4 
 d''4 d''4 cis''4( a'4 b'4) 
 b'4( a'4 g'4) 
-g'4 b'4 b'4( e'4) 
+a'4 b'4 b'4( e'4) 
 \bar "" \break
 
 \divisioMaior
