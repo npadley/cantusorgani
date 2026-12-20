@@ -54,7 +54,7 @@ g'4 ( b'4 a'4 g'4) a'4 ( b'4 a'4) fis'4 fis'4 ( a'4 g'4 g'4) fis'4 ( fis'4 g'4) 
  d'4 ( fis'4) a'4 ( g'4) g'4 ( g'4 g'4) ~ g'4 ( d'4) e'4 ( fis'\prall g'4) a'4 ( g'4 fis'4) g'4  g'4 ( b'4 c''4 b'4 a'4) a'4 ( b'4) \divisioMaior
  g'4  fis'4 ( g'4) b'4 ( c''4 a'4) a'4 ( g'4 ) \forceBreak
 g'4 e'4 ( fis'\prall g'4) ~ g'4 ( fis'4 e'4) \divisioMaior
- d'4 ( fis'4) a'4 ( g'4) g'4 ( g'4 g'4) ~ g'4 ( d'4) g'4 ( g'4) ~ g'4 ( fis'4.) b'4 ( a'4) b'4 ( g'4) ~ g'4 ( fis'4) fis'4 ( a'4 g'4 fis'4) fis'4 \finalis
+ d'4 ( fis'4) a'4 ( g'4) g'4 ( g'4 g'4) g'4 ( d'4) g'4 ( g'4) ~ g'4 ( fis'4.) b'4 ( a'4) b'4 ( g'4) ~ g'4 ( fis'4) fis'4 ( a'4 g'4 fis'4) fis'4 \finalis
 
 }
 

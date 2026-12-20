@@ -58,7 +58,7 @@ chantMusic = {
  b'4 b'4 ( gis'4) a'4 ( b'4) b'4 b'4 ( gis'4) a'4 ( gis'4 fis'4) gis'4 ( a'4) a'4 \divisioMinima
  a'4 gis'4 b'4 b'4 gis'4 a'4 b'4 ( \once \tweak #'font-size #-4 a' ) b'4 \divisioMaior
  b'4 b'4 b'4 ( a'4 b'\prall cis''4) b'4 ( a'4 b'4) b'4 ( gis'4) a'4 ( fis'4 e'4) fis'4 ( fis'4 e'4) fis'4 ( fis'4) \divisioMinima
- e'4 ( fis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( e'4.) fis'4 ( e'4 d'4) e'4 ( d'4) \divisioMaior
+ e'4 ( fis'4) a'4 ( a'4) a'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( e'4.) fis'4 ( e'4 d'4) e'4 ( d'4) \divisioMaior
  d'4 fis'4 gis'4 ( gis'4 a'4) fis'4 ( b'4 cis''4) a'4 ( gis'4) gis'4. e'4 ( a'4 fis'4 a'4.) gis'4 ( a'4 fis'4 e'4) fis'4 ( gis'4 fis'4) ~ fis'4 ( e'4) \finalis
  e'4 a'4 ( a'4) a'4 ( b'4) a'4 ( a'4) b'4 ( gis'4) a'4 ( b'4 fis'4) ~ fis'4 ( e'4) \divisioMinima
  e'4 e'4 ( a'4) a'4 ( b'4) b'4 ( cis''4 b'4 a'4) e''4 ( d''4.) cis''4 ( e''4 d''4 d''4) b'4 ( cis''4 b'4) \divisioMaxima

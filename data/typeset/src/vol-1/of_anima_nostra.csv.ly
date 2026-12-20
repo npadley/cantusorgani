@@ -43,19 +43,19 @@ lá -- que -- _ us con -- trí -- tus _ est,
 et _ _ nos _ li -- be -- rá -- _ _ _ ti _ _ su -- mus. _ _ _ _ }
 
 chantMusic = {
-\tieDown  cis'4 ( e'4) e'4 ( fis'4) fis'4  fis'4 a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( cis''4 b'4 a'4) b'4 ( a'4) ~ a'4 ( a'4) ~ a'4 ( fis'4 e'4) fis'4 ( gis'\prall a'4 fis'4) fis'4 \divisioMaior \forceBreak
+\tieDown  cis'4 ( e'4) e'4 ( fis'4) fis'4  fis'4 a'4 ( a'4) a'4 ( fis'4) a'4 ( cis''4 b'4 a'4) b'4 ( a'4) ~ a'4 ( a'4) ~ a'4 ( fis'4 e'4) fis'4 ( gis'\prall a'4 fis'4) fis'4 \divisioMaior \forceBreak
 
  fis'4 ( a'4 fis'4 a'4) e'4 ( fis'4) fis'4 ( gis'\prall a'4) b'4 ( a'4) fis'4 ( a'4 fis'4 a'4) \divisioMinima
  e'4 ( fis'4) a'4 ( b'4) ~ b'4 ( cis''4)  a'4 ( cis''4) dis''4 ( cis''4) ~ cis''4 ( b'4) \divisioMaior
   a'4 ( b'4 cis''\prall dis''4 cis''4) cis''4 ( cis''4 b'4 ) \forceBreak
 b'4 ( a'4) a'4 ( b'\prall cis''4 b'4 a'4 a'4) fis'4 ( gis'4 fis'4) \divisioMinima
  a'4 ( a'4 b'4)  cis''4 ( dis''4 b'4 cis''4) a'4 ( fis'4) fis'4 ( a'4 fis'4 e'4 fis'4) \divisioMaxima
- fis'4 ( a'4) a'4 ( a'4 a'4) a'4. ~ a'4 ( a'4 a'4 ) \forceBreak
+ fis'4 ( a'4) a'4 ( a'4 a'4) a'4.  a'4 ( a'4 a'4 ) \forceBreak
 fis'4 ( a'4) a'4 ( b'4 a'4) a'4 ( b'4)  b'4. cis''4 ( dis''4 b'4) a'4 \divisioMaior
  b'4. a'4 ( a'4) ~ a'4 ( b'4) b'4 ( cis''4 a'4 a'4) fis'4 ( gis'4 fis'4) \divisioMinima
  a'4 ( gis'4) gis'4 ( b'4 a'4 a'4 ) \forceBreak
 b'4. a'4 ( cis''4 b'4 a'4) ~ a'4 ( fis'4) a'4 ( b'4 a'4) a'4. ~ a'4 ( a'4 a'4) a'4. ~ a'4 ( a'4 a'4) \divisioMinima
- fis'4 fis'4 a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 a'4) fis'4 ( gis'4 fis'4) \finalis
+ fis'4 fis'4 a'4 ( a'4) a'4 ( fis'4) a'4 ( a'4 a'4) fis'4 ( gis'4 fis'4) \finalis
 
 }
 

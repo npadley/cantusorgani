@@ -43,11 +43,11 @@ pro a -- mí -- _ _ _ cis _ su -- is. _ _ _ _ }
 
 chantMusic = {
 \tieDown   c'4 ees'4 ( g'4 f'4) f'4 \divisioMinima
- f'4 ees'4 ( f'4) f'4 aes'4 ( aes'4) ~ aes'4 ( f'4) aes'4 ( c''4 bes'4 aes'4) bes'4 ( aes'4) ~ aes'4 ( aes'4) ~ aes'4 ( f'4 ees'4) f'4 ( g'\prall aes'4 f'4) f'4 \divisioMaior
+ f'4 ees'4 ( f'4) f'4 aes'4 ( aes'4) aes'4 ( f'4) aes'4 ( c''4 bes'4 aes'4) bes'4 ( aes'4) ~ aes'4 ( aes'4) ~ aes'4 ( f'4 ees'4) f'4 ( g'\prall aes'4 f'4) f'4 \divisioMaior
  f'4 ( aes'4 f'4 g'\prall aes'4) ees'4 ( f'4) f'4 ( g'\prall aes'4 bes'4 aes'4) f'4 ( aes'4 f'4 aes'4) \divisioMaxima
  ees'4 ( f'4) aes'4 ( bes'4) bes'4 bes'4 ( c''4) aes'4  aes'4 ( c''4 des''4 c''4) ~ c''4 ( bes'4) \divisioMinima
   aes'4 ( bes'4 c''\prall des''4 c''4) bes'4 ( c''4 bes'4) ~ bes'4 ( aes'4) aes'4 ( bes'\prall c''4 bes'4) aes'4 ( aes'4) f'4 ( g'4 f'4) \divisioMaior
- aes'4 ( g'4) g'4 ( bes'4 aes'4 aes'4) bes'4. aes'4 ( c''4 bes'4 aes'4) ~ aes'4 ( f'4) aes'4 ( bes'4 aes'4) aes'4. ~ aes'4 ( aes'4 aes'4) \divisioMinima
+ aes'4 ( g'4) g'4 ( bes'4 aes'4 aes'4) bes'4. aes'4 ( c''4 bes'4 aes'4) ~ aes'4 ( f'4) aes'4 ( bes'4 aes'4) aes'4.  aes'4 ( aes'4 aes'4) \divisioMinima
  f'4 f'4 aes'4 ( aes'4) ~ aes'4 ( f'4) aes'4 ( aes'4 aes'4) f'4 ( g'4 f'4) \finalis
 
 }

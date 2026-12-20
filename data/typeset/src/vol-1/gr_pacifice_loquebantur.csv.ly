@@ -63,7 +63,7 @@ g'4 ( f'4) ees'4 ( g'4)  g'4 ( bes'4 g'4 f'4 g'\prall aes'4 g'4 f'4) ees'4 ( f'4
  g'4 bes'4 ( g'4) a'4 ( bes'4 c''4 d''\prall ees''4) c''4 ( bes'4) c''4 ( bes'4 g'4) bes'4 ( bes'4 bes'4) bes'4 \divisioMaior
  ees'4 ees'4 ees'4 ( g'4 f'4 ees'4) f'4 ( g'4)  g'4 ( bes'4 a'4 g'4 ) \forceBreak
 bes'4 ( bes'4 bes'4) bes'4 ( bes'4 g'4) \divisioMinima
-  aes'4 ( g'4) aes'4 ( f'4 ees'4.) g'4 ( aes'4 f'4 ees'4.) g'4 ( f'4) bes'4. ~ bes'4 ( bes'4) ~ bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
+  aes'4 ( g'4) aes'4 ( f'4 ees'4.) g'4 ( aes'4 f'4 ees'4.) g'4 ( f'4) bes'4.  bes'4 ( bes'4) ~ bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) f'4 ( ees'4) \finalis
 
 }
 

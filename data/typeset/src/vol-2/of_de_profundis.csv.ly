@@ -47,10 +47,10 @@ f'4 ( g'4 f'4 g'4) g'4 g'4 ( a'4 g'4) g'4 \divisioMaxima
  bes'4 ( c''4 a'4) bes'4 ( g'4) f'4 ( g'4) g'4 ( g'4) \divisioMinima
  bes'4 ( d''4 c''4) bes'4 ( c''4 a'4 bes'4) g'4 \divisioMinima \forceBreak
 
- g'4 g'4 ( f'4) a'4 ( c''4 bes'4) bes'4 ( bes'4) ~ bes'4 ( f'4) a'4 ( g'4) g'4 ( a'4) g'4 g'4 bes'4 ( bes'4) ~ bes'4 ( f'4) a'4 ( g'4) \divisioMinima
+ g'4 g'4 ( f'4) a'4 ( c''4 bes'4) bes'4 ( bes'4) bes'4 ( f'4) a'4 ( g'4) g'4 ( a'4) g'4 g'4 bes'4 ( bes'4) ~ bes'4 ( f'4) a'4 ( g'4) \divisioMinima
  g'4 bes'4 ( a'4) bes'4 ( c''4 a'4 g'4.) a'4 ( g'4 ) \forceBreak
 a'4 ( g'4 f'4) g'4 ( f'4 d'4.) f'4 ( g'4 a'\prall bes'4 g'4) \divisioMinima
- bes'4 ( g'4) bes'4 ( bes'4) ~ bes'4 ( g'4 f'4) ~ f'4 ( d'4) f'4 ( f'4 g'4) \divisioMaxima
+ bes'4 ( g'4) bes'4 ( bes'4) bes'4 ( g'4 f'4) ~ f'4 ( d'4) f'4 ( f'4 g'4) \divisioMaxima
  d'4 f'4 g'4 bes'4 ( g'4 ) \forceBreak
 bes'4 ( bes'4 bes'4) g'4 ( f'4 g'4) \divisioMinima
  f'4 f'4 ( g'4 a'\prall bes'4 g'4) bes'4 ( a'4) bes'4 ( a'4 bes'4 g'4) g'4 ( a'4 f'4 e'4) f'4 ( g'4 f'4 g'4) g'4 g'4 ( a'4 g'4) g'4 \finalis

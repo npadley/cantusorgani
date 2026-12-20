@@ -54,7 +54,7 @@ e'4 ( fis'4) \divisioMinima
  fis'4 fis'4 ( b'4) b'4 a'4 ( gis'4) a'4 ( gis'4 fis'4 gis'4) gis'4 ( fis'4) \divisioMaior \forceBreak
 
  fis'4 ( gis'4 fis'4) ~ fis'4 ( e'4) a'4 gis'4 ( a'4 gis'4 gis'4)  fis'4 fis'4 ( gis'4 fis'4) fis'4 \divisioMinima
- fis'4 ( gis'4 a'4 b'4.) gis'4 ( b'4 a'4 gis'4 fis'4.) e'4 a'4 ( a'4) ~ a'4 ( gis'4 fis'4) gis'4 ( gis'4 fis'4) \finalis
+ fis'4 ( gis'4 a'4 b'4.) gis'4 ( b'4 a'4 gis'4 fis'4.) e'4 a'4 ( a'4) a'4 ( gis'4 fis'4) gis'4 ( gis'4 fis'4) \finalis
 
 }
 

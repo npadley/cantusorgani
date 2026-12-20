@@ -52,7 +52,7 @@ chantMusic = {
 \tieDown   e'4 e'4 fis'4 ( gis'4 fis'4) e'4 ( fis'4) ~ fis'4 ( e'4) \divisioMinima
  fis'4 ( e'4 e'4) d'4 ( e'4) e'4 ( fis'4) a'4 ( a'4) b'4 ( fis'4 e'4) \divisioMaior
  fis'4 ( e'4) ~ e'4 ( \once \tweak #'font-size #-4 d' ) d'4 ( fis'4 a'4 ) \forceBreak
-a'4 ( a'4) ~ a'4 ( fis'4 e'4) ~ e'4 ( gis'4 fis'4 e'4) fis'4 ( e'4) fis'4 ( e'4) fis'4 ( e'4) a'4 ( a'4 fis'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima
+a'4 ( a'4) a'4 ( fis'4 e'4) ~ e'4 ( gis'4 fis'4 e'4) fis'4 ( e'4) fis'4 ( e'4) fis'4 ( e'4) a'4 ( a'4 fis'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima
  e'4 ( fis'4) d'4 ( e'4) e'4 e'4 ( fis'4) ~ fis'4 ( e'4 ) \forceBreak
 fis'4 ( fis'4 e'4) fis'4 ( a'4) ~ a'4 ( fis'4 a'4) \divisioMinima
  e'4 ( fis'4) e'4 d'4 ( fis'4 a'4) a'4 ( b'4) b'4 ( gis'4 a'4) fis'4 ( a'4 gis'4 e'4.) d'4 ( fis'4) a'4 ( gis'4) a'4 ( b'4 fis'4) ~ fis'4 ( e'4) fis'4 ( e'4 ) \forceBreak

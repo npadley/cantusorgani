@@ -69,14 +69,14 @@ d''4 ( c''4) ~ c''4 ( a'4 g'4) c''4 ( a'4) ~ a'4 ( g'4) \divisioMaior
  d'4 ( f'4 g'4 ) \forceBreak
 g'4 a'4. f'4 ( a'4) c''4 ( b'4 c''4) a'4. g'4 ( a'4 b'4) a'4 ( b'4 a'4) b'4 ( g'4 a'4) e'4 ( g'4 f'4 g'4) e'4 \divisioMaxima
  g'4 ( c''4) c''4 c''4 c''4 \forceBreak
- c''4 c''4 c''4 c''4 ( c''4) ~ c''4 ( a'4 d''4) d''4 ( c''4) ~ c''4 ( a'4) c''4 ( a'4 b'4 g'4) g'4 \divisioMaior
+ c''4 c''4 c''4 c''4 ( c''4) c''4 ( a'4 d''4) d''4 ( c''4) ~ c''4 ( a'4) c''4 ( a'4 b'4 g'4) g'4 \divisioMaior
  g'4 ( \once \tweak #'font-size #-4 d' ) g'4 ( a'4 g'4) g'4 ( d'4) g'4 \forceBreak
  a'4 ( c''4) b'4 ( b'4 c''4 b'4 g'4 a'4) c''4 ( a'4) ~ a'4 ( f'4 g'4.) c''4 ( c''4 a'4 b'4 g'4) g'4 \divisioMaxima
  f'4 g'4 g'4 c''4 ( c''4) b'4 ( c''4 g'4 f'4 g'4 ) \forceBreak
 g'4 ( a'4 g'4 f'4) g'4 ( a'4 g'4) e'4 ( g'4 f'4 f'4) f'4 ( e'4) \divisioMaior
  g'4 a'4 ( b'4) g'4 ( b'4 a'4) b'4 ( c''4) b'4  c''4 ( b'4 a'4) c''4 ( b'4 g'4) a'4 ( c''4) \divisioMinima \forceBreak
 
- c''4 ( c''4) ~ c''4 ( a'4) c''4 ( c''4 b'4 a'4.) b'4 ( c''4 a'4 g'4) a'4 ( c''4 b'4 g'4) a'4 ( a'4) g'4 ( a'4 e'4) f'4 ( \once \tweak #'font-size #-4 g' ) f'4 ( e'4) \finalis
+ c''4 ( c''4) c''4 ( a'4) c''4 ( c''4 b'4 a'4.) b'4 ( c''4 a'4 g'4) a'4 ( c''4 b'4 g'4) a'4 ( a'4) g'4 ( a'4 e'4) f'4 ( \once \tweak #'font-size #-4 g' ) f'4 ( e'4) \finalis
 
 }
 

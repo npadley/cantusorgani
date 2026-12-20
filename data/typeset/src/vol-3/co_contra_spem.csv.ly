@@ -45,7 +45,7 @@ chantMusic = {
  a'4 ( b'4 a'4) ~ a'4 ( gis'4) fis'4 ( e'4) fis'4 fis'4 ( gis'\prall a'4 gis'4 a'4) gis'4 ( fis'4) \divisioMaxima
  a'4  a'4 ( b'4 cis''4 d''4) cis''4 cis''4 cis''4 ( b'4) b'4 ( cis''4) \divisioMinima
  a'4 a'4 ( gis'4 e'4) fis'4 ( gis'4) fis'4 fis'4 ( b'4 a'4) ~ a'4 ( gis'4 e'4) fis'4 ( gis'\prall a'4 gis'4 fis'4 gis'4) gis'4 ( fis'4) \divisioMaxima
- cis'4 e'4 ( fis'4) fis'4 ( e'4) fis'4 fis'4 a'4 ( a'4) ~ a'4 ( fis'4 e'4 dis'4) e'4 ( gis'4 e'4 fis'4) fis'4 fis'4 ( gis'4) a'4 ( gis'4 fis'4 gis'4) gis'4 ( fis'4) \finalis
+ cis'4 e'4 ( fis'4) fis'4 ( e'4) fis'4 fis'4 a'4 ( a'4) a'4 ( fis'4 e'4 dis'4) e'4 ( gis'4 e'4 fis'4) fis'4 fis'4 ( gis'4) a'4 ( gis'4 fis'4 gis'4) gis'4 ( fis'4) \finalis
 
 }
 

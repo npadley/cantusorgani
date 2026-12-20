@@ -51,7 +51,7 @@ bes'4. a'4 ( bes'4 f'4) bes'4 ( bes'4) ~ bes'4 ( g'4 a'\prall bes'4 g'4) \finali
  c''4 ( d''4 c''4 d''4) bes'4 ( d''4 c''4 d''4) a'4 ( bes'4) c''4 ( g'4) bes'4. a'4 ( bes'4 c''4) g'4 ( bes'4 a'4 g'4) g'4 \divisioMaior
  g'4 ( \once \tweak #'font-size #-4 f' ) g'4 g'4 bes'4 ( a'4)  \forceBreak
  bes'4 ( c''4) c''4 ( bes'4) c''4 ( a'4) ~ a'4 ( g'4) \divisioMinima
- bes'4. c''4 ( d''4 c''4) f'4 ( g'4) bes'4 ( g'4) bes'4. a'4 ( bes'4 f'4) bes'4 ( bes'4) ~ bes'4 ( g'4 a'\prall bes'4 g'4) \finalis
+ bes'4. c''4 ( d''4 c''4) f'4 ( g'4) bes'4 ( g'4) bes'4. a'4 ( bes'4 f'4) bes'4 ( bes'4) bes'4 ( g'4 a'\prall bes'4 g'4) \finalis
 
 }
 

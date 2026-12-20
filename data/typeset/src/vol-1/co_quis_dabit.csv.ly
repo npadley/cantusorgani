@@ -50,7 +50,7 @@ a'4. fis'4 a'4 ( a'4) ~ a'4 ( fis'4) \divisioMaxima
  g'4 fis'4 ( \once \tweak #'font-size #-4 e' )  g'4 ( a'4 g'4) fis'4 d'4 ( e'4 d'4) d'4 \divisioMaxima
  a'4 b'4 ( \once \tweak #'font-size #-4 d'' ) d''4 ( cis''4 d''4) d''4 ( cis''4 d''4) b'4 a'4 ( b'4 a'4 fis'4.) b'4 ( gis'4 ) \forceBreak
 a'4 ( b'4) ~ b'4 ( a'4) \divisioMaior
- a'4 b'4 a'4 a'4 ( a'4 a'4) fis'4 ( gis'\prall a'4 gis'4 e'4) fis'4 a'4 ( gis'4) a'4. fis'4 a'4 ( a'4) ~ a'4 ( fis'4) ~ fis'4 ( e'4) fis'4 ( a'4 fis'4 fis'4) d'4 ( e'4 d'4) \finalis
+ a'4 b'4 a'4 a'4 ( a'4 a'4) fis'4 ( gis'\prall a'4 gis'4 e'4) fis'4 a'4 ( gis'4) a'4. fis'4 a'4 ( a'4) a'4 ( fis'4) ~ fis'4 ( e'4) fis'4 ( a'4 fis'4 fis'4) d'4 ( e'4 d'4) \finalis
 
 }
 

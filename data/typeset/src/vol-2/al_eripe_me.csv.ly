@@ -67,7 +67,7 @@ a'4 ( b'4 c''4 b'4 a'4 g'4 a'4) \divisioMaior
  g'4 ( a'4) a'4 c''4 ( a'4 b'4) c''4 ( b'4 g'4 a'4.) c''4 ( a'4) b'4 ( a'4) g'4 ( \once \tweak #'font-size #-4 a' ) a'4 c''4 ( b'4 a'4) \divisioMaior \forceBreak
 
  a'4 d''4 ( c''4 b'4 a'4.) b'4 c''4 ( b'4 a'4) ~ a'4 ( g'4) \divisioMinima
- a'4 d''4 ( c''4 b'4 a'4.) g'4 c''4 ( c''4) ~ c''4 ( b'4 a'4) b'4 ( b'4 a'4) \finalis
+ a'4 d''4 ( c''4 b'4 a'4.) g'4 c''4 ( c''4) c''4 ( b'4 a'4) b'4 ( b'4 a'4) \finalis
 
 }
 
