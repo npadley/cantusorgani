@@ -16,7 +16,8 @@ interface FixturePart { readonly meiSha256: string; readonly digest: string; rea
 /** Strings that appear only in the fixture: its MEI digest and URL (unless an approved production entry shares
  *  them) and its unapproved profile name. */
 export function fixtureMarkers(): string[] {
-  const markers = new Set<string>(["accompaniment-v1-unapproved", "__fixtures__/kyrie-ix", "experimental, unapproved, never published"]);
+  const markers = new Set<string>(["accompaniment-v1-unapproved", "__fixtures__/kyrie-ix", "experimental, unapproved, never published",
+    "review:noh7/starts_mid_page/e2e00001"]);
   for (const part of fixture.parts as readonly FixturePart[]) { markers.add(part.meiSha256); markers.add(part.digest); markers.add(part.meiUrl); }
   // The fixture MEI may be byte-identical to an approved, published conversion; its digest is then legitimate.
   for (const part of production.parts as readonly FixturePart[]) { markers.delete(part.meiSha256); markers.delete(part.digest); markers.delete(part.meiUrl); }

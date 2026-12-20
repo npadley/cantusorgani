@@ -59,6 +59,11 @@ if ! $QUICK; then
   CURRENT="deploy size";        step "$CURRENT";  pnpm check:deploy-size
   CURRENT="export assets";      step "$CURRENT";  pnpm check:export-assets
   CURRENT="browser tests";      step "$CURRENT";  CI=true pnpm exec playwright test < /dev/null
+  CURRENT="review browser fixtures"; step "$CURRENT"
+  pnpm build:e2e
+  CI=true E2E_DIST=dist-e2e pnpm exec playwright test e2e/admin.e2e.ts --grep 'Review, by kind|Reviewing' < /dev/null
+  CURRENT="export lazy-loading fixtures"; step "$CURRENT"
+  CI=true E2E_DIST=dist-e2e pnpm exec playwright test e2e/export-customize-lazy.e2e.ts < /dev/null
 fi
 
 trap - ERR

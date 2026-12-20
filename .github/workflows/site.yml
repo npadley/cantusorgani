@@ -445,6 +445,12 @@ jobs:
         working-directory: web
         env:
           CI: "true"
+      - name: Review browser tests (fixture queue)
+        if: matrix.shard == 1
+        run: E2E_DIST=dist-e2e pnpm exec playwright test e2e/admin.e2e.ts --grep 'Review, by kind|Reviewing'
+        working-directory: web
+        env:
+          CI: "true"
       - name: Export editor test report
         if: failure()
         uses: actions/upload-artifact@v7

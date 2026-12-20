@@ -12,6 +12,7 @@ import queueJson from "../../../../data/review-queue.json";
 import reviewedJson from "../../../../data/reviewed.json";
 import { allPieces, pieceBySlug, partLabel } from "../catalog";
 import { musicView } from "../music";
+import { hymnPairing } from "../hymnpairings";
 import { exportSegments } from "../exportParts";
 import { massSources } from "../references";
 import type { BorrowedPart, Piece, PrintedPart, ProperPartName } from "../catalog";
@@ -26,6 +27,22 @@ import type { Bucket } from "./summary";
 
 export const QUEUE = queueJson as unknown as readonly QueueItem[];
 export const REVIEWED = (reviewedJson as { reviewed: Reviewed }).reviewed;
+
+// The fixture build keeps the review interactions testable even when the
+// production catalogue has no actionable items. These targets never publish.
+const FIXTURE_QUEUE: readonly QueueItem[] = [
+  { key: "review:noh7/starts_mid_page/e2e00001", fingerprint: "e2e000000001",
+    volume: "noh7", kind: "starts_mid_page", piece: "varia-creator-alme-siderum" },
+  { key: "review:noh7/starts_mid_page/e2e00002", fingerprint: "e2e000000002",
+    volume: "noh7", kind: "starts_mid_page", piece: "varia-salve-regina" },
+  { key: "review:noh7/segmentation_fallback/e2e00003", fingerprint: "e2e000000003",
+    volume: "noh7", kind: "segmentation_fallback", pdf_page: 101 },
+  { key: "review:noh5/segmentation_fallback/e2e00004", fingerprint: "e2e000000004",
+    volume: "noh5", kind: "segmentation_fallback", pdf_page: 197 },
+  { key: "review:noh7/unmapped_pages/e2e00005", fingerprint: "e2e000000005",
+    volume: "noh7", kind: "unmapped_pages", pdf_pages: [1] },
+];
+
 
 /** At most this many scans per item. */
 const MAX_SCANS = 4;
@@ -169,6 +186,11 @@ export function settled(item: QueueItem, piece: Piece | undefined,
     return piece.parts.some((p) => p.kind === "printed" ? confidentlyPrinted(p, piece) : borrowedRange(p, pieces));
   }
   if (item.kind === "unpaired") {
+    // Standalone hymn settings have their own source-specific, reviewed chant links.
+    if (!item.movement && piece.genre === "hymn" && piece.systems[0]) {
+      const pairing = hymnPairing(piece.systems[0]);
+      if (pairing?.slug === piece.slug && pairing.status === "verified") return true;
+    }
     return piece.chant.some((c) => c.status === "verified" && (!item.movement || c.movement === item.movement));
   }
   if (item.kind === "unverified_pairing") {
@@ -187,7 +209,8 @@ export function settled(item: QueueItem, piece: Piece | undefined,
 let cached: readonly ReviewEntry[] | null = null;
 
 /** Everything left to review, in group order, then the queue's own order. */
-export function reviewEntries(queue: readonly QueueItem[] = QUEUE, reviewed: Reviewed = REVIEWED,
+export function reviewEntries(queue: readonly QueueItem[] = process.env["E2E_TEST_PAGES"] === "1" ? FIXTURE_QUEUE : QUEUE,
+                              reviewed: Reviewed = REVIEWED,
                               pieces: readonly Piece[] = allPieces(), scans: Scans = buildScans()): readonly ReviewEntry[] {
   if (cached && queue === QUEUE && reviewed === REVIEWED) return cached;
   const find = (slug: string | null | undefined): Piece | undefined =>
