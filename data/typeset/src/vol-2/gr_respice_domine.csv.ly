@@ -55,11 +55,11 @@ chantMusic = {
  ees'4 f'4 g'4 bes'4 ( bes'4) bes'4 ( g'4) g'4 ( bes'4) ~ bes'4 ( g'4) bes'4 ( bes'4) ~ bes'4 ( g'4) bes'4 ( c''4 bes'4) ~ bes'4 ( bes'4) g'4 ( a'4 g'4) \divisioMaxima \forceBreak
 
  bes'4 ( bes'4 c''4) bes'4 bes'4 ( a'4 c''4) c''4 ( bes'4) ~ bes'4 ( a'4 g'4) \divisioMinima
-  g'4 ( \once \tweak #'font-size #-4 aes' ) g'4 ( f'4) f'4 ( aes'4 f'4) aes'4 ( aes'4 aes'4) ees'4 ( f'4) ees'4 ( f'4 \forceBreak
-)  ees'4 aes'4 ( aes'4) aes'4 ( f'4) bes'4 ( bes'4) ~ bes'4 ( g'4) \divisioMinima
+  g'4 ( \once \tweak #'font-size #-4 aes' ) g'4 ( f'4) f'4 ( aes'4 f'4) aes'4 ( aes'4 aes'4) ees'4 ( f'4) ees'4 ( f'4 ) \forceBreak
+ees'4 aes'4 ( aes'4) aes'4 ( f'4) bes'4 ( bes'4) ~ bes'4 ( g'4) \divisioMinima
  bes'4 ( bes'4) bes'4 ( a'4 g'4) bes'4 ( f'4) ~ f'4 ( ees'4) \divisioMaxima
- ees'4 ees'4 f'4 g'4 g'4 bes'4 ( bes'4 g'4 \forceBreak
-) bes'4 ( g'4) bes'4 ( ees'4) ees'4 \divisioMaior
+ ees'4 ees'4 f'4 g'4 g'4 bes'4 ( bes'4 g'4 ) \forceBreak
+bes'4 ( g'4) bes'4 ( ees'4) ees'4 \divisioMaior
  f'4. ees'4 ( g'4 f'4) ees'4 ( f'4 ees'4)  ees'4 ( g'4 bes'4) c''4 ( d''4 c''4 bes'4) ~ bes'4 ( f'4) g'4 ( ees'4) g'4 ( aes'4 f'4 ees'4) \finalis \forceBreak
 
   ees'4 ees'4 g'4 ( f'4) f'4 ( bes'4) bes'4 c''4 ( bes'4) \divisioMinima
@@ -68,15 +68,15 @@ chantMusic = {
  ees'4 g'4 ( ees'4 g'4 f'4 ees'4) g'4 ( ees'4) f'4 ( g'4 a'\prall bes'4) ~ bes'4 ( c''4) bes'4 \forceBreak
  bes'4 ( bes'4 c''4) ees''4 ( ees''4) bes'4 ( c''4 bes'4) \divisioMaior
  bes'4 ( bes'4) c''4 ( bes'4) a'4 ( bes'4 g'4 f'4) ~ f'4 ( ees'4) \divisioMinima
- g'4 ( ees'4 g'4 f'4 ees'4) g'4 ( ees'4) f'4 ( g'4 a'\prall bes'4 \forceBreak
-) c''4 ( \once \tweak #'font-size #-4 bes' ) bes'4 ( c''4) bes'4 c''4 ( bes'4) ~ bes'4 ( a'4) bes'4 c''4 ( bes'4) ~ bes'4 ( a'4) bes'4 c''4 ( bes'4) ~ bes'4 ( a'4) ~ a'4 ( g'4 a'4) a'4 ( g'4) \divisioMaxima
- ees'4 f'4 ( g'4 \forceBreak
-) g'4 ( f'4) g'4 ( a'\prall bes'4) ~ bes'4 ( c''4) bes'4 \divisioMinima
+ g'4 ( ees'4 g'4 f'4 ees'4) g'4 ( ees'4) f'4 ( g'4 a'\prall bes'4 ) \forceBreak
+c''4 ( \once \tweak #'font-size #-4 bes' ) bes'4 ( c''4) bes'4 c''4 ( bes'4) ~ bes'4 ( a'4) bes'4 c''4 ( bes'4) ~ bes'4 ( a'4) bes'4 c''4 ( bes'4) ~ bes'4 ( a'4) ~ a'4 ( g'4 a'4) a'4 ( g'4) \divisioMaxima
+ ees'4 f'4 ( g'4 ) \forceBreak
+g'4 ( f'4) g'4 ( a'\prall bes'4) ~ bes'4 ( c''4) bes'4 \divisioMinima
  bes'4 bes'4 c''4 ( bes'4 g'4) ~ g'4 ( f'4) g'4 bes'4 ( bes'4) ~ bes'4 ( g'4) bes'4 ( bes'4) bes'4 ( a'4 g'4) bes'4 ( f'4) ~ f'4 ( ees'4) \divisioMaior \forceBreak
 
  ees'4 ees'4 ( g'4 f'4 ees'4) f'4 ( g'4)  bes'4 bes'4 ( c''4 bes'4 g'4) bes'4 ( bes'4 bes'4) bes'4 ( bes'4 g'4) \divisioMinima
-  aes'4 ( g'4) aes'4 ( f'4 ees'4.) g'4 ( aes'4 f'4 ees'4. \forceBreak
-) g'4 ( f'4) bes'4.  bes'4 ( bes'4) ~ bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
+  aes'4 ( g'4) aes'4 ( f'4 ees'4.) g'4 ( aes'4 f'4 ees'4. ) \forceBreak
+g'4 ( f'4) bes'4.  bes'4 ( bes'4) ~ bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
 
 }
 

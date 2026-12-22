@@ -44,11 +44,11 @@ De -- _ us se -- det su -- per se -- _ dem
 chantMusic = {
 \tieDown   e'4 ( fis'4) e'4 ( d'4) fis'4 ( a'4 \once \tweak #'font-size #-4 b' ) b'4 ( a'4 g'4 e'4) \divisioMinima
  e'4 ( fis'4) e'4 ( d'4) fis'4 ( a'4 \once \tweak #'font-size #-4 b' ) b'4 ( a'4 g'4 e'4) \divisioMinima
- g'4 ( fis'4 d'4) fis'4 ( a'4.) b'4 ( a'4 g'4 \forceBreak
-) a'4 ( fis'4.) g'4 ( fis'4 d'4) fis'4 ( fis'4 e'4) \finalis
+ g'4 ( fis'4 d'4) fis'4 ( a'4.) b'4 ( a'4 g'4 ) \forceBreak
+a'4 ( fis'4.) g'4 ( fis'4 d'4) fis'4 ( fis'4 e'4) \finalis
  e'4 ( d'4) fis'4 ( e'4) g'4 ( \once \tweak #'font-size #-4 a' ) fis'4 ( e'4) g'4 ( fis'4) e'4 ( d'4) fis'4 ( g'4 e'4) e'4 \divisioMinima
- b'4 ( b'4 a'4) fis'4 ( e'4 d'4 \forceBreak
-) e'4 ( \once \tweak #'font-size #-4 fis' ) fis'4 d'4 ( fis'4 \once \tweak #'font-size #-4 g' ) e'4 \divisioMaxima
+ b'4 ( b'4 a'4) fis'4 ( e'4 d'4 ) \forceBreak
+e'4 ( \once \tweak #'font-size #-4 fis' ) fis'4 d'4 ( fis'4 \once \tweak #'font-size #-4 g' ) e'4 \divisioMaxima
  b'4 ( a'4) b'4 ( cis''\prall d''4 cis''4 b'4) a'4 ( fis'4) g'4 ( a'4) fis'4 ( e'4) \divisioMinima
  g'4 a'4 ( b'4 \once \tweak #'font-size #-4 a' ) b'4 ( fis'4 e'4) g'4. d'4 ( fis'4 e'4) e'4 \divisioMinima \forceBreak
 

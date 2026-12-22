@@ -41,10 +41,10 @@ et psal -- lam nó -- mi -- ni _ Dó -- mi -- ni _ _ al -- _ _ _ tís -- si -- m
 
 chantMusic = {
 \tieDown   d'4  e'4 ( g'4 e'4) g'4   fis'4 g'4 ( a'4 g'4) g'4 ( fis'4 e'4) g'4 ( e'4) fis'4 ( g'4 fis'4) \divisioMinima
- e'4 ( fis'4) a'4 ( a'4 b'4) a'4 a'4 ( b'4 a'4) ~ a'4 ( e'4 \forceBreak
-) fis'4 fis'4 ( b'4 a'4 gis'4 a'4) fis'4 ( gis'4 fis'4) fis'4 \divisioMaxima
- a'4 a'4 ( \once \tweak #'font-size #-4 b' ) gis'4 ( fis'4) a'4 ( b'4 cis''4 d''4) d''4 cis''4 d''4 ( e''4 d''4) b'4 ( cis''4) b'4 ( a'4 \forceBreak
-) a'4 ( b'4 a'4) ~ a'4 ( gis'4 fis'4 e'4) fis'4 ( e'4) \divisioMinima
+ e'4 ( fis'4) a'4 ( a'4 b'4) a'4 a'4 ( b'4 a'4) ~ a'4 ( e'4 ) \forceBreak
+fis'4 fis'4 ( b'4 a'4 gis'4 a'4) fis'4 ( gis'4 fis'4) fis'4 \divisioMaxima
+ a'4 a'4 ( \once \tweak #'font-size #-4 b' ) gis'4 ( fis'4) a'4 ( b'4 cis''4 d''4) d''4 cis''4 d''4 ( e''4 d''4) b'4 ( cis''4) b'4 ( a'4 ) \forceBreak
+a'4 ( b'4 a'4) ~ a'4 ( gis'4 fis'4 e'4) fis'4 ( e'4) \divisioMinima
  gis'4 ( b'4 gis'4.) b'4 ( cis''4 a'4 a'4) ~ a'4 ( fis'4 e'4 d'4.) fis'4 ( a'4 fis'4) fis'4 fis'4 ( gis'4 fis'4) fis'4 \finalis
 
 }

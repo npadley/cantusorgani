@@ -43,8 +43,8 @@ al -- le -- lú -- ia, al -- le -- _ lú -- _ ia. }
 chantMusic = {
 \tieDown   c'4 c'4 c'4 ( b4) a4  c'4 c'4 ( b4) a4 \divisioMinima
  a4 g4  a4 ( bes4 a4) f4 \divisioMaxima
-  bes4 bes4 ( bes4 bes4 \forceBreak
-)  bes4 ( g4) a4 ( c'4) bes4  c'4 ( bes4) g4 \divisioMaior
+  bes4 bes4 ( bes4 bes4 ) \forceBreak
+bes4 ( g4) a4 ( c'4) bes4  c'4 ( bes4) g4 \divisioMaior
   bes4 ( \once \tweak #'font-size #-4 d' ) d'4 d'4 ( c'4 d'4) a4 \divisioMinima
   bes4 g4. f4 ( g4 a4) a4 ( g4) ~ g4 ( f4 g4) g4 ( f4) \finalis
 

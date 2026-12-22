@@ -46,11 +46,11 @@ al -- le -- _ _ _ lú -- ia. }
 chantMusic = {
 \tieDown   e'4 ( a'4 fis'4) ~ fis'4 ( e'4) e'4 e'4 ( a'4 gis'4) a'4 b'4 a'4 \divisioMinima
  gis'4 b'4 ( cis''4 b'4 cis''4) b'4 ( cis''4 b'4) \divisioMaior
- b'4 cis''4 ( b'4 cis''\prall d''4 e''4 \forceBreak
-) cis''4 b'4 cis''4 ( b'4 cis''4) a'4 a'4 \divisioMinima
+ b'4 cis''4 ( b'4 cis''\prall d''4 e''4 ) \forceBreak
+cis''4 b'4 cis''4 ( b'4 cis''4) a'4 a'4 \divisioMinima
  fis'4 ( a'4 gis'4) a'4. fis'4 ( gis'4 e'4) e'4 ( fis'4 e'4) e'4 \divisioMaxima
- e'4 fis'4 ( gis'4) gis'4 gis'4 ( fis'4 gis'4 \forceBreak
-) fis'4 ( e'4) \divisioMaior
+ e'4 fis'4 ( gis'4) gis'4 gis'4 ( fis'4 gis'4 ) \forceBreak
+fis'4 ( e'4) \divisioMaior
  e'4 fis'4 ( gis'4) gis'4 gis'4 ( e'4) gis'4 ( b'4) b'4 a'4 ( cis''4 b'4) ~ b'4 ( gis'4 a'4) a'4 ( gis'4) \divisioMaxima
  b'4 cis''4 ( b'4 cis''\prall d''4 e''4) cis''4 b'4 \forceBreak
  cis''4 ( b'4 cis''4) a'4 ( a'4 gis'4) e'4 \divisioMaior

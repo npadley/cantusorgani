@@ -56,18 +56,18 @@ chantMusic = {
 
  ees'4 ees'4 ( aes'4 g'4) bes'4 ( c''4) bes'4 \divisioMaior
  bes'4 bes'4 ( \once \tweak #'font-size #-4 aes' ) bes'4 des''4 ( des''4 bes'4) bes'4 ( c''4 aes'4) bes'4 ( aes'4 g'4) aes'4 ( g'4) \divisioMinima
- aes'4 ( bes'4 g'4) aes'4 ( bes'4 aes'4 g'4 \forceBreak
-) aes'4 ( bes'4 c''\prall des''4 c''4) ~ c''4 ( bes'4) \divisioMaior
+ aes'4 ( bes'4 g'4) aes'4 ( bes'4 aes'4 g'4 ) \forceBreak
+aes'4 ( bes'4 c''\prall des''4 c''4) ~ c''4 ( bes'4) \divisioMaior
  bes'4 bes'4 ( g'4) aes'4 ( bes'\prall c''4 bes'4 c''4) bes'4 \divisioMinima
- bes'4 des''4 ( des''4 bes'4) aes'4 ( c''4 bes'4 aes'4) ~ aes'4 ( c''4 bes'4 aes'4) ~ aes'4 ( g'4 f'4 ees'4 \forceBreak
-) f'4 ( f'4 ees'4) \divisioMaior
+ bes'4 des''4 ( des''4 bes'4) aes'4 ( c''4 bes'4 aes'4) ~ aes'4 ( c''4 bes'4 aes'4) ~ aes'4 ( g'4 f'4 ees'4 ) \forceBreak
+f'4 ( f'4 ees'4) \divisioMaior
  ees'4 ( f'4) ees'4 ees'4 ( f'4 g'\prall aes'4 g'4 aes'4) g'4 \divisioMinima
  aes'4 ( bes'4 aes'4) ~ aes'4 ( g'4) aes'4 ( bes'\prall c''4 bes'4 c''4) bes'4 des''4 ( des''4 bes'4) c''4 ( g'4) aes'4 ( bes'4) \divisioMaior \forceBreak
 
  f'4 ( g'\prall aes'4 bes'4) des''4 ( des''4 bes'4) c''4 ( g'4) aes'4 ( bes'4) \divisioMinima
  bes'4 des''4 ( des''4) des''4 ( bes'4.) ees''4 ( f''4 des''4 bes'4) des''4 ( des''4 bes'4 aes'4) des''4 ( des''4 bes'4) \divisioMinima
- bes'4 des''4 ( des''4 aes'4 \forceBreak
-) c''4 ( bes'4 aes'4) ~ aes'4 ( ees'4) \divisioMaior
+ bes'4 des''4 ( des''4 aes'4 ) \forceBreak
+c''4 ( bes'4 aes'4) ~ aes'4 ( ees'4) \divisioMaior
  f'4 ( aes'4) ~ aes'4 ( g'4) aes'4 ( c''4 bes'4 aes'4 f'4) bes'4 ( aes'4) bes'4 ( aes'4) ~ aes'4 ( ees'4) \divisioMinima
  aes'4 ( aes'4) ~ aes'4 ( f'4 ees'4) f'4 ( g'4 f'4) ~ f'4 ( ees'4) \finalis
 

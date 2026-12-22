@@ -43,13 +43,13 @@ ad cu -- sto -- di -- én -- das ju -- sti -- fi -- ca -- ti -- ó -- nes _ tu -
 chantMusic = {
 \tieDown   c''4 c''4 ( \once \tweak #'font-size #-4 a' ) c''4 ( d''4) c''4 \divisioMinima
  a'4 ( \once \tweak #'font-size #-4 g' )  a'4 ( bes'4 a'4) g'4 a'4 c''4 ( c''4 c''4) c''4 \divisioMinima
- f'4 g'4 ( a'4 \forceBreak
-)  a'4 ( bes'4 a'4 g'4) c''4 ( c''4) d''4 ( c''4) c''4 ( d''4 c''4 a'4) \divisioMaxima
-  a'4 ( bes'4) a'4 a'4 a'4  bes'4 ( c''4) c''4 a'4 d''4 ( c''4)  bes'4 ( c''4 \forceBreak
-)  c''4 c''4 ( d''4 c''4 c''4) a'4 ( bes'4 a'4 \divisioMaior
+ f'4 g'4 ( a'4 ) \forceBreak
+a'4 ( bes'4 a'4 g'4) c''4 ( c''4) d''4 ( c''4) c''4 ( d''4 c''4 a'4) \divisioMaxima
+  a'4 ( bes'4) a'4 a'4 a'4  bes'4 ( c''4) c''4 a'4 d''4 ( c''4)  bes'4 ( c''4 ) \forceBreak
+c''4 c''4 ( d''4 c''4 c''4) a'4 ( bes'4 a'4 \divisioMaior
 ) f'4 g'4 ( a'4)  a'4 ( bes'4 a'4) g'4 a'4 ( bes'4 a'4 g'4) a'4 ( g'4) \divisioMinima
- f'4  a'4 ( bes'4 a'4 \forceBreak
-) g'4 a'4 ( bes'4 a'4) g'4 a'4 ( bes'4 c''4 bes'4 a'4 g'4) a'4 ( g'4) a'4 ( g'4) f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 ( f'4) \finalis
+ f'4  a'4 ( bes'4 a'4 ) \forceBreak
+g'4 a'4 ( bes'4 a'4) g'4 a'4 ( bes'4 c''4 bes'4 a'4 g'4) a'4 ( g'4) a'4 ( g'4) f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 ( f'4) \finalis
 
 }
 

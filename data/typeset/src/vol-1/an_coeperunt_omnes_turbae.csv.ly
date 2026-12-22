@@ -49,11 +49,11 @@ chantMusic = {
  aes'4 bes'4 ( aes'4 bes'\prall c''4 bes'4) c''4 ( bes'4) c''4 bes'4 bes'4 ( g'4) aes'4 aes'4 ( g'4) aes'4 ( bes'4) g'4 ( aes'4) f'4 ( g'4) f'4 \divisioMaxima \forceBreak
 
  c''4 bes'4 c''4 ( bes'4) c''4 ees''4 ( d''4 ees''4) c''4 ( bes'4 c''\prall d''4 c''4 d''4) d''4 ( c''4) \divisioMaior
- c''4 ( bes'4) c''4 bes'4 ( aes'4) aes'4 bes'4 aes'4 aes'4 ( g'4 \forceBreak
-) bes'4 ( c''4) aes'4 ( g'4) f'4 ( g'4) f'4 \divisioMaxima
+ c''4 ( bes'4) c''4 bes'4 ( aes'4) aes'4 bes'4 aes'4 aes'4 ( g'4 ) \forceBreak
+bes'4 ( c''4) aes'4 ( g'4) f'4 ( g'4) f'4 \divisioMaxima
  aes'4 ( g'4) f'4 ( ees'4) f'4 aes'4 ( g'4) aes'4 bes'4 ( g'4) aes'4 ( \once \tweak #'font-size #-4 g' ) f'4 \divisioMinima
- ees'4 f'4 aes'4 aes'4 ( f'4 \forceBreak
-) g'4 f'4 ( ees'4) ees'4 \divisioMaior
+ ees'4 f'4 aes'4 aes'4 ( f'4 ) \forceBreak
+g'4 f'4 ( ees'4) ees'4 \divisioMaior
  ees'4 f'4 aes'4 bes'4 ( g'4) bes'4 bes'4 ( c''4) aes'4 ( g'4) f'4 ( ees'4) f'4 aes'4 ( g'4) aes'4 ( \once \tweak #'font-size #-4 g' ) f'4 \finalis
 
 }

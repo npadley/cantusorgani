@@ -55,26 +55,26 @@ chantMusic = {
 
  b'4 ( a'4 g'4) a'4 ( g'4 fis'4) g'4 ( a'4.) b'4 ( a'4 g'4) a'4 ( g'4 fis'4 d'4 e'4) \divisioMinima
  e'4 ( g'4 fis'4 e'4 d'4) e'4 ( e'4 d'4) \divisioMaior
- a'4 ( b'4 g'4 fis'4 e'4. \forceBreak
-) ~ e'4 ( fis'4 g'4 a'4) fis'4 ( g'4 a'4 e'4) ~ e'4 ( d'4) \divisioMinima
+ a'4 ( b'4 g'4 fis'4 e'4. ) ~ \forceBreak
+e'4 ( fis'4 g'4 a'4) fis'4 ( g'4 a'4 e'4) ~ e'4 ( d'4) \divisioMinima
  fis'4 a'4 ( a'4 b'4 g'4 fis'4 e'4.) fis'4 ( g'4 fis'4 g'4 e'4) \finalis
  b'4 b'4 b'4 ( a'4) a'4 ( fis'4.) g'4 ( a'4 g'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMinima
  d'4 e'4 fis'4 ( g'4 a'4) a'4 ( fis'4) a'4 ( b'4) g'4 ( fis'4 e'4) e'4 ( d'4 e'\prall fis'4 e'4 d'4) e'4 ( fis'4) e'4 \divisioMaxima \forceBreak
 
  e'4 ( fis'4 e'4 fis'4) d'4 fis'4  a'4 ( b'4) c''4 ( a'4) b'4 ( fis'4) \divisioMinima
  g'4 ( fis'4 e'4) g'4 ( fis'4) a'4 ( fis'4.) g'4 ( fis'4 d'4) fis'4 ( e'4) g'4 ( e'4) \divisioMaior
-  d'4 ( fis'4) a'4 ( b'4 \forceBreak
-) c''4 ( a'4) b'4 ( fis'4) \divisioMinima
+  d'4 ( fis'4) a'4 ( b'4 ) \forceBreak
+c''4 ( a'4) b'4 ( fis'4) \divisioMinima
  g'4 ( fis'4 e'4) g'4 ( fis'4) a'4 ( fis'4.) g'4 ( fis'4 d'4) fis'4 ( e'4) g'4 ( e'4) \divisioMaior
  a'4. fis'4 ( g'4) a'4 ( fis'4) g'4 ( e'4) fis'4. \divisioMinima \forceBreak
 
  a'4. fis'4 ( g'4) a'4 ( fis'4) g'4 ( e'4) fis'4. d'4 ( e'\prall fis'4 g'4) fis'4 ( e'4) \divisioMaxima
  d'4 e'4 ( g'4 e'4 g'4) fis'4 ( g'4 a'4 g'4 fis'4) g'4 ( a'4) \divisioMaior
- b'4 ( a'4 g'4 \forceBreak
-) a'4 ( g'4 fis'4) g'4 ( a'4.) b'4 ( a'4 g'4) a'4 ( g'4 fis'4 d'4 e'4) \divisioMinima
+ b'4 ( a'4 g'4 ) \forceBreak
+a'4 ( g'4 fis'4) g'4 ( a'4.) b'4 ( a'4 g'4) a'4 ( g'4 fis'4 d'4 e'4) \divisioMinima
  e'4 ( g'4 fis'4 e'4 d'4) e'4 ( e'4 d'4) \divisioMaior
- a'4 ( b'4 g'4 fis'4 e'4.) e'4 ( fis'4 g'4 a'4 \forceBreak
-) fis'4 ( g'4 a'4 e'4) ~ e'4 ( d'4) \divisioMinima
+ a'4 ( b'4 g'4 fis'4 e'4.) e'4 ( fis'4 g'4 a'4 ) \forceBreak
+fis'4 ( g'4 a'4 e'4) ~ e'4 ( d'4) \divisioMinima
  fis'4 a'4 ( a'4 b'4 g'4 fis'4 e'4.) fis'4 ( g'4 fis'4 g'4 e'4) \finalis
 
 }

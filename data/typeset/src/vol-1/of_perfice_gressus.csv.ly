@@ -45,16 +45,16 @@ qui sal -- vos fa -- cis _ spe -- rán -- tes _ _ in te, Dó -- mi -- ne. }
 
 chantMusic = {
 \tieDown   d'4 e'4 ( g'4 fis'4) g'4  g'4 ( g'4) ~ g'4 ( g'4) ~ g'4 ( e'4) d'4 ( e'4 g'4) g'4 ( fis'4) fis'4 ( a'4 g'4 g'4) \divisioMinima
- e'4 ( \once \tweak #'font-size #-4 a' ) a'4. g'4 ( b'4 d''4) a'4 ( fis'4) a'4 ( b'4 \forceBreak
-) g'4 ( e'4) a'4 ( g'4 fis'4) fis'4 \divisioMaior
+ e'4 ( \once \tweak #'font-size #-4 a' ) a'4. g'4 ( b'4 d''4) a'4 ( fis'4) a'4 ( b'4 ) \forceBreak
+g'4 ( e'4) a'4 ( g'4 fis'4) fis'4 \divisioMaior
  e'4 ( a'4) a'4 ( g'4 a'4) g'4 ( fis'4) e'4 g'4 ( g'4) g'4 ( g'4 g'4) e'4 g'4 ( g'4) \divisioMinima
  e'4 g'4. ~ g'4 ( g'4 e'4) g'4 \forceBreak
  g'4 ( b'4 a'4 g'4) a'4 ( b'4 a'4) fis'4 ( a'4 g'4 g'4) g'4 ( fis'4) \divisioMaxima
  g'4  fis'4 ( g'4) b'4 ( c''4 a'4) a'4 ( b'4 g'4) ~ g'4 ( fis'4) g'4 ( g'4) ~ g'4 ( \once \tweak #'font-size #-4 e' ) g'4 a'4 ( g'4) g'4 \divisioMaior \forceBreak
 
  g'4 ( g'4) ~ g'4 ( e'4) g'4 a'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( a'4) a'4 g'4 ( a'4 g'4 g'4) e'4 g'4 ( g'4 e'4) e'4 ( fis'\prall g'4) \divisioMaxima
- d'4 d'4 ( e'4) g'4 ( fis'4 g'4) g'4 g'4 g'4 ( a'4 g'4 \forceBreak
-) g'4 fis'4 ( g'4) a'4 ( b'4) a'4 fis'4 ( g'4) a'4 ( g'4 a'\prall b'4 a'4 b'4) b'4 ( a'4) \divisioMaior
+ d'4 d'4 ( e'4) g'4 ( fis'4 g'4) g'4 g'4 g'4 ( a'4 g'4 ) \forceBreak
+g'4 fis'4 ( g'4) a'4 ( b'4) a'4 fis'4 ( g'4) a'4 ( g'4 a'\prall b'4 a'4 b'4) b'4 ( a'4) \divisioMaior
  g'4 fis'4 ( g'4 a'\prall b'4) a'4 ( b'4 g'4 fis'4) a'4 g'4 ( g'4) ~ g'4 ( a'4) \divisioMinima \forceBreak
 
  e'4 ( d'4) e'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( g'4) ~ g'4 ( e'4) ~ e'4 ( d'4) e'4 ( g'4) fis'4 ( g'4 a'4) fis'4 fis'4 ( a'4 g'4 g'4) g'4 ( fis'4) \finalis

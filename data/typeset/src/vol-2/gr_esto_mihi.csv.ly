@@ -46,17 +46,17 @@ in æ -- tér -- _ num. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   ees'4 ( ees'4 f'4) ees'4 ees'4 ( f'4) ees'4 \divisioMinima
- ees'4 ( f'4) f'4 ( ees'4) ees'4 f'4 ( g'4 f'4 g'4) g'4 ( f'4) ees'4 ( ees'4 c'4) ees'4 ( ees'4 \forceBreak
-) ~ ees'4 ( f'4 g'4) f'4. ees'4 ( f'4 ees'4) ees'4. \divisioMinima
+ ees'4 ( f'4) f'4 ( ees'4) ees'4 f'4 ( g'4 f'4 g'4) g'4 ( f'4) ees'4 ( ees'4 c'4) ees'4 ( ees'4 ) ~ \forceBreak
+ees'4 ( f'4 g'4) f'4. ees'4 ( f'4 ees'4) ees'4. \divisioMinima
  c'4 ees'4 ( ees'4) f'4 ( d'4) ees'4 ( f'4 c'4) d'4 ( c'4) ~ c'4 ( bes4) \divisioMaior
- ees'4 ( f'4) ees'4 f'4 ( g'4 f'4 \forceBreak
-) g'4 ( f'4 ees'4) f'4 \divisioMinima
+ ees'4 ( f'4) ees'4 f'4 ( g'4 f'4 ) \forceBreak
+g'4 ( f'4 ees'4) f'4 \divisioMinima
  f'4 ( g'4 a'\prall bes'4 a'4) bes'4 ( c''4 bes'4) g'4 ( f'4 ees'4) g'4 ( f'4) f'4. c'4 ees'4 ( f'4.) ees'4 ( g'4) bes'4 ( f'4 ees'4) ~ ees'4 ( c'4) \divisioMinima \forceBreak
 
  ees'4 ( ees'4) f'4 ( d'4) ees'4 ( f'4 c'4) d'4 ( c'4) ~ c'4 ( bes4) \divisioMaxima
  c'4 ees'4 ( c'4) ees'4 ( ees'4 ees'4) bes4 ( c'4) c'4 ( c'4) \divisioMinima
-  g'4 ( g'4 f'4) g'4 ( g'4) f'4 ( g'4 aes'4 f'4 ees'4 \forceBreak
-) g'4 ( g'4) ees'4 ( g'4 bes'4) bes'4  bes'4 ( c''4 a'4 bes'4 g'4) \divisioMinima
+  g'4 ( g'4 f'4) g'4 ( g'4) f'4 ( g'4 aes'4 f'4 ees'4 ) \forceBreak
+g'4 ( g'4) ees'4 ( g'4 bes'4) bes'4  bes'4 ( c''4 a'4 bes'4 g'4) \divisioMinima
  ees'4 ( f'4 g'4) bes'4 ( bes'4) c''4 ( d''4 a'4 bes'4 g'4.)  f'4 ( aes'4 g'4 ees'4) \finalis
   ees'4 ees'4 g'4 \forceBreak
  g'4 ( bes'4) c''4 ( bes'4) c''4 ( d''4 bes'4) bes'4 bes'4 bes'4 ( bes'4 c''4) \divisioMinima

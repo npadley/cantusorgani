@@ -45,11 +45,11 @@ chantMusic = {
  aes'4 ( c''4) bes'4 aes'4 ( g'4) aes'4 ( c''4) bes'4 bes'4 ( \once \tweak #'font-size #-4 aes' ) bes'4 f'4 \divisioMaxima \forceBreak
 
  f'4 aes'4 ( g'4) aes'4 bes'4 ( c''4) bes'4 bes'4 bes'4 bes'4 ( aes'4 bes'4) f'4 ( g'4 ees'4) \divisioMinima
- aes'4 ( bes'4) aes'4 aes'4 aes'4  aes'4 ( bes'4 c''4 \forceBreak
-) des''4 ( bes'4 c''\prall des''4 c''4 bes'4) aes'4 aes'4 ( bes'4) c''4 ( bes'4 aes'4 bes'4) bes'4 ( aes'4) \divisioMaxima
+ aes'4 ( bes'4) aes'4 aes'4 aes'4  aes'4 ( bes'4 c''4 ) \forceBreak
+des''4 ( bes'4 c''\prall des''4 c''4 bes'4) aes'4 aes'4 ( bes'4) c''4 ( bes'4 aes'4 bes'4) bes'4 ( aes'4) \divisioMaxima
  c''4 bes'4 bes'4 ( \once \tweak #'font-size #-4 aes' ) bes'4 ( bes'4) f'4 \divisioMinima
- f'4 ( g'\prall aes'4) ~ aes'4 ( g'4 f'4 f'4 \forceBreak
-) ees'4 f'4 aes'4 ( bes'4) bes'4 bes'4 ( c''4 aes'4) bes'4 ( aes'4 g'4) f'4 ( g'\prall aes'4 g'4 aes'4) g'4 ( f'4) \finalis
+ f'4 ( g'\prall aes'4) ~ aes'4 ( g'4 f'4 f'4 ) \forceBreak
+ees'4 f'4 aes'4 ( bes'4) bes'4 bes'4 ( c''4 aes'4) bes'4 ( aes'4 g'4) f'4 ( g'\prall aes'4 g'4 aes'4) g'4 ( f'4) \finalis
 
 }
 
