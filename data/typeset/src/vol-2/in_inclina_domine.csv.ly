@@ -41,7 +41,8 @@ et ex -- _ áu -- di me:
 sal -- vum fac ser -- vum tu -- um, 
 De -- us me -- us, spe -- rán -- tem in _ te: 
 mi -- se -- ré -- re mi -- hi, Dó -- mi -- ne, 
-quó -- ni -- _ am ad te cla -- má -- _ vi to -- _ ta _ di -- e. Ps. 
+quó -- ni -- _ am ad te cla -- má -- _ vi to -- _ ta _ di -- e. 
+\set stanza = "Ps. " 
 Læ -- tí -- fi -- ca á -- ni -- mam ser -- vi tu -- i: 
 \set stanza = " * " 
 quó -- ni -- am ad te, Dó -- mi -- ne, á -- ni -- mam me -- am le -- vá -- vi. 

@@ -41,7 +41,8 @@ sed non ut lex tu -- a: _
 e -- go au -- tem lo -- qué -- bar de te -- sti -- mó -- ni -- is tu -- _ is 
 in con -- spé -- ctu re -- gum, 
 et non _ con -- fun -- dé -- bar. 
-Al -- le -- lú -- ia, _ _ al -- le -- lú -- ia. Ps. 
+Al -- le -- lú -- ia, _ _ al -- le -- lú -- ia. 
+\set stanza = "Ps. " 
 Be -- á -- ti im -- ma -- cu -- lá -- ti in -- vi -- a: 
 \set stanza = " * " 
 qui ám -- bu -- lant in le -- ge Dó -- mi -- ni. 

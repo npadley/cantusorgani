@@ -40,7 +40,8 @@ Ti -- mé -- te Dó -- mi -- num
 quó -- ni -- am ni -- hil _ de -- est ti -- mén -- ti -- bus e -- _ um: 
 dí -- vi -- tes e -- gu -- é -- runt, et e -- su -- ri -- é -- _ runt: 
 in -- qui -- rén -- _ tes _ au -- tem Dó -- mi -- num 
-non de -- fí -- ci -- ent o -- _ _ _ mni bo -- no. Ps. 
+non de -- fí -- ci -- ent o -- _ _ _ mni bo -- no. 
+\set stanza = "Ps. " 
 Be -- ne -- dí -- cam Dó -- mi -- num in o -- mni tém -- po -- re: 
 \set stanza = " * " 
 sem -- per laus e -- jus in o -- re me -- o. 

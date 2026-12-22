@@ -40,7 +40,8 @@ Dó -- mi -- nus
 vi -- dit du -- _ os fra -- _ tres, Pe -- trum et An -- dré -- am, _ 
 et vo -- cá -- vit e -- _ _ os: 
 Ve -- ní -- te post me: 
-fá -- ci -- am vos fí -- _ e -- ri pi -- sca -- tó -- _ res hó -- mi -- num. Ps. 
+fá -- ci -- am vos fí -- _ e -- ri pi -- sca -- tó -- _ res hó -- mi -- num. 
+\set stanza = "Ps. " 
 Cœ -- li e -- nár -- rant gló -- ri -- am De -- i: 
 \set stanza = " * " 
 et ó -- pe -- ra má -- nu -- um e -- jus an -- nún -- ti -- at fir -- ma -- mén -- tum. 

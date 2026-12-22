@@ -40,7 +40,8 @@ In -- vo -- cá -- bit me,
 e -- rí -- pi -- am e -- um, 
 et glo -- ri -- _ fi -- cá -- _ _ bo e -- um: 
 lon -- gi -- tú -- di -- ne di -- é -- rum 
-ad -- im -- plé -- bo e -- um. Ps. 
+ad -- im -- plé -- bo e -- um. 
+\set stanza = "Ps. " 
 Qui há -- bi -- tat in ad -- ju -- tó -- ri -- o Al -- tís -- si -- mi, 
 \set stanza = " * " 
 in pro -- te -- cti -- ó -- ne De -- i cœ -- li com -- mo -- rá -- bi -- tur. 

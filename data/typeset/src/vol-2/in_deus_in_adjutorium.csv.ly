@@ -39,7 +39,8 @@ De -- _ us
 \set stanza = " * " in ad -- ju -- tó -- ri -- um me -- um in -- _ tén -- de: 
 Dó -- mi -- ne ad ad -- ju -- ván -- dum me fe -- stí -- na: 
 con -- fun -- dán -- tur et re -- ve -- re -- án -- tur in -- i -- mí -- ci me -- _ _ i, 
-qui quæ -- runt á -- ni -- mam me -- _ _ am. Ps. 
+qui quæ -- runt á -- ni -- mam me -- _ _ am. 
+\set stanza = "Ps. " 
 A -- ver -- tán -- tur re -- trór -- sum et e -- ru -- bés -- cant, 
 \set stanza = " * " 
 qui vo -- lunt mi -- hi ma -- la. 

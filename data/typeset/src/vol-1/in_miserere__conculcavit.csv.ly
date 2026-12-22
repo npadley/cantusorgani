@@ -39,7 +39,8 @@ Mi -- se -- ré -- re mi -- hi
 \set stanza = " * " Dó -- mi -- ne, 
 quó -- ni -- am con -- cul -- cá -- vit me ho -- _ mo: 
 to -- ta di -- e bel -- lans 
-tri -- bu -- lá -- _ _ vit me. Ps. 
+tri -- bu -- lá -- _ _ vit me. 
+\set stanza = "Ps. " 
 Con -- cul -- ca -- vé -- runt me in -- i -- mí -- ci me -- i to -- ta di -- e: 
 \set stanza = " * " 
 quó -- ni -- am mul -- ti bel -- lán -- tes ad -- vér -- sum me. 

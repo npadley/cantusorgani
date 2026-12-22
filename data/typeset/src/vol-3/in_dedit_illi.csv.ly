@@ -40,7 +40,8 @@ De -- dit il -- li
 et pru -- dén -- _ _ ti -- am mul -- _ tam ni -- _ mis, 
 et la -- ti -- tú -- _ di -- nem cor -- dis, 
 qua -- _ si a -- ré -- nam _ _ 
-quæ est in lít -- to -- re ma -- ris. Ps. 
+quæ est in lít -- to -- re ma -- ris. 
+\set stanza = "Ps. " 
 Lau -- dá -- te pú -- e -- ri Dó -- mi -- num: 
 \set stanza = " * " 
 lau -- dá -- te no -- men Dó -- mi -- ni. 

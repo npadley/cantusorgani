@@ -40,7 +40,8 @@ Su -- scé -- pi -- mus,
 in mé -- di -- o tem -- pli _ tu -- _ i: 
 se -- cún -- dum no -- men tu -- um De -- us, 
 i -- ta et laus tu -- _ a in fi -- nes _ ter -- _ ræ: 
-ju -- stí -- ti -- a ple -- _ na est déx -- te -- ra _ tu -- a. Ps. 
+ju -- stí -- ti -- a ple -- _ na est déx -- te -- ra _ tu -- a. 
+\set stanza = "Ps. " 
 Ma -- gnus Dó -- mi -- nus et lau -- dá -- bi -- lis ni -- mis: 
 \set stanza = " * " 
 in ci -- vi -- tá -- te De -- i no -- stri, in mon -- te san -- cto e -- jus. 

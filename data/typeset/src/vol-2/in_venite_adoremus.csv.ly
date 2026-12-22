@@ -39,7 +39,8 @@ Ve -- ní -- te
 \set stanza = " * " ad -- o -- ré -- mus De -- um, _ 
 et pro -- ci -- dá -- mus an -- te Dó -- mi -- num: 
 plo -- ré -- _ mus an -- te e -- _ um, qui fe -- cit nos: 
-qui -- a i -- _ _ pse est Dó -- mi -- nus De -- us no -- ster. Ps. 
+qui -- a i -- _ _ pse est Dó -- mi -- nus De -- us no -- ster. 
+\set stanza = "Ps. " 
 Ve -- ní -- te, ex -- sul -- té -- mus Dó -- mi -- no: 
 \set stanza = " * " 
 ju -- bi -- lé -- mus De -- o sa -- lu -- tá -- ri no -- stro. 

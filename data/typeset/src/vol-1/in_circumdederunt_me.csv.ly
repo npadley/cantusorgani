@@ -41,7 +41,8 @@ do -- ló -- res in -- fér -- ni cir -- cum -- de -- dé -- _ runt me: _
 et in tri -- bu -- la -- ti -- ó -- ne me -- a 
 in -- vo -- cá -- vi Dó -- mi -- num, 
 et ex -- au -- dí -- vit de tem -- plo san -- cto su -- _ o 
-vo -- _ cem me -- _ am. Ps. 
+vo -- _ cem me -- _ am. 
+\set stanza = "Ps. " 
 Dí -- li -- gam te Dó -- mi -- ne, for -- ti -- tú -- do me -- a: 
 \set stanza = " * " 
 Dó -- mi -- nus fir -- ma -- mén -- tum me -- um, et re -- fú -- gi -- um me -- um, et li -- be -- rá -- tor me -- us. 

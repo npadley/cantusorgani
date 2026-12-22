@@ -40,7 +40,8 @@ Ve -- ní -- te
 per -- cí -- pi -- te re -- gnum, al -- le -- _ lú -- ia: 
 quod vo -- bis pa -- rá -- tum est _ 
 ab o -- rí -- _ gi -- ne mun -- di, 
-al -- le -- lú -- ia, al -- le -- lú -- _ ia, al -- le -- _ _ lú -- ia. Ps. 
+al -- le -- lú -- ia, al -- le -- lú -- _ ia, al -- le -- _ _ lú -- ia. 
+\set stanza = "Ps. " 
 Can -- tá -- te Dó -- mi -- no cán -- ti -- cum no -- vum: 
 \set stanza = " * " 
 can -- tá -- te Dó -- mi -- no o -- mnis ter -- ra. 

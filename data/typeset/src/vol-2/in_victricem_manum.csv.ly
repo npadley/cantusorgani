@@ -40,7 +40,8 @@ Vic -- trí -- cem
 lau -- da -- vé -- runt pá -- _ ri -- ter, al -- le -- lú -- ia: 
 qui -- a sa -- pi -- én -- ti -- a a -- pé -- ru -- it os _ mu -- _ tum, 
 et lin -- guas in -- fán -- ti -- um _ fe -- cit di -- sér -- _ tas, 
-al -- le -- lú -- ia, al -- le -- _ lú -- ia. Ps. 
+al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
+\set stanza = "Ps. " 
 Can -- tá -- te Dó -- mi -- no cán -- ti -- cum no -- vum: 
 \set stanza = " * " 
 qui -- a mi -- ra -- bí -- li -- a fe -- cit. 

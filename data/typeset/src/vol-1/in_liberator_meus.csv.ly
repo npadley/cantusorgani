@@ -39,7 +39,8 @@ Li -- be -- rá -- tor me -- _ _ us
 \set stanza = " * " de gén -- ti -- bus i -- ra -- cún -- dis: 
 ab in -- sur -- gén -- ti -- bus in me _ _ ex -- al -- tá -- _ bis me: 
 a vi -- _ ro in -- í -- quo _ 
-e -- rí -- pi -- es me, Dó -- _ mi -- ne. Ps. 
+e -- rí -- pi -- es me, Dó -- _ mi -- ne. 
+\set stanza = "Ps. " 
 Dí -- li -- gam te Dó -- mi -- ne, for -- ti -- tú -- do me -- a: 
 \set stanza = " * " 
 Dó -- mi -- nus fir -- ma -- mén -- tum me -- um, et re -- fú -- gi -- um me -- um, et li -- be -- rá -- tor me -- us. 

@@ -40,7 +40,8 @@ Re -- ple -- á -- tur
 ut pos -- sim can -- tá -- _ re, al -- le -- lú -- ia: 
 gau -- de -- _ bunt lá -- _ bi -- _ a _ me -- _ a, 
 dum can -- tá -- ve -- ro ti -- bi, al -- le -- lú -- ia, 
-al -- le -- _ _ _ lú -- ia. Ps. 
+al -- le -- _ _ _ lú -- ia. 
+\set stanza = "Ps. " 
 In te Dó -- mi -- ne spe -- rá -- vi, non con -- fún -- dar in æ -- tér -- num: 
 \set stanza = " * " 
 in ju -- stí -- ti -- a tu -- a lí -- be -- ra me, et é -- ri -- pe me. 

@@ -43,7 +43,8 @@ et hu -- mi -- li -- á -- _ vit e -- _ os,
 qui est an -- te sǽ -- cu -- la, 
 et ma -- _ net in æ -- _ _ tér -- num: 
 ja -- cta co -- gi -- tá -- tum tu -- um in Dó -- mi -- no, 
-et i -- pse te _ _ e -- _ nú -- tri -- et. Ps. 
+et i -- pse te _ _ e -- _ nú -- tri -- et. 
+\set stanza = "Ps. " 
 Ex -- áu -- di De -- us o -- ra -- ti -- ó -- nem me -- am, et ne de -- spé -- xe -- ris de -- pre -- ca -- ti -- ó -- nem me -- am: 
 \set stanza = " * " 
 in -- tén -- de mi -- hi, et ex -- áu -- di me. 

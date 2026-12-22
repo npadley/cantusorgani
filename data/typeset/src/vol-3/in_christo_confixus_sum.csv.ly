@@ -41,7 +41,8 @@ vi -- vo au -- _ tem, jam non e -- _ go:
 vi -- vit ve -- ro in me Chri -- stus: 
 in fi -- de vi -- _ vo Fí -- li -- i De -- _ i, 
 qui di -- lé -- xit me, et trá -- di -- dit se -- met -- í -- psum _ pro me. 
-Al -- le -- _ lú -- ia, al -- le -- _ _ lú -- ia. Ps. 
+Al -- le -- _ lú -- ia, al -- le -- _ _ lú -- ia. 
+\set stanza = "Ps. " 
 Be -- á -- tus qui in -- tél -- li -- git su -- per e -- gé -- num et páu -- pe -- rem: 
 \set stanza = " * " 
 in di -- e ma -- la li -- be -- rá -- bit e -- um Dó -- mi -- nus. 

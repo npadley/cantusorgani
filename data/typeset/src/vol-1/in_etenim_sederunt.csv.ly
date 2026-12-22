@@ -41,7 +41,8 @@ et ad -- vér -- sum me lo -- que -- bán -- _ tur:
 et in -- í -- qui per -- _ se -- cú -- _ _ ti sunt me: 
 ád -- ju -- va me, Dó -- mi -- ne De -- us me -- _ us, 
 qui -- a ser -- vus tu -- us ex -- er -- ce -- bá -- _ tur 
-in tu -- is ju -- sti -- fi -- ca -- ti -- ó -- ni -- _ bus. Ps. 
+in tu -- is ju -- sti -- fi -- ca -- ti -- ó -- ni -- _ bus. 
+\set stanza = "Ps. " 
 Be -- á -- ti im -- ma -- cu -- lá -- ti in vi -- a: 
 \set stanza = " * " 
 qui ám -- bu -- lant in le -- ge Dó -- mi -- ni. 

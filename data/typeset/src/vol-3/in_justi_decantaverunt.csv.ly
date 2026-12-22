@@ -39,7 +39,8 @@ Ju -- sti
 \set stanza = " * " de -- can -- ta -- vé -- runt, Dó -- mi -- ne, no -- men san -- ctum tu -- um, 
 et vi -- ctrí -- cem ma -- _ _ num tu -- am lau -- da -- vé -- runt pá -- ri -- ter: 
 quó -- ni -- am sa -- pi -- én -- ti -- a a -- pé -- ru -- it os mu -- _ tum, 
-et lin -- guas in -- fán -- ti -- um fe -- cit di -- sér -- _ tas. Ps. 
+et lin -- guas in -- fán -- ti -- um fe -- cit di -- sér -- _ tas. 
+\set stanza = "Ps. " 
 Dó -- mi -- ne Dó -- mi -- nus no -- ster: 
 \set stanza = " * " 
 quam ad -- mi -- rá -- bi -- le est no -- men tu -- um in u -- ni -- vér -- sa ter -- ra! 

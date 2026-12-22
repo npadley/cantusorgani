@@ -40,7 +40,8 @@ Dis -- pér -- sit,
 ju -- stí -- _ ti -- a e -- _ _ _ jus 
 ma -- _ net in sǽ -- _ cu -- lum sǽ -- cu -- li: 
 cor -- _ nu e -- jus _ _ 
-ex -- al -- tá -- bi -- tur in gló -- ri -- a. Ps. 
+ex -- al -- tá -- bi -- tur in gló -- ri -- a. 
+\set stanza = "Ps. " 
 Be -- á -- tus vir qui ti -- met Dó -- mi -- num: 
 \set stanza = " * " 
 in man -- dá -- tis e -- jus vo -- let ni -- mis. 

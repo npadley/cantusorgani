@@ -39,7 +39,8 @@ Lau -- dá -- _ te
 \set stanza = " * " pú -- _ e -- ri _ Dó -- mi -- num, 
 lau -- dá -- te no -- men Dó -- mi -- ni: 
 qui ha -- bi -- tá -- re fa -- cit sté -- ri -- lem in do -- mo 
-ma -- trem fi -- li -- ó -- _ _ rum læ -- _ tán -- tem. Ps. 
+ma -- trem fi -- li -- ó -- _ _ rum læ -- _ tán -- tem. 
+\set stanza = "Ps. " 
 Sit no -- men Dó -- mi -- ni be -- ne -- dí -- ctum: 
 \set stanza = " * " 
 ex hoc nunc, et u -- sque in sǽ -- cu -- lum. 

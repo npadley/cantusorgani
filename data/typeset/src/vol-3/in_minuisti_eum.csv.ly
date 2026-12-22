@@ -39,7 +39,8 @@ Mi -- nu -- í -- sti e -- _ um
 \set stanza = " * " 
 pau -- lo mi -- nus ab An -- ge -- lis: _ 
 gló -- ri -- a et ho -- nó -- re _ _ 
-co -- ro -- ná -- _ sti e -- um. Ps. 
+co -- ro -- ná -- _ sti e -- um. 
+\set stanza = "Ps. " 
 Lau -- dá -- te Dó -- mi -- num o -- mnes An -- ge -- li e -- jus: 
 \set stanza = " * " 
 lau -- dá -- te e -- um o -- mnes vir -- tú -- tes e -- jus. 

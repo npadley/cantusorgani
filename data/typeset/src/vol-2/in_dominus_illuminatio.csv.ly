@@ -41,7 +41,8 @@ quem ti -- mé -- bo?
 Dó -- mi -- nus de -- fén -- sor vi -- tæ me -- æ, 
 a quo tre -- pi -- dá -- bo? 
 qui trí -- bu -- lant _ me _ in -- i -- mí -- ci me -- _ _ _ i, 
-in -- fir -- má -- ti sunt, et ce -- ci -- dé -- runt. Ps. 
+in -- fir -- má -- ti sunt, et ce -- ci -- dé -- runt. 
+\set stanza = "Ps. " 
 Si con -- sí -- stant ad -- vér -- sum me ca -- stra: 
 \set stanza = " * " 
 non ti -- mé -- bit cor me -- um. 

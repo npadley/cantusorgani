@@ -42,7 +42,8 @@ o -- mnes _ qui di -- lí -- gi -- tis e -- _ am:
 gau -- dé -- te cum læ -- tí -- ti -- a, 
 qui in tri -- stí -- _ ti -- a fu -- _ _ í -- stis: 
 ut ex -- sul -- té -- tis, et sa -- ti -- é -- _ mi -- ni 
-ab u -- bé -- ri -- bus con -- so -- la -- ti -- ó -- nis ve -- _ stræ. Ps. 
+ab u -- bé -- ri -- bus con -- so -- la -- ti -- ó -- nis ve -- _ stræ. 
+\set stanza = "Ps. " 
 Læ -- tá -- tus sum in his quæ di -- cta sunt mi -- hi: 
 \set stanza = " * " 
 in do -- mum Dó -- mi -- ni í -- bi -- mus. 

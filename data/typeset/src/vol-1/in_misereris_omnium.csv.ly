@@ -42,7 +42,8 @@ dis -- sí -- mu -- lans pec -- cá -- ta hó -- mi -- _ num
 pro -- pter pæ -- ni -- _ tén -- ti -- am, 
 et par -- cens il -- _ lis: _ 
 qui -- a tu _ _ es 
-Dó -- _ mi -- nus De -- _ _ us _ _ no -- ster. Ps. 
+Dó -- _ mi -- nus De -- _ _ us _ _ no -- ster. 
+\set stanza = "Ps. " 
 Mi -- se -- ré -- re me -- i De -- us, mi -- se -- ré -- re me -- i: 
 \set stanza = " * " 
 quó -- ni -- am in te con -- fí -- dit á -- ni -- ma me -- a. 

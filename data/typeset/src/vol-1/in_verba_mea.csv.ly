@@ -39,7 +39,8 @@ Ver -- ba me -- a
 \set stanza = " * " áu -- ri -- bus pér -- ci -- pe Dó -- mi -- ne, 
 in -- tél -- li -- ge _ _ 
 cla -- mó -- rem me -- um: 
-in -- tén -- de vo -- ci o -- ra -- ti -- ó -- nis me -- æ. Ps. 
+in -- tén -- de vo -- ci o -- ra -- ti -- ó -- nis me -- æ. 
+\set stanza = "Ps. " 
 Quó -- ni -- am ad te o -- rá -- bo, Dó -- mi -- ne: 
 \set stanza = " * " 
 ma -- ne ex -- áu -- di -- es vo -- cem me -- am. 

@@ -41,7 +41,8 @@ qua cla -- má -- vi ad te:
 ad -- jú -- _ tor me -- us e -- _ sto, 
 ne de -- re -- lín -- quas me 
 ne -- que de -- spí -- ci -- as me, 
-De -- us _ _ sa -- lu -- tá -- _ ris me -- us. Ps. 
+De -- us _ _ sa -- lu -- tá -- _ ris me -- us. 
+\set stanza = "Ps. " 
 Dó -- mi -- nus il -- lu -- mi -- ná -- ti -- o me -- a, 
 \set stanza = " * " 
 et sa -- lus me -- a: quem ti -- mé -- bo? 

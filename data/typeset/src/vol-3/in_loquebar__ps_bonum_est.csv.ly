@@ -39,7 +39,8 @@ Lo -- qué -- bar
 \set stanza = " * " de te -- sti -- mó -- ni -- is tu -- is 
 in con -- spé -- ctu re -- gum, et non con -- fun -- dé -- bar: 
 et me -- di -- tá -- bar in man -- dá -- tis tu -- _ is, _ 
-quæ di -- lé -- _ xi ni -- _ mis. Ps. 
+quæ di -- lé -- _ xi ni -- _ mis. 
+\set stanza = "Ps. " 
 Bo -- num est con -- fi -- té -- ri Dó -- mi -- no: 
 \set stanza = " * " 
 et psál -- le -- re nó -- mi -- ni tu -- o Al -- tís -- si -- me. 

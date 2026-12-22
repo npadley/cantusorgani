@@ -40,7 +40,8 @@ Dum mé -- _ di -- um
 te -- né -- _ rent ó -- mni -- a, 
 et nox in su -- o cur -- su mé -- di -- um i -- ter ha -- bé -- _ ret, 
 o -- mní -- po -- tens ser -- mo tu -- us, Dó -- mi -- _ ne, 
-de cœ -- lis _ a re -- gá -- li -- bus sé -- di -- bus ve -- _ nit. Ps. 
+de cœ -- lis _ a re -- gá -- li -- bus sé -- di -- bus ve -- _ nit. 
+\set stanza = "Ps. " 
 Dó -- mi -- nus re -- gná -- vit, de -- có -- rem in -- dú -- tus est: 
 \set stanza = " * " 
 in -- dú -- tus est Dó -- mi -- nus for -- ti -- tú -- di -- nem, et præ -- cín -- xit se. 

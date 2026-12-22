@@ -42,7 +42,8 @@ lí -- be -- ra _ _ me,
 et é -- ri -- pe me de má -- ni -- bus in -- i -- mi -- có -- rum me -- ó -- _ rum, 
 et a per -- se -- quén -- ti -- bus me: 
 Dó -- mi -- ne, non con -- fún -- dar, 
-quó -- ni -- _ am in -- vo -- cá -- vi te. Ps. 
+quó -- ni -- _ am in -- vo -- cá -- vi te. 
+\set stanza = "Ps. " 
 In te Dó -- mi -- ne spe -- rá -- vi, non con -- fún -- dar in æ -- tér -- num: 
 \set stanza = " * " 
 in ju -- stí -- ti -- a tu -- a lí -- be -- ra me. 

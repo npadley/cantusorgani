@@ -40,7 +40,8 @@ Ex -- tu -- li e -- lé -- ctum
 ó -- le -- o san -- cto me -- o _ un -- xi e -- um: 
 ut ma -- nus me -- a sit sem -- _ _ per cum e -- o, _ _ 
 et brá -- _ chi -- um me -- um 
-con -- fír -- met _ e -- um. Ps. 
+con -- fír -- met _ e -- um. 
+\set stanza = "Ps. " 
 Grá -- ti -- as Dó -- mi -- ni in æ -- tér -- num can -- tá -- bo: 
 \set stanza = " * " 
 per o -- mnes ge -- ne -- ra -- ti -- ó -- nes an -- nun -- ti -- á -- bo fi -- de -- li -- tá -- tem tu -- am o -- re me -- o. 

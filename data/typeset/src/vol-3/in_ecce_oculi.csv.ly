@@ -40,7 +40,8 @@ Ec -- ce ó -- cu -- li
 spe -- rán -- tes in mi -- se -- ri -- cór -- di -- a e -- jus, al -- le -- lú -- ia: 
 ut e -- _ rí -- pi -- at _ a mor -- te á -- ni -- mas _ e -- ó -- rum: 
 quó -- ni -- am ad -- jú -- tor et pro -- té -- ctor no -- ster est, _ 
-al -- le -- lú -- ia, al -- le -- _ lú -- ia. Ps. 
+al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
+\set stanza = "Ps. " 
 Ex -- sul -- tá -- te ju -- sti in Dó -- mi -- no: 
 \set stanza = " * " 
 re -- ctos de -- cet col -- lau -- dá -- ti -- o. 

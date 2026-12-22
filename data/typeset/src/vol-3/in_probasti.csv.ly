@@ -39,7 +39,8 @@ Pro -- ba -- sti, Dó -- mi -- ne,
 \set stanza = " * " cor me -- um, 
 et vi -- si -- tá -- sti _ no -- cte: 
 i -- _ gne me _ _ ex -- a -- mi -- ná -- sti, 
-et non est in -- vén -- _ _ ta in me in -- _ í -- qui -- tas. Ps. 
+et non est in -- vén -- _ _ ta in me in -- _ í -- qui -- tas. 
+\set stanza = "Ps. " 
 Ex -- áu -- di, Dó -- mi -- ne, ju -- stí -- ti -- am me -- am: 
 \set stanza = " * " 
 in -- tén -- de de -- pre -- ca -- ti -- ó -- nem me -- am. 

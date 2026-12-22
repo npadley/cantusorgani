@@ -40,7 +40,8 @@ Ef -- fú -- sum est _
 su -- per con -- tri -- ti -- ó -- ne fí -- li -- æ pó -- pu -- li me -- _ i, 
 cum de -- fí -- ce -- ret _ 
 pár -- vu -- lus et la -- ctens 
-in pla -- té -- _ _ _ is óp -- pi -- di. Ps. 
+in pla -- té -- _ _ _ is óp -- pi -- di. 
+\set stanza = "Ps. " 
 Lau -- dá -- te pú -- e -- ri Dó -- mi -- num: 
 \set stanza = " * " 
 lau -- dá -- te no -- men Dó -- mi -- ni. 

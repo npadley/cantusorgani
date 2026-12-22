@@ -40,7 +40,8 @@ Vi -- di
 de -- scen -- dén -- tem de cœ -- lo a De -- o, 
 pa -- rá -- tam sic -- ut spon -- _ _ sam 
 or -- ná -- tam vi -- ro _ su -- _ o. T.P. 
-Al -- le -- lú -- ia, al -- le -- _ lú -- ia. Ps. 
+Al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
+\set stanza = "Ps. " 
 E -- ru -- ctá -- vit cor me -- um ver -- bum bo -- num: 
 \set stanza = " * " 
 di -- co e -- go ó -- pe -- ra me -- a re -- gi. 

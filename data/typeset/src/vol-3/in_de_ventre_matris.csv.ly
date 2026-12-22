@@ -41,7 +41,8 @@ vo -- cá -- vit me Dó -- mi -- nus nó -- _ mi -- ne me -- o:
 et pó -- su -- it _ os me -- um 
 ut glá -- di -- _ um a -- _ cú -- tum: 
 sub te -- gu -- mén -- to ma -- nus su -- æ pro -- té -- xit me, 
-pó -- su -- it _ me qua -- si sa -- gít -- tam _ e -- _ lé -- ctam. Ps. 
+pó -- su -- it _ me qua -- si sa -- gít -- tam _ e -- _ lé -- ctam. 
+\set stanza = "Ps. " 
 Bo -- num est con -- fi -- té -- ri Dó -- mi -- no: 
 \set stanza = " * " 
 et psál -- le -- re nó -- mi -- ni tu -- o, Al -- tís -- si -- me. 

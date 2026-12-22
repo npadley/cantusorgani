@@ -43,7 +43,8 @@ cum au -- tem se -- nú -- e -- ris,
 ex -- tén -- des ma -- nus tu -- _ as, 
 et á -- li -- us te cin -- _ get, 
 et du -- cet quo tu non vis: 
-hoc au -- tem di -- _ xit, si -- gní -- fi -- cans qua mor -- _ te cla -- ri -- fi -- ca -- tú -- rus es -- set De -- um. Ps. 
+hoc au -- tem di -- _ xit, si -- gní -- fi -- cans qua mor -- _ te cla -- ri -- fi -- ca -- tú -- rus es -- set De -- um. 
+\set stanza = "Ps. " 
 Cœ -- li e -- nár -- rant gló -- ri -- am De -- i: 
 \set stanza = " * " 
 et ó -- pe -- ra má -- nu -- um e -- jus an -- nún -- ti -- at fir -- ma -- mén -- tum. 

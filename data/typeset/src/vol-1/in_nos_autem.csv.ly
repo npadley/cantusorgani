@@ -39,7 +39,8 @@ Nos au -- _ tem
 \set stanza = " * " glo -- ri -- á -- ri o -- pór -- _ tet, 
 in cru -- ce Dó -- _ mi -- ni no -- stri Je -- su Chri -- _ sti: 
 in quo est sa -- lus, vi -- ta, et re -- sur -- ré -- cti -- o no -- _ stra: 
-per _ quem sal -- vá -- ti, et li -- be -- rá -- ti su -- _ _ mus. Ps. 
+per _ quem sal -- vá -- ti, et li -- be -- rá -- ti su -- _ _ mus. 
+\set stanza = "Ps. " 
 De -- us mi -- se -- re -- á -- tur no -- stri, et be -- ne -- dí -- cat no -- bis: 
 \set stanza = " * " 
 il -- lú -- mi -- net vul -- tum su -- um su -- per nos, et mi -- se -- re -- á -- tur no -- stri. 

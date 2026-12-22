@@ -40,7 +40,8 @@ De -- us, dum e -- gre -- de -- ré -- ris
 al -- le -- _ _ lú -- ia: 
 i -- ter fá -- ci -- ens e -- is, al -- le -- lú -- ia: 
 há -- _ bi -- tans in il -- _ lis, 
-al -- le -- lú -- ia, al -- le -- _ _ _ lú -- ia. Ps. 
+al -- le -- lú -- ia, al -- le -- _ _ _ lú -- ia. 
+\set stanza = "Ps. " 
 Ex -- súr -- gat De -- us, et dis -- si -- pén -- tur in -- i -- mí -- ci e -- jus: 
 \set stanza = " * " 
 et fú -- gi -- ant, qui o -- dé -- runt e -- um, a fá -- ci -- e e -- jus. 

@@ -39,7 +39,8 @@ Mi -- se -- rá -- ti -- o
 \set stanza = " * " hó -- mi -- nis cir -- ca pró -- xi -- mum: _ 
 mi -- se -- ri -- cór -- di -- a au -- tem De -- _ i su -- per o -- mnem car -- _ nem. 
 Qui mi -- se -- ri -- cór -- di -- am ha -- _ bet, 
-do -- _ cet et é -- ru -- dit qua -- si pa -- stor gre -- gem su -- _ um. Ps. 
+do -- _ cet et é -- ru -- dit qua -- si pa -- stor gre -- gem su -- _ um. 
+\set stanza = "Ps. " 
 Be -- á -- tus vir qui non áb -- i -- it in con -- sí -- li -- o im -- pi -- ó -- rum, et in vi -- a pec -- ca -- tó -- rum non ste -- tit: 
 \set stanza = " * " 
 et in cá -- the -- dra pe -- sti -- lén -- ti -- æ non se -- dit. 

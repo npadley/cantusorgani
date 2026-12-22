@@ -40,7 +40,8 @@ Ve -- ni _
 ve -- ni de Lí -- ba -- no, ve -- _ _ ni: 
 vul -- ne -- rá -- sti cor me -- um, so -- ror me -- _ _ a spon -- sa, _ 
 vul -- ne -- rá -- sti cor me -- _ um. T.P. 
-Al -- le -- lú -- ia, al -- le -- _ lú -- _ ia. Ps. 
+Al -- le -- lú -- ia, al -- le -- _ lú -- _ ia. 
+\set stanza = "Ps. " 
 Lau -- dá -- te, pú -- e -- ri, Dó -- mi -- num, 
 \set stanza = " * " 
 lau -- dá -- te no -- men Dó -- mi -- ni. 

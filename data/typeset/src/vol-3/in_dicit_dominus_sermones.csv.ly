@@ -40,7 +40,8 @@ Di -- cit Dó -- mi -- _ nus:
 non de -- fí -- ci -- ent de o -- _ re tu -- o: 
 ad -- est _ _ e -- _ nim no -- _ men tu -- um, 
 et mú -- ne -- ra tu -- a ac -- cé -- pta e -- runt 
-su -- per al -- tá -- re _ _ _ me -- um. Ps. 
+su -- per al -- tá -- re _ _ _ me -- um. 
+\set stanza = "Ps. " 
 Be -- á -- tus vir qui ti -- met Dó -- mi -- num: 
 \set stanza = " * " 
 in man -- dá -- tis e -- jus vo -- let ni -- mis. 

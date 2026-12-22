@@ -40,7 +40,8 @@ Do -- mi -- nus
 et pro -- té -- ctor sa -- lu -- tá -- ri -- um Chri -- sti su -- i est: 
 sal -- vum fac _ _ pó -- pu -- lum tu -- um, Dó -- mi -- ne, 
 et bé -- ne -- dic hae -- re -- di -- tá -- ti tu -- æ, 
-et re -- ge e -- os _ _ _ us -- que in sǽ -- _ cu -- lum. Ps. 
+et re -- ge e -- os _ _ _ us -- que in sǽ -- _ cu -- lum. 
+\set stanza = "Ps. " 
 Ad te Dó -- mi -- ne cla -- má -- bo, De -- us me -- us ne sí -- le -- as a me: 
 \set stanza = " * " 
 ne -- quan -- do tá -- ce -- as a me, et as -- si -- mi -- lá -- bor de -- scen -- dén -- ti -- bus in la -- cum. 
