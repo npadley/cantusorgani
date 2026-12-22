@@ -41,7 +41,8 @@ di -- cit _ Dó -- mi -- nus:
 de qua -- cúm -- _ que tri -- bu -- la -- _ ti -- _ ó -- ne cla -- má -- ve -- rint ad me, 
 ex -- áu -- di -- am e -- os: 
 et e -- ro il -- ló -- rum Dó -- mi -- nus _ _ 
-in per -- _ _ pé -- tu -- um. Ps. 
+in per -- _ _ pé -- tu -- um. 
+\set stanza = "Ps. " 
 At -- tén -- di -- te pó -- pu -- le me -- us le -- gem me -- am: 
 \set stanza = " * " 
 in -- cli -- ná -- te au -- rem ve -- stram in ver -- ba o -- ris me -- i. 
@@ -51,12 +52,12 @@ Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per,
 et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
-\tieDown   g'4 ( g'4) ~ g'4 ( e'4) fis'4 ( g'4) a'4 a'4  a'4 ( c''4 b'4) \divisioMinima
+\tieDown   g'4 ( g'4) g'4 ( e'4) fis'4 ( g'4) a'4 a'4  a'4 ( c''4 b'4) \divisioMinima
  b'4 a'4 ( b'4 a'4 g'4 fis'4 g'4) g'4 ( fis'4) \divisioMaior
  fis'4 ( g'4 a'4 ) \forceBreak
 a'4 ( b'4 a'4 g'4) a'4 ( b'4 a'4) fis'4 fis'4 ( a'4 g'4 g'4) fis'4 ( fis'4 g'4) \divisioMaxima
  e'4 a'4 b'4 ( a'4) b'4 ( cis''4) b'4 b'4 ( cis''4 b'4) a'4 \forceBreak
- a'4 ( b'4) d''4 ( cis''4) d''4 ( d''4) ~ d''4 ( b'4) b'4 ( cis''4 b'4 a'4 b'4) b'4 ( a'4) \divisioMinima
+ a'4 ( b'4) d''4 ( cis''4) d''4 ( d''4) d''4 ( b'4) b'4 ( cis''4 b'4 a'4 b'4) b'4 ( a'4) \divisioMinima
  a'4 a'4 ( b'4) a'4 a'4 ( g'4 b'4) b'4 ( cis''\prall d''4 cis''4 b'4 a'4 b'4) a'4 \divisioMaior \forceBreak
 
  g'4 fis'4 ( g'4 a'\prall b'4) a'4 a'4 ( g'4 b'4) b'4 ( cis''\prall d''4 cis''4 b'4 a'4 b'4) b'4 ( a'4) \divisioMaxima
