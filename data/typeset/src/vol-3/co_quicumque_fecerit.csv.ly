@@ -55,7 +55,7 @@ r4 c'4 des'2 ees'2 des'2*5/2 c'2 \divisioMinima
 f'4 ~ f'2 ~ f'2 ~ f'2 ~ f'2*4/2 ~ f'4 ees'2*4/2 ~ ees'2*3/2 ~ \divisioMinima
 ees'4 ~ ees'2 ~ ees'2*4/2 ~ ees'4 \divisioMaxima
 c'4 ~ c'2*3/2 ~ c'4 ~ c'2*3/2 bes4 ~ bes2 ees'2 ~ \divisioMinima
-ees'4 des'2*4/2 d'2*3/2 c'2*4/2 ~ c'2 \divisioMaior
+ees'4 des'2*4/2 ~ des'2*3/2 c'2*4/2 ~ c'2 \divisioMaior
 ees'2 ~ ees'2*3/2 f'2*4/2 des'2*3/2 ~ des'4 c'2*6/2 ~ c'2 \finalis
 }
 

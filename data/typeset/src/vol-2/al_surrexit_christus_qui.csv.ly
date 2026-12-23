@@ -45,8 +45,8 @@ hu -- _ má -- no
 
 chantMusic = {
 \tieDown   cis'4 e'4 ( fis'4.) e'4 ( fis'4 e'4 fis'4) e'4 ( fis'4 gis'4) a'4 ( fis'4) ~ fis'4 ( \once \tweak #'font-size #-4 e' ) e'4 ( fis'4) \divisioMinima
- cis'4 e'4 ( fis'4.) e'4 ( fis'4 e'4 fis'4) e'4 ( fis'4 gis'4) a'4 ( fis'4) ~ fis'4 ( \once \tweak #'font-size #-4 e'  \forceBreak
-) e'4 ( fis'4) \divisioMinima
+ cis'4 e'4 ( fis'4.) e'4 ( fis'4 e'4 fis'4) e'4 ( fis'4 gis'4) a'4 ( fis'4) ~ fis'4 ( \once \tweak #'font-size #-4 e' ) \forceBreak
+e'4 ( fis'4) \divisioMinima
  fis'4 ( gis'4 a'4 b'4.) gis'4 ( b'4 a'4 gis'4) fis'4. e'4 a'4 ( a'4) ~ a'4 ( gis'4 fis'4) gis'4 ( gis'4 fis'4) \finalis
  cis'4 e'4 ( fis'4) e'4 ( fis'4) fis'4 fis'4 ( a'4 fis'4) gis'4 ( fis'4 e'4) \divisioMaior \forceBreak
 

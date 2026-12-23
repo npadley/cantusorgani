@@ -93,7 +93,7 @@ bes4 a2 g2*3/2 a2 ~ a2 ~ a4 bes2*3/2 ~ \divisioMaxima
 bes2 ~ bes2 ~ bes2 ~ bes2 a2 g4 ~ g2 \divisioMinima
 f2 bes2*3/2 c'2 d'2 c'2*3/2 bes2 a2*3/2 ~ a2 \divisioMaior
 r4 bes2*3/2 ~ bes2*4/2 ~ bes2*3/2 \divisioMinima
-aes2*4/2 bes2*3/2 aes2 a2*3/2 g2 ~ g2*4/2 aes4 g4 \finalis
+aes2*4/2 bes2*3/2 aes2 ~ aes2*3/2 g2 ~ g2*4/2 aes4 g4 \finalis
 r2*3/2 c'2*3/2 d'2 \divisioMaxima
 c'4 ~ c'2 d'2*4/2 ~ d'2 ~ d'2 ~ \divisioMinima
 d'2*3/2 a2 g4 bes4 ees'2*6/2 ~ ees'2*5/2 d'2*3/2 ~ d'2 \divisioMaxima

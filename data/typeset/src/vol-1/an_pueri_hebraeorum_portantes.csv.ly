@@ -45,8 +45,8 @@ chantMusic = {
  c''4 c''4 ees''4 c''4 bes'4 c''4 ( bes'4) aes'4 \forceBreak
  bes'4 ( c''4) c''4 \divisioMaior
  aes'4 c''4 bes'4 c''4 bes'4 ( \once \tweak #'font-size #-4 aes' ) bes'4 aes'4 ( g'4) f'4 \divisioMaior
- aes'4 aes'4 ( aes'4 g'4) f'4 ( ees'4) ees'4 f'4 ( aes'4 \forceBreak
-) aes'4 ( aes'4 bes'4) aes'4 \divisioMinima
+ aes'4 aes'4 ( aes'4 g'4) f'4 ( ees'4) ees'4 f'4 ( aes'4 ) \forceBreak
+aes'4 ( aes'4 bes'4) aes'4 \divisioMinima
  aes'4 bes'4 ( \once \tweak #'font-size #-4 c'' ) c''4 ( bes'4 g'4) aes'4 g'4 f'4 f'4 \finalis
 
 }
@@ -72,7 +72,7 @@ r2*6/2 bes2 aes4 ~ \divisioMinima
 aes4 g2 f2 c'2*3/2 ~ c'2 ~ c'4 ~ \divisioMaior
 c'4 bes2 aes4 g2 f4 ~ f2 ~ f4 ~ \divisioMaior
 f4 c2*3/2 ~ c2*3/2 bes,2 c2*4/2 \divisioMinima
-des4 d2 ees2*3/2 ~ ees2 f2 \finalis
+des4 ~ des2 ees2*3/2 ~ ees2 f2 \finalis
 }
 
 voiceLines = {

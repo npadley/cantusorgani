@@ -44,16 +44,16 @@ Dó -- mi -- ne, in au -- xí -- li -- um me -- _ um _ ré -- spi -- ce. }
 
 chantMusic = {
 \tieDown   a'4 a'4 ( a'4 a'4) e'4 fis'4 \divisioMinima
- e'4 fis'4 a'4 ( a'4) b'4 ( a'4) a'4 ( b'4) a'4 ( b'4 cis''4) ~ cis''4 ( b'4) b'4 ( cis''4 a'4) ~ a'4 ( b'4 \forceBreak
-) a'4 a'4 ( b'4 a'4) a'4 \divisioMaxima
+ e'4 fis'4 a'4 ( a'4) b'4 ( a'4) a'4 ( b'4) a'4 ( b'4 cis''4) ~ cis''4 ( b'4) b'4 ( cis''4 a'4) ~ a'4 ( b'4 ) \forceBreak
+a'4 a'4 ( b'4 a'4) a'4 \divisioMaxima
  a'4 ( b'4 a'4) b'4 ( cis''4) cis''4 ( \once \tweak #'font-size #-4 b' ) b'4 ( cis''4 b'4 a'4) \divisioMinima
- a'4 a'4 a'4 fis'4 fis'4 a'4 ( a'4 fis'4 \forceBreak
-) e'4 ( gis'4 fis'4) fis'4 ( e'4) fis'4 ( gis'4 fis'4) \divisioMaior
+ a'4 a'4 a'4 fis'4 fis'4 a'4 ( a'4 fis'4 ) \forceBreak
+e'4 ( gis'4 fis'4) fis'4 ( e'4) fis'4 ( gis'4 fis'4) \divisioMaior
  e'4 a'4 ( a'4 b'4) a'4 b'4 a'4 ( b'4) a'4 ( \once \tweak #'font-size #-4 gis' ) fis'4 ( gis'\prall a'4 gis'4 fis'4) fis'4 ( e'4 fis'\prall gis'4 fis'4 e'4 fis'4) \divisioMaior \forceBreak
 
  e'4 a'4 ( a'4 \once \tweak #'font-size #-4 b' ) a'4 a'4 ( b'4) cis''4 ( b'4) cis''4 ( \tiny b' a' 4) a'4 a'4 b'4 ( cis''4 a'4 fis'4) a'4 ( a'4 fis'4 e'4) a'4 ( a'4 e'4) \divisioMaxima
- a'4 a'4 ( a'4 a'4 \forceBreak
-) e'4 ( fis'4) \divisioMinima
+ a'4 a'4 ( a'4 a'4 ) \forceBreak
+e'4 ( fis'4) \divisioMinima
  e'4 fis'4 a'4 ( a'4) b'4 ( a'4) a'4 ( b'4) a'4 ( b'4 cis''4) ~ cis''4 ( b'4) b'4 ( cis''4 a'4) ~ a'4 ( b'4) a'4 a'4 ( b'4 a'4) a'4 \finalis
 
 }

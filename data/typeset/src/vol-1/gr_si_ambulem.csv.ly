@@ -49,18 +49,18 @@ chantMusic = {
  g'4 a'4 ( b'4 a'4 b'4) b'4 ( d''4 b'4 a'4 g'4 a'\prall b'4 a'4 b'4) b'4 ( a'4) \divisioMinima \forceBreak
 
  b'4. g'4 ( a'4 b'4) a'4 g'4. e'4 ( g'4 fis'4) e'4 g'4 ( g'4 e'4) g'4 ( b'4) ~ b'4 ( a'4) \divisioMaior
- e'4 ( b'4) b'4 ( a'4) b'4 ( d''4 cis''4 d''4) b'4. g'4 ( b'4 d''4 b'4 a'4 g'4 a'4 \forceBreak
-) g'4. e'4 ( g'4 fis'4) e'4 g'4 ( g'4 e'4) \divisioMinima
+ e'4 ( b'4) b'4 ( a'4) b'4 ( d''4 cis''4 d''4) b'4. g'4 ( b'4 d''4 b'4 a'4 g'4 a'4 ) \forceBreak
+g'4. e'4 ( g'4 fis'4) e'4 g'4 ( g'4 e'4) \divisioMinima
  g'4 ( a'4 fis'4) g'4 ( a'4 e'4) fis'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima
- g'4 e'4 fis'4 g'4 a'4 ( b'4 a'4 b'4. \forceBreak
-) a'4 ( b'4) d''4 ( d''4) ~ d''4 ( d''4 d''4) a'4 b'4 ( a'4) b'4 ( g'4 a'4) \divisioMinima
+ g'4 e'4 fis'4 g'4 a'4 ( b'4 a'4 b'4. ) \forceBreak
+a'4 ( b'4) d''4 ( d''4) ~ d''4 ( d''4 d''4) a'4 b'4 ( a'4) b'4 ( g'4 a'4) \divisioMinima
  e'4 e'4 e'4 ( d'4) e'4 g'4 ( g'4) a'4 ( b'4 a'4 fis'4) g'4 ( a'4 g'4 g'4) e'4 ( fis'4 e'4) \finalis \forceBreak
 
  b'4 ( g'4) b'4 ( b'4 a'4) ~ a'4 ( fis'4 g'4) e'4 e'4 ( d'4) e'4 g'4 ( g'4) a'4 ( b'4) d''4 ( d''4 a'4) \divisioMinima
-  b'4 ( b'4 a'4) b'4 ( a'4 g'4) b'4 ( c''4 b'4 a'4 b'\prall c''4 b'4 a'4 \forceBreak
-) b'4 ( c''4) b'4 \divisioMaior
- e'4 ( b'4) b'4 d''4 ( d''4 b'4) b'4 d''4 ( d''4 b'4) b'4 ( a'4) b'4 ( a'4) b'4 d''4 ( d''4) d''4 ( a'4.) cis''4 ( b'4 a'4) ~ a'4 ( g'4 \forceBreak
-) a'4 ( b'4) d''4 ( b'4 cis''\prall d''4 b'4) b'4 \divisioMaxima
+  b'4 ( b'4 a'4) b'4 ( a'4 g'4) b'4 ( c''4 b'4 a'4 b'\prall c''4 b'4 a'4 ) \forceBreak
+b'4 ( c''4) b'4 \divisioMaior
+ e'4 ( b'4) b'4 d''4 ( d''4 b'4) b'4 d''4 ( d''4 b'4) b'4 ( a'4) b'4 ( a'4) b'4 d''4 ( d''4) d''4 ( a'4.) cis''4 ( b'4 a'4) ~ a'4 ( g'4 ) \forceBreak
+a'4 ( b'4) d''4 ( b'4 cis''\prall d''4 b'4) b'4 \divisioMaxima
  b'4 ( g'4) b'4 ( b'4 a'4) ~ a'4 ( fis'4 g'4) e'4 ( fis'4) e'4 ( d'4) e'4 ( fis'\prall g'4 a'4.) g'4 ( a'4 b'4 g'4 fis'4) g'4 ( a'4 b'4) ~ b'4 ( a'4) \divisioMinima \forceBreak
 
  a'4 a'4 ( b'4)  d''4 ( b'4 c''4 a'4 g'4) b'4 d''4 ( d''4 b'4 a'4 b'4) e'4 e'4 ( d'4) e'4 g'4 ( g'4) a'4 ( b'4 a'4 fis'4) g'4 ( a'4 g'4 g'4) e'4 ( fis'4 e'4) \finalis
@@ -99,9 +99,9 @@ bassMusic = {
 e4 ~ e2 c2*3/2 e2*4/2 ~ e2 ~ \divisioMinima
 e4 c2*4/2 b,2*4/2 ~ b,2*5/2 d2 \divisioMinima
 b,2*3/4 ~ b,2*4/2 ~ b,2*3/4 ~ b,2*4/2 e2*4/2 d2*3/2 \divisioMaior
-cis2 c2 b,2*4/2 ~ b,2*3/4 ~ b,2*7/2 e2*3/4 ~ e2*4/2 ~ e2 ~ e4 \divisioMinima
+cis2 ~ cis2 b,2*4/2 ~ b,2*3/4 ~ b,2*7/2 e2*3/4 ~ e2*4/2 ~ e2 ~ e4 \divisioMinima
 b,2*3/2 a,2*4/2 d2 ~ d4 \divisioMaxima
-b,2*4/2 cis2*9/4 c2 b,2 ~ b,2*4/2 d2 ~ d2 ~ d4 \divisioMinima
+b,2*4/2 cis2*9/4 ~ cis2 b,2 ~ b,2*4/2 d2 ~ d2 ~ d4 \divisioMinima
 e2 ~ e2*3/2 d2 c2*4/2 ~ c2*3/2 e2 ~ e2 \finalis
 r2*12/2 g2 ~ g2 fis2*3/2 r2*3/2 e2*3/2 d2*3/2 c2*5/2 a,2 e4 \divisioMaior
 d2 ~ d4 cis2*3/2 b,4 ~ b,2*3/2 ~ b,2 ~ b,2*3/2 ~ b,2 ~ b,2*9/4 ~ b,2*3/2 ~ b,2 ~ b,2*3/2 ~ b,2 ~ b,4 \divisioMaxima

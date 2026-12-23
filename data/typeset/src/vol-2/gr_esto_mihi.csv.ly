@@ -46,17 +46,17 @@ in æ -- tér -- _ num. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   ees'4 ( ees'4 f'4) ees'4 ees'4 ( f'4) ees'4 \divisioMinima
- ees'4 ( f'4) f'4 ( ees'4) ees'4 f'4 ( g'4 f'4 g'4) g'4 ( f'4) ees'4 ( ees'4 c'4) ees'4 ( ees'4 \forceBreak
-) ~ ees'4 ( f'4 g'4) f'4. ees'4 ( f'4 ees'4) ees'4. \divisioMinima
+ ees'4 ( f'4) f'4 ( ees'4) ees'4 f'4 ( g'4 f'4 g'4) g'4 ( f'4) ees'4 ( ees'4 c'4) ees'4 ( ees'4 ) ~ \forceBreak
+ees'4 ( f'4 g'4) f'4. ees'4 ( f'4 ees'4) ees'4. \divisioMinima
  c'4 ees'4 ( ees'4) f'4 ( d'4) ees'4 ( f'4 c'4) d'4 ( c'4) ~ c'4 ( bes4) \divisioMaior
- ees'4 ( f'4) ees'4 f'4 ( g'4 f'4 \forceBreak
-) g'4 ( f'4 ees'4) f'4 \divisioMinima
+ ees'4 ( f'4) ees'4 f'4 ( g'4 f'4 ) \forceBreak
+g'4 ( f'4 ees'4) f'4 \divisioMinima
  f'4 ( g'4 a'\prall bes'4 a'4) bes'4 ( c''4 bes'4) g'4 ( f'4 ees'4) g'4 ( f'4) f'4. c'4 ees'4 ( f'4.) ees'4 ( g'4) bes'4 ( f'4 ees'4) ~ ees'4 ( c'4) \divisioMinima \forceBreak
 
  ees'4 ( ees'4) f'4 ( d'4) ees'4 ( f'4 c'4) d'4 ( c'4) ~ c'4 ( bes4) \divisioMaxima
  c'4 ees'4 ( c'4) ees'4 ( ees'4 ees'4) bes4 ( c'4) c'4 ( c'4) \divisioMinima
-  g'4 ( g'4 f'4) g'4 ( g'4) f'4 ( g'4 aes'4 f'4 ees'4 \forceBreak
-) g'4 ( g'4) ees'4 ( g'4 bes'4) bes'4  bes'4 ( c''4 a'4 bes'4 g'4) \divisioMinima
+  g'4 ( g'4 f'4) g'4 ( g'4) f'4 ( g'4 aes'4 f'4 ees'4 ) \forceBreak
+g'4 ( g'4) ees'4 ( g'4 bes'4) bes'4  bes'4 ( c''4 a'4 bes'4 g'4) \divisioMinima
  ees'4 ( f'4 g'4) bes'4 ( bes'4) c''4 ( d''4 a'4 bes'4 g'4.)  f'4 ( aes'4 g'4 ees'4) \finalis
   ees'4 ees'4 g'4 \forceBreak
  g'4 ( bes'4) c''4 ( bes'4) c''4 ( d''4 bes'4) bes'4 bes'4 bes'4 ( bes'4 c''4) \divisioMinima
@@ -93,7 +93,7 @@ r2*3/2 g2*3/2 f2 g2 ~ g2*3/2 bes2 ~ bes2 aes2*3/2 bes2 g4 ~ g2*3/2 f2 c'2 bes4 ~
 bes2*3/2 ~ bes2 f2*4/2 bes2*3/4 aes2*3/2 g4 r2*5/2 f'2 ees'2*3/2 ~ ees'4 d'4 ees'2 ~ ees'4 \divisioMinima
 d'2 ees'2 d'2*3/2 ~ d'2*7/4 c'2*4/2 ~ c'2 bes4 ~ \divisioMaxima
 bes2*3/2 ~ bes2*11/4 ~ bes2 ~ bes2*9/4 ~ bes2 ~ bes2*3/2 a2 g2*3/2 ~ g2 d2 ~ d4 \divisioMaior
-g2*4/2 ~ g2*4/2 ~ g2*3/2 ~ g2*3/2 f2*4/2 g2*3/4 aes2*3/2 g2*3/4 ~ g2 f2*3/4 ~ f2 bes2*3/2 g2 aes2 a2 g4 \finalis
+g2*4/2 ~ g2*4/2 ~ g2*3/2 ~ g2*3/2 f2*4/2 g2*3/4 aes2*3/2 g2*3/4 ~ g2 f2*3/4 ~ f2 bes2*3/2 g2 aes2 ~ aes2 g4 \finalis
 }
 
 bassMusic = {

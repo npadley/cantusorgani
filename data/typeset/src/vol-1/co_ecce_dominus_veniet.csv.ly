@@ -41,8 +41,8 @@ et e -- rit in di -- e il -- la _ lux _ ma -- _ gna. }
 
 chantMusic = {
 \tieDown   g'4 g'4 g'4 g'4 g'4 g'4 e'4 ( d'4) d'4 \divisioMinima
- e'4 ( c'4 d'4) g'4 ( g'4 \once \tweak #'font-size #-4 a' ) g'4 g'4 ( \once \tweak #'font-size #-4 a' ) g'4 g'4 ( a'4) g'4 ( fis'4) a'4 ( c''4 a'4 b'\prall c''4 \forceBreak
-) g'4 ( a'4 g'4) g'4 \divisioMaxima
+ e'4 ( c'4 d'4) g'4 ( g'4 \once \tweak #'font-size #-4 a' ) g'4 g'4 ( \once \tweak #'font-size #-4 a' ) g'4 g'4 ( a'4) g'4 ( fis'4) a'4 ( c''4 a'4 b'\prall c''4 ) \forceBreak
+g'4 ( a'4 g'4) g'4 \divisioMaxima
  g'4 g'4 ( a'\prall b'4 c''4) b'4 b'4 b'4 ( d''4 d''4) b'4 ( d''4) a'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( a'4 g'4 g'4) e'4 ( fis'4 e'4) \divisioMinima
  g'4 ( fis'4) a'4 ( a'4 b'4) g'4 ( a'4) b'4 ( a'4 g'4 a'4) a'4 ( g'4) \finalis
 

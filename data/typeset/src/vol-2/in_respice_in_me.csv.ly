@@ -52,19 +52,19 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
 \tieDown   f'4 ( f'4 g'4) f'4 f'4 f'4 ( g'4) g'4 ( f'4 f'4) \divisioMinima
- f'4 ( \once \tweak #'font-size #-4 d' ) f'4 g'4  g'4 ( bes'4 a'4 g'4) g'4 ( f'4) f'4  f'4 ( e'4) g'4 ( a'\prall bes'4 \forceBreak
-) f'4 f'4 ( g'4 f'4) f'4 \divisioMaior
+ f'4 ( \once \tweak #'font-size #-4 d' ) f'4 g'4  g'4 ( bes'4 a'4 g'4) g'4 ( f'4) f'4  f'4 ( e'4) g'4 ( a'\prall bes'4 ) \forceBreak
+f'4 f'4 ( g'4 f'4) f'4 \divisioMaior
   f'4 ( g'\prall a'4 bes'4) a'4 a'4 c''4 ( c''4 d''4) c''4 c''4 \divisioMinima
- c''4 ( \once \tweak #'font-size #-4 a' ) c''4 ( e''4 d''4) c''4 ( b'4 \forceBreak
-) c''4 ( e''4 d''4) d''4 ( c''4) ~ c''4 ( a'4) a'4 \divisioMaxima
+ c''4 ( \once \tweak #'font-size #-4 a' ) c''4 ( e''4 d''4) c''4 ( b'4 ) \forceBreak
+c''4 ( e''4 d''4) d''4 ( c''4) ~ c''4 ( a'4) a'4 \divisioMaxima
  a'4 c''4 a'4 a'4 c''4 ( c''4 c''4) g'4 g'4 c''4 ( c''4 a'4) g'4 f'4 ( g'4 e'4) f'4 ( d'4) d'4 ( c'4) \divisioMaior \forceBreak
 
  c'4 ( d'4 \once \tweak #'font-size #-4 f' ) f'4 ( f'4 e'4)  e'4 ( g'4 a'4) bes'4 ( g'4 f'4) f'4 f'4 ( f'4) g'4 ( f'4) f'4 \divisioMaxima
  f'4 f'4 g'4 ( f'4) a'4 ( g'4) f'4 ( e'4) \divisioMinima \forceBreak
 
  f'4 ( f'4 f'4) d'4 ( c'4) c'4 c'4 ( d'4) f'4 ( f'4 g'4) f'4 f'4 ( f'4) g'4 ( f'4) f'4 ( e'4) \divisioMaior
-  g'4 ( bes'4 a'4) a'4 ( c''4 a'4 g'4 a'\prall bes'4 a'4 g'4 \forceBreak
-) f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 ( f'4) \finalis
+  g'4 ( bes'4 a'4) a'4 ( c''4 a'4 g'4 a'\prall bes'4 a'4 g'4 ) \forceBreak
+f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 ( f'4) \finalis
  f'4 ( g'4) g'4 ( f'4) g'4 ( a'4) a'4 a'4 a'4 a'4 g'4  bes'4 a'4 a'4 g'4 f'4 \divisioMaxima \forceBreak
 
  f'4 g'4 ( a'4) a'4 ( c''4) g'4 f'4 f'4 f'4 f'4 f'4 g'4 f'4 ( d'4) f'4 g'4 f'4 \finalis
@@ -90,7 +90,7 @@ r2*3/2 f'4 ~ f'2*5/2 e'2 d'2*3/2 c'2 \divisioMaxima
 f'4 ~ f'2 e'2*3/2 d'2*3/2 ~ d'2*3/2 ~ d'2*3/2 c'2 r2*3/2 f'4 ~ f'2 ~ f'2*3/2 ~ f'2*3/2 \divisioMinima
 e'2 d'2*3/2 c'2 \divisioMaxima
 f'4 ~ f'2 e'2 ~ e'2 d'2*4/2 ~ d'2 ~ d'2 \divisioMaxima
-r4 c'2 ~ c'2*3/2 a2*3/2 bes2*3/2 b4 a4 \finalis
+r4 c'2 ~ c'2*3/2 a2*3/2 bes2*3/2 ~ bes4 a4 \finalis
 }
 
 tenorMusic = {

@@ -66,7 +66,7 @@ d'2*3/2 ~ d'2*3/2 ~ d'2 ~ d'4 ~ \divisioMaior
 d'2*3/2 ~ d'2*3/2 ~ d'2 ~ d'4 \divisioMaior
 ees'2*4/2 d'2*13/4 ~ d'2 ~ d'2 c'2 bes4 \finalis
 d'2*3/2 ees'2 f'2*5/2 d'4 \divisioMinima
-ees'4 d'2*3/2 g'2*3/2 ees'2 e'2*9/4 d'2 ~ d'2 ~ d'2*3/2 \divisioMinima
+ees'4 d'2*3/2 g'2*3/2 ees'2 ~ ees'2*9/4 d'2 ~ d'2 ~ d'2*3/2 \divisioMinima
 c'2*4/2 ~ c'2*3/2 a2 bes4 \divisioMaxima
 r4 f'2*3/2 ~ f'2 ees'2 f'2*9/4 d'2*4/2 ~ d'2 ~ \divisioMaior
 d'4 ~ d'2 ~ d'2 ~ d'2*3/2 ~ d'2*3/2 \divisioMaior

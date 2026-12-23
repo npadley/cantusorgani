@@ -52,13 +52,13 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. _ }
 chantMusic = {
 \tieDown   c'4 ( d'4)  d'4 ( a'4 bes'4) a'4 a'4 \divisioMinima
  a'4 ( c''4 a'4) g'4 ( a'4 g'4) \divisioMinima
- a'4 ( f'4) g'4 a'4 a'4 ( c''4 c''4 \forceBreak
-) g'4 ( f'4) a'4 ( f'4 a'4) a'4 ( b'\prall c''4 a'4) a'4 \divisioMaior
+ a'4 ( f'4) g'4 a'4 a'4 ( c''4 c''4 ) \forceBreak
+g'4 ( f'4) a'4 ( f'4 a'4) a'4 ( b'\prall c''4 a'4) a'4 \divisioMaior
  a'4 f'4 ( a'4 f'4 g'4) a'4 ( g'4) g'4 a'4 c''4 ( a'4) c''4 ( g'4) f'4 ( a'4 g'4 f'4) g'4 ( f'4) f'4 \divisioMaxima \forceBreak
 
  f'4 a'4 ( \once \tweak #'font-size #-4 g' ) c''4 c''4 ( e''4 d''4) c''4 c''4 ( c''4 c''4) c''4 c''4 ( d''4 c''4 a'4) a'4 \divisioMaior
- c''4 ( c''4) c''4 ( d''4 a'4) a'4 ( \once \tweak #'font-size #-4 b' ) a'4 ( g'4 \forceBreak
-) a'4 c''4 ( c''4 a'4 b'\prall c''4 a'4) a'4 \divisioMinima
+ c''4 ( c''4) c''4 ( d''4 a'4) a'4 ( \once \tweak #'font-size #-4 b' ) a'4 ( g'4 ) \forceBreak
+a'4 c''4 ( c''4 a'4 b'\prall c''4 a'4) a'4 \divisioMinima
  c''4 f'4 ( g'4 a'4) c''4 ( a'4) c''4 ( g'4) f'4 ( a'4 g'4 f'4) g'4 ( f'4) f'4 ( e'4) \divisioMaxima
  d'4 f'4 ( f'4 g'4) f'4 f'4 \forceBreak
  f'4 ( g'4) a'4 ( g'4) g'4 ( f'4) f'4 \divisioMinima
@@ -107,10 +107,10 @@ a4 ~ a2*3/2 f2 e2 d2*4/2 ~ d2 g2 \divisioMaxima
 r4 f2*5/2 ~ f2*4/2 e2 f4 ~ \divisioMinima
 f4 ~ f2*3/2 g2*3/2 ~ g2*4/2 f4 \finalis
 r4 e'2 d'2*3/2 ~ d'2 c'2*4/2 bes2 a2 \divisioMaxima
-bes2 b2*3/2 c'2*6/2 ~ \divisioMinima
+bes2 ~ bes2*3/2 c'2*6/2 ~ \divisioMinima
 c'2 a2*3/2 ~ a2 g2*3/2 f4 r4 e'2*3/2 ~ e'2*3/2 d'2*3/2 ~ \divisioMinima
 d'2 c'2*4/2 bes2 a2 \divisioMaxima
-bes2 b2 a2*4/2 ~ a2*4/2 ~ a2*3/2 d2 e2 \divisioMaxima
+bes2 ~ bes2 a2*4/2 ~ a2*4/2 ~ a2*3/2 d2 e2 \divisioMaxima
 d2*4/2 f2*4/2 ~ f2*3/2 e2 f2*3/2 e2 f2 \finalis
 }
 

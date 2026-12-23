@@ -50,21 +50,21 @@ chantMusic = {
  e'4 ( g'4 a'4) a'4 ( b'4 a'4 g'4 a'4) a'4 ( g'4) \divisioMaior \forceBreak
 
  f'4 g'4 a'4 a'4 ( c''4) c''4 ( c''4) d''4 ( c''4) c''4 \divisioMinima
-  c''4 c''4 ( d''4 c''4) ~ c''4 ( a'4) c''4 ( c''4) ~ c''4 ( a'4 bes'\prall c''4 bes'4 g'4 a'\prall bes'4 a'4 g'4 \forceBreak
-) f'4 ( g'4 a'4) g'4 ( f'4) \divisioMaxima
+  c''4 c''4 ( d''4 c''4) ~ c''4 ( a'4) c''4 ( c''4) ~ c''4 ( a'4 bes'\prall c''4 bes'4 g'4 a'\prall bes'4 a'4 g'4 ) \forceBreak
+f'4 ( g'4 a'4) g'4 ( f'4) \divisioMaxima
  f'4 g'4 a'4 c''4 ( d''4 c''4) c''4 ( c''4 c''4) a'4 g'4 c''4 ( c''4) a'4 ( b'4 a'4 g'4 a'4) a'4 ( g'4) \divisioMaior
- g'4 ( a'4 \forceBreak
-) a'4 ( g'4) ~ g'4 ( \once \tweak #'font-size #-4 f' ) g'4. f'4 ( a'4 b'4 a'4) ~ a'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( a'4 g'4 f'4) f'4 ( e'4) e'4 \divisioMaior
- c'4 d'4 e'4 c'4 d'4 f'4 ( g'\prall a'4 g'4 a'4 \forceBreak
-) g'4 ( f'4) \divisioMaior
- f'4 f'4 ( a'4 g'4) f'4 f'4 ( f'4) f'4 ( d'4) ~ d'4 ( \once \tweak #'font-size #-4 c' ) d'4 f'4 ( f'4) f'4 ( g'4 f'4) ~ f'4 ( \once \tweak #'font-size #-4 d' ) f'4 f'4 ( e'4) ~ e'4 ( d'4 e'4 \forceBreak
-) e'4 ( d'4) \divisioMaxima
+ g'4 ( a'4 ) \forceBreak
+a'4 ( g'4) ~ g'4 ( \once \tweak #'font-size #-4 f' ) g'4. f'4 ( a'4 b'4 a'4) ~ a'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( a'4 g'4 f'4) f'4 ( e'4) e'4 \divisioMaior
+ c'4 d'4 e'4 c'4 d'4 f'4 ( g'\prall a'4 g'4 a'4 ) \forceBreak
+g'4 ( f'4) \divisioMaior
+ f'4 f'4 ( a'4 g'4) f'4 f'4 ( f'4) f'4 ( d'4) ~ d'4 ( \once \tweak #'font-size #-4 c' ) d'4 f'4 ( f'4) f'4 ( g'4 f'4) ~ f'4 ( \once \tweak #'font-size #-4 d' ) f'4 f'4 ( e'4) ~ e'4 ( d'4 e'4 ) \forceBreak
+e'4 ( d'4) \divisioMaxima
  f'4 ( f'4) d'4 ( f'4 e'4) f'4 ( f'4 f'4) d'4 ( c'4 d'4) \divisioMinima
  f'4 ( f'4) d'4 f'4 ( f'4) ~ f'4 ( d'4 c'4) c'4 ( d'4) c'4 ( c'4 d'4) c'4 ( e'4 d'4 c'4) \divisioMaior \forceBreak
 
  c'4 c'4 ( d'4) f'4 ( g'4 e'4.) g'4 ( a'4) f'4 ( f'4 f'4) f'4 ( g'4 f'4 f'4)  g'4 bes'4 ( bes'4) ~ bes'4 ( bes'4) c''4 ( bes'4 a'4 f'4 g'4) \divisioMinima
-  bes'4 ( bes'4) bes'4 ( g'4. \forceBreak
-) a'4 ( bes'4 f'4 d'4) f'4. ~ f'4 ( f'4) g'4 ( f'4) f'4 ( g'4 a'4 \tiny g' f' 4) g'4 ( f'4) \finalis
+  bes'4 ( bes'4) bes'4 ( g'4. ) \forceBreak
+a'4 ( bes'4 f'4 d'4) f'4. ~ f'4 ( f'4) g'4 ( f'4) f'4 ( g'4 a'4 \tiny g' f' 4) g'4 ( f'4) \finalis
 
 }
 
@@ -91,7 +91,7 @@ a2 g2*3/2 f2*5/2 ~ f2 ~ \divisioMaior
 f4 ~ f2*4/2 g2*3/2 ~ g2*4/2 f2 ~ f2 a2*4/2 g4 ~ g2*4/2 e4 f4 ~ \divisioMaxima
 f2 g2*3/2 f2*3/2 e2 f4 ~ \divisioMinima
 f2*3/2 ~ f2 ~ f2*3/2 g2 f2*3/2 e2*4/2 ~ \divisioMaior
-e4 f2 g2*7/4 e2 f2*3/2 ~ f2*5/2 g2 f2 g2*4/2 bes4 b2 ~ b2*5/4 c'2*4/2 a2*3/4 bes2*4/2 ~ bes2*5/2 ~ bes4 a4 \finalis
+e4 f2 g2*7/4 e2 f2*3/2 ~ f2*5/2 g2 f2 g2*4/2 bes4 ~ bes2 ~ bes2*5/4 c'2*4/2 a2*3/4 bes2*4/2 ~ bes2*5/2 ~ bes4 a4 \finalis
 }
 
 bassMusic = {
@@ -101,10 +101,10 @@ a2*3/2 f2 e2*4/2 ~ e2 ~ e2 d2*3/2 a,2 bes,2*3/2 ~ bes,2 ~ bes,2*5/2 d2*3/2 f2 \d
 d2*3/2 a,2*3/2 d2*3/2 c2 ~ c2 ~ c2*5/2 b,2 ~ \divisioMaior
 b,2 a,2*4/2 ~ a,2*3/4 d2*3/2 c2*3/2 ~ c2*4/2 ~ c2 ~ c4 \divisioMaior
 a,2 ~ a,2*3/2 ~ a,2*5/2 ~ a,2 ~ \divisioMaior
-a,4 bes,2*4/2 b,2*3/2 d2*4/2 ~ d2 a,2 ~ a,2*4/2 ~ a,4 d2*4/2 ~ d2 ~ \divisioMaxima
+a,4 bes,2*4/2 ~ bes,2*3/2 d2*4/2 ~ d2 a,2 ~ a,2*4/2 ~ a,4 d2*4/2 ~ d2 ~ \divisioMaxima
 d2 ~ d2*3/2 ~ d2*3/2 ~ d2 ~ d4 \divisioMinima
 c2*3/2 bes,2 a,2*3/2 ~ a,2 ~ a,2*3/2 ~ a,2*4/2 ~ \divisioMaior
-a,4 f2 c2*7/4 ~ c2 a,2*3/2 bes,2*5/2 b,2 d2 g2*5/2 ~ g2 d2*5/4 ~ d2*4/2 ~ d2*3/4 bes,2*4/2 f2*5/2 ~ f2 \finalis
+a,4 f2 c2*7/4 ~ c2 a,2*3/2 bes,2*5/2 ~ bes,2 d2 g2*5/2 ~ g2 d2*5/4 ~ d2*4/2 ~ d2*3/4 bes,2*4/2 f2*5/2 ~ f2 \finalis
 }
 
 voiceLines = {

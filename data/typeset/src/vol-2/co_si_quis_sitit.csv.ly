@@ -51,8 +51,8 @@ chantMusic = {
 
 altoMusic = {
 c'2 ~ c'2*4/2 f'2*3/2 \divisioMinima
-ees'4 ~ ees'2 des'2 d'4 ~ \divisioMinima
-d'2 bes2*3/2 ~ bes4 \divisioMaior
+ees'4 ~ ees'2 des'2 ~ des'4 ~ \divisioMinima
+des'2 bes2*3/2 ~ bes4 \divisioMaior
 ees'2 aes'2 ~ aes'4 f'2*3/4 ~ f'2*3/2 ees'2*3/2 ~ ees'4 \finalis
 }
 

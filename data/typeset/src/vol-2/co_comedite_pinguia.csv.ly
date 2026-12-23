@@ -44,8 +44,8 @@ gáu -- di -- um ét -- e -- nim Dó -- mi -- ni est for -- ti -- tú -- _ do no
 
 chantMusic = {
 \tieDown   e'4 g'4 ( b'4 a'4) a'4 a'4  b'4 ( a'4 b'4) a'4 ( g'4) g'4 \divisioMinima
- g'4 a'4 ( b'4) b'4  d''4 ( b'4 c''4 \forceBreak
-)  c''4 ( a'4) b'4 ( g'4) g'4 \divisioMaior
+ g'4 a'4 ( b'4) b'4  d''4 ( b'4 c''4 ) \forceBreak
+c''4 ( a'4) b'4 ( g'4) g'4 \divisioMaior
  g'4 ( \once \tweak #'font-size #-4 e' ) g'4 a'4 b'4 b'4 a'4 \divisioMinima
  b'4 a'4 g'4 g'4 ( \once \tweak #'font-size #-4 fis' ) g'4 fis'4 \forceBreak
  a'4 a'4 ( b'4) a'4 ( \once \tweak #'font-size #-4 b' ) g'4 ( a'4 g'4 fis'4) fis'4 \divisioMaxima
