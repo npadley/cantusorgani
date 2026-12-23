@@ -11,6 +11,9 @@ updates:
       minor-and-patch: { update-types: [minor, patch] }
     open-pull-requests-limit: 5
     ignore:
+      # Verovio is an exact pin; approvals are tied to the engine version.
+      # Upgrade it on purpose in its own PR.
+      - dependency-name: verovio
       # astro check does not support TypeScript 7 yet (it asks for 6); lift this
       # when Astro does.
       - dependency-name: typescript
