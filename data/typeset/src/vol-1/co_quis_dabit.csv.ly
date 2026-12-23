@@ -67,9 +67,9 @@ tenorMusic = {
 r2 gis4 a2*5/2 ~ a2*4/2 ~ \divisioMinima
 a2 ~ a2*5/2 ~ a2*3/2 ~ a2*5/4 b2 a2 ~ \divisioMaxima
 a2 ~ a2*3/2 ~ a4 ~ a2 ~ a2 ~ \divisioMinima
-a4 gis2 ~ gis4 ~ gis2*3/2 ~ gis2*4/2 ~ gis2*3/2 fis4 \divisioMaxima
+a4 g2 ~ g4 ~ g2*3/2 ~ g2*4/2 ~ g2*3/2 fis4 \divisioMaxima
 e4 fis2 ~ fis2*3/2 a2*3/2 gis4 fis2 a2*5/4 gis2*3/2 ~ gis2 a4 ~ \divisioMaior
-a2 b4 ~ b2*3/2 a2*6/2 fis2 ~ fis2*5/4 ~ fis2*3/2 ~ fis2*3/2 a2*4/2 gis2 fis4 \finalis
+a2 b4 ~ b2*3/2 a2*6/2 fis2 ~ fis2*5/4 ~ fis2*3/2 ~ fis2*3/2 a2*4/2 g2 fis4 \finalis
 }
 
 bassMusic = {

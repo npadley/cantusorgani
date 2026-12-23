@@ -62,7 +62,7 @@ c'2 des'2*4/2 ees'2*3/2 ~ ees'2*4/2 c'2*3/2 ~ c'4 \finalis
 }
 
 tenorMusic = {
-des'2*3/2 d'2*4/2 c'2*3/2 \divisioMinima
+des'2*3/2 ~ des'2*4/2 c'2*3/2 \divisioMinima
 aes2 ~ aes2*4/2 ~ aes4 ~ aes2*3/2 ~ aes2*4/2 ~ \divisioMinima
 aes2*9/4 bes2*3/2 c'2*3/2 ~ c'4 bes2*6/2 aes2 \divisioMaxima
 r4 aes2*6/2 bes2*4/2 ~ \divisioMinima
@@ -75,8 +75,8 @@ bassMusic = {
 r2*3/2 aes2*4/2 ~ aes2*3/2 \divisioMinima
 g2 f2*4/2 ~ f4 ees2*3/2 des2*4/2 \divisioMinima
 c2*9/4 ~ c2*3/2 ~ c2*3/2 f4 ~ f2*6/2 ~ f2 \divisioMaxima
-r4 des2*6/2 d2*4/2 ~ \divisioMinima
-d4 f2*4/2 ees2*5/2 des2*4/2 c2*5/2 bes,2*3/2 ~ \divisioMaior
+r4 des2*6/2 ~ des2*4/2 ~ \divisioMinima
+des4 f2*4/2 ees2*5/2 des2*4/2 c2*5/2 bes,2*3/2 ~ \divisioMaior
 bes,4 aes,2*3/2 ~ aes,2*4/2 ~ aes,2 ~ \divisioMinima
 aes,2 bes,2*4/2 c2*3/2 ~ c2*4/2 f2*3/2 ~ f4 \finalis
 }

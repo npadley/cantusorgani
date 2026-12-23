@@ -108,10 +108,10 @@ a4 ~ a2*3/2 f2 e2 d2*4/2 ~ d2 g2 \divisioMaxima
 r4 f2*5/2 ~ f2*4/2 e2 f4 ~ \divisioMinima
 f4 ~ f2*3/2 g2*3/2 ~ g2*4/2 f4 \finalis
 r4 e'2 d'2*3/2 ~ d'2 c'2*4/2 bes2 a2 \divisioMaxima
-bes2 b2*3/2 c'2*6/2 ~ \divisioMinima
+bes2 ~ bes2*3/2 c'2*6/2 ~ \divisioMinima
 c'2 a2*3/2 ~ a2 g2*3/2 f4 r4 e'2*3/2 ~ e'2*3/2 d'2*3/2 ~ \divisioMinima
 d'2 c'2*4/2 bes2 a2 \divisioMaxima
-bes2 b2 a2*4/2 ~ a2*4/2 ~ a2*3/2 d2 e2 \divisioMaxima
+bes2 ~ bes2 a2*4/2 ~ a2*4/2 ~ a2*3/2 d2 e2 \divisioMaxima
 d2*4/2 f2*4/2 ~ f2*3/2 e2 f2*3/2 e2 f2 \finalis
 }
 

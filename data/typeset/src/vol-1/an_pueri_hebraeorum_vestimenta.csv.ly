@@ -75,7 +75,7 @@ aes,2 c2 ~ c2 ~ c2 ~ c4 \divisioMinima
 bes,2 aes,2*3/2 des2 c2*3/2 ees2 ~ ees4 \divisioMinima
 c2 ees4 ~ ees2 f2 ~ f4 ~ \divisioMaxima
 f4 ~ f2 ees2*3/2 ~ ees2 \divisioMaior
-c2 des2*3/2 d4 c2*3/2 ~ \divisioMinima
+c2 des2*3/2 ~ des4 c2*3/2 ~ \divisioMinima
 c4 g,2 ees,2 f,2 ~ f,4 \finalis
 }
 

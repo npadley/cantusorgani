@@ -88,9 +88,9 @@ a4 c'2*4/2 a2 ~ a2 f2*3/2 e2*4/2 ~ e4 \divisioMaxima
 c'2 ~ c'2*3/2 ~ c'4 b4 ~ b2 \divisioMinima
 c'4 ~ c'2 ~ c'2 a2 ~ a2 g2 f2*5/2 g2*3/2 ~ g2*6/2 f2 \finalis
 r2*15/2 \divisioMaxima
-bes2 b2*3/2 c'2 ~ c'2*3/2 a2 g2*3/2 f4 r2*10/2 \divisioMinima
+bes2 ~ bes2*3/2 c'2 ~ c'2*3/2 a2 g2*3/2 f4 r2*10/2 \divisioMinima
 r2*10/2 \divisioMaxima
-bes2 b2 a2*4/2 ~ a2*4/2 ~ a2*3/2 d2 e2 \divisioMaxima
+bes2 ~ bes2 a2*4/2 ~ a2*4/2 ~ a2*3/2 d2 e2 \divisioMaxima
 g2 bes2 a2*4/2 ~ a2*3/2 ~ a2 g2*3/2 f4 \finalis
 }
 

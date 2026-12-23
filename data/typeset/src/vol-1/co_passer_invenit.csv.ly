@@ -89,7 +89,7 @@ a2 ~ a2 ~ a2 ~ a4 g2*4/2 f4 \finalis
 }
 
 bassMusic = {
-d2*4/2 ~ d4 ees2 e2*3/2 g2 ~ g2 \divisioMinima
+d2*4/2 ~ d4 ees2 ~ ees2*3/2 g2 ~ g2 \divisioMinima
 r2 a2 g2 ~ g2 ~ g4 \divisioMaior
 bes,2*3/2 c2*3/4 d2*3/2 ~ d2 ~ d4 g2*3/2 ~ g2*3/2 ~ g4 \divisioMaxima
 bes,4 ~ bes,2*3/2 d2 ~ d4 ~ d2 ~ d2*3/2 ~ d2*3/2 ~ d2 g2*3/4 ~ g2*3/2 ~ g2 \divisioMaior

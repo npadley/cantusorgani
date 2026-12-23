@@ -52,7 +52,7 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 chantMusic = {
 \tieDown   e'4 fis'4 fis'4 a'4 ( a'4) \divisioMinima
  b'4 ( a'4 b'4) b'4 ( a'4 b'4 fis'4) a'4 ( cis''4) b'4 ( a'4) a'4 ( gis'4) e'4 ( fis'4) \divisioMaior
- fis'4 ( b'4) b'4 b'4  b'4 ( cis''\prall dis''4 cis''4) cis''4 ( b'4) \divisioMinima
+ fis'4 ( b'4) b'4 b'4  b'4 ( cis''\prall d''4 cis''4) cis''4 ( b'4) \divisioMinima
  b'4 ( cis''4) b'4 ( a'4) a'4. gis'4 ( b'4 a'4) fis'4 ( gis'4 e'4) fis'4 \divisioMinima
  fis'4 a'4 ( a'4 b'4) fis'4 ( gis'4 fis'4 e'4) e'4 \divisioMaxima
  a'4 a'4 ( a'4 a'4) fis'4 fis'4 ( b'4) b'4 a'4 a'4 a'4 ( b'4) b'4 a'4 a'4 ( cis''4 b'4) \divisioMaior
@@ -68,15 +68,15 @@ chantMusic = {
 }
 
 altoMusic = {
-c'2 b4 c'2 \divisioMinima
-e'2*3/2 f'2*3/2 ~ f'4 e'2*4/2 ~ e'2 ~ e'2 \divisioMaior
+cis'2 b4 cis'2 \divisioMinima
+e'2*3/2 fis'2*3/2 ~ fis'4 e'2*4/2 ~ e'2 ~ e'2 \divisioMaior
 d'2*4/2 ~ d'2*4/2 e'2 \divisioMinima
-f'2*4/2 e'2*3/4 ~ e'2*3/2 d'2*3/2 c'4 ~ \divisioMinima
-c'4 d'2*3/2 c'2*4/2 ~ c'4 ~ \divisioMaxima
-c'4 ~ c'2*3/2 b4 ~ b2 e'2*3/2 d'2 e'2 f'2*3/2 \divisioMaior
-e'2*4/2 ~ e'2 d'2*4/2 c'2*4/2 ~ c'2*3/2 ~ c'2*3/2 ~ \finalis
-c'4 b2 c'2 d'2*5/2 e'2*3/2 \divisioMaxima
-c'2 ~ c'2 ~ c'2*4/2 ~ c'4 ~ c'2*3/2 ~ c'2 ~ c'2*3/2 cis'4 b2 cis'2 d'2*3/2 e'2*3/2 ~ \divisioMinima
+fis'2*4/2 e'2*3/4 ~ e'2*3/2 d'2*3/2 cis'4 ~ \divisioMinima
+cis'4 d'2*3/2 cis'2*4/2 ~ cis'4 ~ \divisioMaxima
+cis'4 ~ cis'2*3/2 b4 ~ b2 e'2*3/2 d'2 e'2 fis'2*3/2 \divisioMaior
+e'2*4/2 ~ e'2 d'2*4/2 cis'2*4/2 ~ cis'2*3/2 ~ cis'2*3/2 ~ \finalis
+cis'4 b2 cis'2 d'2*5/2 e'2*3/2 \divisioMaxima
+cis'2 ~ cis'2 ~ cis'2*4/2 ~ cis'4 ~ cis'2*3/2 ~ cis'2 ~ cis'2*3/2 cis'4 b2 cis'2 d'2*3/2 e'2*3/2 ~ \divisioMinima
 e'2 fis'2*5/2 e'2*3/2 \divisioMaxima
 cis'2 ~ cis'2 ~ cis'2*4/2 ~ cis'2*3/2 \divisioMinima
 d'2 ~ d'2 ~ d'4 e'2*3/2 \divisioMaxima
@@ -84,15 +84,15 @@ d'2 ~ d'2 ~ d'2*5/2 cis'2*3/2 ~ cis'2 ~ cis'2*3/2 \finalis
 }
 
 tenorMusic = {
-a2 g4 f2 \divisioMinima
-g2*3/2 a2*4/2 ~ a2*4/2 c'2 b2 ~ \divisioMaior
-b2*4/2 a2*4/2 g2 \divisioMinima
-a2*4/2 ~ a2*3/4 b2*3/2 ~ b2*3/2 c'4 \divisioMinima
-f4 ~ f2*3/2 ~ f2*4/2 g4 \divisioMaxima
-f4 ~ f2*3/2 ~ f4 ~ f2 e2*3/2 f2 a2 ~ a2*3/2 ~ \divisioMaior
-a2*4/2 f2 ~ f2*4/2 ~ f2*4/2 ~ f2*3/2 a2*3/2 ~ \finalis
-a4 ~ a2 ~ a2 b2*5/2 c'2*3/2 ~ \divisioMaxima
-c'2 b2 a2*4/2 g4 f2*3/2 g2 a2*3/2 ~ a4 ~ a2 ~ a2 b2*3/2 cis'2*3/2 ~ \divisioMinima
+a2 gis4 fis2 \divisioMinima
+gis2*3/2 a2*4/2 ~ a2*4/2 cis'2 b2 ~ \divisioMaior
+b2*4/2 a2*4/2 gis2 \divisioMinima
+a2*4/2 ~ a2*3/4 b2*3/2 ~ b2*3/2 cis'4 \divisioMinima
+fis4 ~ fis2*3/2 ~ fis2*4/2 gis4 \divisioMaxima
+fis4 ~ fis2*3/2 ~ fis4 ~ fis2 e2*3/2 fis2 a2 ~ a2*3/2 ~ \divisioMaior
+a2*4/2 fis2 ~ fis2*4/2 ~ fis2*4/2 ~ fis2*3/2 a2*3/2 ~ \finalis
+a4 ~ a2 ~ a2 b2*5/2 cis'2*3/2 ~ \divisioMaxima
+cis'2 b2 a2*4/2 gis4 fis2*3/2 gis2 a2*3/2 ~ a4 ~ a2 ~ a2 b2*3/2 cis'2*3/2 ~ \divisioMinima
 cis'2 d'2*5/2 cis'2*3/2 ~ \divisioMaxima
 cis'2 b2 a2*4/2 fis2*3/2 ~ \divisioMinima
 fis2 ~ fis2 ~ fis4 e2*3/2 \divisioMaxima
@@ -101,14 +101,14 @@ fis2 ~ fis2 ~ fis2*5/2 ~ fis2*3/2 b2 a2*3/2 \finalis
 
 bassMusic = {
 r2*5/2 \divisioMinima
-e2*3/2 d2*4/2 c2*4/2 ~ c2 ~ c2 \divisioMaior
+e2*3/2 d2*4/2 cis2*4/2 ~ cis2 ~ cis2 \divisioMaior
 b,2*4/2 ~ b,2*4/2 e2 \divisioMinima
-d2*4/2 c2*3/4 ~ c2*3/2 b,2*3/2 a,4 ~ \divisioMinima
-a,4 b,2*3/2 c2*4/2 ~ c4 \divisioMaxima
-r4 e2*3/2 ~ e4 d2 c2*3/2 b,2 c2 d2*3/2 \divisioMaior
-c2*4/2 ~ c2 d2*4/2 e2*4/2 f2*3/2 ~ f2*3/2 \finalis
+d2*4/2 cis2*3/4 ~ cis2*3/2 b,2*3/2 a,4 ~ \divisioMinima
+a,4 b,2*3/2 cis2*4/2 ~ cis4 \divisioMaxima
+r4 e2*3/2 ~ e4 d2 cis2*3/2 b,2 cis2 d2*3/2 \divisioMaior
+cis2*4/2 ~ cis2 d2*4/2 e2*4/2 fis2*3/2 ~ fis2*3/2 \finalis
 r2*13/2 \divisioMaxima
-f2 ~ f2 ~ f2*4/2 ~ f4 ~ f2*3/2 c2 f2*3/2 r2*11/2 \divisioMinima
+fis2 ~ fis2 ~ fis2*4/2 ~ fis4 ~ fis2*3/2 cis2 fis2*3/2 r2*11/2 \divisioMinima
 r2*10/2 \divisioMaxima
 fis2 ~ fis2 ~ fis2*4/2 e2*3/2 \divisioMinima
 d2 cis2 b,4 cis2*3/2 \divisioMaxima

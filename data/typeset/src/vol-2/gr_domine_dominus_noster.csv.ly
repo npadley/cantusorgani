@@ -90,7 +90,7 @@ a2*3/2 ~ a2*4/2 ~ a2*3/2 ~ a2*3/2 f2*4/2 ~ f2*3/4 ~ f2*3/2 ~ f2*3/4 e2 g2*3/4 a2
 bassMusic = {
 f2 ~ f2 ~ f4 \divisioMinima
 e2*4/2 ~ e2 d2*4/2 c4 bes,2 ~ bes,2*3/2 a,2*3/2 c2*3/2 f2*3/2 r2*3/2 e2 c2 ~ c2 d2 ~ d2 ~ d2 c2 \divisioMinima
-bes,4 b,2*3/2 a,2*4/2 c2*3/2 ~ c4 ~ \divisioMaior
+bes,4 ~ bes,2*3/2 a,2*4/2 c2*3/2 ~ c4 ~ \divisioMaior
 c4 f2 e2 ~ e4 d2*3/2 ~ d2 bes,2*5/2 a,2*3/2 ~ a,4 c2 \divisioMinima
 d2 e2*3/2 ~ e2*3/4 d2 e2 f2*3/2 r2*25/4 b2 a2*3/2 \divisioMinima
 g2 f2*7/4 c2*3/2 d2*3/2 e2 a4 \divisioMaior
