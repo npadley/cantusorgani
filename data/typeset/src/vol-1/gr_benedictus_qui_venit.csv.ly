@@ -118,17 +118,17 @@ g2 ~ g2*5/2 ~ g2*5/2 f2 ~ f4 \divisioMaior
 c2*4/2 ~ c2*4/2 bes,2*3/2 ~ \divisioMinima
 bes,2*4/2 ~ bes,2*5/2 c2*3/2 g2 ~ g4 \divisioMaxima
 g,2*4/2 ~ g,2 ~ g,2*3/2 ~ g,2*3/2 bes,2*3/2 ~ bes,2 a,2*3/2 \divisioMaior
-bes,2 ~ bes,2*3/2 ~ bes,4 aes,2 a,2*3/2 g,2 ~ g,2*3/2 ~ \divisioMinima
+bes,2 ~ bes,2*3/2 ~ bes,4 aes,2 aes,2*3/2 g,2 ~ g,2*3/2 ~ \divisioMinima
 g,2*4/2 bes,2*7/4 d2*4/2 ~ d2*3/2 \divisioMinima
 c2*4/2 bes,2 ~ bes,2 ees2 ~ ees4 \finalis
 r2 d'2 c'2*3/2 g2 ~ g2*3/4 ~ g2 ~ g4 \divisioMinima
 ees2*3/4 d2*9/4 g2*9/4 ~ g2 ~ g2 \divisioMaior
-f2 e2*7/4 d2*4/2 c2*4/2 g2 ~ g2 c'2*4/2 \divisioMaior
-d'2*3/2 c'2*3/2 bes2 d2*3/2 e2 ~ e4 \divisioMaxima
-c2 b,2 ~ b,2*3/2 c2*4/2 d2*4/2 ~ d2*3/2 ~ d2*3/2 g2 ~ g4 ~ \divisioMinima
+f2 ees2*7/4 d2*4/2 c2*4/2 g2 ~ g2 c'2*4/2 \divisioMaior
+d'2*3/2 c'2*3/2 bes2 d2*3/2 ees2 ~ ees4 \divisioMaxima
+c2 bes,2 ~ bes,2*3/2 c2*4/2 d2*4/2 ~ d2*3/2 ~ d2*3/2 g2 ~ g4 ~ \divisioMinima
 g2*3/2 d2*4/2 ~ d2*3/2 g2 ~ g4 \divisioMaior
-g,2 b,2*4/2 c2*3/2 d2 ~ d2 ~ d2 ~ d2 g2 ~ g4 ~ \divisioMinima
-g2*3/2 ~ g2 d2*4/2 e2*3/4 ~ e2*3/2 ~ e4 \finalis
+g,2 bes,2*4/2 c2*3/2 d2 ~ d2 ~ d2 ~ d2 g2 ~ g4 ~ \divisioMinima
+g2*3/2 ~ g2 d2*4/2 ees2*3/4 ~ ees2*3/2 ~ ees4 \finalis
 }
 
 voiceLines = {

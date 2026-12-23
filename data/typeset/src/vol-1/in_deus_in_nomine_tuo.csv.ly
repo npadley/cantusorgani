@@ -80,13 +80,13 @@ d'2*5/2 ~ d'2*3/2 ~ d'2*3/2 \divisioMaior
 e'2*3/2 ~ e'2 ~ e'2 ~ e'2 ~ e'2 ~ e'2*3/2 d'2*3/2 ~ \divisioMinima
 d'2 ~ d'2*4/2 ~ d'2*6/2 ~ d'2 ~ \divisioMaxima
 d'2*4/2 ~ d'2*4/2 ~ d'2*5/2 ~ d'2 ~ d'2 b2*3/2 ~ \divisioMaior
-b2*3/2 e'2*3/2 ~ e'4 ~ e'2*3/2 d'2 cis'2*4/2 d'2*4/2 ~ d'2 \finalis
+b2*3/2 e'2*3/2 ~ e'4 ~ e'2*3/2 d'2 c'2*4/2 d'2*4/2 ~ d'2 \finalis
 fis'2 ~ fis'2*5/2 ~ fis'2*5/2 ~ fis'2 ~ fis'2*3/2 ~ fis'2*3/2 ~ fis'4 ~ \divisioMaxima
-fis'2 e'2*5/2 d'2 ~ d'4 ~ d'2 ~ d'2 cis'4 d'4 f'2 ~ f'2*3/2 ~ f'2*3/2 ~ f'2*3/2 ~ \divisioMinima
-f'2 ~ f'2 ~ f'2*3/2 ~ f'2 ~ f'4 ~ \divisioMaxima
-f'2 e'2 d'2*4/2 c'2 d'4 \divisioMinima
-e'2 ~ e'2*3/2 f'2*3/2 \divisioMaxima
-e'2 ~ e'2 d'2*5/2 ~ d'2 ~ d'2 c'4 d'4 \finalis
+fis'2 e'2*5/2 d'2 ~ d'4 ~ d'2 ~ d'2 cis'4 d'4 fis'2 ~ fis'2*3/2 ~ fis'2*3/2 ~ fis'2*3/2 ~ \divisioMinima
+fis'2 ~ fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 ~ \divisioMaxima
+fis'2 e'2 d'2*4/2 cis'2 d'4 \divisioMinima
+e'2 ~ e'2*3/2 fis'2*3/2 \divisioMaxima
+e'2 ~ e'2 d'2*5/2 ~ d'2 ~ d'2 cis'4 d'4 \finalis
 }
 
 tenorMusic = {
@@ -98,27 +98,27 @@ g2 fis2*4/2 g2*6/2 fis2 ~ \divisioMaxima
 fis2*4/2 g2*4/2 a2*5/2 fis2 g2 ~ g2*3/2 \divisioMaior
 e2*3/2 ~ e2*3/2 fis4 g2*3/2 ~ g2 ~ g2*4/2 ~ g2*4/2 b2 \finalis
 d'2 e'2*5/2 d'2*5/2 cis'2 e'2*3/2 ~ e'2*3/2 d'4 \divisioMaxima
-fis2 ~ fis2*5/2 ~ fis2 g4 a2 fis2 e4 fis4 d'2 ~ d'2*3/2 ~ d'2*3/2 c'2*3/2 \divisioMinima
-d'2 c'2 e'2*3/2 ~ e'2 d'4 \divisioMaxima
-f2 ~ f2 ~ f2*4/2 e2 f4 ~ \divisioMinima
-f2 a2*3/2 f2*3/2 ~ \divisioMaxima
-f2 e2 f2*5/2 g2 f2 e4 f4 \finalis
+fis2 ~ fis2*5/2 ~ fis2 g4 a2 fis2 e4 fis4 d'2 ~ d'2*3/2 ~ d'2*3/2 cis'2*3/2 \divisioMinima
+d'2 cis'2 e'2*3/2 ~ e'2 d'4 \divisioMaxima
+fis2 ~ fis2 ~ fis2*4/2 e2 fis4 ~ \divisioMinima
+fis2 a2*3/2 fis2*3/2 ~ \divisioMaxima
+fis2 e2 fis2*5/2 g2 fis2 e4 fis4 \finalis
 }
 
 bassMusic = {
 b,2*3/2 ~ b,2 \divisioMinima
-cis2 ~ cis2*3/2 e2 ~ e2*3/2 cis2*3/2 \divisioMinima
+c2 ~ c2*3/2 e2 ~ e2*3/2 c2*3/2 \divisioMinima
 b,2*5/2 ~ b,2*3/2 ~ b,2*3/2 \divisioMaior
-cis2*3/2 ~ cis2 ~ cis2 ~ cis2 ~ cis2 ~ cis2*3/2 b,2*3/2 ~ \divisioMinima
+c2*3/2 ~ c2 ~ c2 ~ c2 ~ c2 ~ c2*3/2 b,2*3/2 ~ \divisioMinima
 b,2 ~ b,2*4/2 ~ b,2*6/2 d2 \divisioMaxima
 b,2*4/2 ~ b,2*4/2 ~ b,2*5/2 ~ b,2 ~ b,2 e2*3/2 \divisioMaior
-d2*3/2 cis2*3/2 ~ cis4 ~ cis2*3/2 b,2 a,2*4/2 b,2*4/2 ~ b,2 \finalis
+d2*3/2 c2*3/2 ~ c4 ~ c2*3/2 b,2 a,2*4/2 b,2*4/2 ~ b,2 \finalis
 r2 cis'2*5/2 b2*5/2 fis2 ~ fis2*3/2 b2*3/2 ~ b4 \divisioMaxima
-d2 cis2*5/2 b,2 ~ b,4 ~ b,2 ~ b,2 ~ b,4 ~ b,4 r2 c'2*3/2 b2*3/2 ~ b2*3/2 ~ \divisioMinima
-b2 f2 ~ f2*3/2 b2 ~ b4 \divisioMaxima
-d2 c2 b,2*4/2 ~ b,2 ~ b,4 \divisioMinima
-c2 ~ c2*3/2 d2*3/2 \divisioMaxima
-c2 ~ c2 b,2*5/2 ~ b,2 ~ b,2 ~ b,4 ~ b,4 \finalis
+d2 cis2*5/2 b,2 ~ b,4 ~ b,2 ~ b,2 ~ b,4 ~ b,4 r2 cis'2*3/2 b2*3/2 ~ b2*3/2 ~ \divisioMinima
+b2 fis2 ~ fis2*3/2 b2 ~ b4 \divisioMaxima
+d2 cis2 b,2*4/2 ~ b,2 ~ b,4 \divisioMinima
+cis2 ~ cis2*3/2 d2*3/2 \divisioMaxima
+cis2 ~ cis2 b,2*5/2 ~ b,2 ~ b,2 ~ b,4 ~ b,4 \finalis
 }
 
 voiceLines = {
