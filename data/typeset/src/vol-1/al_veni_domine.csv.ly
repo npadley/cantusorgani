@@ -97,7 +97,7 @@ g2*3/2 f2*3/2 ~ f2 ~ f2 a2*3/2 ~ \finalis
 a2*5/2 ~ a2 ~ a2 d'2*4/2 ~ d'2*3/2 c'2*3/2 \divisioMaior
 d'2*3/2 c'2*3/2 d'2*4/2 c'2*4/2 ~ c'2*3/2 d'2 ~ d'4 \divisioMaxima
 c'2 ~ c'2 ~ c'2*4/2 d'2*7/4 a2*3/2 ~ \divisioMaior
-a4 ~ a2*3/2 d'2 c'2 bes2 ~ bes2*3/2 b4 a2*3/2 g2 f2 ~ f2 g2*3/2 ~ g2 f2 ~ f2 ~ f2 e2 d2 e4 \divisioMinima
+a4 ~ a2*3/2 d'2 c'2 bes2 ~ bes2*3/2 ~ bes4 a2*3/2 g2 f2 ~ f2 g2*3/2 ~ g2 f2 ~ f2 ~ f2 e2 d2 e4 \divisioMinima
 a2 e2*3/2 d2*3/4 f2*3/2 ~ \divisioMinima
 f2 d2*3/4 e2*3/2 f2 g2*3/2 ~ g4 f4 ~ \divisioMaior
 f2 ~ f2 a2 ~ a2*3/2 ~ a2*3/2 ~ \divisioMinima

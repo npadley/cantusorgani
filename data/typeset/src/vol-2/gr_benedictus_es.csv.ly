@@ -81,7 +81,7 @@ tenorMusic = {
 r2*3/2 aes2*5/2 g2*3/2 \divisioMinima
 bes2 aes2*5/4 ees2*3/2 g2*3/4 aes2*3/2 g2*3/4 f2*9/4 bes2*3/2 ~ bes2 g4 ~ \divisioMaior
 g4 ~ g2*4/2 ~ g2 ~ g4 ~ g2 f2*3/2 ~ f2*3/2 aes2*3/4 g2*3/2 ~ g2*3/4 bes2*3/2 ~ bes2*3/2 ~ bes2 c'2*3/2 ~ c'2*6/2 ~ c'2 \divisioMaxima
-r4 bes2*3/2 ~ bes2 ~ bes2*3/2 aes2 a4 bes2 ~ bes2 c'2 bes2*3/4 ~ bes2 ~ bes2 aes2 g4 r2*6/2 c'2*3/2 bes2 ~ bes2 ~ bes2*4/2 c'2*3/2 d'4 \divisioMinima
+r4 bes2*3/2 ~ bes2 ~ bes2*3/2 aes2 ~ aes4 bes2 ~ bes2 c'2 bes2*3/4 ~ bes2 ~ bes2 aes2 g4 r2*6/2 c'2*3/2 bes2 ~ bes2 ~ bes2*4/2 c'2*3/2 d'4 \divisioMinima
 bes2 d'2 ~ d'2 ees'2*3/2 c'2 bes4 \divisioMinima
 f2 bes2*3/2 d'2 c'2*4/2 ~ c'2 ~ c'2*4/2 bes2 \divisioMaior
 d'2*4/2 g2*4/2 bes4 ~ bes2*3/2 ~ bes4 ees2*3/2 d2*3/4 ees2*3/2 g2*3/4 aes2*3/2 g2*3/2 \divisioMaxima

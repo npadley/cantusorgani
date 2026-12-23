@@ -76,7 +76,7 @@ g2*5/2 ~ g2 ~ g2*13/4 f2*4/2 g4 ~ \divisioMaior
 g4 bes2*4/2 ~ bes2*5/2 c'2*4/2 ~ c'2*3/2 bes2 ~ \divisioMaior
 bes4 ~ bes4 c'2 bes2*5/2 ~ bes2*4/2 ~ bes2*3/2 ~ bes2*3/4 ~ bes2*4/2 ~ bes2*9/4 bes'2*3/2 c'2*4/2 bes2*4/2 g2*3/2 r4 ees'2 d'2*4/2 ~ d'2 ~ d'2*11/4 ~ d'2*3/2 \divisioMinima
 ees'2*11/4 d'2*5/2 c'2*3/2 bes4 \divisioMaxima
-r4 bes2 c'2*5/2 bes2 ~ bes2*6/2 c'2*3/2 aes2*3/2 a2 ~ a2 g2*3/2 aes2*7/2 g2 \divisioMaxima
+r4 bes2 c'2*5/2 bes2 ~ bes2*6/2 c'2*3/2 aes2*3/2 ~ aes2 ~ aes2 g2*3/2 aes2*7/2 g2 \divisioMaxima
 c'2*6/2 d'2*5/4 c'2*9/4 a2 g2 ~ g2*6/2 ~ g2*7/2 ~ g4 ~ \divisioMaior
 g2*5/2 bes2*4/2 ~ bes2*6/2 ~ bes2 ~ bes2 d'2 c'2 bes2*3/2 ~ \divisioMinima
 bes2*3/2 ~ bes2*6/2 ~ bes2*3/4 aes2*3/2 g4 \finalis

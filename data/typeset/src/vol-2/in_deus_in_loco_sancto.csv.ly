@@ -104,7 +104,7 @@ ees2*3/2 d2 c2*4/2 bes,2 ~ bes,2*3/2 ees2 ~ ees2*3/2 ~ ees4 \divisioMaior
 d2*3/2 c2 g2*3/2 ~ g2*3/2 f2 ees2 d2*3/2 c2*4/2 g2 ~ \divisioMinima
 g4 f2 ees2 ~ ees2 g2 ~ g2*4/2 ~ g2 \divisioMaxima
 r4 f2 ees2*3/2 d2 c2*3/4 d2*3/2 g2*3/2 ~ g4 ~ \divisioMinima
-g4 ees2*4/2 f2*4/2 ~ f2*4/2 c2*3/2 aes,2 ~ aes,2 ~ aes,2*3/2 a,2 aes,2*3/2 ees2*3/2 ~ ees4 \finalis
+g4 ees2*4/2 f2*4/2 ~ f2*4/2 c2*3/2 aes,2 ~ aes,2 ~ aes,2*3/2 ~ aes,2 aes,2*3/2 ees2*3/2 ~ ees4 \finalis
 r2*8/2 d'2*4/2 c'2 g2 \divisioMaxima
 r4 g,2*5/2 c2 d2*3/2 ~ d2 ~ d4 g2 r2*6/2 d'2*3/2 ~ \divisioMinima
 d'2 c'2*3/2 d'2 \divisioMaxima

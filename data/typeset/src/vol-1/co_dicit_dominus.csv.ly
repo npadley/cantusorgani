@@ -81,7 +81,7 @@ d'2*3/2 c'2*4/2 ~ c'2*3/2 d'2 c'2 ~ \divisioMaior
 c'2 bes4 b'2*3/2 b2*5/2 ~ b2*4/2 a4 ~ \divisioMaior
 a4 ~ a2*3/2 ~ a2*3/2 c'2*3/2 b2 a2*3/2 ~ a2 \divisioMaxima
 f4 ~ f2*3/2 e2*4/2 f2*3/2 ~ f2*3/2 ~ f2*4/2 ~ f2 e2*3/2 f2 ~ \divisioMaior
-f4 e2*3/2 f2 ~ f2 ~ f2*3/2 e4 g2*3/2 f2 bes2 b2*3/2 a4 ~ \divisioMaxima
+f4 e2*3/2 f2 ~ f2 ~ f2*3/2 e4 g2*3/2 f2 bes2 ~ bes2*3/2 a4 ~ \divisioMaxima
 a2 g2*4/2 c'2*4/2 ~ c'2*4/2 b2 \divisioMinima
 c'2 ~ c'2*4/2 ~ c'2 ~ c'4 b4 \divisioMaxima
 g4 a2 b2 c'4 ~ c'2 ~ c'2 b4 \divisioMinima
