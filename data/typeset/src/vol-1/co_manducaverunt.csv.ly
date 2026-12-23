@@ -45,11 +45,11 @@ chantMusic = {
  aes'4 ( c''4) bes'4 aes'4 ( g'4) aes'4 ( c''4) bes'4 bes'4 ( \once \tweak #'font-size #-4 aes' ) bes'4 f'4 \divisioMaxima \forceBreak
 
  f'4 aes'4 ( g'4) aes'4 bes'4 ( c''4) bes'4 bes'4 bes'4 bes'4 ( aes'4 bes'4) f'4 ( g'4 ees'4) \divisioMinima
- aes'4 ( bes'4) aes'4 aes'4 aes'4  aes'4 ( bes'4 c''4 \forceBreak
-) des''4 ( bes'4 c''\prall des''4 c''4 bes'4) aes'4 aes'4 ( bes'4) c''4 ( bes'4 aes'4 bes'4) bes'4 ( aes'4) \divisioMaxima
+ aes'4 ( bes'4) aes'4 aes'4 aes'4  aes'4 ( bes'4 c''4 ) \forceBreak
+des''4 ( bes'4 c''\prall des''4 c''4 bes'4) aes'4 aes'4 ( bes'4) c''4 ( bes'4 aes'4 bes'4) bes'4 ( aes'4) \divisioMaxima
  c''4 bes'4 bes'4 ( \once \tweak #'font-size #-4 aes' ) bes'4 ( bes'4) f'4 \divisioMinima
- f'4 ( g'\prall aes'4) ~ aes'4 ( g'4 f'4 f'4 \forceBreak
-) ees'4 f'4 aes'4 ( bes'4) bes'4 bes'4 ( c''4 aes'4) bes'4 ( aes'4 g'4) f'4 ( g'\prall aes'4 g'4 aes'4) g'4 ( f'4) \finalis
+ f'4 ( g'\prall aes'4) ~ aes'4 ( g'4 f'4 f'4 ) \forceBreak
+ees'4 f'4 aes'4 ( bes'4) bes'4 bes'4 ( c''4 aes'4) bes'4 ( aes'4 g'4) f'4 ( g'\prall aes'4 g'4 aes'4) g'4 ( f'4) \finalis
 
 }
 
@@ -57,7 +57,7 @@ altoMusic = {
 c'2*4/2 ~ c'2 ees'2*3/2 ~ ees'2*3/2 ~ \divisioMinima
 ees'2*5/2 ~ ees'2*3/2 ~ ees'2 des'2 \divisioMaxima
 c'4 ees'2*3/2 ~ ees'2*3/2 ~ ees'2 ~ ees'2*3/2 bes2 ~ bes4 \divisioMinima
-c'2*3/2 f'2 ees'2*3/2 des'2*6/2 d'4 ees'2 ~ ees'2*4/2 c'2 \divisioMaxima
+c'2*3/2 f'2 ees'2*3/2 des'2*6/2 ~ des'4 ees'2 ~ ees'2*4/2 c'2 \divisioMaxima
 des'2 ees'2 f'2*3/2 \divisioMinima
 des'2 ees'2*3/2 c'2 ~ c'2 ~ c'2*3/2 ~ c'2*6/2 des'2 ~ des'2*3/2 c'2 \finalis
 }
@@ -76,8 +76,8 @@ r2*4/2 f2 c2*3/2 ees2*3/2 \divisioMinima
 f2*5/2 c2*3/2 ~ c2 bes,2 \divisioMaxima
 r4 c2*3/2 ~ c2*3/2 ees2 ~ ees2*3/2 ~ ees2 ~ ees4 ~ \divisioMinima
 ees2*3/2 des2 c2*3/2 bes,2*6/2 ~ bes,4 c2 ees2*4/2 f2 \divisioMaxima
-bes,2 c2 des2*3/2 \divisioMinima
-d2 c2*3/2 ~ c2 bes,2 aes,2*3/2 f,2*6/2 bes,2 ~ bes,2*3/2 f2 \finalis
+bes,2 c2 des2*3/2 ~ \divisioMinima
+des2 c2*3/2 ~ c2 bes,2 aes,2*3/2 f,2*6/2 bes,2 ~ bes,2*3/2 f2 \finalis
 }
 
 voiceLines = {

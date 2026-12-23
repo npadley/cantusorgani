@@ -43,13 +43,13 @@ qui có -- gi -- tant ser -- vis tu -- is ma -- _ _ _ _ _ la. }
 
 chantMusic = {
 \tieDown    f'4 ( a'4 bes'4 a'4 g'4) a'4 ( g'4 f'4.) a'4 ( c''4) ~ c''4 ( c''4 c''4) d''4 ( c''4 a'4)  a'4 ( b'4 a'4) a'4 \divisioMaior
- a'4 ( g'4) f'4 g'4 ( a'4 g'4 \forceBreak
-) a'4. g'4 ( a'4) c''4 ( c''4) c''4 ( c''4 c''4) a'4 ( c''4 g'4) f'4 ( e'4 d'4 f'4) d'4 f'4 ( f'4 f'4) \divisioMinima
+ a'4 ( g'4) f'4 g'4 ( a'4 g'4 ) \forceBreak
+a'4. g'4 ( a'4) c''4 ( c''4) c''4 ( c''4 c''4) a'4 ( c''4 g'4) f'4 ( e'4 d'4 f'4) d'4 f'4 ( f'4 f'4) \divisioMinima
  f'4 ( g'4 f'4) ~ f'4 ( e'4) d'4 ( e'\prall f'4 e'4 d'4) d'4 ( e'\prall f'4) \divisioMaxima \forceBreak
 
  d'4 ( e'\prall f'4) g'4 ( a'4 \once \tweak #'font-size #-4 g' )  a'4 c''4 ( c''4 a'4 g'4) a'4 ( bes'4 g'4 f'4.) g'4 ( a'4) c''4 ( c''4 c''4) d''4 ( c''4 a'4) a'4 \divisioMinima
- f'4 a'4 ( c''4 a'4) g'4 ( a'4 g'4) f'4 ( g'4 f'4 d'4 \forceBreak
-) f'4 ( f'4 f'4) g'4 ( f'4) f'4 \divisioMinima
+ f'4 a'4 ( c''4 a'4) g'4 ( a'4 g'4) f'4 ( g'4 f'4 d'4 ) \forceBreak
+f'4 ( f'4 f'4) g'4 ( f'4) f'4 \divisioMinima
  a'4 f'4 a'4 ( c''4) c''4. b'4 ( d''4 c''4 b'4) d''4 ( c''4 a'4.)  f'4 ( a'4 g'4) a'4 ( bes'4 g'4 f'4 g'4) \divisioMaior
  f'4 f'4 f'4 \forceBreak
  f'4 ( g'4 f'4 g'4) f'4 ( \once \tweak #'font-size #-4 d' ) f'4 ( g'\prall a'4 g'4) a'4 ( g'4) g'4 ( a'4 g'4) \divisioMinima
@@ -75,7 +75,7 @@ f2 g2*3/2 ~ g2*5/2 f2*3/2 \divisioMaxima
 d'2*3/2 c'2*3/2 b4 a2*4/2 ~ a2*3/2 g2*3/4 e2 f2*3/2 g2*3/2 a4 \divisioMinima
 c'4 c'2*3/2 a2*3/2 ~ a2*4/2 ~ a2*3/2 g2 a4 ~ \divisioMinima
 a4 g4 f2 e2*3/4 f2*4/2 a2 c'2*3/4 ~ c'2*3/2 ~ c'2*4/2 bes4 \divisioMaior
-c'4 bes2 b2*4/2 a2 c'2*4/2 ~ c'2 bes2*3/2 \divisioMinima
+c'4 bes2 ~ bes2*4/2 a2 c'2*4/2 ~ c'2 bes2*3/2 \divisioMinima
 d'2*3/4 a2*5/2 ~ a2*3/2 ~ a2*3/2 g2*3/2 bes2*3/2 a4 \finalis
 }
 

@@ -43,8 +43,8 @@ a ge -- ne -- ra -- ti -- ó -- ne hac in æ -- _ _ tér -- num. }
 chantMusic = {
 \tieDown   f'4 bes'4 ( a'4) bes'4 ( c''4) g'4 ( a'\prall bes'4 a'4 g'4 f'4 g'4) g'4 ( f'4) \divisioMinima
  f'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( ees'4) f'4 ( g'4) d'4 \divisioMaior
- f'4 f'4 a'4 ( g'4) a'4 ( bes'4 \forceBreak
-) g'4 ( f'4) f'4 f'4 ( g'4 a'4) ~ a'4 ( g'4) \divisioMaior
+ f'4 f'4 a'4 ( g'4) a'4 ( bes'4 ) \forceBreak
+g'4 ( f'4) f'4 f'4 ( g'4 a'4) ~ a'4 ( g'4) \divisioMaior
  g'4 g'4 g'4 ( ees'4) f'4 ( g'4) g'4 ( f'4) f'4 ( g'4 ees'4 f'4) ees'4 d'4 ( ees'4 f'4) \divisioMinima \forceBreak
 
  f'4 g'4 ( f'4) ~ f'4 ( ees'4) f'4 ( g'4 f'4) d'4 ( f'4 ees'4 ees'4) ees'4 ( d'4) \finalis

@@ -62,7 +62,7 @@ chantMusic = {
 }
 
 altoMusic = {
-b2*3/2 ~ b2*7/2 a2*3/2 d'2*4/2 e'2 f'4 b2*3/2 c'2*7/2 b2*3/2 d'2*4/2 ~ d'2*3/2 ~ d'2*3/2 c'2*5/4 e'2*13/4 ~ e'2*4/2 d'2*4/2 ~ d'2*7/4 b2*3/2 \divisioMinima
+b2*3/2 ~ b2*7/2 a2*3/2 d'2*4/2 e'2 fis'4 b2*3/2 c'2*7/2 b2*3/2 d'2*4/2 ~ d'2*3/2 ~ d'2*3/2 c'2*5/4 e'2*13/4 ~ e'2*4/2 d'2*4/2 ~ d'2*7/4 b2*3/2 \divisioMinima
 d'2 ~ d'2*5/2 b2*3/2 \finalis
 r4 b2*3/2 ~ b2*3/2 c'2*7/2 b2*3/2 \divisioMinima
 d'2 ~ d'2*4/2 ~ d'2*7/2 ~ d'2*3/2 ~ \divisioMinima
@@ -73,24 +73,24 @@ d'2 ~ d'2*5/2 b2 ~ b4 \finalis
 }
 
 tenorMusic = {
-g2*3/2 ~ g2*7/2 a2*3/2 b2*4/2 ~ b2 d'4 g2*3/2 ~ g2*7/2 f2*3/2 g2*4/2 e2 f4 g2*3/2 ~ g2*5/4 ~ g2*13/4 ~ g2*4/2 ~ g2*4/2 e2*7/4 f2*3/2 \divisioMinima
+g2*3/2 ~ g2*7/2 a2*3/2 b2*4/2 ~ b2 d'4 g2*3/2 ~ g2*7/2 fis2*3/2 g2*4/2 e2 fis4 g2*3/2 ~ g2*5/4 ~ g2*13/4 ~ g2*4/2 ~ g2*4/2 e2*7/4 fis2*3/2 \divisioMinima
 b2 a2*5/2 ~ a2 g4 \finalis
-r4 f2*3/2 g2*3/2 ~ g2*7/2 f2*3/2 ~ \divisioMinima
-f2 g2*4/2 ~ g2*3/2 e2*4/2 f2*3/2 ~ \divisioMinima
-f4 ~ f2*3/2 g2*3/2 ~ g2*5/4 ~ g2*4/2 e2*4/2 a2 ~ a2 g4 \divisioMaior
-f2*3/2 e2*7/4 f2*3/2 g2*6/2 a2*4/2 ~ a2*3/2 g4 ~ g2*3/2 ~ g2 ~ g2*3/2 ~ g2*3/2 ~ g2*3/2 ~ g2*3/2 e2 ~ e2*3/2 ~ e2*3/2 f2*3/2 g2*3/2 ~ g2*3/2 ~ g2*5/2 ~ g2*3/2 f2 ~ f2 d2 e2*4/2 ~ \divisioMaior
-e4 g2*3/2 ~ g2*8/2 f2 g2*3/2 e2 f2 g2*3/2 ~ g2*5/4 ~ g2*13/4 ~ g2*4/2 ~ g2*4/2 e2*7/4 f2*3/2 \divisioMinima
+r4 fis2*3/2 g2*3/2 ~ g2*7/2 fis2*3/2 ~ \divisioMinima
+fis2 g2*4/2 ~ g2*3/2 e2*4/2 fis2*3/2 ~ \divisioMinima
+fis4 ~ fis2*3/2 g2*3/2 ~ g2*5/4 ~ g2*4/2 e2*4/2 a2 ~ a2 g4 \divisioMaior
+fis2*3/2 e2*7/4 fis2*3/2 g2*6/2 a2*4/2 ~ a2*3/2 g4 ~ g2*3/2 ~ g2 ~ g2*3/2 ~ g2*3/2 ~ g2*3/2 ~ g2*3/2 e2 ~ e2*3/2 ~ e2*3/2 fis2*3/2 g2*3/2 ~ g2*3/2 ~ g2*5/2 ~ g2*3/2 fis2 ~ fis2 d2 e2*4/2 ~ \divisioMaior
+e4 g2*3/2 ~ g2*8/2 fis2 g2*3/2 e2 fis2 g2*3/2 ~ g2*5/4 ~ g2*13/4 ~ g2*4/2 ~ g2*4/2 e2*7/4 fis2*3/2 \divisioMinima
 b2 a2*5/2 ~ a2 g4 \finalis
 }
 
 bassMusic = {
-r2*3/2 e2*7/2 f2*3/2 g2*4/2 ~ g2 d4 g,2*3/2 a,2*7/2 b,2*3/2 ~ b,2*4/2 d2 ~ d4 f2*3/2 e2*5/4 d2*13/4 c2*4/2 b,2*4/2 ~ b,2*7/4 ~ b,2*3/2 ~ \divisioMinima
+r2*3/2 e2*7/2 fis2*3/2 g2*4/2 ~ g2 d4 g,2*3/2 a,2*7/2 b,2*3/2 ~ b,2*4/2 d2 ~ d4 fis2*3/2 e2*5/4 d2*13/4 c2*4/2 b,2*4/2 ~ b,2*7/4 ~ b,2*3/2 ~ \divisioMinima
 b,2 ~ b,2*5/2 e2 ~ e4 \finalis
 r4 b,2*3/2 g,2*3/2 a,2*7/2 b,2*3/2 ~ \divisioMinima
 b,2 ~ b,2*4/2 d2*3/2 ~ d2*4/2 ~ d2*3/2 ~ \divisioMinima
 d4 b,2*3/2 ~ b,2*3/2 c2*5/4 g,2*4/2 a,2*4/2 c2 e2 ~ e4 ~ \divisioMaior
 e2*3/2 ~ e2*7/4 b2*3/2 b,2*6/2 ~ b,2*4/2 e2*3/2 ~ e4 b,2*3/2 a,2 b,2*3/2 c2*3/2 g,2*3/2 b,2*3/2 a,2 b,2*3/2 c2*3/2 b,2*3/2 ~ b,2*3/2 a,2*3/2 c2*5/2 g,2*3/2 ~ g,2 ~ g,2 ~ g,2 ~ g,2*4/2 ~ \divisioMaior
-g,4 ~ g,2*3/2 a,2*8/2 b,2 ~ b,2*3/2 d2 ~ d2 f2*3/2 e2*5/4 d2*13/4 c2*4/2 b,2*4/2 ~ b,2*7/4 ~ b,2*3/2 ~ \divisioMinima
+g,4 ~ g,2*3/2 a,2*8/2 b,2 ~ b,2*3/2 d2 ~ d2 fis2*3/2 e2*5/4 d2*13/4 c2*4/2 b,2*4/2 ~ b,2*7/4 ~ b,2*3/2 ~ \divisioMinima
 b,2 ~ b,2*5/2 e2 ~ e4 \finalis
 }
 

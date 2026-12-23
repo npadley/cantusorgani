@@ -46,13 +46,13 @@ al -- le -- _ _ _ _ _ _ _ lú -- ia. }
 chantMusic = {
 \tieDown   f'4 f'4 ( aes'4) aes'4 ( bes'\prall c''4 bes'4 c''4) c''4 ( bes'4) \divisioMinima
  bes'4  bes'4 ( des''4 c''4) des''4 ( bes'4) aes'4 ( g'4 f'4) aes'4 ( aes'4) bes'4 ( c''4 bes'4) \divisioMaior
-  bes'4 ( des''4 c''4 bes'4) ~ bes'4 ( aes'4 \forceBreak
-) bes'4 ( g'4.) c''4 ( bes'4) ~ bes'4 ( aes'4) bes'4 ( c''4 bes'4) g'4 ( bes'4 aes'4 aes'4) aes'4 ( g'4) \divisioMaxima
+  bes'4 ( des''4 c''4 bes'4) ~ bes'4 ( aes'4 ) \forceBreak
+bes'4 ( g'4.) c''4 ( bes'4) ~ bes'4 ( aes'4) bes'4 ( c''4 bes'4) g'4 ( bes'4 aes'4 aes'4) aes'4 ( g'4) \divisioMaxima
  c''4 c''4  bes'4 ( des''4 bes'4) ~ bes'4 ( c''4) aes'4 ( aes'4 g'4 aes'4) aes'4 ( g'4) \divisioMaior \forceBreak
 
  aes'4 ( aes'4) ~ aes'4 ( aes'4) aes'4 ( \once \tweak #'font-size #-4 f' ) aes'4 ( aes'4) bes'4 ( f'4) aes'4 ( aes'4) bes'4 ( g'4) aes'4 ( g'4 f'4 g'4) f'4 f'4 ( g'4 aes'4 g'4 f'4 g'4) g'4 ( f'4) \divisioMaxima
- aes'4 bes'4 ( c''4 \forceBreak
-)  c''4 ( ees''4 c''4) des''4 ( ees''4) bes'4 bes'4 ( des''4 c''4) des''4 ( bes'4) aes'4 ( aes'4 g'4) \divisioMinima
+ aes'4 bes'4 ( c''4 ) \forceBreak
+c''4 ( ees''4 c''4) des''4 ( ees''4) bes'4 bes'4 ( des''4 c''4) des''4 ( bes'4) aes'4 ( aes'4 g'4) \divisioMinima
  bes'4 bes'4 ( c''4 bes'4) aes'4 bes'4 ( c''4 aes'4 aes'4) g'4 ( f'4) \divisioMaior \forceBreak
 
  aes'4 g'4 ( aes'4 c''4 bes'4 aes'4) ~ aes'4 ( g'4 bes'\prall c''4 bes'4 c''4) aes'4 ( bes'\prall c''4 bes'4) c''4 ( aes'4) bes'4 ( g'4) \divisioMinima
@@ -85,9 +85,9 @@ f4 ~ f2 c2*5/2 ees2 ~ \divisioMinima
 ees4 bes,2*3/2 ~ bes,2 f2*3/2 ~ f2 ees2*3/2 des2*3/2 ~ des2*3/2 c2*7/4 ~ c2*3/2 ~ c2*3/2 ~ c2*4/2 ~ c2 \divisioMaxima
 r2 des2 ~ des2*3/2 c2*4/2 ~ c2 \divisioMaior
 f2 ~ f2 ~ f2 des2*4/2 ~ des2 c2 ~ c2*5/2 f2*6/2 ~ f2 \divisioMaxima
-c2*3/2 des2*6/2 d2*5/2 ees2*4/2 ~ ees2*4/2 c2*4/2 f2 ~ \divisioMaior
+c2*3/2 des2*6/2 ~ des2*5/2 ees2*4/2 ~ ees2*4/2 c2*4/2 f2 ~ \divisioMaior
 f4 ees2*4/2 c2*7/2 ~ c2*4/2 ees2 ~ ees2 ~ \divisioMinima
-ees4 des2*3/2 d2*3/2 c2*4/2 ~ c2 \finalis
+ees4 des2*3/2 ~ des2*3/2 c2*4/2 ~ c2 \finalis
 }
 
 voiceLines = {

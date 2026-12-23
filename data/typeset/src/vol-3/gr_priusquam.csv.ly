@@ -82,7 +82,7 @@ r4 bes2 ~ bes2*5/2 g2*3/2 f2*11/4 g2*9/4 bes2 ~ bes2*3/4 f2 g2*3/2 ~ g2*4/2 aes2
 bassMusic = {
 ees2*4/2 ~ ees2*6/2 bes,2 c2*3/4 ~ c2*3/2 ~ c4 ~ \divisioMinima
 c4 ~ c2*3/2 d2*4/2 ees2*4/2 ~ ees2*6/2 ~ ees2 \divisioMaxima
-r4 g2*6/2 ~ g2*3/2 ~ g2*4/2 aes2*3/4 a2*4/2 bes2*3/2 \divisioMaior
+r4 g2*6/2 ~ g2*3/2 ~ g2*4/2 aes2*3/4 ~ aes2*4/2 bes2*3/2 \divisioMaior
 g2*3/2 ~ g2*3/2 ~ g2 aes2*4/2 r2 ees2*3/2 d2*3/2 c2*4/2 bes,2*4/2 ees2*3/2 g2*3/2 ~ g2*11/4 ~ g2 d2*5/2 \divisioMinima
 ees2*5/2 d2*4/2 c4 ~ c2*9/4 bes,2*3/2 ~ bes,2 ~ bes,4 \divisioMaxima
 g,2 ~ g,2*3/2 ~ g,2*3/2 ~ g,2*5/4 ~ g,2*4/2 aes,2*5/2 ~ aes,2*6/2 c2 \divisioMaxima

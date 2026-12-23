@@ -51,16 +51,16 @@ chantMusic = {
 
  f'4 ( g'4 a'4 bes'4 a'4 g'4 f'4 g'4.) f'4 ( g'4 g'4) \divisioMinima
  f'4 ( g'4 a'4 bes'4 a'4 g'4 f'4 g'4.) f'4 ( g'4 g'4) \divisioMinima
- e'4 ( g'4 a'4 g'4 f'4 d'4 e'4. \forceBreak
-) d'4 ( f'4 g'4 d'4 c'4 bes4 c'4) \divisioMaior
+ e'4 ( g'4 a'4 g'4 f'4 d'4 e'4. ) \forceBreak
+d'4 ( f'4 g'4 d'4 c'4 bes4 c'4) \divisioMaior
  c'4 ( g'4 a'4 g'4 f'4 d'4 e'4.) d'4 ( f'4 g'4 d'4 c'4 bes4 c'4) ~ c'4 ( e'4 c'4 bes4) d'4 ( d'4 c'4) \finalis \forceBreak
 
  g'4 ( f'4 d'4) f'4 ( \once \tweak #'font-size #-4 g' ) g'4 g'4 ( bes'4 a'4) bes'4 ( c''4 d''4) bes'4 ( a'4 g'4) g'4 \divisioMaior
  g'4 ( \once \tweak #'font-size #-4 a' ) g'4 ( \once \tweak #'font-size #-4 f' ) d'4 ( c'4) bes4 ( c'4) c'4 \forceBreak
  g'4 ( f'4 d'4) f'4 ( \once \tweak #'font-size #-4 g' ) g'4 \divisioMaxima
  g'4 f'4 ( e'4) f'4 ( g'4) g'4 f'4 ( g'4 a'4 bes'4 a'4 g'4 f'4 g'4.) f'4 ( g'4 g'4) \divisioMinima
- f'4 ( g'4 a'4 bes'4 a'4 g'4 f'4 g'4. \forceBreak
-) f'4 ( g'4 g'4) \divisioMinima
+ f'4 ( g'4 a'4 bes'4 a'4 g'4 f'4 g'4. ) \forceBreak
+f'4 ( g'4 g'4) \divisioMinima
  e'4 ( g'4 a'4 g'4 f'4 d'4 e'4.) d'4 ( f'4 g'4 d'4 c'4 bes4 c'4) c'4 ( e'4 d'4) e'4 ( f'4) d'4 ( c'4) \divisioMaior
  c'4 e'4 c'4 \forceBreak
  e'4 f'4 g'4 ( a'4) g'4 \divisioMinima

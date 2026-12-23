@@ -53,10 +53,10 @@ chantMusic = {
  f'4 ( a'4) c''4 ( c''4 d''4) c''4 d''4 ( \once \tweak #'font-size #-4 e'' ) c''4 \forceBreak
  c''4 ( c''4 c''4) g'4 c''4 ( c''4) \divisioMinima
  a'4 a'4 f'4 ( a'4 g'4) g'4 ( a'4 g'4) g'4 \divisioMaxima
- f'4 ( g'4) g'4 ( c''4 c''4 \forceBreak
-) g'4 g'4 ( c''4 b'4 c''4) a'4 ( b'4 a'4 g'4 a'4) a'4 ( g'4) g'4 ( a'4 \once \tweak #'font-size #-4 c'' ) c''4 c''4 \divisioMaior
- b'4 c''4 ( \once \tweak #'font-size #-4 d'' ) d''4 ( c''4 \forceBreak
-) c''4 ( c''4 c''4) a'4 ( b'4 a'4) d''4 ( e''4) c''4 c''4 ( c''4 c''4) a'4 \divisioMaior
+ f'4 ( g'4) g'4 ( c''4 c''4 ) \forceBreak
+g'4 g'4 ( c''4 b'4 c''4) a'4 ( b'4 a'4 g'4 a'4) a'4 ( g'4) g'4 ( a'4 \once \tweak #'font-size #-4 c'' ) c''4 c''4 \divisioMaior
+ b'4 c''4 ( \once \tweak #'font-size #-4 d'' ) d''4 ( c''4 ) \forceBreak
+c''4 ( c''4 c''4) a'4 ( b'4 a'4) d''4 ( e''4) c''4 c''4 ( c''4 c''4) a'4 \divisioMaior
  a'4 ( \once \tweak #'font-size #-4 g' ) f'4 ( g'4 a'4) a'4 ( g'4) a'4 ( \tiny g' f' 4) f'4 \divisioMinima \forceBreak
 
  f'4 ( a'4 \once \tweak #'font-size #-4 c'' ) c''4 c''4 ( b'4) c''4 ( a'4 \once \tweak #'font-size #-4 c'' ) b'4 ( c''4 a'4 g'4) \divisioMinima

@@ -123,7 +123,7 @@ e'2 ~ e'2 d'2*4/2 ~ d'4 ~ \divisioMaior
 d'2 ~ d'2 ~ d'2*3/2 ~ d'4 b4 \finalis
 d'2 ~ d'2 b2*3/2 ~ b4 \divisioMaior
 e'2 ~ e'2 d'2*4/2 ~ d'4 ~ \divisioMaior
-d'2 cis'2 b2*4/2 ~ b4 \finalis
+d'2 c'2 b2*4/2 ~ b4 \finalis
 b'2 ~ b'2 ~ b'2*3/2 ~ b'4 \divisioMaior
 fis'2 d'2*3/2 ~ d'2*3/2 ~ d'4 ~ \divisioMaior
 d'2 ~ d'2*3/2 b2*4/2 ~ b4 \finalis
@@ -192,7 +192,7 @@ r2*4/2 a2*3/2 g4 \divisioMaior
 e2 ~ e2 fis2*4/2 r4 \divisioMaior
 fis2 ~ fis2 e2*4/2 ~ e4 \finalis
 b,2 ~ b,2 e2*3/2 ~ e4 \divisioMaior
-cis2 ~ cis2 d2*4/2 g4 \divisioMaior
+c2 ~ c2 d2*4/2 g4 \divisioMaior
 b,2 a,2 e2*4/2 ~ e4 \finalis
 r2*4/2 fis'2*3/2 e'4 \divisioMaior
 r2 fis2*3/2 e2*3/2 fis4 ~ \divisioMaior
@@ -202,10 +202,10 @@ fis2 ~ fis2*3/2 b,2*3/2 ~ b,4 \divisioMaior
 e2 ~ e2*3/2 ~ e2*4/2 ~ e4 \finalis
 e'2 ~ e'2*3/2 ~ e'2*3/2 r4 \divisioMaior
 r2 fis2 e2*3/2 \divisioMaior
-cis2 ~ cis2*3/2 b,2*4/2 e4 \finalis
+c2 ~ c2*3/2 b,2*4/2 e4 \finalis
 g2 fis2*3/2 e2*3/2 d4 \divisioMaior
 b,2 ~ b,2 e2*3/2 \divisioMaior
-cis2 ~ cis2*3/2 b,2*4/2 e4 \finalis
+c2 ~ c2*3/2 b,2*4/2 e4 \finalis
 d'2 ~ d'2*3/2 b2*3/2 d'4 ~ \divisioMaior
 d'2 r2*3/2 fis2*3/2 g4 \divisioMaior
 b2 ~ b2 ~ b2 ~ b4 \finalis
