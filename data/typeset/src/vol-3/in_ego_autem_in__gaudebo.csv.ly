@@ -39,7 +39,8 @@ E -- go au -- tem
 \set stanza = " * " in Dó -- _ mi -- no _ gau -- dé -- _ bo: 
 et ex -- sul -- tá -- bo _ in De -- _ o Je -- su me -- o: _ 
 De -- us Dó -- mi -- nus 
-for -- ti -- tú -- do _ me -- a. Ps. 
+for -- ti -- tú -- do _ me -- a. 
+\set stanza = "Ps. " 
 Ex -- sul -- tá -- te De -- o ad -- ju -- tó -- ri no -- stro: 
 \set stanza = " * " 
 ju -- bi -- lá -- te De -- o Ja -- cob. 

@@ -40,7 +40,8 @@ In nó -- mi -- ne Je -- su
 cœ -- lé -- sti -- um, ter -- ré -- stri -- um et in -- fer -- nó -- rum: 
 et o -- mnis lin -- gua con -- fi -- te -- á -- tur, 
 qui -- a Dó -- mi -- nus Je -- sus Chri -- stus 
-in gló -- ri -- a est De -- i Pa -- _ _ tris. Ps. 
+in gló -- ri -- a est De -- i Pa -- _ _ tris. 
+\set stanza = "Ps. " 
 Dó -- mi -- ne Dó -- mi -- nus no -- ster: 
 \set stanza = " * " 
 quam ad -- mi -- rá -- bi -- le est no -- men tu -- um in u -- ni -- vér -- sa ter -- ra! 

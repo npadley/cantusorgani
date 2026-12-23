@@ -41,7 +41,8 @@ ju -- bi -- lá -- te De -- o Ja -- cob:
 sú -- mi -- te psal -- _ mum ju -- cún -- dum cum cí -- tha -- ra: 
 cá -- ni -- te in -- í -- ti -- o men -- sis tu -- ba: 
 qui -- a præ -- cé -- ptum in Is -- ra -- el est, 
-et ju -- dí -- ci -- um De -- o Ja -- _ cob. Ps. 
+et ju -- dí -- ci -- um De -- o Ja -- _ cob. 
+\set stanza = "Ps. " 
 Te -- sti -- mó -- ni -- um in Jo -- seph pó -- su -- it il -- lud, cum ex -- í -- ret de ter -- ra Æ -- gý -- pti: 
 \set stanza = " * " 
 lin -- guam, quam non nó -- ve -- rat, au -- dí -- vit. 

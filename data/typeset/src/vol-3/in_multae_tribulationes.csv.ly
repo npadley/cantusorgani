@@ -39,7 +39,8 @@ Mul -- tæ
 \set stanza = " * " tri -- bu -- la -- ti -- ó -- nes ju -- stó -- rum, 
 et de his ó -- mni -- bus li -- be -- rá -- vit e -- os Dó -- mi -- nus: 
 Dó -- mi -- nus cu -- stó -- dit ó -- mni -- a os -- sa e -- ó -- rum: 
-u -- num ex his non con -- te -- ré -- tur. Ps. 
+u -- num ex his non con -- te -- ré -- tur. 
+\set stanza = "Ps. " 
 Be -- ne -- dí -- cam Dó -- mi -- num in o -- mni tém -- po -- re: 
 \set stanza = " * " 
 sem -- per laus e -- jus in o -- re me -- o. 

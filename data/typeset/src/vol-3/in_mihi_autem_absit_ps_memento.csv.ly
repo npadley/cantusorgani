@@ -39,7 +39,8 @@ Mi -- hi au -- tem
 \set stanza = " * " ab -- sit glo -- ri -- á -- ri, 
 ni -- si in cru -- ce Dó -- mi -- ni _ no -- stri Je -- su Chri -- sti, 
 per quem mi -- hi mun -- dus cru -- ci -- fí -- xus est, 
-et e -- _ go mun -- do. _ Ps. 
+et e -- _ go mun -- do. _ 
+\set stanza = "Ps. " 
 Me -- mén -- to Dó -- mi -- ne Da -- vid 
 \set stanza = " * " 
 et o -- mnis man -- su -- e -- tú -- di -- nis e -- jus. 

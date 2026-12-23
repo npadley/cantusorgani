@@ -41,7 +41,8 @@ quó -- ni -- am ú -- ni -- cus et pau -- per sum e -- _ go:
 vi -- de hu -- mi -- _ li -- tá -- _ tem me -- _ am, 
 et la -- bó -- _ rem me -- _ um: 
 et di -- mít -- _ te ó -- mni -- a pec -- cá -- ta me -- _ a, 
-De -- us me -- us. Ps. 
+De -- us me -- us. 
+\set stanza = "Ps. " 
 Ad te Dó -- mi -- ne le -- vá -- vi á -- ni -- mam me -- am: 
 \set stanza = " * " 
 De -- us me -- us, in te con -- fí -- do, non e -- ru -- bé -- scam. 

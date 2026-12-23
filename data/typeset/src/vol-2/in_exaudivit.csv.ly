@@ -39,7 +39,8 @@ Ex -- au -- dí -- vit
 \set stanza = " * " de tem -- plo san -- cto su -- _ o vo -- cem me -- am: 
 et cla -- mor me -- us in con -- spé -- _ ctu e -- jus 
 in -- tro -- í -- _ vit in au -- res e -- _ jus. T.P. 
-Al -- le -- _ lú -- ia, al -- le -- _ _ lú -- ia. Ps. 
+Al -- le -- _ lú -- ia, al -- le -- _ _ lú -- ia. 
+\set stanza = "Ps. " 
 Dí -- li -- gam te Dó -- mi -- ne for -- ti -- tú -- do me -- a: 
 \set stanza = " * " 
 Dó -- mi -- nus fir -- ma -- mén -- tum me -- um, et re -- fú -- gi -- um me -- um, et li -- be -- rá -- tor me -- us. 

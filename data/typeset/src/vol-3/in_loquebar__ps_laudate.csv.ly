@@ -40,7 +40,8 @@ Lo -- qué -- bar
 in con -- spé -- ctu re -- gum, 
 et non con -- fun -- dé -- bar: 
 et me -- di -- tá -- bar in man -- dá -- tis tu -- _ is, _ 
-quæ di -- lé -- _ xi ni -- _ mis. Ps. 
+quæ di -- lé -- _ xi ni -- _ mis. 
+\set stanza = "Ps. " 
 Lau -- dá -- te Dó -- mi -- num o -- mnes gen -- tes, lau -- dá -- te e -- um o -- mnes pó -- pu -- li: 
 \set stanza = " * " 
 quó -- ni -- am con -- fir -- má -- ta est su -- per nos mi -- se -- ri -- cór -- di -- a e -- jus, 

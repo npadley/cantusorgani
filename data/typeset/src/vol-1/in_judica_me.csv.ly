@@ -40,7 +40,8 @@ Ju -- di -- ca me
 et dis -- _ cér -- ne cau -- sam me -- _ am de gen -- te non san -- cta: 
 ab hó -- mi -- ne in -- í -- _ quo et do -- ló -- _ so é -- ri -- pe _ me: 
 qui -- a tu _ es De -- us me -- _ us, 
-et for -- ti -- tú -- _ do _ me -- a. Ps. 
+et for -- ti -- tú -- _ do _ me -- a. 
+\set stanza = "Ps. " 
 E -- mít -- te lu -- cem tu -- am, et ve -- ri -- tá -- tem tu -- am: 
 \set stanza = " * " 
 i -- psa me de -- du -- xé -- runt, et ad -- du -- xé -- runt in mon -- tem san -- ctum tu -- um, et in ta -- ber -- ná -- cu -- la tu -- a. 

@@ -39,7 +39,8 @@ Si in -- i -- qui -- tá -- tes
 \set stanza = " * " ob -- ser -- vá -- ve -- ris Dó -- mi -- ne, 
 Dó -- mi -- ne quis sus -- ti -- né -- bit? 
 qui -- a a -- pud te pro -- pi -- ti -- á -- _ ti -- o est, _ 
-De -- us _ _ Is -- ra -- el. Ps. 
+De -- us _ _ Is -- ra -- el. 
+\set stanza = "Ps. " 
 De pro -- fún -- dis cla -- má -- vi ad te Dó -- mi -- ne: 
 \set stanza = " * " 
 Dó -- mi -- ne ex -- áu -- di vo -- cem me -- am. 

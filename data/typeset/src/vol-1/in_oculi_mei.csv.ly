@@ -41,7 +41,8 @@ qui -- a ip -- se e -- vél -- let de lá -- que -- o pe -- des me -- _ _ os:
 ré -- spi -- _ ce in me, _ 
 et mi -- se -- ré -- re me -- _ _ _ i, 
 quó -- ni -- am ú -- ni -- cus _ _ 
-et pau -- _ _ _ per sum e -- go. Ps. 
+et pau -- _ _ _ per sum e -- go. 
+\set stanza = "Ps. " 
 Ad te Dó -- mi -- ne le -- vá -- vi á -- ni -- mam me -- am: 
 \set stanza = " * " 
 De -- us me -- us, in te con -- fí -- do, non e -- ru -- bé -- scam. 

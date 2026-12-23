@@ -40,7 +40,8 @@ Nunc _ _ sci -- o ve -- re,
 An -- ge -- _ lum su -- _ um: 
 et e -- rí -- pu -- it me de ma -- nu He -- _ ró -- dis, 
 et de _ o -- mni ex -- spe -- cta -- ti -- ó -- ne 
-ple -- _ bis Ju -- dæ -- ó -- rum. Ps. 
+ple -- _ bis Ju -- dæ -- ó -- rum. 
+\set stanza = "Ps. " 
 Dó -- mi -- ne pro -- bá -- sti me, et co -- gno -- ví -- sti me: 
 \set stanza = " * " 
 tu co -- gno -- ví -- sti ses -- si -- ó -- nem me -- am, et re -- súr -- rec -- ti -- ó -- nem me -- am. 

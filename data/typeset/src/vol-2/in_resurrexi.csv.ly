@@ -41,7 +41,8 @@ et ad -- huc te -- cum sum, _ al -- _ le -- lú -- ia:
 po -- su -- í -- sti su -- _ per _ me ma -- num tu -- am, 
 al -- le -- lú -- ia: _ 
 mi -- rá -- _ bi -- lis fa -- _ cta est sci -- én -- ti -- a tu -- a, 
-al -- le -- lú -- ia, _ al -- _ le -- lú -- ia. Ps. 
+al -- le -- lú -- ia, _ al -- _ le -- lú -- ia. 
+\set stanza = "Ps. " 
 Dó -- mi -- ne pro -- bá -- sti me, et co -- gno -- ví -- sti me: 
 \set stanza = " * " 
 tu co -- gno -- ví -- sti ses -- si -- ó -- nem me -- am, et re -- sur -- re -- cti -- ó -- nem me -- am. 

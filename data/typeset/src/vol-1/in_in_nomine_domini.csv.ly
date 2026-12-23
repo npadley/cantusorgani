@@ -41,7 +41,8 @@ cœ -- lé -- sti -- um, ter -- ré -- stri -- um et in -- fer -- nó -- rum:
 qui -- a Dó -- mi -- nus fa -- ctus ob -- é -- di -- ens us -- que ad mor -- tem, 
 mor -- tem au -- tem cru -- _ cis: 
 íd -- e -- o Dó -- mi -- nus Je -- sus Chri -- stus 
-in gló -- ri -- a est De -- i Pa -- _ _ tris. Ps. 
+in gló -- ri -- a est De -- i Pa -- _ _ tris. 
+\set stanza = "Ps. " 
 Dó -- mi -- ne ex -- áu -- di o -- ra -- ti -- ó -- nem me -- am: 
 \set stanza = " * " 
 et cla -- mor me -- us ad te vé -- ni -- at. 

@@ -42,7 +42,8 @@ et E -- lí -- sa -- beth u -- xor tu -- a pá -- ri -- et ti -- bi fí -- li --
 et vo -- cá -- bis no -- men e -- jus Jo -- án -- nem: 
 et e -- _ rit ma -- gnus co -- ram Dó -- mi -- no: 
 et Spí -- ri -- tu San -- cto re -- plé -- bi -- tur ad -- huc ex ú -- te -- ro ma -- tris su -- æ: 
-et mul -- ti in na -- ti -- vi -- tá -- te e -- jus gau -- _ dé -- bunt. Ps. 
+et mul -- ti in na -- ti -- vi -- tá -- te e -- jus gau -- _ dé -- bunt. 
+\set stanza = "Ps. " 
 Dó -- mi -- ne, in vir -- tú -- te tu -- a læ -- tá -- bi -- tur rex: 
 \set stanza = " * " 
 et su -- per sa -- lu -- tá -- re tu -- um ex -- sul -- tá -- bit ve -- he -- mén -- ter. 

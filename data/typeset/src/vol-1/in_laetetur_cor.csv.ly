@@ -39,7 +39,8 @@ Læ -- té -- tur cor _
 \set stanza = " * " quæ -- rén -- ti -- um _ Dó -- mi -- num: 
 quǽ -- ri -- te Dó -- mi -- num, _ 
 et con -- fir -- má -- mi -- ni: 
-quǽ -- ri -- te _ fá -- ci -- em e -- jus _ sem -- per. Ps. 
+quǽ -- ri -- te _ fá -- ci -- em e -- jus _ sem -- per. 
+\set stanza = "Ps. " 
 Con -- fi -- té -- mi -- ni Dó -- mi -- no, et in -- vo -- cá -- te no -- men e -- jus 
 \set stanza = " * " 
 an -- nun -- ti -- á -- te in -- ter gen -- tes ó -- pe -- ra e -- jus. 

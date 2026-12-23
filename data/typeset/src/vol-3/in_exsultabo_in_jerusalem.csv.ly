@@ -43,7 +43,8 @@ E -- léc -- ti me -- _ i non la -- bo -- rá -- bunt fru -- stra, _ _ _
 ne -- que ge -- ne -- rá -- bunt in con -- tur -- ba -- ti -- ó -- _ ne: 
 qui -- a se -- men be -- ne -- di -- ctó -- rum Dó -- mi -- ni est, 
 et ne -- pó -- tes e -- ó -- rum cum e -- _ is. T.P. 
-Al -- le -- lú -- _ ia, al -- le -- lú -- _ ia. Ps. 
+Al -- le -- lú -- _ ia, al -- le -- lú -- _ ia. 
+\set stanza = "Ps. " 
 De -- us áu -- ri -- bus no -- stris au -- dí -- vi -- mus: 
 \set stanza = " * " 
 pa -- tres no -- stri nar -- ra -- vé -- runt o -- pus, quod o -- pe -- rá -- tus es in di -- é -- bus e -- ó -- rum. 

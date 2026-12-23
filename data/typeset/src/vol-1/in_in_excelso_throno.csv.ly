@@ -39,7 +39,8 @@ In ex -- cél -- so thro -- no
 \set stanza = " * " vi -- di se -- _ dé -- re vi -- rum, 
 quem ad -- ó -- _ _ rat mul -- ti -- tú -- do An -- ge -- ló -- _ rum, 
 psal -- lén -- _ _ tes in u -- _ num: 
-ec -- ce cu -- jus im -- pé -- ri -- i no -- men est _ in æ -- tér -- num. Ps. 
+ec -- ce cu -- jus im -- pé -- ri -- i no -- men est _ in æ -- tér -- num. 
+\set stanza = "Ps. " 
 Ju -- bi -- lá -- te De -- o o -- mnis ter -- ra: 
 \set stanza = " * " 
 ser -- ví -- te Dó -- mi -- no in læ -- tí -- ti -- a. 

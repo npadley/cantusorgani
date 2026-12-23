@@ -39,7 +39,8 @@ Ju -- di -- cant
 \set stanza = " * " san -- cti gen -- _ tes, 
 et do -- mi -- nán -- tur pó -- pu -- _ lis: 
 re -- gná -- bit Dó -- mi -- nus De -- us _ il -- ló -- rum 
-in per -- _ pé -- tu -- um. Ps. 
+in per -- _ pé -- tu -- um. 
+\set stanza = "Ps. " 
 Ex -- sul -- tá -- te ju -- sti in Dó -- mi -- no 
 \set stanza = " * " 
 re -- ctos de -- cet col -- lau -- dá -- ti -- o. 

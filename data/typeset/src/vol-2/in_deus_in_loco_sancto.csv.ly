@@ -39,7 +39,8 @@ De -- us
 \set stanza = " * " in lo -- co san -- cto su -- o: 
 De -- us, qui in -- ha -- bi -- tá -- _ _ re fa -- cit un -- á -- ni -- mes in do -- mo: 
 ip -- se da -- bit vir -- tú -- _ _ tem et for -- ti -- tú -- di -- _ nem 
-ple -- _ _ bi _ su -- æ. Ps. 
+ple -- _ _ bi _ su -- æ. 
+\set stanza = "Ps. " 
 Ex -- súr -- gat De -- us, et dis -- si -- pén -- tur in -- i -- mí -- ci e -- jus: 
 \set stanza = " * " 
 et fú -- gi -- ant, qui o -- dé -- runt e -- um, a fá -- ci -- e e -- jus. 

@@ -39,7 +39,8 @@ Cla -- ma -- vé -- runt
 \set stanza = " * " ju -- sti, 
 et Dó -- mi -- nus ex -- au -- dí -- vit e -- os: 
 et ex ó -- mni -- _ bus tri -- bu -- la -- ti -- ó -- ni -- bus e -- ó -- rum _ 
-li -- be -- rá -- _ vit e -- _ _ os. Ps. 
+li -- be -- rá -- _ vit e -- _ _ os. 
+\set stanza = "Ps. " 
 Be -- ne -- dí -- cam Dó -- mi -- num in o -- mni tém -- po -- re, 
 \set stanza = " * " 
 sem -- per laus e -- jus in o -- re me -- o. 

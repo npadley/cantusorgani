@@ -39,7 +39,8 @@ Da pa -- cem,
 \set stanza = " * " Dó -- _ mi -- ne, sus -- ti -- nén -- ti -- bus te, 
 ut pro -- phe -- tæ tu -- _ i fi -- dé -- les in -- ve -- ni -- án -- tur: 
 ex -- áu -- di pre -- ces ser -- vi tu -- i, 
-et ple -- bis _ tu -- _ _ æ Is -- ra -- el. Ps. 
+et ple -- bis _ tu -- _ _ æ Is -- ra -- el. 
+\set stanza = "Ps. " 
 Læ -- tá -- tus sum in his quæ di -- cta sunt mi -- hi: 
 \set stanza = " * " 
 in do -- mum Dó -- mi -- ni í -- bi -- mus. 

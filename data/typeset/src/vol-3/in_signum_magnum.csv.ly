@@ -40,7 +40,8 @@ Si -- gnum ma -- gnum
 mú -- _ li -- er a -- mí -- cta so -- le, _ 
 et lu -- _ na sub pé -- di -- bus e -- jus, 
 et in cá -- pi -- te e -- _ _ jus 
-co -- ró -- na stel -- lá -- rum du -- _ ó -- de -- cim. Ps. 
+co -- ró -- na stel -- lá -- rum du -- _ ó -- de -- cim. 
+\set stanza = "Ps. " 
 Can -- tá -- te Dó -- mi -- no cán -- ti -- cum no -- vum: 
 \set stanza = " * " 
 qui -- a mi -- ra -- bí -- li -- a fe -- cit. 

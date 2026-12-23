@@ -40,7 +40,8 @@ Pu -- er
 et fí -- li -- us da -- tus est no -- bis: 
 cu -- jus im -- pé -- ri -- um su -- per hú -- _ me -- rum e -- _ _ jus: 
 et vo -- cá -- bi -- tur no -- men e -- _ jus, 
-mag -- ni con -- sí -- li -- _ i An -- _ ge -- lus. Ps. 
+mag -- ni con -- sí -- li -- _ i An -- _ ge -- lus. 
+\set stanza = "Ps. " 
 Can -- tá -- te Dó -- mi -- no cán -- ti -- cum no -- vum: 
 \set stanza = " * " 
 qui -- a mi -- ra -- bí -- li -- a fe -- cit. 

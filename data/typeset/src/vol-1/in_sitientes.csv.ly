@@ -38,7 +38,8 @@ chantText = \lyricmode {
 Si -- ti -- én -- tes _ 
 \set stanza = " * " ve -- ní -- te ad a -- _ quas, di -- cit Dó -- mi -- nus: 
 et qui non _ ha -- bé -- tis pré -- ti -- um, 
-vé -- ni -- te, bí -- bi -- te cum læ -- tí -- ti -- a. Ps. 
+vé -- ni -- te, bí -- bi -- te cum læ -- tí -- ti -- a. 
+\set stanza = "Ps. " 
 At -- tén -- di -- te pó -- pu -- le me -- us le -- gem me -- am: 
 \set stanza = " * " 
 in -- cli -- ná -- te au -- rem ve -- stram in ver -- ba o -- ris me -- i. 

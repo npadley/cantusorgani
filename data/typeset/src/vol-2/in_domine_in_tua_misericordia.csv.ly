@@ -40,7 +40,8 @@ Do -- mi -- _ ne,
 spe -- _ rá -- vi: 
 ex -- sul -- tá -- vit cor me -- um in sa -- lu -- tá -- ri _ tu -- _ o: 
 can -- tá -- bo Dó -- mi -- no, 
-qui bo -- _ _ na trí -- _ bu -- it mi -- hi. Ps. 
+qui bo -- _ _ na trí -- _ bu -- it mi -- hi. 
+\set stanza = "Ps. " 
 Us -- que -- quo Dó -- mi -- ne o -- bli -- vi -- scé -- ris me in -- fi -- nem? 
 \set stanza = " * " 
 ús -- que -- quo a -- vér -- tis fá -- ci -- em tu -- am a me? 

@@ -39,7 +39,8 @@ In -- tro -- dú -- xit vos Dó -- mi -- nus
 \set stanza = " * " 
 in ter -- ram flu -- én -- _ tem lac et mel, _ _ al -- le -- _ lú -- ia: 
 et ut lex _ Dó -- mi -- ni sem -- per sit in o -- re ve -- stro, 
-al -- le -- lú -- ia, al -- le -- _ lú -- ia. Ps. 
+al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
+\set stanza = "Ps. " 
 Con -- fi -- té -- mi -- ni Dó -- mi -- no, et in -- vo -- cá -- te no -- men e -- jus: 
 \set stanza = " * " 
 an -- nun -- ti -- á -- te in -- ter gen -- tes ó -- pe -- ra e -- jus. 

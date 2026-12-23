@@ -39,7 +39,8 @@ Di -- gnus est A -- gnus,
 \set stanza = " * " qui oc -- cí -- sus _ est, 
 ac -- cí -- pe -- re vir -- tú -- _ tem et di -- vi -- ni -- tá -- tem, et sa -- pi -- én -- _ ti -- am, et for -- ti -- tú -- _ di -- nem, et ho -- nó -- rem. 
 I -- psi gló -- ri -- _ a et im -- pé -- _ ri -- um 
-in sǽ -- cu -- la sæ -- cu -- ló -- rum. Ps. 
+in sǽ -- cu -- la sæ -- cu -- ló -- rum. 
+\set stanza = "Ps. " 
 De -- us ju -- dí -- ci -- um tu -- um Re -- gi da: 
 \set stanza = " * " 
 et ju -- stí -- ti -- am tu -- am Fí -- li -- o Re -- gis. 

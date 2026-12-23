@@ -41,7 +41,8 @@ po -- tá -- vit e -- os, al -- le -- lú -- ia:
 fir -- má -- _ bi -- tur in il -- lis, 
 et non fle -- cté -- tur, al -- le -- lú -- ia: 
 et ex -- al -- tá -- bit e -- os in æ -- tér -- num, 
-al -- le -- _ lú -- ia, al -- le -- _ _ _ lú -- ia. Ps. 
+al -- le -- _ lú -- ia, al -- le -- _ _ _ lú -- ia. 
+\set stanza = "Ps. " 
 Con -- fi -- té -- mi -- ni Dó -- mi -- no, et in -- vo -- cá -- te no -- men e -- jus: 
 \set stanza = " * " 
 an -- nun -- ti -- á -- te in -- ter gen -- tes ó -- pe -- ra e -- jus. 

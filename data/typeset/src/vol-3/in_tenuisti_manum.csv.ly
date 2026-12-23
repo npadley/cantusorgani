@@ -39,7 +39,8 @@ Te -- nu -- í -- sti
 \set stanza = " * " ma -- num déx -- _ te -- ram me -- am: 
 et in vo -- lun -- tá -- te tu -- a de -- du -- xí -- sti _ me, 
 et cum gló -- ri -- a _ sus -- ce -- _ pí -- sti me. T.P. 
-Al -- le -- lú -- ia, al -- le -- _ lú -- ia. Ps. 
+Al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
+\set stanza = "Ps. " 
 Quam bo -- nus Is -- ra -- el De -- us, 
 \set stanza = " * " 
 his qui re -- cto sunt cor -- de! 

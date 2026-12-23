@@ -39,7 +39,8 @@ Lo -- qué -- tur
 \set stanza = " * " Dó -- mi -- nus pa -- cem in ple -- _ bem su -- am: 
 et su -- per san -- ctos su -- _ os, 
 et in e -- os 
-qui con -- ver -- tún -- _ tur ad _ i -- psum. Ps. 
+qui con -- ver -- tún -- _ tur ad _ i -- psum. 
+\set stanza = "Ps. " 
 Be -- ne -- di -- xí -- sti Dó -- mi -- ne, ter -- ram tu -- am: 
 \set stanza = " * " 
 a -- ver -- tí -- sti ca -- pti -- vi -- tá -- tem Ja -- cob. 

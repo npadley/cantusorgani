@@ -40,7 +40,8 @@ Ju -- di -- ca
 ex -- pú -- gna im -- pu -- gnán -- tes me: 
 ap -- pre -- hén -- de ar -- ma et scu -- tum, 
 et ex -- súr -- ge in ad -- ju -- tó -- ri -- um me -- um, 
-Dó -- mi -- ne, _ _ vir -- tus sa -- lú -- _ tis me -- _ _ æ. Ps. 
+Dó -- mi -- ne, _ _ vir -- tus sa -- lú -- _ tis me -- _ _ æ. 
+\set stanza = "Ps. " 
 Ef -- fún -- de frá -- me -- am, et con -- clú -- de ad -- vér -- sus e -- os qui per -- se -- quún -- tur me: 
 \set stanza = " * " 
 dic á -- ni -- mæ me -- æ: Sa -- lus tu -- a e -- go sum. 

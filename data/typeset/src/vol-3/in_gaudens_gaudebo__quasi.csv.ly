@@ -40,7 +40,8 @@ Gau -- dens gau -- dé -- _ bo
 et ex -- sul -- tá -- bit á -- _ ni -- ma me -- a in De -- o me -- o: 
 qui -- a ín -- du -- it me ve -- sti -- mén -- _ _ tis sa -- lú -- tis, _ _ 
 et in -- du -- mén -- to ju -- stí -- _ ti -- æ cir -- cúm -- _ de -- dit me, 
-qua -- si spon -- sam or -- ná -- tam mo -- ní -- li -- bus su -- is. Ps. 
+qua -- si spon -- sam or -- ná -- tam mo -- ní -- li -- bus su -- is. 
+\set stanza = "Ps. " 
 Ex -- al -- tá -- bo te, Dó -- mi -- ne, quó -- ni -- am su -- sce -- pí -- sti me: 
 \set stanza = " * " 
 nec de -- le -- ctá -- sti in -- i -- mí -- cos me -- os su -- per me. 

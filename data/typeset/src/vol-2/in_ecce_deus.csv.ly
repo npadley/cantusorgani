@@ -40,7 +40,8 @@ Ec -- ce De -- _ us
 et Dó -- mi -- nus sus -- cé -- ptor est á -- ni -- mæ me -- _ æ: 
 a -- vér -- te ma -- _ la in -- i -- mí -- cis me -- is, 
 in ve -- ri -- tá -- te tu -- a di -- spér -- de il -- los, _ _ 
-pro -- té -- ctor me -- _ us Dó -- mi -- ne. Ps. 
+pro -- té -- ctor me -- _ us Dó -- mi -- ne. 
+\set stanza = "Ps. " 
 De -- us in nó -- mi -- ne tu -- o sal -- vum me fac: 
 \set stanza = " * " 
 et in vir -- tú -- te tu -- a jú -- di -- ca me. 

@@ -41,7 +41,8 @@ et non af -- fli -- cti -- _ ó -- nis:
 in -- vo -- cá -- _ bi -- tis me, 
 et e -- go ex -- áu -- di -- am _ vos: 
 et re -- dú -- cam ca -- pti -- vi -- tá -- tem ve -- _ stram 
-de cun -- ctis _ lo -- cis. Ps. 
+de cun -- ctis _ lo -- cis. 
+\set stanza = "Ps. " 
 Be -- ne -- di -- xí -- sti Dó -- mi -- ne ter -- ram tu -- am: 
 \set stanza = " * " 
 a -- ver -- tí -- sti ca -- pti -- vi -- tá -- tem Ja -- cob. 

@@ -40,7 +40,8 @@ Be -- ne -- di -- ci -- te Dó -- mi -- num
 po -- tén -- tes vir -- tú -- te, 
 qui fá -- _ ci -- tis ver -- bum e -- jus, 
 ad au -- di -- én -- dam _ vo -- cem ser -- mó -- _ num e -- jus. T.P. 
-Al -- le -- _ lú -- ia, al -- le -- _ lú -- ia. Ps. 
+Al -- le -- _ lú -- ia, al -- le -- _ lú -- ia. 
+\set stanza = "Ps. " 
 Bé -- ne -- dic á -- ni -- ma me -- a Dó -- mi -- no: 
 \set stanza = " * " 
 et ó -- mni -- a quæ in -- tra me sunt, nó -- mi -- ni san -- cto e -- jus. 

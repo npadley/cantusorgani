@@ -40,7 +40,8 @@ In ser -- mó -- _ _ ni -- bus
 sol il -- lú -- mi -- nans per ó -- mni -- a re -- spé -- xit, 
 et gló -- ri -- a Dó -- mi -- ni 
 ple -- num est o -- _ pus e -- _ _ _ jus. T.P. 
-Al -- le -- lú -- ia, _ _ al -- le -- lú -- ia. Ps. 
+Al -- le -- lú -- ia, _ _ al -- le -- lú -- ia. 
+\set stanza = "Ps. " 
 Can -- tá -- te Dó -- mi -- no cán -- ti -- cum no -- vum: 
 \set stanza = " * " 
 can -- tá -- te Dó -- mi -- no o -- mnis ter -- ra. 

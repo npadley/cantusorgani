@@ -39,7 +39,8 @@ Ro -- rá -- te
 \set stanza = " * " cœ -- _ li dé -- su -- per, 
 et nu -- bes plu -- ant ju -- _ _ stum: 
 a -- pe -- ri -- á -- tur ter -- ra, 
-et gér -- mi -- net Sal -- va -- tó -- rem. Ps. 
+et gér -- mi -- net Sal -- va -- tó -- rem. 
+\set stanza = "Ps. " 
 Cœ -- li e -- nár -- rant gló -- ri -- am De -- i: 
 \set stanza = " * " 
 et ó -- pe -- ra má -- nu -- um e -- jus an -- nún -- ti -- at fir -- ma -- mén -- tum. 

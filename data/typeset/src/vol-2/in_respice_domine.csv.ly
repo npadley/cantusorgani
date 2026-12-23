@@ -40,7 +40,8 @@ Re -- spi -- ce,
 et á -- _ ni -- mas páu -- pe -- rum tu -- ó -- rum ne de -- re -- lín -- quas in fi -- nem: 
 ex -- súr -- ge Dó -- mi -- ne, 
 et jú -- di -- ca cau -- _ sam tu -- am: 
-et ne o -- bli -- vis -- cá -- _ ris vo -- _ _ ces quæ -- rén -- _ ti -- um te. Ps. 
+et ne o -- bli -- vis -- cá -- _ ris vo -- _ _ ces quæ -- rén -- _ ti -- um te. 
+\set stanza = "Ps. " 
 Ut quid De -- us re -- pu -- lí -- sti in fi -- nem: 
 \set stanza = " * " 
 i -- rá -- tus est fu -- ror tu -- us su -- per o -- ves pá -- scu -- æ tu -- æ? 

@@ -40,7 +40,8 @@ Ju -- bi -- lá -- te De -- o
 psal -- mum _ _ dí -- ci -- te nó -- mi -- ni e -- jus, 
 al -- le -- _ _ lú -- ia: 
 da -- te gló -- ri -- am lau -- di e -- jus, 
-al -- le -- lú -- ia, _ al -- le -- lú -- ia, al -- le -- _ lú -- ia. Ps. 
+al -- le -- lú -- ia, _ al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
+\set stanza = "Ps. " 
 Dí -- ci -- te De -- o, quam ter -- ri -- bí -- li -- a sunt ó -- pe -- ra tu -- a, Dó -- mi -- ne! 
 \set stanza = " * " 
 in mul -- ti -- tú -- di -- ne vir -- tú -- tis tu -- æ men -- ti -- én -- tur ti -- bi in -- i -- mí -- ci tu -- i. 

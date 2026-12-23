@@ -39,7 +39,8 @@ Di -- lé -- cti -- o De -- i
 \set stanza = " * " ho -- no -- rá -- bi -- lis sa -- pi -- én -- ti -- a: _ 
 qui -- bus au -- tem ap -- pa -- rú -- e -- rit in vi -- su, 
 dí -- li -- gunt e -- _ am in vi -- si -- ó -- ne, et in a -- gni -- ti -- ó -- ne 
-ma -- gná -- li -- um su -- ó -- rum. Ps. 
+ma -- gná -- li -- um su -- ó -- rum. 
+\set stanza = "Ps. " 
 Quam di -- lé -- cta ta -- ber -- ná -- cu -- la tu -- a, Dó -- mi -- ne vir -- tú -- tum! 
 \set stanza = " * " 
 con -- cu -- pí -- scit, et dé -- fi -- cit á -- ni -- ma me -- a in á -- tri -- a Dó -- mi -- ni. 

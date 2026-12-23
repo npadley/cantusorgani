@@ -39,7 +39,8 @@ Con -- fes -- si -- o
 \set stanza = " * " et pul -- chri -- _ tú -- _ do _ 
 in con -- spé -- _ _ ctu e -- jus: _ 
 sán -- cti -- as et ma -- gni -- fi -- cén -- _ ti -- a _ _ 
-in san -- cti -- fi -- cá -- ti -- ó -- _ ne e -- jus. Ps. 
+in san -- cti -- fi -- cá -- ti -- ó -- _ ne e -- jus. 
+\set stanza = "Ps. " 
 Can -- tá -- te Dó -- mi -- no cán -- ti -- cum no -- vum: 
 \set stanza = " * " 
 can -- tá -- te Dó -- mi -- no o -- mnis ter -- ra. 

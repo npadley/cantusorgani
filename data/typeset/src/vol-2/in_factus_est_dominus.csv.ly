@@ -39,7 +39,8 @@ Fa -- ctus est
 \set stanza = " * " Dó -- mi -- nus pro -- té -- ctor me -- _ us, 
 et e -- dú -- xit me in la -- ti -- tú -- di -- nem: 
 sal -- vum me fe -- cit, 
-quó -- ni -- am _ vó -- _ _ lu -- it me. Ps. 
+quó -- ni -- am _ vó -- _ _ lu -- it me. 
+\set stanza = "Ps. " 
 Dí -- li -- gam te Dó -- mi -- ne for -- ti -- tú -- do me -- a: 
 \set stanza = " * " 
 Dó -- mi -- nus fir -- ma -- mén -- tum me -- um, et re -- fú -- gi -- um me -- um, et li -- be -- rá -- tor me -- us. 

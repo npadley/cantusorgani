@@ -41,7 +41,8 @@ in má -- ni -- bus do -- mi -- nó -- rum su -- _ ó -- rum:
 i -- ta ó -- cu -- li no -- stri ad Dó -- mi -- num De -- um no -- _ _ strum, 
 do -- nec mi -- se -- re -- á -- tur no -- bis: _ 
 mi -- se -- ré -- re no -- bis Dó -- mi -- ne, _ _ _ 
-mi -- se -- ré -- re no -- _ bis. Ps. 
+mi -- se -- ré -- re no -- _ bis. 
+\set stanza = "Ps. " 
 Ad te le -- vá -- vi ó -- cu -- los me -- os: 
 \set stanza = " * " 
 qui há -- bi -- tas in cœ -- lis. 

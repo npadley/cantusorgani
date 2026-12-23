@@ -41,7 +41,8 @@ et mi -- se -- ri -- cór -- di -- æ tu -- æ,
 quæ a sǽ -- cu -- lo sunt: 
 ne un -- quam do -- mi -- nén -- tur no -- bis i -- ni -- mí -- ci no -- _ stri: 
 lí -- be -- ra nos De -- us Is -- ra -- el 
-ex ó -- mni -- bus _ _ _ an -- gú -- _ sti -- is no -- _ _ stris. Ps. 
+ex ó -- mni -- bus _ _ _ an -- gú -- _ sti -- is no -- _ _ stris. 
+\set stanza = "Ps. " 
 Ad te Dó -- mi -- ne le -- vá -- vi á -- ni -- mam me -- am: 
 \set stanza = " * " 
 De -- us me -- us in te con -- fí -- do, non e -- ru -- bé -- scam. 

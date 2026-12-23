@@ -39,7 +39,8 @@ Spi -- ri -- tus Dó -- mi -- ni
 \set stanza = " * " su -- per me: _ 
 pro -- pter quod _ un -- xit me: _ _ 
 e -- van -- ge -- li -- zá -- _ _ _ re pau -- pé -- ri -- bus mi -- sit me, _ 
-sa -- ná -- _ re con -- trí -- tos cor -- _ _ de. Ps. 
+sa -- ná -- _ re con -- trí -- tos cor -- _ _ de. 
+\set stanza = "Ps. " 
 At -- tén -- di -- te pó -- pu -- le me -- us le -- gem me -- am: 
 \set stanza = " * " 
 in -- cli -- ná -- te au -- rem ve -- stram in ver -- ba o -- ris me -- i. 

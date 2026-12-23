@@ -39,7 +39,8 @@ Po -- _ pu -- lus Si -- on,
 \set stanza = " * " 
 ec -- ce Dó -- _ mi -- nus vé -- ni -- _ et ad _ sal -- ván -- das gen -- tes: 
 et au -- dí -- tam fá -- ci -- et Dó -- mi -- nus _ gló -- ri -- _ am vo -- cis su -- æ, 
-in læ -- tí -- ti -- a _ cor -- dis _ ve -- stri. Ps. 
+in læ -- tí -- ti -- a _ cor -- dis _ ve -- stri. 
+\set stanza = "Ps. " 
 Qui re -- gis Is -- ra -- el, in -- tén -- de: 
 \set stanza = " * " 
 qui de -- dú -- cis vel -- ut o -- vem Jo -- seph. 

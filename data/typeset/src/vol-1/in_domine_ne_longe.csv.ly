@@ -40,7 +40,8 @@ Do -- mi -- ne,
 au -- xí -- li -- um tu -- _ um a me, 
 ad de -- fen -- si -- ó -- nem me -- am _ á -- spi -- ce: 
 lí -- be -- ra me _ _ _ de o -- re le -- ó -- nis, 
-et a cór -- ni -- bus u -- ni -- cor -- nu -- ó -- rum hu -- mi -- li -- tá -- tem _ me -- _ am. Ps. 
+et a cór -- ni -- bus u -- ni -- cor -- nu -- ó -- rum hu -- mi -- li -- tá -- tem _ me -- _ am. 
+\set stanza = "Ps. " 
 De -- us, De -- us me -- us, ré -- spi -- ce in me, 
 \set stanza = " * " 
 qua -- re me de -- re -- li -- quí -- sti? lon -- ge a sa -- lú -- te me -- a ver -- ba de -- li -- ctó -- rum me -- ó -- rum. _ 
