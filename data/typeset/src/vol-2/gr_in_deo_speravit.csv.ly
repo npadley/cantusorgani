@@ -92,7 +92,7 @@ d'2 c'2*4/2 d'2 ~ d'2*4/2 ees'2*3/2 d'2*3/2 ees'2 ~ ees'2 f'2*3/4 c'2*3/2 ~ c'2*
 }
 
 tenorMusic = {
-aes4 a2*3/2 g4 ~ \divisioMinima
+aes4 ~ aes2*3/2 g4 ~ \divisioMinima
 g4 ~ g2*3/2 bes2 ~ bes2 g2 f2*4/2 ees2 \divisioMaior
 g2 ~ g2 aes2 g2 f2*4/2 ~ f2 ees2*3/2 g2 ~ \divisioMaior
 g2*3/2 bes2 ~ bes2 ees4 ~ \divisioMinima

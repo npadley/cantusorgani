@@ -84,7 +84,7 @@ c'2*5/4 bes2*3/2 ~ bes2*5/4 ~ bes2*3/2 c'2*3/4 bes2*4/2 ~ bes2 a4 \finalis
 bes2*7/4 d'2*3/2 c'2 bes2*4/2 ~ bes2 c'2*3/2 ~ \divisioMaior
 c'2 bes2*4/2 c'2*5/2 bes2*9/4 ~ bes2*9/4 aes2*4/2 bes2 ~ \divisioMaxima
 bes4 ~ bes2*3/2 ~ bes2*4/2 a2*3/4 bes2*9/4 c'2*4/2 bes2*7/2 \divisioMinima
-c'2*3/2 d'2*3/2 c'2*5/4 bes2 aes2*5/4 a2*3/2 bes2 g4 \divisioMaior
+c'2*3/2 d'2*3/2 c'2*5/4 bes2 aes2*5/4 ~ aes2*3/2 bes2 g4 \divisioMaior
 bes2*3/2 ~ bes2*4/2 c'2*5/2 bes2*4/2 ~ \divisioMinima
 bes2*4/2 a2*3/4 bes2*5/2 ~ bes2*3/2 c'2*3/4 a2*3/2 g2*3/2 bes2 a4 bes2*4/2 ~ bes2*9/4 ~ bes2*4/2 ~ bes2 ~ bes2 a4 \finalis
 }

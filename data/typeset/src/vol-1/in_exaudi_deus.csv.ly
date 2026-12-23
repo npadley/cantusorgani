@@ -95,7 +95,7 @@ bes2 ~ bes2 ~ bes2*3/2 ~ bes2 ~ bes2*6/2 ~ bes2 ~ \divisioMaior
 bes2*4/2 a2 bes4 ~ \divisioMinima
 bes2 ~ bes2 ~ bes2*4/2 ~ bes2*5/2 aes4 g4 \divisioMaxima
 r4 a2 bes2*3/2 ~ bes2 ~ bes2*4/2 \divisioMaior
-g2*3/2 ~ g2 c'2*5/2 bes2 aes2*3/2 aes2*6/2 g2 \finalis
+g2*3/2 ~ g2 c'2*5/2 bes2 aes2*3/2 ~ aes2*6/2 g2 \finalis
 ees'2 ~ ees'2*5/2 d'2*4/2 c'2 g2 \divisioMaxima
 bes2*3/2 ~ bes2*8/2 ~ bes2 ~ \divisioMinima
 bes2*6/2 ~ bes2 ~ bes2 ~ bes2 ees'2*3/2 ~ ees'2*3/2 d'2*3/2 ~ \divisioMinima

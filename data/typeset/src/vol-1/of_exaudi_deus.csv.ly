@@ -71,7 +71,7 @@ bes4 ~ bes2 ~ bes2*4/2 ~ bes2*3/4 ~ bes2*3/2 ~ bes2 ~ \divisioMinima
 bes2*3/2 ~ bes2*3/2 ~ bes2*4/2 ~ bes2 ~ bes2*3/2 ~ bes2*5/2 a2 ~ a2*4/2 bes4 a4 \divisioMaxima
 bes2*3/2 ~ bes2*3/2 ~ bes2*4/2 c'2*3/2 bes4 ~ \divisioMinima
 bes2*4/2 ~ bes2*3/2 ~ bes2 ~ bes2*3/4 ~ bes2*3/2 c'2*4/2 a2*3/2 bes2*4/2 d'2 \divisioMaxima
-a4 c'2 bes2*5/2 ~ bes2 aes2*3/4 a2*4/2 \divisioMinima
+a4 c'2 bes2*5/2 ~ bes2 aes2*3/4 ~ aes2*4/2 \divisioMinima
 bes2 ~ bes2*9/4 ~ bes2*3/2 ~ bes2 ~ bes2*4/2 ~ \divisioMaior
 bes2*3/2 ~ bes2*4/2 c'2*4/2 bes2 ~ bes2*4/2 ~ bes2 ~ bes2*3/2 a4 \finalis
 }

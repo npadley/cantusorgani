@@ -93,11 +93,11 @@ c'2*7/4 ~ c'2*4/2 d'2*4/2 ~ d'2 c'2 bes2*3/2 g2*4/2 ~ g4 \finalis
 }
 
 tenorMusic = {
-r2 ees2*4/2 ~ ees2*4/2 ~ ees2*7/4 ~ ees2*3/2 d4 f2*4/2 ~ f2*5/2 g2 f2*3/4 bes2*3/2 ~ bes2 c'2 aes4 a2 ~ a2*4/2 ~ a2 g4 ~ \divisioMaxima
+r2 ees2*4/2 ~ ees2*4/2 ~ ees2*7/4 ~ ees2*3/2 d4 f2*4/2 ~ f2*5/2 g2 f2*3/4 bes2*3/2 ~ bes2 c'2 aes4 ~ aes2 ~ aes2*4/2 ~ aes2 g4 ~ \divisioMaxima
 g2 ees2 d2 g2*5/4 a2 g2 ~ g2*3/2 ~ \divisioMinima
 g2*4/2 bes2*3/2 a2 g2*7/4 f2*4/2 ~ \divisioMinima
 f4 g2 bes2*3/2 ~ bes2 ~ bes2*3/2 c'2*6/2 bes2*3/2 ~ bes2*4/2 ~ bes2*3/2 ~ bes2*3/2 ~ bes2*3/2 \divisioMinima
-a4 g2*3/2 f2*3/2 g2*3/4 ~ g2 bes2*3/2 ~ bes4 ~ bes2*3/2 g2 c'2 ~ c'2*5/2 bes2 ~ bes2*3/4 ~ bes2*3/2 ~ bes2 c'2*3/2 ~ c'2 aes2 ~ aes2*6/2 a2 g4 \divisioMaxima
+a4 g2*3/2 f2*3/2 g2*3/4 ~ g2 bes2*3/2 ~ bes4 ~ bes2*3/2 g2 c'2 ~ c'2*5/2 bes2 ~ bes2*3/4 ~ bes2*3/2 ~ bes2 c'2*3/2 ~ c'2 aes2 ~ aes2*6/2 ~ aes2 g4 \divisioMaxima
 r4 bes2*4/2 a2 g2 ~ g2*3/2 f2*4/2 bes2*3/2 c'2*3/2 bes4 ~ \divisioMaior
 bes4 ~ bes2*7/4 g2*4/2 f2*3/2 g4 ~ g2*4/2 ~ g4 ~ \divisioMaxima
 g2 ~ g2 a2 bes4 ~ \divisioMinima

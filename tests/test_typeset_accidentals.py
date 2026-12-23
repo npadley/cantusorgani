@@ -2,11 +2,15 @@
 
 LilyPond note names are absolute: a plain `b` under two flats prints a natural.
 Several transcriptions once had every lower voice written that way.
+
+The book prints an accidental once and ties the note on, so a note repeated at
+the same pitch keeps it. Many transcriptions dropped it from the second note.
 """
 
 from __future__ import annotations
 
 import re
+from itertools import pairwise
 from pathlib import Path
 
 import pytest
@@ -75,3 +79,43 @@ def test_typeset_sources_lower_voices_honour_key_signature() -> None:
         and (name := path.relative_to(SRC).as_posix())
     }
     assert bad == PRINTED_NATURALS
+
+
+STEP = re.compile(r"(?<![\\\w#'])([a-gr])(isis|eses|is|es|s)?([,']*)(?=\d)")
+
+
+def dropped_accidentals(text: str) -> list[str]:
+    """Consecutive lower-voice notes on one line or space that disagree on the accidental."""
+    found = []
+    for voice in ("alto", "tenor", "bass"):
+        block = re.search(rf"^{voice}Music\s*=\s*\{{(.*?)^\s*\}}", text, re.DOTALL | re.MULTILINE)
+        notes = STEP.findall(re.sub(r"%.*", "", block[1])) if block else []
+        found += [
+            f"{voice}: {''.join(a)} {''.join(b)}"
+            for a, b in pairwise(notes)
+            if a[0] == b[0] != "r" and a[2] == b[2] and a[1] != b[1]
+        ]
+    return found
+
+
+@pytest.mark.parametrize(
+    ("notes", "expected"),
+    [
+        ("aes2 a2", ["tenor: aes a"]),
+        ("aes2 ~ aes2", []),
+        ("aes2 a,2", []),
+        ("aes2 r2 a2", []),
+        ("bes2 \\divisioMaior b4", ["tenor: bes b"]),
+    ],
+)
+def test_dropped_accidentals_repeated_note_finds_change(notes: str, expected: list[str]) -> None:
+    assert dropped_accidentals(f"tenorMusic = {{\n{notes}\n}}\n") == expected
+
+
+def test_typeset_sources_repeated_notes_keep_accidental() -> None:
+    bad = {
+        path.relative_to(SRC).as_posix(): found
+        for path in SRC.rglob("*.ly")
+        if (found := dropped_accidentals(path.read_text(encoding="utf-8")))
+    }
+    assert bad == {}

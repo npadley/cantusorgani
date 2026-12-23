@@ -64,7 +64,7 @@ f'4 ~ f'2*4/2 d'2*4/2 ~ d'2 ~ d'2*4/2 c'2 e'2 d'2 ~ d'2*4/2 c'2 \finalis
 tenorMusic = {
 r4 f'2 ~ f'2 e'4 \divisioMinima
 c'2 ~ c'2*5/2 ~ c'2*3/2 ~ c'4 ~ \divisioMinima
-c'4 ~ c'2 ~ c'2 bes2 g2*4/2 a2*3/2 f4 ~ f2*5/2 g2 a2 bes2 d'2 ~ d'4 c'2*4/2 d'2*4/2 ~ d'2 ~ d'2*4/2 bes2*4/2 c'2*3/2 ~ c'2*4/2 ~ c'2*4/2 bes2 g2*4/2 ~ g2 ~ g2 a2 bes2*4/2 b4 a4 \finalis
+c'4 ~ c'2 ~ c'2 bes2 g2*4/2 a2*3/2 f4 ~ f2*5/2 g2 a2 bes2 d'2 ~ d'4 c'2*4/2 d'2*4/2 ~ d'2 ~ d'2*4/2 bes2*4/2 c'2*3/2 ~ c'2*4/2 ~ c'2*4/2 bes2 g2*4/2 ~ g2 ~ g2 a2 bes2*4/2 ~ bes4 a4 \finalis
 }
 
 bassMusic = {

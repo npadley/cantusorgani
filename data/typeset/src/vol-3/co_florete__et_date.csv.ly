@@ -72,7 +72,7 @@ f2 ~ f2*7/2 e2 g2*3/2 f2 \finalis
 }
 
 bassMusic = {
-d2 ~ d2*4/2 ~ d2 ~ d2*7/2 c2 bes,2*3/2 b,2 d2*3/2 ~ \divisioMaior
+d2 ~ d2*4/2 ~ d2 ~ d2*7/2 c2 bes,2*3/2 ~ bes,2 d2*3/2 ~ \divisioMaior
 d2 ~ d2*7/2 ~ d2*3/2 ~ d2 e2*3/2 ~ \divisioMaior
 e4 ~ e2 d2*4/2 ~ d2 ~ d2*3/2 ~ d2 ~ d2*3/2 ~ \divisioMaior
 d2 a2*3/2 ~ a2*3/2 bes2*6/2 c'2*5/2 \divisioMaior

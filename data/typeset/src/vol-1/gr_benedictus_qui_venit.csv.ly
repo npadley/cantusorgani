@@ -118,7 +118,7 @@ g2 ~ g2*5/2 ~ g2*5/2 f2 ~ f4 \divisioMaior
 c2*4/2 ~ c2*4/2 bes,2*3/2 ~ \divisioMinima
 bes,2*4/2 ~ bes,2*5/2 c2*3/2 g2 ~ g4 \divisioMaxima
 g,2*4/2 ~ g,2 ~ g,2*3/2 ~ g,2*3/2 bes,2*3/2 ~ bes,2 a,2*3/2 \divisioMaior
-bes,2 ~ bes,2*3/2 ~ bes,4 aes,2 aes,2*3/2 g,2 ~ g,2*3/2 ~ \divisioMinima
+bes,2 ~ bes,2*3/2 ~ bes,4 aes,2 ~ aes,2*3/2 g,2 ~ g,2*3/2 ~ \divisioMinima
 g,2*4/2 bes,2*7/4 d2*4/2 ~ d2*3/2 \divisioMinima
 c2*4/2 bes,2 ~ bes,2 ees2 ~ ees4 \finalis
 r2 d'2 c'2*3/2 g2 ~ g2*3/4 ~ g2 ~ g4 \divisioMinima

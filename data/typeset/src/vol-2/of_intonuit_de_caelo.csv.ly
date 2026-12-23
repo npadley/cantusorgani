@@ -85,9 +85,9 @@ f4 ~ f2 c2*5/2 ees2 ~ \divisioMinima
 ees4 bes,2*3/2 ~ bes,2 f2*3/2 ~ f2 ees2*3/2 des2*3/2 ~ des2*3/2 c2*7/4 ~ c2*3/2 ~ c2*3/2 ~ c2*4/2 ~ c2 \divisioMaxima
 r2 des2 ~ des2*3/2 c2*4/2 ~ c2 \divisioMaior
 f2 ~ f2 ~ f2 des2*4/2 ~ des2 c2 ~ c2*5/2 f2*6/2 ~ f2 \divisioMaxima
-c2*3/2 des2*6/2 d2*5/2 ees2*4/2 ~ ees2*4/2 c2*4/2 f2 ~ \divisioMaior
+c2*3/2 des2*6/2 ~ des2*5/2 ees2*4/2 ~ ees2*4/2 c2*4/2 f2 ~ \divisioMaior
 f4 ees2*4/2 c2*7/2 ~ c2*4/2 ees2 ~ ees2 ~ \divisioMinima
-ees4 des2*3/2 d2*3/2 c2*4/2 ~ c2 \finalis
+ees4 des2*3/2 ~ des2*3/2 c2*4/2 ~ c2 \finalis
 }
 
 voiceLines = {
