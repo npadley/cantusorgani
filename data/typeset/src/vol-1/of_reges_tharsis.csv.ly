@@ -51,16 +51,16 @@ chantMusic = {
  g'4 ( bes'4) bes'4 ( bes'4 bes'4) d''4 ( c''4 bes'4) bes'4 ( a'4 g'4) g'4 ( bes'4 a'4 g'4 bes'4) \divisioMaior \forceBreak
 
  ees'4 ( f'4 g'4) c''4 ( bes'4 a'4) bes'4 ( a'4) ~ a'4 ( g'4 a'4) a'4 ( g'4)  ees'4 ( g'4) aes'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4 f'4) f'4 ( ees'4) \divisioMaxima
- g'4 f'4 f'4 ( g'4 a'4) ~ a'4 ( g'4) f'4 ( g'4 \forceBreak
-) bes'4 ( bes'4 g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \divisioMinima
+ g'4 f'4 f'4 ( g'4 a'4) ~ a'4 ( g'4) f'4 ( g'4 ) \forceBreak
+bes'4 ( bes'4 g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \divisioMinima
  ees'4 ( f'4) g'4 bes'4 ( c''4 a'4) bes'4 ( g'4 f'4.) bes'4 ( c''4 a'4) bes'4 ( g'4 f'4) ~ f'4 ( ees'4) \divisioMaior
- g'4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( c''4) c''4 bes'4 ( bes'4 bes'4) bes'4 ( c''4) d''4 ( c''4 bes'4 a'4 \forceBreak
-) bes'4 ( a'4 g'4 a'4) a'4 ( g'4) \divisioMaxima
+ g'4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( c''4) c''4 bes'4 ( bes'4 bes'4) bes'4 ( c''4) d''4 ( c''4 bes'4 a'4 ) \forceBreak
+bes'4 ( a'4 g'4 a'4) a'4 ( g'4) \divisioMaxima
  bes'4 ( g'4) bes'4 bes'4 ( c''4) c''4. bes'4 ( c''4 bes'4) ~ bes'4 ( f'4) g'4 ( bes'4 a'4) bes'4 ( a'4) bes'4 ( c''4 a'4) bes'4 ( g'4 ees'4) \divisioMaior
  ees'4 ( g'4) g'4 ( f'4) g'4 \forceBreak
  bes'4 ( bes'4 bes'4) g'4 ( f'4) f'4 ( a'4 g'4 f'4) g'4 ( f'4) f'4 \divisioMaxima
- g'4 bes'4 ( c''4 bes'4) bes'4 ( bes'4) f'4 ( g'4) a'4 ( g'4) g'4 bes'4 ( c''4 bes'4) ~ bes'4 ( bes'4) f'4 ( g'4 \forceBreak
-) a'4 ( g'4) \divisioMaior
+ g'4 bes'4 ( c''4 bes'4) bes'4 ( bes'4) f'4 ( g'4) a'4 ( g'4) g'4 bes'4 ( c''4 bes'4) ~ bes'4 ( bes'4) f'4 ( g'4 ) \forceBreak
+a'4 ( g'4) \divisioMaior
  g'4 ( bes'4) c''4 ( bes'4)  g'4 bes'4 ( bes'4 g'4) aes'4 ( f'4) ees'4 ( f'4) g'4 ( bes'4 g'4)  f'4 ( aes'4 g'4 f'4) g'4 ( ees'4) ees'4 \finalis
 
 }

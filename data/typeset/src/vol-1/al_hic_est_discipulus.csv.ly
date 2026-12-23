@@ -46,8 +46,8 @@ te -- sti -- mó -- ni -- um
 chantMusic = {
 \tieDown  e'4 fis'4 a'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( a'4) b'4 ( gis'4) ~ gis'4 ( fis'4) \divisioMinima
  e'4 fis'4 a'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( a'4) b'4 ( gis'4) ~ gis'4 ( fis'4) \divisioMinima
- a'4. b'4 ( cis''4 b'4 \forceBreak
-) e'4 ( fis'4) a'4 ( fis'4) a'4. gis'4 ( a'4 e'4) a'4 ( a'4) ~ a'4 ( fis'4 gis'\prall a'4 fis'4) \finalis
+ a'4. b'4 ( cis''4 b'4 ) \forceBreak
+e'4 ( fis'4) a'4 ( fis'4) a'4. gis'4 ( a'4 e'4) a'4 ( a'4) ~ a'4 ( fis'4 gis'\prall a'4 fis'4) \finalis
  fis'4 ( e'4) fis'4 ( gis'\prall a'4 b'4) cis''4 ( b'4) ~ b'4 ( a'4 b'4) b'4. a'4 ( a'4) fis'4 ( gis'4 fis'4) \divisioMinima \forceBreak
 
  fis'4 fis'4 ( gis'4) fis'4 fis'4 fis'4 a'4 ( a'4) b'4 ( cis''4 a'4 fis'4) b'4 ( a'4 gis'4 e'4 fis'4.) a'4 ( fis'4 a'4) ~ a'4 ( fis'4) gis'4 ( e'4) e'4 \divisioMaxima

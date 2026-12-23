@@ -3,11 +3,11 @@
 \include "noh2.ily"
 
 
-%Page reference: page iii.6
+%Page reference: page iii.239
 %(volume.page)
 
 global = {
- \key c \dorian
+ \key b \dorian
  \cadenzaOn 
 }
 
@@ -45,21 +45,21 @@ pro -- ptér -- e -- _ a _ pó -- pu -- li _ _ con -- fi -- te -- bún -- tur
 \set stanza = " * " ti -- bi. _ _ _ _ }
 
 chantMusic = {
-\tieDown   c'4 ees'4 ( ees'4) ees'4 ( g'4 ees'4 g'4) g'4 f'4 ( f'4) f'4 ( ees'4) \divisioMinima
- g'4  aes'4 g'4 ( f'4.) g'4 ( aes'4 g'4 ees'4.) f'4 ( g'4 ees'4 c'4.) d'4. c'4 ( d'4 bes4) ees'4 ( f'4) g'4 ( f'4) ~ f'4 ( ees'4) \divisioMaior
- bes'4 ( bes'4 c''4) bes'4 ( g'4) bes'4 ( \once \tweak #'font-size #-4 c'' ) bes'4  bes'4 ( g'4 aes'4) g'4 ( f'4 aes'4 g'4 f'4) c''4. bes'4 ( c''4 bes'4 ees'4.) f'4 ( g'4) bes'4 ( aes'4) ~ aes'4 ( g'4) \divisioMaxima
-  bes'4 ( g'4) aes'4 ( bes'\prall c''4)  bes'4 ( c''4 bes'4 aes'4 g'4 aes'4) g'4  f'4 ( g'4 aes'4 bes'4) aes'4 ( g'4) \divisioMinima
-  bes'4 ( g'4 aes'4) f'4 ( ees'4) ees'4 g'4 ( f'4) bes'4 ( bes'4)  bes'4 ( g'4 aes'4) f'4 ( ees'4) ees'4 ( g'4 f'4) \divisioMinima
- bes'4 ( c''4 a'4 bes'4 g'4.) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
-  ees'4 ( g'4) bes'4 ( bes'4 a'4 g'4) bes'4 ( a'4 f'4) g'4 ( g'4)  ees'4 ( f'4 g'4 aes'4 g'4 f'4) g'4 ( f'4 ees'4 f'4) \divisioMinima
- g'4 ( bes'4) c''4 ( bes'4) c''4 ( bes'4) c''4 ( d''4 bes'4) aes'4 ( bes'4) bes'4 \divisioMinima
- c''4 ( bes'4) ees''4 ( ees''4 bes'4) c''4 ( bes'4) ees''4 ( ees''4 c''4 bes'4) bes'4. a'4 ( bes'4 a'4 g'4) \divisioMaior
- bes'4 ( c''4 d''\prall ees''4) c''4 ( bes'4) bes'4 g'4 ( bes'4 bes'4 f'4) g'4 \divisioMinima
-  g'4 ( aes'4 g'4 f'4.) g'4 ( aes'4 g'4 ees'4.) g'4 ( f'4 ees'4) f'4 ( ees'4) c'4 ( ees'4) ees'4 \divisioMaxima
- ees'4 ( f'4) f'4 ( g'4) bes'4 ( g'4) a'4 ( f'4) f'4 ( g'4) bes'4 ( c''4 bes'4) \divisioMinima
- bes'4 a'4 ( bes'4)  g'4 ( bes'4 f'4 ees'4.) bes'4 ( g'4) aes'4 ( g'4) \divisioMinima
- ees'4 f'4 ( g'4) g'4 g'4 bes'4 ( g'4 \once \tweak #'font-size #-4 a' )  f'4 ( g'4 a'\prall bes'4) bes'4 ( f'4) \divisioMinima
-  bes'4 ( g'4 aes'4 f'4 ees'4.) f'4 ( g'4) bes'4 ( g'4 g'4) ees'4 ( f'4 ees'4) \finalis
+\tieDown   b4 d'4 ( d'4) d'4 ( fis'4 e'4 fis'4) fis'4 e'4 ( e'4) e'4 ( d'4) \divisioMinima
+ fis'4  g'4 fis'4 ( e'4.) fis'4 ( g'4 fis'4 d'4.) e'4 ( fis'4 d'4 b4.) cis'4. b4 ( cis'4 a4) d'4 ( e'4) fis'4 ( e'4) ~ e'4 ( d'4) \divisioMaior
+ a'4 ( a'4 b'4) a'4 ( fis'4) a'4 ( \once \tweak #'font-size #-4 b' ) a'4  a'4 ( fis'4 g'4) fis'4 ( e'4 g'4 fis'4 e'4) b'4. a'4 ( b'4 a'4 d'4.) e'4 ( fis'4) a'4 ( g'4) ~ g'4 ( fis'4) \divisioMaxima
+  a'4 ( fis'4) g'4 ( a'\prall b'4)  a'4 ( b'4 a'4 g'4 fis'4 g'4) fis'4  e'4 ( fis'4 g'4 a'4) g'4 ( fis'4) \divisioMinima
+  a'4 ( fis'4 g'4) e'4 ( d'4) d'4 fis'4 ( e'4) a'4 ( a'4)  a'4 ( fis'4 g'4) e'4 ( d'4) d'4 ( fis'4 e'4) \divisioMinima
+ a'4 ( b'4 gis'4 a'4 fis'4.) d'4 ( fis'4 e'4) fis'4 ( e'4) ~ e'4 ( d'4) \finalis
+  d'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( gis'4 e'4) fis'4 ( fis'4)  d'4 ( e'4 fis'4 g'4 fis'4 e'4) fis'4 ( e'4 d'4 e'4) \divisioMinima
+ fis'4 ( a'4) b'4 ( a'4) b'4 ( a'4) b'4 ( cis''4 a'4) g'4 ( a'4) a'4 \divisioMinima
+ b'4 ( a'4) d''4 ( d''4 a'4) b'4 ( a'4) d''4 ( d''4 b'4 a'4) a'4. gis'4 ( a'4 gis'4 fis'4) \divisioMaior
+ a'4 ( b'4 cis''\prall d''4) b'4 ( a'4) a'4 fis'4 ( a'4 a'4 e'4) fis'4 \divisioMinima
+  fis'4 ( g'4 fis'4 e'4.) fis'4 ( g'4 fis'4 d'4.) fis'4 ( e'4 d'4) e'4 ( d'4) b4 ( d'4) d'4 \divisioMaxima
+ d'4 ( e'4) e'4 ( fis'4) a'4 ( fis'4) gis'4 ( e'4) e'4 ( fis'4) a'4 ( b'4 a'4) \divisioMinima
+ a'4 gis'4 ( a'4)  fis'4 ( a'4 e'4 d'4.) a'4 ( fis'4) g'4 ( fis'4) \divisioMinima
+ d'4 e'4 ( fis'4) fis'4 fis'4 a'4 ( fis'4 \once \tweak #'font-size #-4 gis' )  e'4 ( fis'4 gis'\prall a'4) a'4 ( e'4) \divisioMinima
+  a'4 ( fis'4 g'4 e'4 d'4.) e'4 ( fis'4) a'4 ( fis'4 fis'4) d'4 ( e'4 d'4) \finalis
 
 }
 

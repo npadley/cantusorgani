@@ -59,13 +59,13 @@ chantMusic = {
   ees'4 ees'4 g'4  aes'4 bes'4 bes'4 bes'4 bes'4 \forceBreak
  bes'4 bes'4 bes'4 c''4 ( bes'4) ~ bes'4 ( f'4.) bes'4 ( c''4 bes'4) c''4 ( bes'4) ~ bes'4 ( f'4) \divisioMinima
  bes'4 ( c''4) ees''4. f''4 ( ees''4 c''4) d''4 ( bes'4 g'4) \divisioMinima
- bes'4 ( a'4 \forceBreak
-) c''4 ( d''4 bes'4.) d''4 ( c''4 bes'4) d''4 ( c''4 bes'4) ~ bes'4 ( a'4 g'4) \divisioMaxima
- bes'4 ( bes'4) bes'4 bes'4 bes'4 c''4 ( bes'4) c''4 ( d''4 bes'4.) c''4 ( bes'4) c''4 ( d''4 c''4 d''4.) bes'4 ( c''4 \forceBreak
-) d''4 ( c''4 d''4) d''4 ( bes'4) d''4 ( ees''4 c''4) bes'4 ( bes'4) g'4 ( a'4 g'4) \divisioMaior
+ bes'4 ( a'4 ) \forceBreak
+c''4 ( d''4 bes'4.) d''4 ( c''4 bes'4) d''4 ( c''4 bes'4) ~ bes'4 ( a'4 g'4) \divisioMaxima
+ bes'4 ( bes'4) bes'4 bes'4 bes'4 c''4 ( bes'4) c''4 ( d''4 bes'4.) c''4 ( bes'4) c''4 ( d''4 c''4 d''4.) bes'4 ( c''4 ) \forceBreak
+d''4 ( c''4 d''4) d''4 ( bes'4) d''4 ( ees''4 c''4) bes'4 ( bes'4) g'4 ( a'4 g'4) \divisioMaior
  ees'4 ees'4 ees'4 ees'4 ees'4 ees'4 ees'4 ees'4 \divisioMinima
- ees'4 ( g'4 f'4 ees'4) f'4 ( g'4 \forceBreak
-) g'4 ( bes'4 a'4 g'4) bes'4 ( bes'4 bes'4) bes'4 ( bes'4 g'4) \divisioMinima
+ ees'4 ( g'4 f'4 ees'4) f'4 ( g'4 ) \forceBreak
+g'4 ( bes'4 a'4 g'4) bes'4 ( bes'4 bes'4) bes'4 ( bes'4 g'4) \divisioMinima
   aes'4 ( g'4) aes'4 ( f'4 ees'4.) g'4 ( aes'4 f'4 ees'4.) g'4 ( f'4) bes'4.  bes'4 ( bes'4) ~ bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
 
 }
@@ -100,7 +100,7 @@ bassMusic = {
 r2*6/2 bes,2*4/2 aes,2*3/4 g,2*4/2 \divisioMinima
 f,2*3/2 g,2*3/2 aes,2*3/4 ~ aes,2*3/2 ~ aes,2*3/2 g,2*3/2 \divisioMaior
 c4 bes,2*4/2 ~ bes,2*3/2 c,2*4/2 c2 ~ c2 ~ c2*3/2 ~ c2 ~ \divisioMaxima
-c4 ~ c2 ~ c2 ~ c2*3/2 ~ c2 ~ c2*5/2 bes,2*3/4 ~ bes,4 aes,2*5/4 a,2*6/2 ~ a,2 g,2*3/2 c4 ~ c2*4/2 d2*3/2 g2 ~ g2*3/2 ees2 ~ ees2 ~ ees2*3/2 ~ ees2*3/2 bes4 d2 \divisioMinima
+c4 ~ c2 ~ c2 ~ c2*3/2 ~ c2 ~ c2*5/2 bes,2*3/4 ~ bes,4 aes,2*5/4 ~ aes,2*6/2 ~ aes,2 g,2*3/2 c4 ~ c2*4/2 d2*3/2 g2 ~ g2*3/2 ees2 ~ ees2 ~ ees2*3/2 ~ ees2*3/2 bes4 d2 \divisioMinima
 c2 d2*3/2 ~ d2*3/4 c2*4/2 ees2 ~ ees4 r2*31/4 r2*7/2 \divisioMinima
 r2*19/4 \divisioMinima
 f2 d2*7/4 ~ d2*3/2 ~ d2*3/2 g2*3/2 \divisioMaxima

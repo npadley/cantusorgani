@@ -54,11 +54,11 @@ chantMusic = {
 
  f'4 e'4 ( f'4 a'4) a'4 a'4 a'4 ( g'4 a'4 f'4) d'4 ( e'\prall f'4) \divisioMinima
  f'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( e'4) e'4 ( g'4 f'4 f'4) f'4 ( e'4) \divisioMaxima
- e'4 ( g'4 f'4) f'4 ( f'4 \forceBreak
-) e'4 ( f'4) g'4 g'4 a'4 ( c''4 a'4) f'4 ( a'4 f'4) g'4 ( a'4) g'4 \divisioMinima
+ e'4 ( g'4 f'4) f'4 ( f'4 ) \forceBreak
+e'4 ( f'4) g'4 g'4 a'4 ( c''4 a'4) f'4 ( a'4 f'4) g'4 ( a'4) g'4 \divisioMinima
  a'4 ( a'4 g'4) a'4 ( g'4) f'4 e'4 ( f'4 \once \tweak #'font-size #-4 g' ) g'4 \divisioMinima
- f'4 e'4 ( f'4 g'4 f'4 e'4 \forceBreak
-) f'4 ( e'4 d'4) e'4 ( d'4) \divisioMaior
+ f'4 e'4 ( f'4 g'4 f'4 e'4 ) \forceBreak
+f'4 ( e'4 d'4) e'4 ( d'4) \divisioMaior
  f'4 f'4 ( a'4) c''4 ( a'4) g'4 ( a'4 g'4) e'4 \divisioMinima
  g'4  g'4. a'4 ( bes'4 g'4 f'4) a'4 ( g'4 f'4) g'4 e'4 ( g'4 f'4 f'4) f'4 ( e'4) \finalis \forceBreak
 

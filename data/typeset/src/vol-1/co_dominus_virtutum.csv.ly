@@ -45,8 +45,8 @@ chantMusic = {
 
  bes'4 ( c''4) bes'4 ( a'4 g'4 f'4 g'4) f'4 ( bes'4 a'4) bes'4 ( bes'4 a'4) \divisioMinima
  a'4 ( f'4) g'4 bes'4 ( bes'4) c''4 ( d''4 c''4 bes'4) ~ bes'4 ( a'4 f'4 g'4) \divisioMinima
- f'4 ( bes'4 a'4) bes'4 ( bes'4 a'4 \forceBreak
-) a'4 ( g'4 f'4) g'4 ( ees'4) ees'4 ( ees'4 c'4.) ees'4 ( f'4 g'4) ~ g'4 ( f'4) d'4 ( f'4 ees'4 ees'4) ees'4 ( d'4) \finalis
+ f'4 ( bes'4 a'4) bes'4 ( bes'4 a'4 ) \forceBreak
+a'4 ( g'4 f'4) g'4 ( ees'4) ees'4 ( ees'4 c'4.) ees'4 ( f'4 g'4) ~ g'4 ( f'4) d'4 ( f'4 ees'4 ees'4) ees'4 ( d'4) \finalis
 
 }
 

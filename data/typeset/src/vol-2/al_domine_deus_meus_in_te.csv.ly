@@ -50,21 +50,21 @@ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   d'4 ( \once \tweak #'font-size #-4 c' ) c'4 e'4 ( g'4 f'4 e'4 c'4 d'4) d'4 ( c'4) f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 \divisioMaior
- d'4 ( \once \tweak #'font-size #-4 c' ) c'4 e'4 ( g'4 f'4 e'4 c'4 d'4 \forceBreak
-) d'4 ( c'4) f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 \divisioMaior
+ d'4 ( \once \tweak #'font-size #-4 c' ) c'4 e'4 ( g'4 f'4 e'4 c'4 d'4 ) \forceBreak
+d'4 ( c'4) f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 \divisioMaior
  a'4 ( g'4) a'4 ( g'4 f'4.) g'4 ( f'4) g'4 ( f'4 d'4) f'4 ( f'4 d'4) e'4. d'4 ( e'4 c'4) \divisioMaior \forceBreak
 
  e'4 g'4 ( g'4 a'4 g'4 f'4) g'4 ( f'4 e'4) f'4 ( f'4 d'4.) e'4 ( d'4 c'4) d'4 ( e'\prall f'4 d'4) \finalis
  a'4 g'4 ( a'4 g'4 f'4) e'4. c'4 ( e'4) g'4 ( f'4 e'4 \forceBreak
  c'4 d'\prall e'4 d'4 c'4 d'4) \divisioMinima
  d'4 f'4 ( f'4 e'4) g'4 ( g'4 a'4) f'4 ( e'4 d'4) c'4 ( d'4 e'\prall f'4 d'4) d'4 \divisioMaior
- d'4 ( e'4) g'4 ( a'4) g'4 ( a'4 \forceBreak
-) a'4 ( b'\prall c''4) d''4 ( b'4) c''4 ( a'4 g'4.) a'4 ( b'\prall c''4 a'4) a'4 \divisioMaxima
+ d'4 ( e'4) g'4 ( a'4) g'4 ( a'4 ) \forceBreak
+a'4 ( b'\prall c''4) d''4 ( b'4) c''4 ( a'4 g'4.) a'4 ( b'\prall c''4 a'4) a'4 \divisioMaxima
  a'4 ( g'4) a'4 ( g'4 f'4) e'4 ( \once \tweak #'font-size #-4 d' ) f'4 ( g'4 a'4) f'4 ( e'4 d'4) c'4 ( d'4 e'\prall f'4 d'4) \divisioMaior \forceBreak
 
  d'4 ( e'4) g'4 ( a'4 g'4.) a'4 ( g'4 a'4) a'4 ( b'\prall c''4) d''4 ( b'4) c''4 ( a'4 g'4.) a'4 ( b'\prall c''4 a'4) a'4 \divisioMinima
- a'4 ( g'4) a'4 ( g'4 f'4) e'4 ( \once \tweak #'font-size #-4 d' ) f'4 g'4 ( a'4 \forceBreak
-) f'4 ( e'4 d'4) c'4 ( d'4 e'\prall f'4 d'4) d'4 \divisioMaxima
+ a'4 ( g'4) a'4 ( g'4 f'4) e'4 ( \once \tweak #'font-size #-4 d' ) f'4 g'4 ( a'4 ) \forceBreak
+f'4 ( e'4 d'4) c'4 ( d'4 e'\prall f'4 d'4) d'4 \divisioMaxima
  d'4 ( e'4) g'4 ( a'4) g'4 ( a'4) a'4 ( b'\prall c''4 d''4 b'4) c''4 ( a'4 g'4.) a'4 ( b'\prall c''4 a'4) a'4 \divisioMinima \forceBreak
 
  a'4 ( g'4) a'4 ( g'4 f'4.) g'4 ( f'4) g'4 ( f'4 d'4) f'4 ( f'4 d'4) e'4. d'4 ( e'4 c'4) \divisioMaior

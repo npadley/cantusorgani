@@ -48,14 +48,14 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   d'4 ( e'4) d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4) c'4 ( e'4) g'4 ( fis'4 e'4) a'4 ( b'4) a'4 \divisioMinima
-  d'4 ( e'4) d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4 \forceBreak
-) c'4 ( e'4) g'4 ( fis'4 e'4) a'4 ( b'4) a'4 \divisioMinima
+  d'4 ( e'4) d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4 ) \forceBreak
+c'4 ( e'4) g'4 ( fis'4 e'4) a'4 ( b'4) a'4 \divisioMinima
  a'4 ( g'4 fis'4 d'4) e'4 ( c'4 d'4) \divisioMaior
- d'4 ( a'4) b'4 ( a'4) b'4 ( a'4) b'4 ( a'4 g'4) a'4 ( b'4 d'4.) e'4 ( d'4 c'4) d'4 ( e'4 \forceBreak
-) g'4 ( fis'4 e'4) fis'4 ( e'4 d'4) d'4 b4 \divisioMinima
+ d'4 ( a'4) b'4 ( a'4) b'4 ( a'4) b'4 ( a'4 g'4) a'4 ( b'4 d'4.) e'4 ( d'4 c'4) d'4 ( e'4 ) \forceBreak
+g'4 ( fis'4 e'4) fis'4 ( e'4 d'4) d'4 b4 \divisioMinima
  d'4 ( e'4) g'4. b'4 ( a'4 g'4 fis'4.) d'4 ( g'4 e'4) fis'4 ( e'4) ~ e'4 ( d'4) \finalis
- d'4 ( e'4) d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4 \forceBreak
-) c'4 ( e'4) g'4 ( fis'4 e'4) a'4 b'4 ( a'4) a'4 \divisioMinima
+ d'4 ( e'4) d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4 ) \forceBreak
+c'4 ( e'4) g'4 ( fis'4 e'4) a'4 b'4 ( a'4) a'4 \divisioMinima
  a'4 ( g'4 fis'4 d'4) e'4 ( c'4 d'4) d'4 \divisioMaior
  a'4 ( b'4) c''4 ( d''4 c''4 b'4 a'4 b'4) a'4 \divisioMinima
  a'4 ( b'4) a'4 \forceBreak
@@ -66,11 +66,11 @@ chantMusic = {
  d'4 ( e'4) e'4 ( a'4 b'4) a'4 a'4 \forceBreak
  b'4 ( a'4) b'4 ( b'4) ~ b'4 ( a'4) b'4 ( b'4) ~ b'4 ( g'4) \divisioMinima
  a'4 ( b'4 c''4 d''4 b'4 a'4.) g'4 ( c''4 b'4 a'4 b'4) b'4 ( a'4) \divisioMaior
- d'4 ( \once \tweak #'font-size #-4 c' ) d'4 ( e'4 d'4) c'4 ( d'4 \forceBreak
-) d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4)  c'4 ( e'4) g'4 ( fis'4 e'4) a'4 ( b'4) a'4 \divisioMinima
+ d'4 ( \once \tweak #'font-size #-4 c' ) d'4 ( e'4 d'4) c'4 ( d'4 ) \forceBreak
+d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4)  c'4 ( e'4) g'4 ( fis'4 e'4) a'4 ( b'4) a'4 \divisioMinima
  a'4 ( g'4 fis'4 d'4) e'4 ( c'4 d'4) \divisioMaior
- d'4 ( a'4) b'4 ( a'4) b'4 ( a'4 \forceBreak
-) b'4 ( a'4 g'4) a'4 ( b'4 d'4.) e'4 ( d'4 c'4) d'4 ( e'4) g'4 ( fis'4 e'4) fis'4 ( e'4 d'4) ~ d'4 ( b4) \divisioMinima
+ d'4 ( a'4) b'4 ( a'4) b'4 ( a'4 ) \forceBreak
+b'4 ( a'4 g'4) a'4 ( b'4 d'4.) e'4 ( d'4 c'4) d'4 ( e'4) g'4 ( fis'4 e'4) fis'4 ( e'4 d'4) ~ d'4 ( b4) \divisioMinima
  d'4 ( e'4) g'4. b'4 ( a'4 g'4 fis'4.) d'4 ( g'4 e'4) fis'4 ( e'4) ~ e'4 ( d'4) \finalis
 
 }

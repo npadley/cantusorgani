@@ -51,13 +51,13 @@ chantMusic = {
 
  e'4 ( g'\prall a'4 g'4 a'4.) f'4 ( a'4 g'4) a'4 ( f'4) ~ f'4 ( e'4 c'4) \divisioMinima
  d'4 ( e'\prall f'4 g'4.) e'4 ( g'4 f'4 e'4 d'4 e'\prall f'4 d'4) \finalis
- c'4 ( d'4)  d'4 ( a'4. \forceBreak
-) g'4 ( bes'4 a'4) bes'4 ( g'4 f'4.) g'4 ( g'4 f'4) g'4 ( g'4) f'4 ( g'4 a'4) c''4 ( c''4 g'4) \divisioMinima
+ c'4 ( d'4)  d'4 ( a'4. ) \forceBreak
+g'4 ( bes'4 a'4) bes'4 ( g'4 f'4.) g'4 ( g'4 f'4) g'4 ( g'4) f'4 ( g'4 a'4) c''4 ( c''4 g'4) \divisioMinima
   a'4 ( a'4 g'4) a'4 ( g'4 f'4.) a'4 ( bes'4 a'4 g'4 a'\prall bes'4 a'4 g'4) a'4 ( bes'4) a'4 \divisioMinima \forceBreak
 
   a'4 ( g'4) c''4 ( c''4 a'4 g'4.)  a'4 ( bes'4 a'4 bes'4) g'4 g'4 ( \once \tweak #'font-size #-4 e' ) \divisioMinima
- f'4 ( e'4) f'4 ( g'\prall a'4 g'4 a'4) a'4 ( g'4) a'4 ( f'4) g'4 ( a'4 g'4) g'4 ( d'4) f'4 ( e'4) g'4 ( f'4 \forceBreak
-) g'4 ( f'4 d'4 e'\prall f'4 d'4) d'4 \divisioMaxima
+ f'4 ( e'4) f'4 ( g'\prall a'4 g'4 a'4) a'4 ( g'4) a'4 ( f'4) g'4 ( a'4 g'4) g'4 ( d'4) f'4 ( e'4) g'4 ( f'4 ) \forceBreak
+g'4 ( f'4 d'4 e'\prall f'4 d'4) d'4 \divisioMaxima
  d'4 d'4 f'4 ( f'4 d'4) f'4 ( f'4 d'4.) d'4 ( e'4 f'4 g'4 a'4) g'4 ( a'4 g'4) \divisioMinima
  f'4 g'4 ( a'4 g'4) a'4 c''4 ( c''4 a'4) ~ a'4 ( g'4 a'4) \divisioMinima \forceBreak
 
@@ -88,10 +88,10 @@ r4 c'2 bes2*3/4 c'2*4/2 ~ c'2*4/2 d'4 \divisioMaior
 d4 ~ d2 ~ d2*3/4 a2*4/2 ~ a2*4/2 ~ a4 ~ \divisioMaior
 a2 ~ a2*7/4 ~ a2 bes2 g2*3/2 ~ g4 \divisioMinima
 a2*3/2 g2*3/4 ~ g2*4/2 ~ g2*3/2 f4 \finalis
-r2 c'2*5/4 bes2*3/2 b2*7/4 c'2*3/2 bes2 a2*3/2 g2*3/2 f2*3/2 ~ f2*7/4 ~ f2*3/2 bes2 g2*3/2 ~ g2 f4 ~ f2 g2*9/4 f2*5/2 g2 ~ \divisioMinima
+r2 c'2*5/4 bes2*3/2 ~ bes2*7/4 c'2*3/2 bes2 a2*3/2 g2*3/2 f2*3/2 ~ f2*7/4 ~ f2*3/2 bes2 g2*3/2 ~ g2 f4 ~ f2 g2*9/4 f2*5/2 g2 ~ \divisioMinima
 g2 f2*5/2 ~ f2*4/2 bes2*3/2 a2 g2*4/2 ~ g2 ~ g2*4/2 f4 \divisioMaxima
-bes2 c'2*3/2 bes2*7/4 a2 c'2*3/2 ~ c'2 bes4 \divisioMinima
-b4 g2*4/2 a2 c'2*4/2 ~ c'2 bes2 a2*3/2 c'2 bes2 a2 g2 f2 ~ \divisioMaior
+bes2 c'2*3/2 bes2*7/4 a2 c'2*3/2 ~ c'2 bes4 ~ \divisioMinima
+bes4 g2*4/2 a2 c'2*4/2 ~ c'2 bes2 a2*3/2 c'2 bes2 a2 g2 f2 ~ \divisioMaior
 f2 ~ f2*5/2 ~ f2*4/2 e2*4/2 a4 ~ \divisioMaior
 a2 ~ a2*7/4 ~ a2 f2 g2*4/2 \divisioMinima
 a2*3/2 g2*3/4 ~ g2*4/2 ~ g2*3/2 f4 \finalis

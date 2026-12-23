@@ -51,8 +51,8 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
 \tieDown   d'4 ( a'4) a'4 a'4 ( c''4 b'4)  c''4 ( b'4 c''4 a'4) a'4 a'4 \divisioMinima
- a'4 a'4 ( b'4 a'4) g'4 ( fis'4) fis'4 ( g'4 \forceBreak
-) b'4 ( c''4 a'4) g'4 ( e'4) e'4 ( fis'\prall g'4 d'4) d'4 \divisioMaior
+ a'4 a'4 ( b'4 a'4) g'4 ( fis'4) fis'4 ( g'4 ) \forceBreak
+b'4 ( c''4 a'4) g'4 ( e'4) e'4 ( fis'\prall g'4 d'4) d'4 \divisioMaior
  d'4 d'4 ( e'4) g'4 ( fis'4 g'4) g'4 g'4 fis'4 ( \once \tweak #'font-size #-4 g' ) g'4 g'4 ( g'4 g'4) e'4 \forceBreak
  g'4 ( g'4) e'4 ( fis'\prall g'4) \divisioMinima
  e'4 g'4 ( fis'4) g'4 ( a'4) a'4 ( a'4 g'4) e'4 g'4 fis'4 ( a'4 g'4 g'4) g'4 ( fis'4) \divisioMaxima
@@ -61,8 +61,8 @@ chantMusic = {
  a'4 a'4 ( b'4 a'4) g'4 g'4 ( g'4 g'4) e'4 ( g'4) a'4 ( g'4 a'4) a'4 ( g'4 g'4) e'4 ( fis'\prall g'4 e'4) e'4 \divisioMaxima \forceBreak
 
  e'4 ( g'4) fis'4 ( g'4 a'4) a'4 a'4 ( b'4 a'4) g'4 g'4 ( g'4) ~ g'4 ( a'4) g'4 g'4 ( e'4) g'4 ( g'4) ~ g'4 ( a'4) g'4 \divisioMinima
- g'4 g'4 ( a'4 b'4) ~ b'4 ( a'4 \forceBreak
-) a'4 ( g'4 g'4) e'4 ( fis'\prall g'4 \tiny fis' d' 4) e'4 ( d'4) \finalis
+ g'4 g'4 ( a'4 b'4) ~ b'4 ( a'4 ) \forceBreak
+a'4 ( g'4 g'4) e'4 ( fis'\prall g'4 \tiny fis' d' 4) e'4 ( d'4) \finalis
  d'4 ( g'4 fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 ( c''4) b'4 b'4 b'4 ( a'4) a'4 ( b'4) \divisioMaxima \forceBreak
 
  a'4 ( fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima

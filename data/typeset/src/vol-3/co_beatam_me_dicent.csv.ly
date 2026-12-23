@@ -56,7 +56,7 @@ a2 d'2*3/2 ~ d'4 c'2*6/2 ~ c'2 \finalis
 
 tenorMusic = {
 r2*5/2 c'2*3/2 bes2*4/2 a2 ~ \divisioMinima
-a2 g2*4/2 f2*3/2 g2*3/2 ~ g2 bes2*3/2 b2*3/2 a4 \divisioMaxima
+a2 g2*4/2 f2*3/2 g2*3/2 ~ g2 bes2*3/2 ~ bes2*3/2 a4 \divisioMaxima
 f2 ~ f2*5/2 ~ f2*3/2 ~ f2 e2 d2*4/2 g2 f4 ~ \divisioMinima
 f2 ~ f2*3/2 bes4 ~ bes2*6/2 a2 \finalis
 }

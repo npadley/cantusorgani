@@ -42,8 +42,8 @@ da -- bit fru -- ctum su -- _ um _ in tém -- po -- re su -- o. }
 chantMusic = {
 \tieDown   d'4 ( c'4) f'4 ( g'4) f'4 g'4 ( bes'4) bes'4 bes'4 \divisioMinima
  bes'4 bes'4 a'4 ( g'4) a'4 ( bes'4 c''4 bes'4) bes'4 a'4 ( f'4) \divisioMinima
- g'4 f'4 ( ees'4)  ees'4 ( f'4 g'4 \forceBreak
-) aes'4 ( f'4) g'4 ( f'4) d'4 ( f'4 ees'4 ees'4) ees'4 ( d'4) \divisioMaxima
+ g'4 f'4 ( ees'4)  ees'4 ( f'4 g'4 ) \forceBreak
+aes'4 ( f'4) g'4 ( f'4) d'4 ( f'4 ees'4 ees'4) ees'4 ( d'4) \divisioMaxima
  g'4 f'4 ( g'4 f'4) g'4 ( a'\prall bes'4) f'4 ( ees'4) d'4 ( ees'4 f'4 ees'4 d'4) ees'4 ( d'4 c'4) ees'4 ( c'4) d'4 ( ees'4 d'4 ees'4) \divisioMinima \forceBreak
 
  c'4 ( d'4) f'4 ( g'4) f'4 f'4 ( c'4 d'\prall ees'4) d'4 ( f'4 ees'4 ees'4) ees'4 ( d'4) \finalis

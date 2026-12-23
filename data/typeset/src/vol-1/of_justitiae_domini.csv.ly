@@ -45,16 +45,16 @@ cu -- stó -- _ di -- et _ _ e -- _ _ _ a. }
 
 chantMusic = {
 \tieDown   f'4 aes'4 aes'4 ( aes'4 aes'4) aes'4 ( bes'\prall c''4 bes'4) c''4 ( bes'4) aes'4 aes'4 ( bes'4 c''4 bes'4 aes'4 bes'4) bes'4 ( aes'4) \divisioMinima
- aes'4 ( aes'4) ~ aes'4 ( bes'\prall c''4 bes'4 c''4 \forceBreak
-) bes'4 ( aes'4) \divisioMaior
+ aes'4 ( aes'4) ~ aes'4 ( bes'\prall c''4 bes'4 c''4 ) \forceBreak
+bes'4 ( aes'4) \divisioMaior
  aes'4 ( aes'4 aes'4) f'4 ( g'\prall aes'4 g'4 ees'4) f'4 aes'4 aes'4 ( aes'4 aes'4) aes'4 ( bes'\prall c''4 bes'4) c''4 ( bes'4 aes'4) bes'4 ( aes'4) \divisioMaxima
- aes'4 ( \once \tweak #'font-size #-4 f' ) aes'4 ( bes'4 \forceBreak
-) aes'4 ( bes'4 c''4) c''4 ( bes'4) ~ bes'4 ( aes'4) bes'4 ( c''4 bes'4 aes'4 bes'4) bes'4 ( aes'4) \divisioMaior
- aes'4 f'4 f'4 ( aes'4 bes'4) bes'4 ( aes'4) aes'4 ( f'4 g'\prall aes'4) bes'4 ( g'4) aes'4 ( f'4) ~ f'4 ( ees'4 f'4 \forceBreak
-) f'4 ( ees'4) \divisioMaxima
+ aes'4 ( \once \tweak #'font-size #-4 f' ) aes'4 ( bes'4 ) \forceBreak
+aes'4 ( bes'4 c''4) c''4 ( bes'4) ~ bes'4 ( aes'4) bes'4 ( c''4 bes'4 aes'4 bes'4) bes'4 ( aes'4) \divisioMaior
+ aes'4 f'4 f'4 ( aes'4 bes'4) bes'4 ( aes'4) aes'4 ( f'4 g'\prall aes'4) bes'4 ( g'4) aes'4 ( f'4) ~ f'4 ( ees'4 f'4 ) \forceBreak
+f'4 ( ees'4) \divisioMaxima
  ees'4 aes'4 ( aes'4 aes'4) aes'4 ( \once \tweak #'font-size #-4 g' ) bes'4 ( c''4) aes'4 ( g'4) aes'4 ( c''4 bes'4) bes'4 \divisioMaior
- aes'4 c''4 ( aes'4) c''4 ( bes'4 c''4) bes'4 ( aes'4) aes'4.  aes'4 ( aes'4) ~ aes'4 ( ees'4 \forceBreak
-) aes'4. aes'4. ~ aes'4 ( aes'4 aes'4) c''4 ( bes'4 aes'4) bes'4 ( aes'4 g'4) g'4 \finalis
+ aes'4 c''4 ( aes'4) c''4 ( bes'4 c''4) bes'4 ( aes'4) aes'4.  aes'4 ( aes'4) ~ aes'4 ( ees'4 ) \forceBreak
+aes'4. aes'4. ~ aes'4 ( aes'4 aes'4) c''4 ( bes'4 aes'4) bes'4 ( aes'4 g'4) g'4 \finalis
 
 }
 
