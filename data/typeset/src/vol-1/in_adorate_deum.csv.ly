@@ -36,9 +36,10 @@ global = {
 
 chantText = \lyricmode {
 Ad -- o -- rá -- te 
-\set stanza = " * " De -- um _ _ o -- mnes An -- ge -- _ li e -- jus 
-au -- dí -- vit, _ _ et læ -- tá -- ta est Si -- on: 
-et ex -- sul -- ta -- vé -- _ runt fí -- li -- æ Ju -- _ _ dæ Ps. 
+\set stanza = " * " De -- um _ o -- mnes An -- ge -- li e -- jus 
+au -- dí -- _ vit, _ et læ -- tá -- ta est Si -- on: 
+et ex -- sul -- ta -- vé -- runt fí -- li -- æ Ju -- _ _ dæ 
+\set stanza = "Ps. " 
 Dó -- mi -- nus re -- gná -- vit, ex -- súl -- tet ter -- ra: 
 \set stanza = " * " 
 læ -- tén -- tur ín -- su -- læ mul -- tæ. 
@@ -55,18 +56,18 @@ g'4 ( e'4) fis'4 ( \once \tweak #'font-size #-4 g' ) d'4 \divisioMaxima
  e'4 ( g'4 fis'4) g'4 ( a'4) a'4 ( b'4) g'4 ( e'4) g'4 ( g'4) g'4 ( a'4 g'4 fis'4 ) \forceBreak
 g'4 \divisioMaxima
  g'4 a'4 g'4 g'4 ( a'4) a'4 ( g'4) ~ g'4 ( fis'4 e'4) g'4 ( g'4) \divisioMinima
- a'4 d'4 d'4 ( e'4 fis'\prall g'4 fis'4) g'4 ( g'4) ~ g'4 ( e'4) g'4 ( g'4 e'4) e'4 ( d'4) \finalis \forceBreak
+ a'4 d'4 d'4 ( e'4 fis'\prall g'4 fis'4) g'4 ( g'4) g'4 ( e'4) g'4 ( g'4 e'4) e'4 ( d'4) \finalis \forceBreak
 
  d'4 ( g'4 fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 ( c''4) b'4 b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4) \divisioMaxima
  a'4 ( fis'4) g'4 ( a'4) a'4 a'4 ( b'\prall c''4 ) \forceBreak
 a'4 g'4 g'4 ( g'4 g'4) e'4 ( d'4) \finalis
-  d'4 g'4 fis'4 g'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
- a'4 a'4 a'4 c''4 b'4 b'4 \forceBreak
- b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima
- a'4 fis'4 g'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
- a'4 a'4 c''4 b'4 b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima \forceBreak
+  d'4 ( g'4 fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
+ a'4 a'4 a'4 ( c''4) b'4 b'4 \forceBreak
+ b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima
+ a'4 ( fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
+ a'4 a'4 ( c''4) b'4 b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima \forceBreak
 
- a'4 fis'4 g'4 a'4 a'4 a'4 a'4 a'4 a'4 b'\prall c''4 a'4 g'4 g'4 g'4 g'4 e'4 d'4 \finalis
+ a'4 ( fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 ( b'\prall c''4) a'4 g'4 g'4 ( g'4 g'4) e'4 ( d'4) \finalis
 
 }
 

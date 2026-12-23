@@ -36,10 +36,10 @@ global = {
 
 chantText = \lyricmode {
 In -- tret 
-\set stanza = " * " o -- rá -- ti -- o me -- a _ _ _ 
-in con -- spé -- _ _ ctu tu -- o: _ 
-in -- clí -- na _ au -- rem tu -- _ am _ 
-ad pre -- cem me -- am _ Dó -- _ mi -- ne. Ps. 
+\set stanza = " * " o -- rá -- ti -- o me -- a _ _ in con -- spé -- _ _ ctu tu -- o: _ 
+in -- clí -- na au -- rem tu -- _ am _ 
+ad pre -- cem me -- am _ Dó -- _ mi -- ne. 
+\set stanza = "Ps. " 
 Dó -- mi -- ne De -- us sa -- lú -- tis me -- æ: 
 \set stanza = " * " 
 in di -- e cla -- má -- vi, et no -- cte co -- ram te. 
@@ -51,7 +51,7 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 chantMusic = {
 \tieDown   e'4 ( a'4) a'4  a'4 a'4 ( b'4 a'4 a'4) fis'4 ( a'4) a'4 a'4 ( b'4 a'4 a'4) fis'4 a'4 ( a'4) b'4 ( fis'4) ~ fis'4 ( e'4) \divisioMaior \forceBreak
 
- e'4 fis'4 fis'4 a'4 ( a'4 fis'4) a'4 ( gis'4 a'4) e'4 ( fis'4) fis'4 ( b'4 a'4) a'4 ( b'4 a'4) ~ a'4 ( a'4) \divisioMaxima
+ e'4 fis'4 fis'4 a'4 ( a'4 fis'4) a'4 ( gis'4 a'4) e'4 ( fis'4) fis'4 ( b'4 a'4) a'4 ( b'4 a'4) a'4 ( a'4) \divisioMaxima
  a'4 ( a'4) b'4 ( cis''4 a'4 gis'4 fis'4) fis'4 ( b'4 a'4) ~ a'4 ( gis'4) e'4 \forceBreak
  fis'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( fis'4) a'4 ( gis'4 e'4) e'4 ( fis'4) gis'4 ( e'4 fis'4) \divisioMaior
  d'4 cis'4 ( d'4 e'4) e'4 ( a'4) a'4 ( gis'4 a'4 e'4) d'4 ( fis'4) a'4 ( gis'4) \divisioMinima \forceBreak
@@ -59,15 +59,15 @@ chantMusic = {
  a'4 ( fis'4) a'4 ( e'4) e'4 ( cis'4) d'4 ( e'4 d'4 cis'4) \finalis
  e'4 fis'4 ( a'4) a'4 a'4 a'4 a'4 b'4 a'4 gis'4 ( fis'4) a'4 ( a'4 a'4) \divisioMaxima \forceBreak
 
- gis'4 ( \once \tweak #'font-size #-4 e' ) fis'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 ( a'4 gis'4) fis'4 ( e'4) fis'4 gis'4 e'4 fis'4 \finalis
-  e'4 fis'4 a'4 a'4 \forceBreak
+ gis'4 ( \once \tweak #'font-size #-4 e' ) fis'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 ( a'4 gis'4) fis'4 ( e'4) fis'4 gis'4 e'4 ( fis'4) \finalis
+  e'4 fis'4 ( a'4) a'4 \forceBreak
  a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
- a'4 a'4 b'4 a'4 a'4 gis'4 \once \tweak #'font-size #-4 fis'  a'4 a'4 a'4 \divisioMaxima \forceBreak
+ a'4 a'4 b'4 a'4 a'4 gis'4 ( \once \tweak #'font-size #-4 fis')  a'4 ( a'4 a'4) \divisioMaxima \forceBreak
 
- gis'4 e'4 fis'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
- a'4 b'4 a'4 gis'4 \once \tweak #'font-size #-4 fis'  a'4 a'4 a'4 \divisioMaxima
- gis'4 e'4 \forceBreak
- fis'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 gis'4 fis'4 e'4 fis'4 gis'4 e'4 fis'4 \finalis
+ gis'4 ( e'4) fis'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
+ a'4 b'4 a'4 gis'4 ( \once \tweak #'font-size #-4 fis')  a'4 ( a'4 a'4) \divisioMaxima
+ gis'4 ( e'4) \forceBreak
+ fis'4 ( a'4) a'4 a'4 a'4 a'4 a'4 ( a'4 gis'4) fis'4 ( e'4) fis'4 gis'4 e'4 ( fis'4) \finalis
 
 }
 

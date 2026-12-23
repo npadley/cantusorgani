@@ -41,7 +41,8 @@ ti -- bi di -- xit cor me -- um,
 quæ -- sí -- vi vul -- tum tu -- um, 
 vul -- tum tu -- um Dó -- mi -- ne re -- quí -- ram: 
 ne a -- vér -- tas fá -- ci -- em tu -- am a me, 
-al -- le -- lú -- ia, al -- le -- _ _ lú -- ia. Ps. 
+al -- le -- lú -- ia, al -- le -- _ _ lú -- ia. 
+\set stanza = "Ps. " 
 Dó -- mi -- nus il -- lu -- mi -- ná -- ti -- o me -- a, 
 \set stanza = " * " 
 et sa -- lus me -- a: quem ti -- mé -- bo? 
@@ -69,13 +70,13 @@ chantMusic = {
  g'4 a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 ( d''4) b'4 b'4 b'4 ( a'4) a'4 ( b'4) \divisioMaxima
  a'4 ( \once \tweak #'font-size #-4 g' ) a'4 ( b'4) b'4 b'4 b'4 ( d''4 b'4 ) \forceBreak
 a'4 g'4 g'4 ( g'4 g'4) e'4 \finalis
-  g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
- b'4 b'4 b'4 d''4 b'4 b'4 \forceBreak
- b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima
- a'4 g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
- b'4 b'4 d''4 b'4 b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima \forceBreak
+  g'4 a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
+ b'4 b'4 b'4 ( d''4) b'4 b'4 \forceBreak
+ b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima
+ a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
+ b'4 b'4 ( d''4) b'4 b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima \forceBreak
 
- a'4 g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 d''4 b'4 a'4 g'4 g'4 g'4 g'4 e'4 \finalis
+ a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 ( d''4 b'4) a'4 g'4 g'4 ( g'4 g'4) e'4 \finalis
 
 }
 

@@ -39,7 +39,8 @@ Ex -- áu -- di De -- us
 \set stanza = " * " o -- ra -- ti -- ó -- nem me -- am, 
 et ne de -- spé -- xe -- ris de -- pre -- ca -- ti -- ó -- nem me -- am: 
 in -- tén -- de in me, 
-et ex -- áu -- di me. Ps. 
+et ex -- áu -- di me. 
+\set stanza = "Ps. " 
 Con -- tri -- stá -- tus sum in ex -- er -- ci -- ta -- ti -- ó -- ne me -- a: 
 \set stanza = " * " 
 et con -- tur -- bá -- tus sum a vo -- ce in -- i -- mí -- ci, et a tri -- bu -- la -- ti -- ó -- ne pec -- ca -- tó -- ris. 
@@ -56,7 +57,7 @@ chantMusic = {
  bes'4 bes'4 bes'4 bes'4 bes'4 ( a'4 g'4) g'4 f'4 ( g'4 f'4 ees'4 f'4) f'4 ( ees'4) \divisioMaxima \forceBreak
 
  g'4 g'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( a'\prall bes'4) g'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( g'4 f'4 ees'4) \divisioMaior
- ees'4 ( f'4 g'4) g'4 ( f'4) g'4 ( a'\prall bes'4 a'4 g'4 f'4  g'\prall aes'4 g'4) f'4 ees'4 ( f'4 g'4 f'4 ees'4 f'4) f'4 ( ees'4) \finalis \forceBreak
+ ees'4 ( f'4 g'4) g'4 ( f'4) g'4 ( a'\prall bes'4 a'4 g'4 f'4  g'\prall aes'4 g'4 f'4) ees'4 ( f'4 g'4 f'4 ees'4 f'4) f'4 ( ees'4) \finalis \forceBreak
 
  ees'4 g'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 c''4 c''4 bes'4 \divisioMaxima \forceBreak
 

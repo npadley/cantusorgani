@@ -35,15 +35,15 @@ global = {
 }
 
 chantText = \lyricmode {
-E -- go cla -- má -- vi, 
+E -- go cla -- má -- _ vi, 
 \set stanza = " * " 
 quó -- ni -- am _ ex -- au -- dí -- sti me, De -- _ us: 
-in -- clí -- na au -- rem tu -- am, _ _ 
-et ex -- _ áu -- di ver -- ba me -- a: 
+in -- clí -- na au -- rem tu -- am, _ et ex -- _ áu -- di ver -- ba me -- a: 
 cu -- stó -- di me, _ Dó -- mi -- ne, 
 ut pu -- píl -- lam ó -- cu -- li: 
 sub um -- bra _ a -- lá -- rum tu -- á -- rum _ 
-pró -- _ te -- ge me. Ps. 
+pró -- _ te -- ge me. 
+\set stanza = "Ps. " 
 Ex -- áu -- di Dó -- mi -- ne ju -- stí -- ti -- am me -- am: 
 \set stanza = " * " 
 in -- tén -- de de -- pre -- ca -- ti -- ó -- nem me -- am. 
@@ -61,23 +61,23 @@ a'4 ( a'4 bes'4) g'4 ( f'4) g'4 ( a'4) g'4. f'4 ( g'4 f'4 ees'4) ees'4 \divisioM
 f'4 ( aes'4 g'4) aes'4 ( f'4) ~ f'4 ( ees'4) \divisioMaior
  f'4 f'4 ( g'4) bes'4 ( a'4) bes'4 ( bes'4 bes'4) g'4 f'4 ( \once \tweak #'font-size #-4 bes' ) bes'4 ( a'4 bes'4 g'4) g'4 ( ees'4 f'\prall g'4 f'4 g'4) g'4 ( f'4) \divisioMaxima \forceBreak
 
- f'4 ( c'4) f'4 g'4 ( bes'4 a'4) bes'4 ( bes'4) ~ bes'4 ( g'4 c''4) bes'4 ( a'4) a'4 ( c''4 bes'4 bes'4) bes'4 ( a'4) \divisioMaior
+ f'4 ( c'4) f'4 g'4 ( bes'4 a'4) bes'4 ( bes'4) bes'4 ( g'4 c''4) bes'4 ( a'4) a'4 ( c''4 bes'4 bes'4) bes'4 ( a'4) \divisioMaior
  a'4 ( bes'4) g'4 ( f'4) f'4 ( \once \tweak #'font-size #-4 ees' ) g'4 g'4 ( bes'4 a'4 bes'4 ) \forceBreak
 bes'4 ( g'4 a'4 f'4) f'4 \divisioMaxima
  f'4 a'4 g'4 ( bes'4.) a'4 ( bes'4 g'4) f'4 f'4 ( ees'4 g'4 f'4) f'4 f'4 f'4 ( g'4 a'\prall bes'4 ) \forceBreak
-bes'4 ( bes'4) ~ bes'4 ( g'4 f'4) \divisioMaior
+bes'4 ( bes'4) bes'4 ( g'4 f'4) \divisioMaior
  f'4 ( ees'4) g'4 ( bes'4 g'4 a'\prall bes'4) f'4 ( d'4) ees'4 ( f'4 ees'4 d'4) d'4 \finalis
  f'4 g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 \forceBreak
  bes'4 c''4 bes'4 bes'4 a'4 ( g'4) bes'4 ( bes'4 bes'4) \divisioMaxima
  a'4 ( \once \tweak #'font-size #-4 f' ) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 ( bes'4 a'4) g'4 ( f'4) g'4 \forceBreak
  a'4 f'4 ( g'4) \finalis
-  f'4 g'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima
- bes'4 bes'4 c''4 bes'4 bes'4 a'4 \once \tweak #'font-size #-4 g'  bes'4 bes'4 bes'4 \divisioMaxima \forceBreak
+  f'4 g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima
+ bes'4 bes'4 c''4 bes'4 bes'4 a'4 ( \once \tweak #'font-size #-4 g')  bes'4 ( bes'4 bes'4) \divisioMaxima \forceBreak
 
- a'4 f'4 g'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima
- bes'4 c''4 bes'4 a'4 \once \tweak #'font-size #-4 g'  bes'4 bes'4 bes'4 \divisioMaxima
- a'4 f'4 g'4 bes'4 \forceBreak
- bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 a'4 g'4 f'4 g'4 a'4 f'4 g'4 \finalis
+ a'4 ( f'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima
+ bes'4 c''4 bes'4 a'4 ( \once \tweak #'font-size #-4 g')  bes'4 ( bes'4 bes'4) \divisioMaxima
+ a'4 ( f'4) g'4 ( bes'4) \forceBreak
+ bes'4 bes'4 bes'4 bes'4 bes'4 ( bes'4 a'4) g'4 ( f'4) g'4 a'4 f'4 ( g'4) \finalis
 
 }
 

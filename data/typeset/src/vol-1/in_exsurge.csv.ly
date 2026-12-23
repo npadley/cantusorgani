@@ -37,11 +37,12 @@ global = {
 chantText = \lyricmode {
 Ex -- súr -- ge, 
 \set stanza = " * " qua -- re ob -- dór -- mis Dó -- mi -- ne? 
-ex -- súr -- _ ge, et ne re -- pél -- las in fi -- nem: 
+ex -- súr -- ge, et ne re -- pél -- las in fi -- nem: 
 qua -- re fá -- ci -- em tu -- am a -- vér -- tis, 
 o -- bli -- ví -- sce -- ris tri -- bu -- la -- ti -- ó -- nem no -- stram? 
 Ad -- hǽ -- sit in ter -- ra ven -- ter no -- ster: 
-ex -- súr -- ge, Dó -- mi -- ne, ád -- ju -- va nos, et lí -- be -- ra _ nos. Ps. 
+ex -- súr -- ge, Dó -- mi -- ne, ád -- ju -- va nos, et lí -- be -- ra _ nos. 
+\set stanza = "Ps. " 
 De -- us, áu -- ri -- bus no -- stris au -- dí -- vi -- mus: 
 \set stanza = " * " 
 pa -- tres no -- stri an -- nun -- ti -- a -- vé -- runt no -- bis. 
@@ -70,12 +71,12 @@ chantMusic = {
  b'4 ( d''4) b'4 b'4 b'4 b'4 ( a'4) a'4 ( b'4) \divisioMaxima
  a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 ( d''4 b'4) a'4 g'4 \forceBreak
  g'4 ( g'4 g'4) e'4 \finalis
-  g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
- b'4 b'4 b'4 d''4 b'4 b'4 b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima
- a'4 g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
- b'4 b'4 d''4 b'4 b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima \forceBreak
+  g'4 a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
+ b'4 b'4 b'4 ( d''4) b'4 b'4 b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima
+ a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
+ b'4 b'4 ( d''4) b'4 b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima \forceBreak
 
- a'4 g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 d''4 b'4 a'4 g'4 g'4 g'4 g'4 e'4 \finalis
+ a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 ( d''4 b'4) a'4 g'4 g'4 ( g'4 g'4) e'4 \finalis
 
 }
 

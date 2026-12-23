@@ -39,7 +39,8 @@ Hó -- _ di -- e sci -- é -- tis,
 \set stanza = " * " 
 qui -- a vé -- ni -- et Dó -- mi -- nus, _ 
 et sal -- vá -- bit nos: 
-et ma -- ne vi -- dé -- bi -- tis gló -- ri -- am e -- jus. Ps. 
+et ma -- ne vi -- dé -- bi -- tis gló -- ri -- am e -- jus. 
+\set stanza = "Ps. " 
 Dó -- mi -- ni est ter -- ra, et ple -- ni -- tú -- do e -- jus: 
 \set stanza = " * " 
 or -- bis ter -- rá -- rum. et u -- ni -- vér -- si qui há -- bi -- tant in e -- o 
@@ -59,14 +60,14 @@ g'4 ( g'4) g'4 g'4 g'4 ( \once \tweak #'font-size #-4 a' ) g'4 \finalis
  g'4 ( a'4) a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 a'4  c''4 b'4 a'4 g'4 \divisioMaxima \forceBreak
 
  g'4 a'4 ( b'4) b'4 b'4 ( d''4) a'4 \divisioMinima
- g'4 g'4 g'4 g'4 g'4 g'4 g'4 a'4 g'4 e'4 g'4 a'4 g'4 \finalis \forceBreak
+ g'4 g'4 g'4 g'4 g'4 g'4 g'4 a'4 g'4 ( e'4) g'4 a'4 g'4 \finalis \forceBreak
 
  g'4 ( a'4) a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
  b'4 a'4  cis''4 b'4 b'4 a'4 g'4 \divisioMaxima
  g'4 a'4 ( b'4) b'4 b'4 \forceBreak
  b'4 b'4 b'4 b'4 b'4 \divisioMinima
  a'4  cis''4 b'4 a'4 g'4 \divisioMaxima
- g'4 a'4 ( b'4) b'4 ( d''4) a'4 g'4 g'4 a'4 g'4 e'4 g'4 a'4 g'4 \finalis
+ g'4 a'4 ( b'4) b'4 ( d''4) a'4 g'4 g'4 a'4 g'4 ( e'4) g'4 a'4 g'4 \finalis
 
 }
 
