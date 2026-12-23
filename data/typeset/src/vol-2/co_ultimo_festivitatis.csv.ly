@@ -58,8 +58,8 @@ chantMusic = {
  bes'4 bes'4 ( a'4) g'4 g'4 ( c''4) c''4 \forceBreak
  bes'4 ( c''4 bes'4 bes'4) f'4 ( \once \tweak #'font-size #-4 g' ) \divisioMinima
  g'4 f'4 ( g'4 \once \tweak #'font-size #-4 bes' ) bes'4  bes'4 ( g'4 f'4 g'\prall aes'4 g'4 f'4) ees'4 ( f'4 g'4 f'4 ees'4 f'4) f'4 ( ees'4) \divisioMaxima
- ees'4 ( g'4 \forceBreak
-) bes'4 ( bes'4 c''\prall d''4) d''4 ( c''4) ~ c''4 ( bes'4 c''4) c''4 ( bes'4) \divisioMaior
+ ees'4 ( g'4 ) \forceBreak
+bes'4 ( bes'4 c''\prall d''4) d''4 ( c''4) ~ c''4 ( bes'4 c''4) c''4 ( bes'4) \divisioMaior
  ees'4 ( g'4)  f'4 bes'4 ( bes'4 g'4 a'\prall bes'4 a'4 f'4 g'\prall a'4 g'4 f'4) ees'4 ( f'4 g'4 f'4 ees'4 f'4) f'4 ( ees'4) \finalis
 
 }
@@ -85,9 +85,9 @@ bes2*4/2 ~ bes2 ~ bes2 ~ \divisioMinima
 bes2*5/2 a2*4/2 g2 a2*4/2 c'2*3/2 bes4 ~ \divisioMaxima
 bes2 ~ bes2*3/2 ~ bes2 ~ bes2 ~ bes2*3/2 ~ bes4 ~ \divisioMaior
 bes4 c'2*3/2 bes2 a4 g2*4/2 a4 bes4 ~ \divisioMinima
-bes4 ~ bes2*4/2 ~ bes2 aes2*5/2 a2*6/2 g2 \divisioMaxima
+bes4 ~ bes2*4/2 ~ bes2 aes2*5/2 ~ aes2*6/2 g2 \divisioMaxima
 bes2 ~ bes2*4/2 g4 a2*4/2 bes2 ~ \divisioMaior
-bes2*3/2 ~ bes2*6/2 aes2*5/2 a2*6/2 g2 \finalis
+bes2*3/2 ~ bes2*6/2 aes2*5/2 ~ aes2*6/2 g2 \finalis
 }
 
 bassMusic = {

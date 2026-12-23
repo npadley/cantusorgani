@@ -3,11 +3,11 @@
 \include "noh2.ily"
 
 
-%Page reference: page iii.31
+%Page reference: page iii.240
 %(volume.page)
 
 global = {
- \key g \minor
+ \key fis \dorian
  \cadenzaOn 
 }
 
@@ -44,14 +44,14 @@ Ec -- clé -- si -- am
 \set stanza = " * " me -- _ am. _ }
 
 chantMusic = {
-\tieDown   f'4 g'4 bes'4 ( \once \tweak #'font-size #-4 c'' ) c''4 ( bes'4) c''4 ( a'4) ~ a'4 ( g'4) \divisioMinima
-  f'4 g'4 bes'4 ( \once \tweak #'font-size #-4 c'' ) c''4 ( bes'4) c''4 ( a'4) ~ a'4 ( g'4) \divisioMinima
- bes'4. c''4 ( d''4 c''4) f'4 ( g'4) bes'4 ( g'4.) bes'4. a'4 ( bes'4 f'4) bes'4 ( bes'4) ~ bes'4 ( g'4 a'\prall bes'4 g'4) \finalis
- bes'4 ( c''4) c''4 d''4 ( c''4) ~ c''4 ( bes'4 c''4) c''4. bes'4 ( bes'4) g'4 ( a'4 g'4) \divisioMaior
- g'4 g'4 ( a'4) g'4 g'4 g'4 bes'4 ( bes'4) c''4 ( d''4 bes'4 g'4) c''4 ( bes'4 a'4 f'4 g'4.) bes'4 ( g'4 bes'4) ~ bes'4 ( g'4) a'4 ( f'4) f'4 \divisioMaxima
- g'4 f'4 g'4 g'4 ( g'4 f'4) g'4 ( g'4 f'4) g'4 ( d'4) \divisioMinima
- f'4 ( g'4) bes'4 ( bes'4 g'4 f'4) bes'4 ( bes'4 bes'4) c''4 ( bes'4 a'4) bes'4 ( g'4) \divisioMaior
- g'4 bes'4 ( bes'4) bes'4 bes'4 ( \once \tweak #'font-size #-4 c'' )  c''4 ( bes'4) d''4 ( c''4 d''4) d''4 ( d''4 c''4 bes'4 a'4 f'4.) g'4 ( a'\prall bes'4 g'4) \finalis
+\tieDown   e'4 fis'4 a'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( a'4) b'4 ( gis'4) ~ gis'4 ( fis'4) \divisioMinima
+  e'4 fis'4 a'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( a'4) b'4 ( gis'4) ~ gis'4 ( fis'4) \divisioMinima
+ a'4. b'4 ( cis''4 b'4) e'4 ( fis'4) a'4 ( fis'4.) a'4. gis'4 ( a'4 e'4) a'4 ( a'4) ~ a'4 ( fis'4 gis'\prall a'4 fis'4) \finalis
+ a'4 ( b'4) b'4 cis''4 ( b'4) ~ b'4 ( a'4 b'4) b'4. a'4 ( a'4) fis'4 ( gis'4 fis'4) \divisioMaior
+ fis'4 fis'4 ( gis'4) fis'4 fis'4 fis'4 a'4 ( a'4) b'4 ( cis''4 a'4 fis'4) b'4 ( a'4 gis'4 e'4 fis'4.) a'4 ( fis'4 a'4) ~ a'4 ( fis'4) gis'4 ( e'4) e'4 \divisioMaxima
+ fis'4 e'4 fis'4 fis'4 ( fis'4 e'4) fis'4 ( fis'4 e'4) fis'4 ( cis'4) \divisioMinima
+ e'4 ( fis'4) a'4 ( a'4 fis'4 e'4) a'4 ( a'4 a'4) b'4 ( a'4 gis'4) a'4 ( fis'4) \divisioMaior
+ fis'4 a'4 ( a'4) a'4 a'4 ( \once \tweak #'font-size #-4 b' )  b'4 ( a'4) cis''4 ( b'4 cis''4) cis''4 ( cis''4 b'4 a'4 gis'4 e'4.) fis'4 ( gis'\prall a'4 fis'4) \finalis
 
 }
 

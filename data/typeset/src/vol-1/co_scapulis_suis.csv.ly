@@ -42,14 +42,14 @@ scu -- _ to _ cir -- cúm -- da -- bit te vé -- ri -- tas e -- jus. }
 
 chantMusic = {
 \tieDown   g'4 ( a'4) c''4 ( b'4) c''4 c''4 c''4 ( c''4 b'4 a'4) b'4 ( a'4) \divisioMinima
- f'4 g'4 ( a'4) a'4 ( f'4 a'4) g'4 e'4 ( g'4 f'4 f'4 \forceBreak
-) f'4 ( e'4) \divisioMaxima
+ f'4 g'4 ( a'4) a'4 ( f'4 a'4) g'4 e'4 ( g'4 f'4 f'4 ) \forceBreak
+f'4 ( e'4) \divisioMaxima
  g'4 g'4 c''4.  c''4 ( c''4 c''4) g'4 a'4 f'4  f'4 ( g'4 a'4) bes'4 ( g'4) a'4 ( g'4) e'4 ( g'4 f'4 f'4) f'4 ( e'4) \divisioMaxima \forceBreak
 
   a'4 ( c''4 a'4) ~ a'4 ( g'4 bes'4) a'4 ( g'4) a'4 ( bes'4 a'4) \divisioMinima
  f'4 a'4 ( \once \tweak #'font-size #-4 g' ) a'4 ( f'4 a'4) g'4 ( f'4 e'4 f'\prall g'4 f'4 g'4) g'4 ( f'4) \divisioMinima
- a'4 ( f'4 \forceBreak
-) g'4 ( a'4) g'4 e'4 ( g'4 f'4 f'4) f'4 ( e'4) \finalis
+ a'4 ( f'4 ) \forceBreak
+g'4 ( a'4) g'4 e'4 ( g'4 f'4 f'4) f'4 ( e'4) \finalis
 
 }
 

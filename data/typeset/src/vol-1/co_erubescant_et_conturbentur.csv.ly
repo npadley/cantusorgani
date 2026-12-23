@@ -7,7 +7,7 @@
 %(volume.page)
 
 global = {
- \key f \locrian
+ \key fis \locrian
  \cadenzaOn 
 }
 
@@ -44,10 +44,10 @@ et e -- ru -- bé -- scant val -- de ve -- ló -- _ _ _ _ ci -- ter. }
 chantMusic = {
 \tieDown   g'4 ( fis'4) g'4  a'4 ( b'\prall cis''4 b'4) b'4 ( a'4) \divisioMinima
  a'4 ( g'4 g'4) e'4 d'4 ( \once \tweak #'font-size #-4 e' ) e'4 g'4 ( g'4 g'4) e'4 \divisioMaior
- e'4 ( d'4 e'4 \forceBreak
-) e'4 ( fis'\prall g'4) d'4 e'4 g'4 ( fis'4) g'4 ( a'4) a'4 ( g'4) ~ g'4 ( fis'4 g'4) g'4 ( fis'4) \divisioMaxima
- e'4 ( a'4) a'4 a'4 ( b'4) a'4 g'4 e'4 ( g'4 a'4 \forceBreak
-) b'4 ( a'4 b'4) fis'4 \divisioMaior
+ e'4 ( d'4 e'4 ) \forceBreak
+e'4 ( fis'\prall g'4) d'4 e'4 g'4 ( fis'4) g'4 ( a'4) a'4 ( g'4) ~ g'4 ( fis'4 g'4) g'4 ( fis'4) \divisioMaxima
+ e'4 ( a'4) a'4 a'4 ( b'4) a'4 g'4 e'4 ( g'4 a'4 ) \forceBreak
+b'4 ( a'4 b'4) fis'4 \divisioMaior
  fis'4 ( d'4) e'4 g'4 fis'4 ( g'4 e'4) e'4 \divisioMinima
  d'4 \once \tweak #'font-size #-4 e'  e'4 e'4  e'4 ( d'4 e'4) g'4 ( g'4) a'4 ( b'4 cis''4 b'4 a'4) b'4 ( g'4) ~ g'4 ( f'4) f'4 ( a'4 g'4 f'4) f'4 \finalis
 

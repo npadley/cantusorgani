@@ -43,13 +43,13 @@ et læ -- tá -- bi -- tur Is -- ra -- el. _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   a'4 ( fis'4) a'4 a'4 ( a'4 a'4)  fis'4 a'4 a'4 ( cis''4 b'4 a'4) \divisioMinima
- a'4 b'4 a'4 ( a'4 gis'4) fis'4 ( e'4) fis'4 a'4 ( gis'4 \forceBreak
-) a'4. fis'4 a'4 ( a'4) ~ a'4 ( fis'4) \divisioMaxima
+ a'4 b'4 a'4 ( a'4 gis'4) fis'4 ( e'4) fis'4 a'4 ( gis'4 ) \forceBreak
+a'4. fis'4 a'4 ( a'4) ~ a'4 ( fis'4) \divisioMaxima
  fis'4 a'4 a'4 ( \once \tweak #'font-size #-4 b' ) a'4 a'4 a'4 fis'4 d'4 ( e'4) \divisioMinima
  d'4  e'4 ( g'4) g'4 \forceBreak
  g'4 fis'4 ( \once \tweak #'font-size #-4 e' )  g'4 ( a'4 g'4) fis'4 d'4 ( e'4 d'4) d'4 \divisioMaxima
- a'4 b'4 ( \once \tweak #'font-size #-4 d'' ) d''4 ( cis''4 d''4) d''4 ( cis''4 d''4) b'4 a'4 ( b'4 a'4 fis'4.) b'4 ( gis'4 \forceBreak
-) a'4 ( b'4) ~ b'4 ( a'4) \divisioMaior
+ a'4 b'4 ( \once \tweak #'font-size #-4 d'' ) d''4 ( cis''4 d''4) d''4 ( cis''4 d''4) b'4 a'4 ( b'4 a'4 fis'4.) b'4 ( gis'4 ) \forceBreak
+a'4 ( b'4) ~ b'4 ( a'4) \divisioMaior
  a'4 b'4 a'4 a'4 ( a'4 a'4) fis'4 ( gis'\prall a'4 gis'4 e'4) fis'4 a'4 ( gis'4) a'4. fis'4 a'4 ( a'4) a'4 ( fis'4) ~ fis'4 ( e'4) fis'4 ( a'4 fis'4 fis'4) d'4 ( e'4 d'4) \finalis
 
 }
@@ -67,9 +67,9 @@ tenorMusic = {
 r2 gis4 a2*5/2 ~ a2*4/2 ~ \divisioMinima
 a2 ~ a2*5/2 ~ a2*3/2 ~ a2*5/4 b2 a2 ~ \divisioMaxima
 a2 ~ a2*3/2 ~ a4 ~ a2 ~ a2 ~ \divisioMinima
-a4 gis2 ~ gis4 ~ gis2*3/2 ~ gis2*4/2 ~ gis2*3/2 fis4 \divisioMaxima
+a4 g2 ~ g4 ~ g2*3/2 ~ g2*4/2 ~ g2*3/2 fis4 \divisioMaxima
 e4 fis2 ~ fis2*3/2 a2*3/2 gis4 fis2 a2*5/4 gis2*3/2 ~ gis2 a4 ~ \divisioMaior
-a2 b4 ~ b2*3/2 a2*6/2 fis2 ~ fis2*5/4 ~ fis2*3/2 ~ fis2*3/2 a2*4/2 gis2 fis4 \finalis
+a2 b4 ~ b2*3/2 a2*6/2 fis2 ~ fis2*5/4 ~ fis2*3/2 ~ fis2*3/2 a2*4/2 g2 fis4 \finalis
 }
 
 bassMusic = {

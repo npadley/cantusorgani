@@ -77,8 +77,8 @@ ees'2*3/2 f'2*6/2 d'2*3/4 bes2*3/2 ~ bes4 \finalis
 
 tenorMusic = {
 ees2*3/2 ~ ees2*3/2 ~ ees2 ~ ees2*5/4 ~ ees2*3/2 f2*4/2 d2*3/2 \divisioMaior
-ees2*4/2 f2*5/2 bes2*3/2 ~ bes2*3/2 ~ bes2 ~ bes2*3/2 aes2*3/2 g4 aes2 ~ aes2*4/2 c'2 bes2*4/2 aes4 \divisioMinima
-a4 g2*4/2 f2*5/4 ees2*3/2 f2 \divisioMaxima
+ees2*4/2 f2*5/2 bes2*3/2 ~ bes2*3/2 ~ bes2 ~ bes2*3/2 aes2*3/2 g4 aes2 ~ aes2*4/2 c'2 bes2*4/2 aes4 ~ \divisioMinima
+aes4 g2*4/2 f2*5/4 ees2*3/2 f2 \divisioMaxima
 g2*4/2 ~ g2*4/2 bes2*3/2 ~ bes2*3/4 ~ bes2*3/2 ~ bes2 g2*5/2 aes2 g4 bes2*4/2 ~ bes2*3/2 ~ bes2*7/4 ~ bes2 ~ bes2*3/2 \divisioMinima
 c'2 a2*7/4 bes2*5/2 c'2*3/2 bes4 ~ \divisioMaior
 bes2 g4 ~ g2*4/2 ~ \divisioMinima

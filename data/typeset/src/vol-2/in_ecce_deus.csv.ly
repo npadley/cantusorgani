@@ -51,8 +51,8 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
 \tieDown   c''4 a'4 a'4 c''4 ( c''4 a'4 f'4) f'4   a'4 ( bes'4) g'4 ( f'4) f'4 ( g'4 f'4) f'4 \divisioMaior
- a'4 a'4 ( b'\prall c''4 \forceBreak
-) g'4 ( f'4) f'4 \divisioMinima
+ a'4 a'4 ( b'\prall c''4 ) \forceBreak
+g'4 ( f'4) f'4 \divisioMinima
  g'4 ( f'4 g'4) a'4 ( g'4 a'4) f'4 ( g'4 f'4) f'4 a'4 ( c''4) c''4 c''4 c''4 ( c''4 c''4) d''4 ( c''4 a'4) a'4 \divisioMaxima \forceBreak
 
  a'4 c''4 ( \once \tweak #'font-size #-4 d'' ) c''4 c''4 ( c''4) ~ c''4 ( a'4) a'4 \divisioMinima
@@ -100,7 +100,7 @@ c'4 a2*3/2 ~ a2 ~ a2 ~ a4 ~ \divisioMinima
 a4 e2*3/2 ~ e2*4/2 a2 ~ a2*4/2 g4 \divisioMaxima
 c'2 g2*4/2 f2 ~ f2 d2 e4 \divisioMinima
 f2 ~ f4 g2 a4 ~ a2*3/2 ~ a2*3/2 ~ \divisioMaior
-a4 c'2*3/2 a2*3/2 g2*6/2 c'2*3/2 ~ c'2 bes2*3/2 b4 a2 c'2*4/2 a2 \finalis
+a4 c'2*3/2 a2*3/2 g2*6/2 c'2*3/2 ~ c'2 bes2*3/2 ~ bes4 a2 c'2*4/2 a2 \finalis
 f'2*3/2 ~ f'2*3/2 e'2*4/2 a2 ~ \divisioMaxima
 a2*5/2 ~ a2 g2 c'4 ~ c'4 r2*3/2 a2*6/2 ~ \divisioMinima
 a2 ~ a2*3/2 g2 \divisioMaxima

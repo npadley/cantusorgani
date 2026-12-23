@@ -56,15 +56,15 @@ chantMusic = {
  f'4 ( g'4 f'4 f'4) f'4 ( d'4) f'4 e'4 ( f'4 g'\prall a'4 g'4 f'4) g'4 g'4 ( a'4 g'4 f'4) g'4 ( a'4 g'4) e'4 ( g'4 f'4 f'4) f'4 ( e'4) \divisioMaxima
  e'4 ( g'4 f'4) f'4 \forceBreak
  e'4 ( f'\prall g'4 a'4) g'4 g'4 g'4 ( a'4) g'4 \divisioMinima
- g'4 g'4 ( a'4) g'4 g'4 e'4 ( f'4 g'\prall a'4) a'4 g'4 ( f'4 \forceBreak
-) a'4 ( g'4 f'4) g'4 ( f'4 e'4) e'4 \divisioMaior
- e'4 ( f'\prall g'4 a'4) g'4 g'4 ( a'4) g'4 ( a'4) g'4 g'4 g'4 ( a'4 b'\prall c''4) c''4 ( b'4 a'4 \forceBreak
-) a'4 ( g'4) b'4 ( a'4 g'4 a'4) \divisioMaxima
- e'4 g'4 g'4 g'4 ( a'4) a'4 ( g'4) g'4 ( f'4) f'4 ( g'4 a'4) g'4 g'4 ( e'4) g'4 ( a'4 f'4 e'4) f'4 ( e'4 d'4 \forceBreak
-) e'4 ( d'4) \divisioMaior
+ g'4 g'4 ( a'4) g'4 g'4 e'4 ( f'4 g'\prall a'4) a'4 g'4 ( f'4 ) \forceBreak
+a'4 ( g'4 f'4) g'4 ( f'4 e'4) e'4 \divisioMaior
+ e'4 ( f'\prall g'4 a'4) g'4 g'4 ( a'4) g'4 ( a'4) g'4 g'4 g'4 ( a'4 b'\prall c''4) c''4 ( b'4 a'4 ) \forceBreak
+a'4 ( g'4) b'4 ( a'4 g'4 a'4) \divisioMaxima
+ e'4 g'4 g'4 g'4 ( a'4) a'4 ( g'4) g'4 ( f'4) f'4 ( g'4 a'4) g'4 g'4 ( e'4) g'4 ( a'4 f'4 e'4) f'4 ( e'4 d'4 ) \forceBreak
+e'4 ( d'4) \divisioMaior
  d'4 ( e'4 f'4 g'4) g'4 g'4 g'4 f'4 ( a'4 g'4 f'4) g'4 ( f'4 e'4) e'4 \finalis
- a'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( a'4) a'4 a'4 a'4 a'4 ( g'4 \forceBreak
-) g'4 ( b'4) b'4 a'4 ( b'4) a'4 \divisioMaxima
+ a'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( a'4) a'4 a'4 a'4 a'4 ( g'4 ) \forceBreak
+g'4 ( b'4) b'4 a'4 ( b'4) a'4 \divisioMaxima
  a'4 a'4 a'4 g'4 ( f'4) g'4 ( a'4) g'4 e'4 \finalis
   a'4 ( g'4) g'4 ( a'4) a'4 a'4 a'4 a'4 \forceBreak
  a'4 a'4 a'4 \divisioMinima

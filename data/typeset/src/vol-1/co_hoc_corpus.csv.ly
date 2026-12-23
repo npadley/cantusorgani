@@ -47,8 +47,8 @@ chantMusic = {
  f'4 f'4 ( g'4 d'4) ees'4 ( f'4) f'4 ( g'4) g'4 ( a'4 g'4 f'4) f'4 ( g'4 f'4) f'4 \divisioMaior \forceBreak
 
  f'4 ees'4 ( g'4 f'4) f'4 f'4 ( g'4 a'4) a'4 a'4 g'4 a'4 f'4 f'4 ( a'4 g'4 f'4 g'4) \divisioMinima
- f'4 ( g'4) f'4 ( g'4) a'4 ( g'4 \forceBreak
-) g'4 f'4 ( g'4) f'4 ( ees'4) ees'4 \divisioMaior
+ f'4 ( g'4) f'4 ( g'4) a'4 ( g'4 ) \forceBreak
+g'4 f'4 ( g'4) f'4 ( ees'4) ees'4 \divisioMaior
  g'4 ( bes'4 a'4) g'4 ( a'4) f'4 f'4 ( g'4 f'4) f'4 \divisioMaxima
  bes'4 ( g'4) bes'4 ( a'4 bes'4) a'4 f'4 \divisioMinima \forceBreak
 

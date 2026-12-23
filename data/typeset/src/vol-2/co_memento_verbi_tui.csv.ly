@@ -42,8 +42,8 @@ hæc me _ con -- so -- lá -- ta est
 in hu -- mi -- li -- tá -- te me -- a. }
 
 chantMusic = {
-\tieDown   g'4 a'4 ( b'4) b'4 ( a'4)  b'4 b'4 ( a'4) b'4 b'4 ( g'4) a'4 a'4 ( e'4) g'4 g'4. fis'4 fis'4 ( a'4 g'4 g'4 \forceBreak
-) fis'4 ( fis'4 g'4) \divisioMaior
+\tieDown   g'4 a'4 ( b'4) b'4 ( a'4)  b'4 b'4 ( a'4) b'4 b'4 ( g'4) a'4 a'4 ( e'4) g'4 g'4. fis'4 fis'4 ( a'4 g'4 g'4 ) \forceBreak
+fis'4 ( fis'4 g'4) \divisioMaior
  e'4 g'4 ( b'4 a'4) b'4 a'4 ( g'4) a'4 ( b'4) a'4 fis'4 ( a'4 g'4 g'4) g'4 ( fis'4) \divisioMaxima
  a'4 a'4 ( b'4 cis''4) ~ cis''4 ( b'4) b'4 b'4 ( a'4) b'4 \forceBreak
  a'4 ( b'4 a'4 g'4 fis'4 g'4) g'4 ( fis'4) \divisioMaior

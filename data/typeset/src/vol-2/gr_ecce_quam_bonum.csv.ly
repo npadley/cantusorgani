@@ -48,8 +48,8 @@ bar -- _ bam
 chantMusic = {
 \tieDown    d'4 ( a'4 bes'4 a'4 g'4) f'4 ( a'4 g'4) a'4 ( bes'4) a'4 \divisioMinima
  f'4 ( \once \tweak #'font-size #-4 a' ) a'4 g'4 ( a'4 g'4 e'4) \divisioMinima
- f'4 g'4 ( a'4 g'4) a'4 ( \once \tweak #'font-size #-4 f'  \forceBreak
-) g'4 ( a'4) g'4 ( e'4) f'4 ( g'4 f'4 g'4) d'4 \divisioMaior
+ f'4 g'4 ( a'4 g'4) a'4 ( \once \tweak #'font-size #-4 f' ) \forceBreak
+g'4 ( a'4) g'4 ( e'4) f'4 ( g'4 f'4 g'4) d'4 \divisioMaior
  a'4 c''4 ( c''4) c''4 ( d''4 c''4) c''4 ( b'4) c''4 ( b'4 a'4 b'4) ~ b'4 ( c''4) g'4 ( a'\prall b'4 c''4) b'4 ( a'4) \divisioMaior \forceBreak
 
  f'4 ( a'4)  a'4 ( g'4) c''4 ( c''4 a'4 g'4.) a'4 ( bes'4 g'4.) e'4 ( f'4 d'4) f'4 ( a'4.) g'4 ( a'4 g'4 e'4) f'4 ( g'4.) f'4 ( g'4 f'4 d'4) \finalis
@@ -58,8 +58,8 @@ chantMusic = {
  c'4 ( d'4) f'4 ( d'4.) c'4 ( d'4) f'4 ( f'4) g'4 ( a'4 b'\prall c''4 b'4 a'4) \divisioMaior \forceBreak
 
  a'4 a'4 a'4 a'4 ( c''4 a'4 g'4 a'4) c''4 ( c''4) c''4 ( a'4) c''4 ( c''4) ~ c''4 ( b'4 a'4) c''4 ( g'4) ~ g'4 ( f'4) \divisioMaxima
- a'4 ( d''4) d''4 ( c''4) c''4 ( e''4 d''4 c''4) d''4 ( c''4 c''4) ~ c''4 ( \once \tweak #'font-size #-4 a'  \forceBreak
-) b'4 ( a'4) \divisioMinima
+ a'4 ( d''4) d''4 ( c''4) c''4 ( e''4 d''4 c''4) d''4 ( c''4 c''4) ~ c''4 ( \once \tweak #'font-size #-4 a' ) \forceBreak
+b'4 ( a'4) \divisioMinima
  f'4  a'4. f'4 ( a'4 g'4) a'4 ( bes'4 g'4 f'4.) g'4 ( f'4) g'4 ( a'4 f'4 f'4) ~ f'4 ( d'4 e'\prall f'4 e'4 f'4) e'4 ( d'4) \divisioMaxima
  d'4 f'4 ( f'4 f'4) g'4 ( f'4)  \forceBreak
  f'4 a'4 ( g'4 a'4) a'4 ( a'4 f'4) \divisioMinima

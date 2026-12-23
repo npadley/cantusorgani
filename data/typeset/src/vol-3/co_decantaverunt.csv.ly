@@ -55,10 +55,10 @@ b2 ~ b2*3/2 ~ b2*3/2 ~ b2*5/2 ~ b2 \finalis
 }
 
 tenorMusic = {
-r2*4/2 g2 ~ g2*3/2 fes2*3/2 \divisioMinima
-g2*3/2 d2 e2 fes2 g2*3/2 ~ g2*3/2 \divisioMaxima
-a4 ~ a2 e2*4/2 fes2 g2*3/2 a2*3/2 \divisioMinima
-g2 e2*3/2 fes2*3/2 a2*5/2 g2 \finalis
+r2*4/2 g2 ~ g2*3/2 fis2*3/2 \divisioMinima
+g2*3/2 d2 e2 fis2 g2*3/2 ~ g2*3/2 \divisioMaxima
+a4 ~ a2 e2*4/2 fis2 g2*3/2 a2*3/2 \divisioMinima
+g2 e2*3/2 fis2*3/2 a2*5/2 g2 \finalis
 }
 
 bassMusic = {

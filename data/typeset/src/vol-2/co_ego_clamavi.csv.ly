@@ -43,8 +43,8 @@ et ex -- áu -- _ di ver -- _ ba me -- a. }
 
 chantMusic = {
 \tieDown   ees'4 ( f'4) f'4 ( g'4) g'4 g'4 ( ees'4 f'4) f'4 ( d'4) ees'4 ( c'4) \divisioMaior
- ees'4 ( f'4) f'4 f'4 ( g'4) f'4 g'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( a'4 bes'4 \forceBreak
-) g'4 ( c''4) c''4 a'4 ( bes'4) a'4 ( g'4) \divisioMaxima
+ ees'4 ( f'4) f'4 f'4 ( g'4) f'4 g'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( a'4 bes'4 ) \forceBreak
+g'4 ( c''4) c''4 a'4 ( bes'4) a'4 ( g'4) \divisioMaxima
  bes'4 bes'4 ( d''4) c''4 ( d''4 c''4) bes'4 ( \once \tweak #'font-size #-4 a' ) bes'4 c''4 ( d''4 c''4 bes'4) bes'4 ( g'4) \divisioMaior \forceBreak
 
  bes'4 ( a'4) bes'4 c''4 ( a'4) bes'4 ( \once \tweak #'font-size #-4 c'' ) g'4 ( f'4) \divisioMinima

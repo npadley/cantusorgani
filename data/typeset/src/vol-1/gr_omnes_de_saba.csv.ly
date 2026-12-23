@@ -48,16 +48,16 @@ su -- _ per te _
 
 chantMusic = {
 \tieDown   ees'4 ( f'\prall g'4 f'4) g'4 ( bes'4 c''4) a'4 ( bes'4 g'4) f'4 ( f'4 ees'4) f'4 f'4 \divisioMinima
- ees'4 f'4 ( g'4 f'4) g'4. bes'4 ( bes'4 bes'4) c''4 ( d''4 bes'4) ~ bes'4 ( g'4 f'4 \forceBreak
-) a'4 ( c''4 bes'4) ~ bes'4 ( g'4) g'4 g'4 ( a'4 g'4) g'4 \divisioMaxima
+ ees'4 f'4 ( g'4 f'4) g'4. bes'4 ( bes'4 bes'4) c''4 ( d''4 bes'4) ~ bes'4 ( g'4 f'4 ) \forceBreak
+a'4 ( c''4 bes'4) ~ bes'4 ( g'4) g'4 g'4 ( a'4 g'4) g'4 \divisioMaxima
  c''4 ( d''4 c''4 bes'4) c''4 ( bes'4) g'4 ( \once \tweak #'font-size #-4 bes' ) bes'4 g'4 ees'4 ( g'4) f'4 ( \once \tweak #'font-size #-4 bes' ) bes'4 ( c''4 a'4) bes'4 ( g'4) \divisioMaior \forceBreak
 
  g'4 bes'4 a'4 bes'4 g'4 ees'4 \divisioMinima
- ees'4 ( g'4) ees'4 ( bes'4 a'4 bes'4) g'4 ees'4 ( \once \tweak #'font-size #-4 f' ) ees'4 ( f'\prall g'4 f'4 g'4) bes'4 ( c''4 a'4 bes'4 g'4. \forceBreak
-) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
+ ees'4 ( g'4) ees'4 ( bes'4 a'4 bes'4) g'4 ees'4 ( \once \tweak #'font-size #-4 f' ) ees'4 ( f'\prall g'4 f'4 g'4) bes'4 ( c''4 a'4 bes'4 g'4. ) \forceBreak
+ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
  bes'4 ( \once \tweak #'font-size #-4 c'' ) c''4 ( bes'4) ~ bes'4 ( g'4) bes'4 ( c''4 bes'4 a'4) bes'4 ( c''4 g'4 ees'4) \divisioMinima
- g'4 bes'4 ( bes'4 c''4) bes'4 ( bes'4 g'4) bes'4 ( c''4 bes'4 a'4. \forceBreak
-) bes'4 ( c''4 g'4 ees'4) \divisioMaior
+ g'4 bes'4 ( bes'4 c''4) bes'4 ( bes'4 g'4) bes'4 ( c''4 bes'4 a'4. ) \forceBreak
+bes'4 ( c''4 g'4 ees'4) \divisioMaior
  ees'4 ees'4 ees'4 ees'4 g'4 ( ees'4 g'4 f'4 ees'4.) g'4 ( ees'4) f'4 ( g'4) bes'4 ( bes'4) c''4 ( a'4) bes'4 ( g'4) bes'4 ( c''4) ees''4 ( ees''4) ~ ees''4 ( bes'4) bes'4 \divisioMaior \forceBreak
 
  g'4 ( bes'4) bes'4 ( c''4 bes'4) g'4 ( g'4 f'4)  f'4 ( g'4 ees'4.) g'4 ( f'4) g'4 ( aes'4 g'4 f'4 ees'4 ees'4) g'4 ( f'4 ees'4) f'4 ( ees'4) \divisioMaxima

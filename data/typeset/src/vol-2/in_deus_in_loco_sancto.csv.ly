@@ -52,8 +52,8 @@ chantMusic = {
 \tieDown   bes'4 ( bes'4 c''4) bes'4  bes'4 bes'4 ( c''4 bes'4 bes'4) g'4 ( f'4) g'4 ( a'\prall bes'4) g'4 ( ees'4) ees'4 ( f'4 ees'4) ees'4 \divisioMaior
  g'4 ( ees'4) ees'4 \forceBreak
  ees'4 g'4 g'4 ( f'4 g'4) g'4 ( f'4 g'4) bes'4 ( g'4) bes'4 ( bes'4) ~ bes'4 ( c''4) bes'4 bes'4 ( d''4 c''4 bes'4) bes'4 ( g'4) \divisioMinima
- g'4 ( bes'4 c''4) c''4 ( d''4 \forceBreak
-) c''4 bes'4 bes'4 ( c''4) bes'4 ( c''4 bes'4 bes'4) a'4 ( g'4) \divisioMaxima
+ g'4 ( bes'4 c''4) c''4 ( d''4 ) \forceBreak
+c''4 bes'4 bes'4 ( c''4) bes'4 ( c''4 bes'4 bes'4) a'4 ( g'4) \divisioMaxima
  g'4 bes'4 ( bes'4) bes'4 ( c''4) g'4 bes'4 ( bes'4) bes'4. a'4 ( c''4 bes'4) a'4 ( bes'4 g'4) g'4 \divisioMinima \forceBreak
 
  g'4  g'4 ( \once \tweak #'font-size #-4 aes' ) g'4 ( f'4) g'4 ( aes'4 g'4 ees'4) ees'4 ( g'4 f'4 ees'4) f'4 ( ees'4) ees'4 \divisioMaior
@@ -104,7 +104,7 @@ ees2*3/2 d2 c2*4/2 bes,2 ~ bes,2*3/2 ees2 ~ ees2*3/2 ~ ees4 \divisioMaior
 d2*3/2 c2 g2*3/2 ~ g2*3/2 f2 ees2 d2*3/2 c2*4/2 g2 ~ \divisioMinima
 g4 f2 ees2 ~ ees2 g2 ~ g2*4/2 ~ g2 \divisioMaxima
 r4 f2 ees2*3/2 d2 c2*3/4 d2*3/2 g2*3/2 ~ g4 ~ \divisioMinima
-g4 ees2*4/2 f2*4/2 ~ f2*4/2 c2*3/2 aes,2 ~ aes,2 ~ aes,2*3/2 a,2 aes,2*3/2 ees2*3/2 ~ ees4 \finalis
+g4 ees2*4/2 f2*4/2 ~ f2*4/2 c2*3/2 aes,2 ~ aes,2 ~ aes,2*3/2 ~ aes,2 aes,2*3/2 ees2*3/2 ~ ees4 \finalis
 r2*8/2 d'2*4/2 c'2 g2 \divisioMaxima
 r4 g,2*5/2 c2 d2*3/2 ~ d2 ~ d4 g2 r2*6/2 d'2*3/2 ~ \divisioMinima
 d'2 c'2*3/2 d'2 \divisioMaxima

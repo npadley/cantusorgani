@@ -42,8 +42,8 @@ chantMusic = {
 \tieDown     a'4 g'4 a'4 a'4 ( b'\prall c''4) c''4 ( b'4) a'4 ( g'4) \divisioMinima \forceBreak
 
  g'4 ( a'4) c''4 c''4 ( d''4) c''4 c''4 ( \once \tweak #'font-size #-4 b' ) a'4 g'4 a'4 a'4 \divisioMaxima
- a'4 a'4 g'4 a'4 b'\prall ( c''4 \forceBreak
-) c''4 c''4 ( b'4) a'4 ( g'4) \divisioMinima
+ a'4 a'4 g'4 a'4 b'\prall ( c''4 ) \forceBreak
+c''4 c''4 ( b'4) a'4 ( g'4) \divisioMinima
  g'4 ( a'4) c''4 c''4 ( d''4) c''4 ( b'4) a'4 g'4 ( a'4) a'4 \finalis
 
 }
