@@ -88,19 +88,19 @@ altoMusic = {
 bes2*7/4 g2 aes2 bes2*5/4 ~ bes2 ~ bes2*5/2 ~ bes2*3/2 ~ \divisioMinima
 bes2*3/2 c'2*3/2 ~ c'2 bes2*4/2 ~ bes2 ~ \divisioMaior
 bes4 ~ bes2*3/2 ~ bes4 ~ bes2*3/2 f'2*4/2 d'2*5/2 ~ d'2 ~ d'2 ~ d'2 ~ d'2*4/2 r2*3/2 \divisioMaxima
-e'2 d'2*5/2 r2*6/2 d'2*4/2 ~ d'2*3/2 ~ d'2*5/2 e'2*4/2 f'2 ~ f'2*3/2 c'2*4/2 ~ c'4 \divisioMaxima
-e'2*3/2 f'4 ~ f'2*4/2 d'2*5/2 c'2*3/2 ~ \divisioMaior
+ees'2 d'2*5/2 r2*6/2 d'2*4/2 ~ d'2*3/2 ~ d'2*5/2 ees'2*4/2 f'2 ~ f'2*3/2 c'2*4/2 ~ c'4 \divisioMaxima
+ees'2*3/2 f'4 ~ f'2*4/2 d'2*5/2 c'2*3/2 ~ \divisioMaior
 c'4 r2*10/2 f'2*3/2 \divisioMinima
-d'2*9/4 f'2*4/2 e'2*3/2 bes2*4/2 e'2*3/2 c'2*3/2 ~ c'2 ~ c'4 \finalis
+d'2*9/4 f'2*4/2 ees'2*3/2 bes2*4/2 ees'2*3/2 c'2*3/2 ~ c'2 ~ c'4 \finalis
 d'2*9/2 ~ d'2*6/2 ~ d'2*8/2 c'2 \divisioMaxima
 d'2*3/2 c'2*3/2 d'2*3/2 ~ d'2 f'2 d'2*3/2 ~ d'2 ~ d'2*7/2 \divisioMaior
-r2 c'2 ~ c'2 d'2*3/2 e'2*4/2 f'2 ~ f'2*3/2 ~ f'2*3/2 c'2 ~ \finalis
+r2 c'2 ~ c'2 d'2*3/2 ees'2*4/2 f'2 ~ f'2*3/2 ~ f'2*3/2 c'2 ~ \finalis
 c'2*3/2 d'2*4/2 f'2*3/4 ~ f'2 ~ f'2*6/2 d'2*5/2 ~ d'2*3/2 ~ d'2 \divisioMaior
 f'2 ~ f'2*3/2 ~ f'2*3/2 ~ f'2*4/2 d'2*5/2 ~ d'2*7/2 \divisioMaxima
-e'2*7/2 d'2*6/2 ~ d'2*4/2 f'2*5/2 c'2 ~ c'4 ~ \divisioMaior
-c'4 e'2 f'2*3/2 e'2*3/2 ~ e'4 d'2*3/2 f'2*5/2 ~ f'2*3/2 c'2*3/2 ~ c'4 \divisioMinima
+ees'2*7/2 d'2*6/2 ~ d'2*4/2 f'2*5/2 c'2 ~ c'4 ~ \divisioMaior
+c'4 ees'2 f'2*3/2 ees'2*3/2 ~ ees'4 d'2*3/2 f'2*5/2 ~ f'2*3/2 c'2*3/2 ~ c'4 \divisioMinima
 d'2*3/2 c'2*3/2 ~ c'2*3/2 bes2*4/2 c'2*4/2 \divisioMinima
-e'2*6/2 c'2 ~ c'4 \finalis
+ees'2*6/2 c'2 ~ c'4 \finalis
 }
 
 tenorMusic = {

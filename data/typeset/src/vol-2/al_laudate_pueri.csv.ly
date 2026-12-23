@@ -7,7 +7,7 @@
 %(volume.page)
 
 global = {
- \key ges \locrian
+ \key g \locrian
  \cadenzaOn 
 }
 

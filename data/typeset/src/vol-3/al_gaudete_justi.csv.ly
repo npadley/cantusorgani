@@ -7,7 +7,7 @@
 %(volume.page)
 
 global = {
- \key g \locrian
+ \key gis \locrian
  \cadenzaOn 
 }
 
@@ -49,7 +49,7 @@ chantMusic = {
 \tieDown   fis'4 a'4 ( a'4) gis'4 ( a'4) b'4 ( cis''4 b'4 a'4) b'4 ( b'4 cis''4) cis''4 ( e''4 cis''4 b'4) ~ b'4 ( a'4) \divisioMaior
   fis'4 a'4 ( a'4) gis'4 ( a'4) b'4 ( cis''4 b'4 a'4) b'4 ( b'4 cis''4) cis''4 ( e''4 cis''4 b'4) ~ b'4 ( a'4) \divisioMaior
  b'4 ( cis''4 b'4) cis''4 ( b'4 a'4) ~ a'4 ( fis'4.) b'4 ( cis''4 b'4 a'4.) b'4 ( a'4) b'4 ( a'4) ~ a'4 ( gis'4) \finalis
- a'4 ( a'4) ~ a'4 ( \once \tweak #'font-size #-4 b' )  fis'4 ( b'4) cis''4 ( b'4) cis''4 ( dis''4) cis''4 cis''4 ( cis''4 b'4 cis''4) gis'4 \divisioMinima
+ a'4 ( a'4) ~ a'4 ( \once \tweak #'font-size #-4 b' )  fis'4 ( b'4) cis''4 ( b'4) cis''4 ( d''4) cis''4 cis''4 ( cis''4 b'4 cis''4) gis'4 \divisioMinima
  a'4 ( b'\prall cis''4 \once \tweak #'font-size #-4 b' ) cis''4 ( cis''4 b'4) cis''4 ( b'4 cis''4) a'4 ( b'4 a'4) b'4. fis'4 ( gis'4 fis'4) \divisioMaxima
  fis'4 a'4 ( a'4 fis'4) a'4 ( a'4 fis'4.) fis'4 ( gis'4 a'4 b'4 cis''4) b'4 ( cis''4 b'4) \divisioMinima
  cis''4 ( a'4) b'4 ( a'4) a'4. e'4 ( gis'4) b'4. cis''4 ( b'4) ~ b'4 ( b'4) ~ b'4 ( b'4) ~ b'4 ( gis'4.) a'4 ( gis'4) a'4 ( gis'4 fis'4) a'4 ( b'4 a'4 b'4) a'4 ( gis'4) \divisioMaior

@@ -100,7 +100,7 @@ tenorMusic = {
 g2*3/2 ees2 \divisioMinima
 g4 ~ g2 aes2 f2*3/2 ees2 aes2 g4 ~ \divisioMaior
 g2*3/2 ~ g2 ~ g2 bes4 ~ bes2*3/2 ~ bes2 ees'2 d'2*3/2 c'2 ~ c'2 bes4 ~ \divisioMaxima
-bes2*3/2 d'4 c'2*4/2 ~ c'2*3/2 bes4 ~ bes2 ~ bes2 ~ bes2*3/2 aes2*3/2 a2 ~ a2*3/2 ~ a2 f2 ~ f2 g2 ~ \divisioMinima
+bes2*3/2 d'4 c'2*4/2 ~ c'2*3/2 bes4 ~ bes2 ~ bes2 ~ bes2*3/2 aes2*3/2 aes2 ~ aes2*3/2 ~ aes2 f2 ~ f2 g2 ~ \divisioMinima
 g2 ~ g2*4/2 ~ g2*3/2 \divisioMaxima
 r4 c'2*4/2 bes2*3/2 ~ bes2 g2 bes4 ~ \divisioMaior
 bes2*3/4 c'2*3/2 bes2*3/2 g4 ~ g2 ~ g2*3/2 f2*3/2 bes2 aes2*3/2 g4 r4 c'4 d'2 ~ d'2*3/2 ~ d'2 ~ \divisioMinima
@@ -109,7 +109,7 @@ r4 bes2 ~ bes2*3/2 ~ bes2 ~ bes2*3/2 ~ bes2*3/2 d'4 ~ d'2*3/2 c'2 r2 bes4 \divis
 g2 ~ g2 ~ g2*3/2 ~ g2*3/2 ~ \divisioMinima
 g2 ~ g2*3/2 ~ g2 bes2*4/2 a2 g2 ~ g2 c'2*3/2 bes2 c'2*3/2 bes2 d'2 c'2*4/2 bes2 \divisioMaxima
 c'4 bes2 ~ bes2 ~ bes2 ~ bes2*3/2 g4 ~ \divisioMinima
-g2 ~ g2 bes2 a2 g2 ~ g2 ~ g2 ~ g2*4/2 ~ g2 ~ g2 ~ g2*4/2 d2*3/2 g2*4/2 f2*3/2 bes2*3/2 ~ bes2 aes2 g2*3/4 f2*3/2 g2*3/4 bes2 ~ bes2*3/4 ~ bes2 ~ bes2*3/2 ~ bes2 a2 ~ a2 g4 \finalis
+g2 ~ g2 bes2 a2 g2 ~ g2 ~ g2 ~ g2*4/2 ~ g2 ~ g2 ~ g2*4/2 d2*3/2 g2*4/2 f2*3/2 bes2*3/2 ~ bes2 aes2 g2*3/4 f2*3/2 g2*3/4 bes2 ~ bes2*3/4 ~ bes2 ~ bes2*3/2 ~ bes2 aes2 ~ aes2 g4 \finalis
 }
 
 bassMusic = {
@@ -126,7 +126,7 @@ d2 c2 bes,2*3/2 c2*3/2 \divisioMinima
 ees2 d2*3/2 c2 d2*4/2 ~ d2 ~ d2 c2 ~ c2*3/2 d2 f2*3/2 g2 d2 ~ d2*4/2 g2 \divisioMaxima
 r2*3/2 a2 g2 d2*3/2 ~ d4 ~ \divisioMinima
 d2 c2 bes,2 ~ bes,2 ~ bes,2 c2 g,2 bes,2*4/2 c2 ~ c4 ~ \divisioMaior
-c4 g,2*4/2 bes,2*3/2 c2*4/2 d2*3/2 ees2*3/2 f2 ~ f2 c2*3/4 aes,2*3/2 c2*3/4 bes,2 c2*3/4 d2 g2*3/2 aes2 a2 ees2 ~ ees4 \finalis
+c4 g,2*4/2 bes,2*3/2 c2*4/2 d2*3/2 ees2*3/2 f2 ~ f2 c2*3/4 aes,2*3/2 c2*3/4 bes,2 c2*3/4 d2 g2*3/2 aes2 aes2 ees2 ~ ees4 \finalis
 }
 
 voiceLines = {
