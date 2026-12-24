@@ -12,7 +12,7 @@ const { target, name } = Astro.props;
 const query = `?target=${encodeURIComponent(target)}`;
 ---
 
-<span class="report-links ui small no-print">
+<span class="report-links ui small no-print" data-pagefind-ignore>
   <a href={`/corrections/${query}`}>Report<span class="sr-only"> an error in {name}</span></a>
   <span aria-hidden="true" hidden data-editor-only>·</span>
   <a href={`/admin/edit/${query}`} hidden data-editor-only>Edit<span class="sr-only"> {name} (editors)</span></a>

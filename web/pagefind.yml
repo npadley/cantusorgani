@@ -1,0 +1,6 @@
+# The site search index (https://pagefind.app/docs/config-options/).
+site: dist
+# The pages are marked English, but most of what is searched is Latin. English
+# stemming cut "voluntate" to "volunt" and so matched "volunteers". Pagefind has no
+# Latin stemmer, so naming Latin indexes every word as it is written.
+force_language: la

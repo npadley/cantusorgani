@@ -43,6 +43,20 @@ const PART_ABBREVIATIONS: Readonly<Record<string, string>> = {
   // Kyriale chants ("ky") carry only their mode.
 };
 
+const ROMAN_MODES = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
+
+/**
+ * A chant's mode in words ("mode II"), for the site search: GregoBase's, else
+ * the one in the margin label ("Grad. II"). The labels were read from the scans
+ * and some lost a stroke ("Intr. V" for a printed IV), so they come second.
+ */
+export function modeName(printed: string | null | undefined, mode: string | null | undefined): string | undefined {
+  const known = ROMAN_MODES[Number(mode) - 1] ?? ROMAN_MODES.find((roman) => roman === mode);
+  const roman = known
+    ?? /\b(?:Intr|Grad|Tract|Offert|Comm|Ant|Antiph|Hymn|Resp|Seq|Sequent)\. (VIII|VII|VI|IV|V|III|II|I)$/u.exec(printed ?? "")?.[1];
+  return roman ? `mode ${roman}` : undefined;
+}
+
 /** The two-line annotation Exsurge prints over the initial: "Intr." / "3". */
 export function annotationFor(part: string | null, mode: string | null): readonly [string, string] {
   return [PART_ABBREVIATIONS[part ?? ""] ?? "", mode ?? ""];

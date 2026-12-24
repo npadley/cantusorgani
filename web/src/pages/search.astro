@@ -63,13 +63,16 @@ const masses = ordinaryMasses();
 </style>
 
 <script>
+  import { exactFirst, searchForms, titleHolds } from "../lib/searchRank";
+  import type { Titled } from "../lib/searchRank";
+
   const input = document.getElementById("q") as HTMLInputElement | null;
   const results = document.getElementById("results");
   const status = document.getElementById("search-status");
   const fallback = document.getElementById("fallback");
 
-  interface PagefindResult { id: string; data: () => Promise<PagefindDoc> }
-  interface PagefindDoc { url: string; meta: { title?: string }; excerpt: string }
+  interface PagefindResult { id: string; score: number; data: () => Promise<PagefindDoc> }
+  interface PagefindDoc extends Titled { url: string; excerpt: string }
   interface Pagefind { options: (options: { excerptLength: number }) => Promise<void>; search: (q: string) => Promise<{ results: PagefindResult[] }> }
 
   let engine: Pagefind | null = null;
@@ -86,6 +89,21 @@ const masses = ordinaryMasses();
       return engine;
     } catch {
       return null;
+    }
+  }
+
+  // How many exact matches to open to look for the words in a title or heading.
+  // Headings already weigh most in Pagefind's score, so a title match is near the top.
+  const TITLES_CHECKED = 50;
+
+  /** Of the exact matches, the pages titled or headed by the words come before those that sing them. */
+  async function titlesFirst(ranked: readonly PagefindResult[], exact: number, forms: readonly string[]): Promise<readonly PagefindResult[]> {
+    const checked = ranked.slice(0, Math.min(exact, TITLES_CHECKED));
+    try {
+      const titled = (await Promise.all(checked.map((r) => r.data()))).map((doc) => titleHolds(doc, forms));
+      return [...checked.filter((_, i) => titled[i]), ...checked.filter((_, i) => !titled[i]), ...ranked.slice(checked.length)];
+    } catch {
+      return ranked;   // appendSlice meets the same failure and reports it
     }
   }
 
@@ -120,8 +138,11 @@ const masses = ordinaryMasses();
         return;
       }
 
-      const found = await pagefind.search(query);
+      const forms = searchForms(query);
+      const [loose, phrase] = await Promise.all([forms, forms.map((form) => `"${form}"`)].map((queries) =>
+        Promise.all(queries.map(async (q) => (await pagefind.search(q)).results))));
       if (current !== revision) return;
+      const found = exactFirst(loose ?? [], phrase ?? []);
       if (found.results.length === 0) {
         const count = document.createElement("p");
         count.textContent = "0 results";
@@ -140,7 +161,12 @@ const masses = ordinaryMasses();
         return;
       }
 
-      const total = found.results.length;
+      const ordered = await titlesFirst(found.results, found.exact, forms);
+      if (current !== revision) return;
+      const total = ordered.length;
+      // A phrase that some page prints opens with those pages alone; the pages
+      // that only share its words wait behind the button.
+      const exact = forms.some((form) => form.includes(" ")) ? found.exact : 0;
       const count = document.createElement("p");
       const list = document.createElement("ul");
       const more = document.createElement("button");
@@ -150,9 +176,10 @@ const masses = ordinaryMasses();
       async function appendSlice(focusNew: boolean): Promise<void> {
         if (current !== revision) return;
         more.disabled = true;
+        const end = Math.min(shown + 25, shown < exact ? exact : total);
         let docs: PagefindDoc[];
         try {
-          docs = await Promise.all(found.results.slice(shown, shown + 25).map((r) => r.data()));
+          docs = await Promise.all(ordered.slice(shown, end).map((r) => r.data()));
         } catch {
           if (current !== revision) return;
           more.disabled = false;
@@ -196,8 +223,9 @@ const masses = ordinaryMasses();
         }
         shown += docs.length;
         const noun = total === 1 ? "result" : "results";
-        count.textContent = shown < total ? `Showing ${shown} of ${total} results` : `${total} ${noun}`;
-        more.textContent = `Show ${Math.min(25, total - shown)} more`;
+        count.textContent = shown < total
+          ? `Showing ${shown}${shown === exact ? ` exact ${exact === 1 ? "match" : "matches"}` : ""} of ${total} results` : `${total} ${noun}`;
+        more.textContent = `Show ${Math.min(25, (shown < exact ? exact : total) - shown)} more`;
         more.hidden = shown === total;
         more.disabled = false;
         if (focusNew) list.children[firstNew]?.querySelector("a")?.focus();
