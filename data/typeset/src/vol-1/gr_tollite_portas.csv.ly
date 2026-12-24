@@ -36,7 +36,8 @@ global = {
 
 chantText = \lyricmode {
 Tól -- li -- te 
-\set stanza = " * " por -- _ _ _ tas, prín -- _ ci -- pes, _ ve -- _ stras: _ _ _ _ _ et e -- le -- vá -- _ mi -- ni por -- _ _ _ tæ æ -- ter -- ná -- _ les: _ _ _ _ et in -- tro -- í -- _ _ _ _ bit _ _ _ _ _ Rex _ _ gló -- ri -- æ. _ _ _ _ _ _ _ ℣. Quis as -- cén -- det in mon -- tem Dó -- _ mi -- _ ni? _ _ _ _ aut quis sta -- bit in lo -- co san -- cto e -- _ _ _ _ _ _ _ _ jus? In -- no -- cens má -- _ _ _ ni -- bus _ _ _ _ _ et _ mun -- do 
+\set stanza = " * " por -- _ _ _ tas, prín -- _ ci -- pes, _ ve -- _ stras: _ _ _ _ _ et e -- le -- vá -- _ mi -- ni por -- _ _ _ tæ æ -- ter -- ná -- _ les: _ _ _ _ et in -- tro -- í -- _ _ _ _ bit _ _ _ _ _ Rex _ _ gló -- ri -- æ. _ _ _ _ _ _ _ 
+\set stanza = "℣. " Quis as -- cén -- det in mon -- tem Dó -- _ mi -- _ ni? _ _ _ _ aut quis sta -- bit in lo -- co san -- cto e -- _ _ _ _ _ _ _ _ jus? In -- no -- cens má -- _ _ _ ni -- bus _ _ _ _ _ et _ mun -- do 
 \set stanza = " * " cor -- _ de. _ _ _ }
 
 chantMusic = {

@@ -39,7 +39,8 @@ Os -- tén -- de no -- bis,
 \set stanza = " * " Dó -- mi -- ne, _ _ _ _ _ _ _ _ _ 
 mi -- se -- ri -- cór -- di -- am, tu -- _ _ _ _ _ am: 
 et sa -- lu -- tá -- re tu -- _ _ _ _ um _ _ _ _ _ 
-da _ _ no -- _ bis. _ _ _ _ _ _ _ ℣. 
+da _ _ no -- _ bis. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Be -- ne -- di -- xí -- sti, Dó -- _ _ _ _ _ _ _ _ _ mi -- ne, 
 ter -- ram tu -- _ _ _ _ _ _ _ _ am: 
 a -- ver -- tí -- _ _ _ sti _ _ _ _ _ 

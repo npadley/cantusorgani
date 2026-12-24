@@ -39,7 +39,8 @@ Be -- ne -- dí -- ctus
 \set stanza = " * " qui ve -- nit _ 
 in nó -- _ mi -- ne _ Dó -- mi -- ni: _ 
 De -- us Dó -- _ mi -- nus, _ _ 
-et il -- lú -- xit no -- bis. _ _ _ _ _ _ _ _ _ ℣. 
+et il -- lú -- xit no -- bis. _ _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 A Dó -- mi -- no _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ 
 fa -- _ ctum _ _ est: 

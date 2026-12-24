@@ -39,7 +39,8 @@ Al -- _ le -- lú -- _ ia,
 \set stanza = " * " 
 al -- _ le -- lú -- _ ia. 
 _ _ _ _ 
-_ _ _ _ _ _ _ _ _ _ _ ℣. 
+_ _ _ _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Ti -- _ mé -- bunt _ gen -- tes 
 no -- _ _ men tu -- _ _ um, Dó -- mi -- ne: 
 et o -- _ mnes _ re -- _ _ _ _ ges ter -- ræ _ _ _ 

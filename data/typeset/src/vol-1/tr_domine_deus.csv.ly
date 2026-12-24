@@ -41,10 +41,12 @@ con -- vér -- te _ nos: _ _ _ _ _ _ _ _
 et o -- stén -- de fá -- _ ci -- em tu -- am, 
 et sal -- vi é -- _ ri -- mus: _ _ _ 
 so -- net _ vox tu -- a _ 
-in _ áu -- ri -- bus me -- _ _ _ _ _ _ _ _ is. _ ℣. 
+in _ áu -- ri -- bus me -- _ _ _ _ _ _ _ _ is. _ 
+\set stanza = "℣. " 
 Vox _ e -- nim tu -- a dul -- _ _ _ cis, 
 et fá -- ci -- es tu -- a _ _ _ _ _ _ 
-de -- có -- ra _ ni -- mis. _ _ _ ℣. 
+de -- có -- ra _ ni -- mis. _ _ _ 
+\set stanza = "℣. " 
 O -- le -- um ef -- fú -- _ _ _ _ _ sum 
 no -- men tu -- um, Je -- _ _ su: _ _ _ _ _ 
 íd -- e -- o ad -- o -- le -- _ scén -- tu -- læ _ 

@@ -39,7 +39,8 @@ Ve -- ni _
 \set stanza = " * " de Lí -- ba -- no, spon -- _ _ sa me -- a, _ 
 ve -- ni de Lí -- ba -- no, ve -- _ _ ni: 
 vul -- ne -- rá -- sti cor me -- um, so -- ror me -- _ _ a spon -- sa, _ 
-vul -- ne -- rá -- sti cor me -- _ um. T.P. 
+vul -- ne -- rá -- sti cor me -- _ um. 
+\set stanza = "T.P. " 
 Al -- le -- lú -- ia, al -- le -- _ lú -- _ ia. 
 \set stanza = "Ps. " 
 Lau -- dá -- te, pú -- e -- ri, Dó -- mi -- num, 

@@ -40,7 +40,8 @@ Mi -- sit Dó -- _ _ _ mi -- nus
 ver -- _ _ _ bum su -- _ _ _ um, 
 et sa -- ná -- vit e -- _ _ _ _ _ _ _ _ os: 
 et e -- rí -- pu -- it e -- _ _ _ _ _ os 
-de in -- tér -- i -- tu e -- ó -- rum _ _ _ ℣ 
+de in -- tér -- i -- tu e -- ó -- rum _ _ _ 
+\set stanza = "℣. " 
 Con -- fi -- te -- án -- _ _ _ _ _ _ _ _ _ _ tur Dó -- mi -- no _ _ _ _ _ _ _ 
 mi -- se -- ri -- cór -- di -- æ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 e -- _ _ jus: _ _ 

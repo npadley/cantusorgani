@@ -38,50 +38,63 @@ chantText = \lyricmode {
 De -- us, _ _ _ _ _ _ _ _ _ _ 
 \set stanza = " * " 
 De -- us me -- us, ré -- spi -- ce _ in me: _ _ _ _ _ 
-qua -- re me _ _ de -- re -- li -- _ quí -- sti? _ ℣. 
+qua -- re me _ _ de -- re -- li -- _ quí -- sti? _ 
+\set stanza = "℣. " 
 Lon -- _ _ _ _ _ _ _ _ _ ge a sa -- lú -- te me -- _ _ a _ _ _ _ 
-ver -- _ ba _ _ de -- li -- ctó -- _ _ rum me -- ó -- _ _ _ _ _ rum. _ ℣. 
+ver -- _ ba _ _ de -- li -- ctó -- _ _ rum me -- ó -- _ _ _ _ _ rum. _ 
+\set stanza = "℣. " 
 De -- us me -- _ _ us 
 cla -- má -- _ bo per di -- em, 
 nec ex -- áu -- di -- es: _ _ _ _ _ 
-in no -- cte, et _ non _ _ ad in -- si -- pi -- én -- ti -- am mi -- hi. _ ℣. 
+in no -- cte, et _ non _ _ ad in -- si -- pi -- én -- ti -- am mi -- hi. _ 
+\set stanza = "℣. " 
 Tu au -- _ _ _ _ _ _ _ _ tem in san -- cto há -- bi -- tas, _ _ _ _ _ 
-laus _ Is -- ra -- el. _ _ _ _ _ _ _ ℣. 
+laus _ Is -- ra -- el. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 In te spe -- rá -- ve -- _ _ runt pa -- tres no -- _ _ stri: _ _ _ _ 
 spe -- ra -- vé -- _ runt, _ _ 
-et li -- be -- rá -- sti _ e -- os. _ ℣. 
+et li -- be -- rá -- sti _ e -- os. _ 
+\set stanza = "℣. " 
 Ad te cla -- ma -- vé -- _ _ _ runt, 
 et sal -- vi fa -- cti sunt: _ _ _ _ _ 
 in te spe -- ra -- vé -- _ runt, _ _ 
-et non _ _ sunt con -- fú -- si. _ _ ℣. 
+et non _ _ sunt con -- fú -- si. _ _ 
+\set stanza = "℣. " 
 E -- go au -- _ _ _ _ _ _ _ _ tem sum ver -- mis, et non ho -- _ _ _ _ mo: _ _ _ _ 
 op -- pró -- bri -- um hó -- _ mi -- num, _ _ 
-et ab -- jé -- cti -- o ple -- bis. _ _ ℣. 
+et ab -- jé -- cti -- o ple -- bis. _ _ 
+\set stanza = "℣. " 
 O -- mnes _ qui vi -- dé -- _ _ bant me, _ _ 
 a -- sper -- na -- bán -- _ _ _ _ tur me: _ _ _ _ 
 lo -- cú -- ti sunt lá -- _ bi -- is _ _ 
-et mo -- vé -- runt ca -- put. _ _ ℣. 
+et mo -- vé -- runt ca -- put. _ _ 
+\set stanza = "℣. " 
 Spe -- rá -- vit in Dó -- mi -- no, 
 e -- rí -- pi -- at e -- um: _ _ _ _ 
 sal -- vum fá -- ci -- at e -- _ um, _ _ 
-quó -- ni -- am vult e -- um. _ _ ℣. 
+quó -- ni -- am vult e -- um. _ _ 
+\set stanza = "℣. " 
 Ip -- si ve -- ro _ con -- si -- de -- ra -- vé -- runt, _ et con -- spe -- xé -- runt me: _ _ _ _ _ 
 di -- vi -- sé -- runt si -- _ bi _ _ 
 ve -- sti -- mén -- ta me -- a, _ 
 et su -- per ve -- stem me -- am 
-mi -- sé -- runt _ _ sor -- tem. _ _ ℣. 
+mi -- sé -- runt _ _ sor -- tem. _ _ 
+\set stanza = "℣. " 
 Lí -- be -- ra me _ _ _ _ _ _ _ _ _ _ 
 de o -- re _ le -- ó -- _ _ _ _ nis: _ _ _ _ 
 et a cór -- ni -- _ bus u -- ni -- cor -- nu -- ó -- _ rum _ _ 
-hu -- mi -- li -- tá -- tem _ me -- am. _ ℣. 
+hu -- mi -- li -- tá -- tem _ me -- am. _ 
+\set stanza = "℣. " 
 Qui ti -- mé -- tis Dó -- mi -- _ num, 
 lau -- dá -- te e -- _ _ um: _ _ _ _ 
 u -- ni -- vér -- sum se -- men Ja -- _ _ cob, _ 
-ma -- gni -- fi -- cá -- te _ e -- um. _ ℣. 
+ma -- gni -- fi -- cá -- te _ e -- um. _ 
+\set stanza = "℣. " 
 An -- nun -- ti -- á -- bi -- tur Dó -- mi -- _ no 
 ge -- ne -- rá -- ti -- _ o ven -- tú -- _ _ ra: _ _ _ _ 
 et an -- nun -- ti -- á -- bunt cœ -- _ li _ _ 
-ju -- stí -- _ _ ti -- am e -- _ _ _ _ _ jus. _ ℣. 
+ju -- stí -- _ _ ti -- am e -- _ _ _ _ _ jus. _ 
+\set stanza = "℣. " 
 Pó -- pu -- lo _ _ _ qui na -- scé -- _ tur, 
 quem fe -- _ _ cit 
 \set stanza = " * " Dó -- _ _ mi -- nus. _ _ _ _ _ _ }

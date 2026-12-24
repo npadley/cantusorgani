@@ -39,7 +39,8 @@ Sta -- bant
 \set stanza = " * " ju -- xta cru -- cem Je -- _ su ma -- ter e -- jus, 
 et so -- ror ma -- tris e -- jus Ma -- rí -- a Clé -- o -- phæ, 
 et Sa -- ló -- me, _ _ 
-et _ Ma -- rí -- a Mag -- da -- _ lé -- ne. ℣. 
+et _ Ma -- rí -- a Mag -- da -- _ lé -- ne. 
+\set stanza = "℣. " 
 Mú -- li -- er, ec -- ce fí -- li -- us tu -- us, di -- xit Je -- sus; 
 \set stanza = " * " 
 ad di -- scí -- pu -- lum au -- tem: Ec -- ce ma -- ter tu -- a. 

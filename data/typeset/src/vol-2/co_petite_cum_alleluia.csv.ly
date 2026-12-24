@@ -41,7 +41,8 @@ quǽ -- ri -- te, et in -- ve -- ni -- é -- _ tis:
 pul -- sá -- te, et a -- pe -- ri -- é -- tur vo -- bis: 
 om -- nis e -- nim qui pe -- tit, ác -- ci -- pit: 
 et qui quæ -- rit, ín -- ve -- nit: _ 
-pul -- sán -- ti a -- pe -- ri -- é -- tur, T.P. 
+pul -- sán -- ti a -- pe -- ri -- é -- tur, 
+\set stanza = "T.P. " 
 Al -- le -- _ _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {

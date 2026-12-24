@@ -40,7 +40,8 @@ In De -- o
 et ad -- jú -- tus sum: _ _ _ _ 
 et re -- fló -- ru -- it ca -- ro me -- a: _ _ _ _ _ 
 et ex vo -- lun -- tá -- _ te me -- a _ 
-con -- fi -- té -- _ _ bor il -- _ _ _ li. _ _ _ _ _ ℣. 
+con -- fi -- té -- _ _ bor il -- _ _ _ li. _ _ _ _ _ 
+\set stanza = "℣. " 
 Ad te, Dó -- _ _ mi -- ne, cla -- má -- vi: _ _ _ _ _ _ _ _ _ _ _ _ 
 De -- us _ _ me -- _ us, _ _ _ 
 ne sí -- _ le -- _ _ as: 

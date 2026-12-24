@@ -39,7 +39,8 @@ De -- us,
 \set stanza = " * " vi -- tam me -- _ _ _ _ am _ _ _ 
 nun -- ti -- á -- vi _ ti -- _ bi: _ _ _ _ 
 pó -- _ _ su -- i lá -- _ _ _ cri -- mas me -- _ _ _ as _ _ _ 
-in con -- spé -- _ _ _ ctu _ tu -- _ _ o. _ _ _ _ _ _ _ _ _ _ _ _ ℣. 
+in con -- spé -- _ _ _ ctu _ tu -- _ _ o. _ _ _ _ _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Mi -- se -- ré -- re mi -- hi Dó -- _ _ mi -- ne, _ _ _ _ _ _ 
 quó -- _ _ _ ni -- am con -- cul -- cá -- vit me ho -- _ _ _ mo: 
 to -- ta _ di -- _ e bel -- _ _ _ _ _ lans _ _ _ _ 

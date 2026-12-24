@@ -39,7 +39,7 @@ Con -- vér -- _ te -- re
 \set stanza = " * " Dó -- _ mi -- ne _ _ _ 
 a -- li -- quán -- tu -- lum, _ _ 
 et de -- pre -- cá -- _ _ re su -- per ser -- vos tu -- os. _ _ _ _ _ _ _ 
-℣. Dó -- mi -- ne _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " Dó -- mi -- ne _ _ _ _ _ _ _ _ 
 re -- fú -- _ _ _ gi -- _ um 
 fa -- ctus es no -- _ _ _ bis, 
 a ge -- ne -- ra -- ti -- ó -- ne 

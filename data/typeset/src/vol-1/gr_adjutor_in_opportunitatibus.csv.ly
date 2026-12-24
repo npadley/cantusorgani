@@ -41,7 +41,8 @@ in tri -- bu -- la -- ti -- ó -- _ _ _ ne:
 spe -- rent in te, _ 
 qui no -- vé -- runt te: _ _ 
 quó -- ni -- am non _ _ _ _ _ _ _ de -- re -- lín -- quis quæ -- _ rén -- tes te, _ _ 
-Dó -- _ _ _ _ mi -- ne. _ _ _ _ ℣ 
+Dó -- _ _ _ _ mi -- ne. _ _ _ _ 
+\set stanza = "℣. " 
 Quó -- ni -- am non _ _ _ _ _ _ _ _ _ _ _ _ _ in fi -- nem ob -- lí -- vi -- o _ e -- rit _ páu -- pe -- ris: 
 pa -- ti -- én -- ti -- a páu -- _ pe -- rum 
 non per -- í -- bit in æ -- tér -- _ _ _ _ num: 

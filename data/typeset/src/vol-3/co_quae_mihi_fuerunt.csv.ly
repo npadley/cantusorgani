@@ -38,7 +38,8 @@ chantText = \lyricmode {
 Quæ mi -- hi 
 \set stanza = " * " fu -- é -- runt lu -- cra, 
 hæc ar -- bi -- trá -- tus sum _ 
-pro -- pter Chri -- _ stum de -- _ tri -- mén -- ta. T.P. 
+pro -- pter Chri -- _ stum de -- _ tri -- mén -- ta. 
+\set stanza = "T.P. " 
 Al -- le -- _ _ _ _ _ lú -- ia. }
 
 chantMusic = {

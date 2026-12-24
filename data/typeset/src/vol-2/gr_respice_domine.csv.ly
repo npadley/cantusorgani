@@ -40,7 +40,8 @@ Re -- spí -- ce,
 in tes -- ta -- mén -- tum tu -- _ um: _ _ _ _ 
 et á -- ni -- mas _ páu -- pe -- rum _ tu -- ó -- rum _ _ _ _ _ _ _ _ 
 ne o -- bli -- vi -- scá -- _ _ _ ris 
-in _ fi -- nem. _ _ _ _ ℣. 
+in _ fi -- nem. _ _ _ _ 
+\set stanza = "℣. " 
 Ex -- súr -- ge Dó -- mi -- ne, _ _ _ _ _ _ _ _ _ _ _ _ _ 
 et jú -- _ _ _ di -- ca _ _ 
 cau -- _ _ _ _ _ _ _ sam tu -- _ _ _ _ _ _ _ am: 

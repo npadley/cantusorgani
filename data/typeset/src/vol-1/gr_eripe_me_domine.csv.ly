@@ -39,7 +39,8 @@ E -- _ _ ri -- pe _ _ me,
 \set stanza = " * " Dó -- mi -- ne, _ _ _ 
 de in -- i -- mí -- cis me -- _ _ _ _ is: _ _ _ _ _ _ _ _ _ _ 
 do -- ce me fá -- ce -- re _ _ _ 
-vo -- lun -- tá -- _ _ tem _ _ _ _ _ tu -- am. _ _ _ _ _ _ _ _ _ _ _ _ ℣. 
+vo -- lun -- tá -- _ _ tem _ _ _ _ _ tu -- am. _ _ _ _ _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Li -- be -- rá -- tor me -- us, _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 Dó -- _ _ _ _ _ _ _ mi -- ne, 
 de gén -- ti -- _ bus i -- ra -- cún -- _ _ _ dis: _ _ _ _ _ _ _ 

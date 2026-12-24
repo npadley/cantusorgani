@@ -40,7 +40,8 @@ Be -- á -- ta _ _ _ gens,
 cu -- jus est Dó -- mi -- nus De -- _ us e -- ó -- _ _ rum: 
 pó -- _ _ pu -- lus, 
 quem e -- lé -- git Dó -- _ mi -- nus _ _ _ _ _ 
-in hæ -- re -- di -- tá -- _ tem si -- bi. _ _ _ _ _ _ ℣. 
+in hæ -- re -- di -- tá -- _ tem si -- bi. _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Ver -- bo Dó -- _ _ _ mi -- ni _ _ _ _ _ 
 cœ -- _ li fir -- má -- ti sunt: _ _ 
 et spí -- _ _ _ ri -- tu o -- ris e -- jus _ _ _ _ _ 

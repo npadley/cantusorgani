@@ -39,7 +39,8 @@ Co -- gi -- ta -- ti -- ó -- nes
 \set stanza = " * " Cor -- _ dis e -- jus 
 in ge -- ne -- ra -- ti -- ó -- ne et ge -- ne -- ra -- ti -- ó -- nem: _ 
 ut é -- ru -- at a mor -- te á -- ni -- mas e -- _ ó -- rum 
-et a -- lat e -- os _ in fa -- me. T.P. 
+et a -- lat e -- os _ in fa -- me. 
+\set stanza = "T.P. " 
 Al -- le -- lú -- _ ia, al -- le -- lú -- ia. 
 \set stanza = "Ps. " 
 Ex -- sul -- tá -- te, ju -- sti, in Dó -- mi -- no, 

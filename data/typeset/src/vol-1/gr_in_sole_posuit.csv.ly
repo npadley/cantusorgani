@@ -39,7 +39,8 @@ In so -- le
 \set stanza = " * " pó -- _ _ su -- it 
 ta -- ber -- ná -- _ cu -- lum _ su -- _ um: _ _ _ _ _ 
 et i -- pse _ tam -- quam spon -- _ sus _ 
-pro -- cé -- dens de thá -- la -- mo su -- _ o. _ _ _ _ _ _ _ ℣. 
+pro -- cé -- dens de thá -- la -- mo su -- _ o. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 A sum -- mo cœ -- _ _ _ _ _ _ _ _ _ lo 
 e -- grés -- si -- o e -- _ _ _ _ _ _ _ _ jus: 
 et oc -- cúr -- sus e -- _ _ _ jus _ _ _ _ _ 

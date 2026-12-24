@@ -40,7 +40,8 @@ Ex -- súr -- ge
 et in -- tén -- de ju -- dí -- ci -- um me -- _ um, _ _ _ _ _ 
 De -- us me -- us, 
 et Dó -- mi -- nus me -- _ us, _ _ _ _ _ 
-in cau -- sam me -- _ _ _ am. _ _ _ _ ℣. 
+in cau -- sam me -- _ _ _ am. _ _ _ _ 
+\set stanza = "℣. " 
 Ef -- fún -- de frá -- me -- am, _ _ _ _ _ _ 
 et con -- clú -- _ _ _ _ _ _ _ de _ _ _ _ _ _ _ 
 ad -- vér -- sus e -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ os _ _ _ _ _ _ 

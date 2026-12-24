@@ -39,7 +39,8 @@ Qui con -- fí -- _ dunt _
 \set stanza = " * " in Dó -- _ mi -- no, _ _ 
 sic -- ut mons Si -- on: _ _ _ _ _ _ _ _ 
 non com -- mo -- vé -- _ _ _ _ _ bi -- tur in æ -- tér -- _ _ num, _ _ _ _ _ 
-qui há -- bi -- tat _ in Je -- rú -- _ sa -- lem. _ _ _ ℣. 
+qui há -- bi -- tat _ in Je -- rú -- _ sa -- lem. _ _ _ 
+\set stanza = "℣. " 
 Mon -- _ _ _ _ _ _ _ _ _ tes _ 
 in cir -- cú -- i -- tu e -- _ _ jus _ _ _ _ _ 
 et Dó -- mi -- nus _ _ _ _ 

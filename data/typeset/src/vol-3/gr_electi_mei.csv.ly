@@ -39,7 +39,8 @@ E -- lé -- cti me -- _ i _
 \set stanza = " * " non la -- bo -- rá -- bunt fru -- _ _ _ stra, 
 ne -- que ger -- mi -- ná -- bunt in con -- tur -- ba -- ti -- ó -- _ _ ne: 
 qui -- a se -- men be -- ne -- di -- ctó -- rum Dó -- mi -- ni _ est, 
-et ne -- pó -- _ _ tes e -- ó -- rum cum e -- is. _ _ _ _ _ _ _ ℣. 
+et ne -- pó -- _ _ tes e -- ó -- rum cum e -- is. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Cór -- po -- ra i -- psó -- _ _ _ rum 
 in pa -- ce se -- púl -- ta sunt _ _ _ 
 et no -- men e -- ó -- rum _ _ vi -- _ vit 

@@ -39,7 +39,8 @@ Con -- fí -- te -- or ti -- bi,
 \set stanza = " * " Pa -- _ ter, _ Dó -- _ mi -- ne cœ -- li et ter -- _ _ _ ræ, 
 qui -- a abs -- con -- dí -- sti hæc _ _ 
 a sa -- pi -- én -- ti -- bus et pru -- dén -- _ ti -- bus, 
-et re -- ve -- lá -- sti e -- a pár -- vu -- lis. _ _ _ _ ℣. 
+et re -- ve -- lá -- sti e -- a pár -- vu -- lis. _ _ _ _ 
+\set stanza = "℣. " 
 Dó -- mi -- ne _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 spes _ me -- a _ _ _ 
 a ju -- ven -- tú -- te 

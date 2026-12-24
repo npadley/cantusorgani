@@ -41,7 +41,8 @@ quo mo -- do cú -- pi -- am o -- mnes vos
 in vi -- scé -- _ _ _ ri -- bus Je -- _ su Chri -- sti. _ _ _ _ 
 Et hoc o -- ro, ut cá -- ri -- tas ve -- _ _ stra ma -- gis ac ma -- gis a -- bún -- det 
 in sci -- én -- ti -- a, _ _ _ _ _ _ _ _ _ _ 
-et in o -- mni sen -- su. _ _ _ _ ℣. 
+et in o -- mni sen -- su. _ _ _ _ 
+\set stanza = "℣. " 
 Ut pro -- bé -- tis _ _ _ po -- ti -- ó -- ra, _ _ _ 
 ut si -- tis _ _ _ sin -- cé -- _ _ ri, 
 et si -- ne of -- fén -- sa _ _ _ 

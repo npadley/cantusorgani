@@ -39,7 +39,8 @@ Ex -- ci -- ta,
 \set stanza = " * " Dó -- _ _ mi -- ne, 
 po -- tén -- _ ti -- am _ tu -- _ am, _ _ _ _ _ 
 et ve -- _ _ _ _ ni, _ _ _ _ _ 
-ut sal -- vos fá -- ci -- as _ nos. _ _ _ _ _ _ _ ℣. 
+ut sal -- vos fá -- ci -- as _ nos. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Qui re -- gis Is -- ra -- el, in -- tén -- _ _ _ _ _ _ _ _ _ de: 
 qui de -- dú -- cis vel -- ut o -- vem Jo -- _ _ _ _ _ _ _ _ seph: 
 qui se -- des _ su -- per Ché -- ru -- bim, _ _ ap -- pá -- _ re _ _ _ 

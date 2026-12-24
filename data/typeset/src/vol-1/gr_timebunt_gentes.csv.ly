@@ -39,7 +39,8 @@ Ti -- mé -- bunt gen -- _ _ _ tes
 \set stanza = " * " 
 no -- _ _ _ men tu -- _ um, Dó -- mi -- _ ne, 
 et o -- mnes _ re -- ges ter -- ræ _ _ _ _ _ 
-gló -- _ ri -- am _ _ tu -- _ _ _ _ _ _ _ _ _ am. ℣. 
+gló -- _ ri -- am _ _ tu -- _ _ _ _ _ _ _ _ _ am. 
+\set stanza = "℣. " 
 Quó -- ni -- am æ -- di -- fi -- cá -- vit Dó -- mi -- nus _ _ _ _ _ _ _ 
 Si -- on, _ _ _ _ _ 
 et vi -- dé -- bi -- tur _ _ _ _ _ _ _ 

@@ -40,7 +40,8 @@ Sci -- ant _ _ _ gen -- _ tes _ _ _
 quó -- ni -- am no -- _ men ti -- bi 
 De -- _ us: _ _ 
 tu so -- _ _ lus _ Al -- tís -- si -- mus _ _ _ _ _ _ _ _ _ 
-su -- per o -- _ mnem _ _ ter -- _ _ ram. _ _ _ _ _ _ ℣. 
+su -- per o -- _ mnem _ _ ter -- _ _ ram. _ _ _ _ _ _ 
+\set stanza = "℣. " 
 De -- us me -- _ _ _ us, 
 po -- ne il -- los ut ro -- _ _ _ _ _ _ _ _ _ _ tam, _ _ 
 et sic -- ut stí -- _ _ _ _ _ _ pu -- lam _ _ 

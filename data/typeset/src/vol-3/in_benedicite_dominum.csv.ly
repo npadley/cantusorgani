@@ -39,7 +39,8 @@ Be -- ne -- di -- ci -- te Dó -- mi -- num
 \set stanza = " * " o -- mnes An -- ge -- _ li e -- jus: _ 
 po -- tén -- tes vir -- tú -- te, 
 qui fá -- _ ci -- tis ver -- bum e -- jus, 
-ad au -- di -- én -- dam _ vo -- cem ser -- mó -- _ num e -- jus. T.P. 
+ad au -- di -- én -- dam _ vo -- cem ser -- mó -- _ num e -- jus. 
+\set stanza = "T.P. " 
 Al -- le -- _ lú -- ia, al -- le -- _ lú -- ia. 
 \set stanza = "Ps. " 
 Bé -- ne -- dic á -- ni -- ma me -- a Dó -- mi -- no: 

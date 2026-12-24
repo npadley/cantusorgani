@@ -40,7 +40,8 @@ Ti -- _ bi
 de -- re -- lí -- _ ctus _ est _ _ 
 pau -- _ _ _ _ _ _ _ _ per: 
 pu -- píl -- _ _ lo _ _ _ 
-tu e -- _ ris ad -- jú -- tor. _ _ _ _ _ _ _ ℣. 
+tu e -- _ ris ad -- jú -- tor. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Ut quid Dó -- mi -- ne _ _ _ _ _ _ _ _ _ _ _ 
 re -- ces -- sí -- _ _ sti _ _ _ lon -- ge, 
 dé -- spi -- cis in op -- por -- tu -- ni -- _ tá -- _ ti -- bus, 

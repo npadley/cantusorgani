@@ -39,7 +39,8 @@ Mi -- se -- _ ré -- re
 \set stanza = " * " me -- _ _ i De -- us, _ _ _ _ _ _ _ _ _ 
 mi -- se -- ré -- _ re me -- _ _ _ _ _ i: _ _ _ _ 
 quó -- _ ni -- am in te con -- _ fí -- _ dit _ _ _ _ _ 
-á -- _ ni -- _ ma _ _ _ me -- _ _ _ a. _ _ _ _ _ _ ℣. 
+á -- _ ni -- _ ma _ _ _ me -- _ _ _ a. _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Mi -- sit de cœ -- _ _ _ _ _ _ _ _ lo, 
 et li -- be -- rá -- _ _ vit me: 
 de -- dit in op -- pró -- _ _ _ _ _ _ bri -- um _ _ _ 

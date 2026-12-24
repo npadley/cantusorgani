@@ -39,7 +39,8 @@ Ju -- stó -- rum
 \set stanza = " * " á -- ni -- _ mæ _ _ _ _ _ 
 in ma -- _ nu De -- _ _ _ _ i sunt _ _ _ 
 et non tan -- _ _ get _ il -- los _ _ _ _ _ _ _ _ _ 
-tor -- mén -- tum ma -- lí -- ti -- _ æ. _ ℣. 
+tor -- mén -- tum ma -- lí -- ti -- _ æ. _ 
+\set stanza = "℣. " 
 Vi -- si sunt _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 ó -- cu -- lis in -- si -- pi -- én -- ti -- um _ mo -- ri: _ _ _ 
 il -- li au -- _ _ _ _ _ tem _ _ _ 

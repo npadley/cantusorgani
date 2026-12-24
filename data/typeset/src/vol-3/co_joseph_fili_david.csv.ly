@@ -39,7 +39,8 @@ Jo -- seph
 \set stanza = " * " fi -- li Da -- vid, 
 no -- lí ti -- mé -- re ac -- ci -- pe -- re Ma -- rí -- am cón -- _ ju -- gem tu -- _ am: 
 quod e -- nim in e -- a na -- tum est, _ 
-de Spí -- ri -- tu San -- cto est. _ _ _ _ _ T.P. 
+de Spí -- ri -- tu San -- cto est. _ _ _ _ _ 
+\set stanza = "T.P. " 
 Al -- le -- _ lú -- ia. }
 
 chantMusic = {
