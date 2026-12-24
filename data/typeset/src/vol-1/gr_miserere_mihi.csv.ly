@@ -59,7 +59,7 @@ d'4 d'4 ( e'4 d'4) d'4 ( e'4) \divisioMinima
 a'4 c''4 ( a'4) ~ a'4 ( g'4) ~ g'4 ( e'4) ~ e'4 ( d'4) e'4 ( c'4 d'4) g'4 ( e'4) ~ e'4 ( d'4) e'4 ( c'4 d'4) \divisioMinima
  g'4 ( g'4) ~ g'4 ( g'4) ~ g'4 ( d'4) e'4 ( g'4 e'4 c'4.) e'4 ( g'4 e'4 c'4 d'4) \divisioMaior \forceBreak
 
- g'4 ( g'4 a'4) b'4 ( b'4) ~ b'4 ( a'4 g'4 fis'4) a'4 ( b'4 a'4 g'4 fis'4) g'4 ( a'4) a'4 \divisioMaior
+ g'4 ( g'4 a'4) c''4 ( c''4) ~ c''4 ( a'4 g'4 fis'4) a'4 ( b'4 a'4 g'4 fis'4) g'4 ( a'4) a'4 \divisioMaior
  a'4 ( b'4 c''\prall d''4 e''4) d''4 c''4 ( b'4) c''4 ( d''4) a'4 \divisioMinima \forceBreak
 
  a'4 ( c''4 a'4) c''4 ( c''4 a'4 g'4) a'4 ( b'\prall c''4 b'4) c''4 ( c''4) ~ c''4 ( b'4 a'4) b'4 ( g'4) a'4 ( g'4 fis'4) g'4 ( fis'4) \divisioMaxima
