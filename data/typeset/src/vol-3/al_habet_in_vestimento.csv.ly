@@ -35,19 +35,19 @@ global = {
 }
 
 chantText = \lyricmode {
-Al -- le -- _ lú -- ia. 
+Al -- le -- _ _ lú -- ia. 
 \set stanza = " * " 
-_ _ _ _ _ _ _ _ _ _ _ _
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 \set stanza = "℣. " 
-Ha -- _ _ _ _ bet in ve -- sti -- mén -- _ _ to _ 
+Ha -- _ _ _ bet in ve -- sti -- mén -- _ _ to 
 et in fé -- mo -- re su -- o _ scri -- ptum: 
-Rex _ _ _ _ _ _ _ _ _ _ _ _ _ re -- _ gum, 
+Rex _ _ _ _ _ _ _ _ _ re -- gum, 
 et Dó -- _ mi -- _ nus 
-\set stanza = " * " do -- mi -- nán -- _ ti -- um. 
-_ _ _ _ _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " do -- mi -- nán -- _ _ ti -- um. 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
-\tieDown   d'4 ( d'4 \once \tweak #'font-size #-4 c' ) e'4 ( g'4 e'4 c'4 d'4.) e'4 ( g'4 e'4 d'4 e'\prall f'4 e'4 d'4) d'4 ( c'4 d'4) d'4 \divisioMaior
+\tieDown   d'4 ( d'4 \once \tweak #'font-size #-4 c' ) e'4 ( g'4 e'4 c'4 d'4.) e'4 ( g'4 e'4 d'4) e'\prall ( f'4 e'4 d'4) d'4 ( c'4 d'4) d'4 \divisioMaior
  d'4 ( a'4) ~ a'4 ( g'4 e'4) f'4 ( e'4 d'4.) c'4 e'4 ( f'4 g'4 e'4 d'4) f'4 ( f'4 d'4) \divisioMinima
  c'4 e'4 ( e'4) c'4 d'4 ( d'4) c'4 ( e'4) g'4 ( g'4 f'4 d'4) e'4 ( e'4) \divisioMinima
  d'4 ( f'4 e'4) g'4 ( e'4 d'4) f'4 ( f'4 d'4) \finalis
@@ -59,7 +59,7 @@ chantMusic = {
  g'4 ( a'4 b'\prall c''4 d''4 c''4 b'4 a'4 g'4 a'4) \divisioMinima
  a'4 ( d''4) ~ d''4 ( c''4) d''4 ( e''4 c''4 b'4 a'4 g'4 a'4) g'4 ( a'4 b'\prall c''4 d''4 c''4) ~ c''4 ( b'4 a'4) a'4 \divisioMaior
  a'4 ( \once \tweak #'font-size #-4 g' ) a'4 ( c''4 b'4 g'4) b'4 ( c''4 d''4) b'4 ( a'4) c''4 ( c''4 a'4) a'4 \divisioMinima
- d'4 d'4 ( d'4 c'4) e'4 ( g'4 e'4 c'4 d'4.) e'4 ( g'4 e'4 d'4 e'\prall f'4 e'4 d'4) d'4 ( c'4 d'4) d'4 \divisioMaior
+ d'4 d'4 ( d'4 c'4) e'4 ( g'4 e'4 c'4 d'4.) e'4 ( g'4 e'4 d'4) e'\prall ( f'4 e'4 d'4) d'4 ( c'4 d'4) d'4 \divisioMaior
  d'4 ( a'4) ~ a'4 ( g'4 e'4) f'4 ( e'4 d'4.) c'4 e'4 ( f'4 g'4 e'4 d'4) f'4 ( f'4 d'4) \divisioMinima
  c'4 e'4 ( e'4) c'4 d'4 ( d'4) c'4 ( e'4) g'4 ( g'4 f'4 d'4) e'4 ( e'4) \divisioMinima
  d'4 ( f'4 e'4) g'4 ( e'4 d'4) f'4 ( f'4 d'4) \finalis
