@@ -40,8 +40,8 @@ Al -- le -- lú -- _ ia,
 _ _ _ _ _ _ _ _ _
 \set stanza = "℣. " 
 Be -- á -- tus quem e -- le -- gí -- _ _ _ sti, 
-et as -- sum -- _ psí -- _ _ sti: 
-in -- ha -- bi -- tá -- _ _ bit 
+et as -- sum -- _ psí -- _ _ _ sti: 
+in -- ha -- bi -- tá -- _ _ _ bit 
 in á -- tri -- is 
 \set stanza = " * " tu -- _ is. _ _ 
 _ _ _ _ _ _ _ _ _ }
