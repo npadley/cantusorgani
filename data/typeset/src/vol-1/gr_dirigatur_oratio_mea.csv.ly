@@ -38,13 +38,16 @@ chantText = \lyricmode {
 Di -- ri -- gá -- tur _ _ 
 \set stanza = " * " o -- rá -- ti -- o me -- a _ 
 sic -- ut in -- cén -- sum _ in con -- spé -- ctu tu -- o, _ _ _ 
-Dó -- _ mi -- ne. _ _ _ _ ℣. 
+Dó -- _ mi -- ne. _ _ _ _ 
+\set stanza = "℣. " 
 E -- le -- vá -- _ _ _ _ _ _ _ ti -- o _ _ _ 
 má -- nu -- um me -- á -- _ _ _ rum 
 sa -- cri -- fí -- ci -- _ um 
 \set stanza = " * " ve -- sper -- tí -- _ _ num. _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 d'4 ( a'4) a'4 a'4 ( fis'4) g'4 ( a'4 e'4) ~ e'4 ( d'4) \divisioMinima
  d'4 d'4 ( g'4 fis'4 a'4) a'4 ( b'4) b'4 ( g'4 a'4) a'4 ( b'4 c''4 b'4 a'4 b'4) a'4 ( b'4 ) \forceBreak
 c''4 ( b'4) \divisioMaior
@@ -66,11 +69,11 @@ c''4 ( c''4) ~ c''4 ( a'4 g'4) ~ g'4 ( e'4) \divisioMinima
 
 altoMusic = {
 d'2*4/2 ~ d'2*6/2 ~ d'4 ~ \divisioMinima
-d'4 fis'2*4/2 d'2 ~ d'2*3/2 e'2*6/2 ~ e'2 ~ e'2 ~ \divisioMaior
+d'4 ~ d'2*4/2 ~ d'2 ~ d'2*3/2 e'2*6/2 ~ e'2 ~ e'2 ~ \divisioMaior
 e'2 ~ e'2 d'4 ~ d'2 ~ d'2 ~ \divisioMinima
 d'2 e'2*3/2 ~ e'2*3/2 fis'2*5/4 e'2*4/2 ~ e'4 r2 \divisioMaior
 b2*3/2 ~ b2*4/2 d'2*5/2 ~ d'2*7/4 ~ d'2*4/2 a2 ~ a4 \finalis
-g'2 <a' f'>2*5/4 <a' g'>2*4/2 <a' g' e'>2 <g' e' d'>2 <e' d' b>2*3/2 \divisioMinima
+g'2 <a'~ fis'>2*5/4 <a' g'~>2*4/2 <a' g' e'~>2 <g' e' d'~>2 <e' d' b>2*3/2 \divisioMinima
 <e' c'>2*3/2 ~ <e' c'>2*4/2 d'2*5/4 e'2*3/2 g'2 fis'2*3/2 \divisioMaior
 a'2 g'2 e'4 ~ e'4 fis'2 e'2*3/4 ~ e'2*3/2 ~ e'2 ~ e'2*4/2 a2*3/2 ~ a2 \divisioMaxima
 b2 ~ b2*3/2 ~ b2*3/2 e'2 ~ e'4 \divisioMinima
@@ -92,7 +95,7 @@ b2*3/2 e2*3/2 g2 ~ g2 fis4 \finalis
 }
 
 bassMusic = {
-r4 d2*3/2 ~ d2*4/2 ~ d2 ~ d4 ~ \divisioMinima
+d4 ~ d2*3/2 ~ d2*4/2 ~ d2 ~ d4 ~ \divisioMinima
 d4 b,2*4/2 ~ b,2 ~ b,2*3/2 c2*6/2 ~ c2 e2 ~ \divisioMaior
 e2 ~ e2 b,4 ~ b,2 ~ b,2 ~ \divisioMinima
 b,2 c2*3/2 e2*3/2 ~ e2*5/4 ~ e2*4/2 fis2*3/2 ~ \divisioMaior
