@@ -36,11 +36,11 @@ global = {
 
 chantText = \lyricmode {
 Al -- _ le -- lú -- _ ia. 
-\set stanza = " * " _ _ _ _ _ _
+\set stanza = " * " _ _ _ _ _ _ _ _
 \set stanza = "℣. " 
-Lau -- dá -- te _ _ _ pú -- _ _ e -- ri Dó -- mi -- num, 
+Lau -- dá -- te _ _ pú -- _ e -- ri Dó -- mi -- num, 
 lau -- dá -- _ _ _ te no -- men 
-\set stanza = " * " Dó -- mi -- ni. _ _ _ _ _ _ }
+\set stanza = " * " Dó -- mi -- ni. _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   f'4 aes'4 ( aes'4) g'4 ( aes'4) bes'4 ( c''4 bes'4 aes'4) bes'4 ( c''4) c''4 ( ees''4 c''4 bes'4) \divisioMinima
