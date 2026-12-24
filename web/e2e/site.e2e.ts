@@ -180,8 +180,8 @@ test.describe("A Proper's sections", () => {
   test("should link, head and export every section of a Mass with four Graduals and a hymn", async ({ page }) => {
     await page.goto("/piece/sabbato-temporum-adventus/");
     await expect(page.locator("nav.movements a")).toHaveText(SECTIONS);
-    await expect(page.locator("#gradual-2")).toHaveText("Gradual 2 · 2. Grad. I · In sole posuit");
-    await expect(page.locator("#hymn")).toHaveText("Benedictus es · Hymn. VIII");
+    await expect(page.locator("#gradual-2")).toHaveText("Gradual 2 · 2. Grad. II · In sole posuit");
+    await expect(page.locator("#hymn")).toHaveText("Benedictus es · Hymn. VII");
     await page.locator("nav.movements a", { hasText: "Benedictus es" }).click();
     await expect(page).toHaveURL(/#hymn$/);
     const parts = page.locator("input[name=export-part]");
