@@ -46,6 +46,28 @@ Proposals not yet decided are listed separately there. Don't re-propose
 a rejected option. Raise it only if new evidence changes the case, and say what
 the new evidence is.
 
+## Agent skills
+
+Config for Matt Pocock's skills. The files are in the docs repo; run
+`scripts/docs-path.sh` for its path.
+
+### Issue tracker
+
+GitHub Issues on the private `npadley/cantusorgani-docs`. Pass
+`--repo npadley/cantusorgani-docs` to every `gh issue` and `gh label` command.
+Never open an issue in this repo, or describe open work in its PRs, commits or
+files. See `cantusorgani-docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels. See `cantusorgani-docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `cantusorgani-docs/GLOSSARY.md` and
+`cantusorgani-docs/DECISIONS.md`. Don't create `CONTEXT.md` or `docs/adr/`.
+See `cantusorgani-docs/agents/domain.md`.
+
 ## Repository map
 
 | Path | What it is |
