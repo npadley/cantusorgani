@@ -42,7 +42,7 @@ const properLinks = inPrintedOrder(
   </nav>
 )}
 {notation && variant !== "links" && (
-  <label class="chant-toggle ui small no-print" data-rail-tool={variant === "tools" || undefined} hidden={variant === "tools"}>
+  <label class="chant-toggle ui small no-print" data-pagefind-ignore data-rail-tool={variant === "tools" || undefined} hidden={variant === "tools"}>
     <input type="checkbox" data-chant-toggle />
     Show the chant with each part
   </label>

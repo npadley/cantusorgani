@@ -33,9 +33,9 @@ const colour = colourNames[day?.colors[0] ?? ""];
 ---
 {hasMusic ? <aside class="service-rail no-print" aria-label="PDF and reading controls">
   <header class="rail-heading">
-    {colour && Astro.props.showDayMarker !== false && <p class="small ui"><DayMarker colour={colour} /></p>}
+    {colour && Astro.props.showDayMarker !== false && <p class="small ui" data-pagefind-ignore><DayMarker colour={colour} /></p>}
     <p class="rail-title" lang={Astro.props.railTitle || day?.titleEn ? "en" : "la"}>{Astro.props.railTitle ?? day?.titleEn ?? title}</p>
-    <p class="small ui">Choose what goes into your PDF.</p>
+    <p class="small ui" data-pagefind-ignore>Choose what goes into your PDF.</p>
     <slot name="heading-summary" />
   </header>
   <template data-woodcut-selection>
@@ -46,7 +46,7 @@ const colour = colourNames[day?.colors[0] ?? ""];
   <ExportBar pieces={pieces} title={title} variant="rail" {...(Astro.props.segments ? { segments: Astro.props.segments } : {})} season={Astro.props.season ?? null} dateLabel={Astro.props.dateLabel ?? null} {...(Astro.props.dayService ? { dayService: Astro.props.dayService } : {})}>
     <slot name="reader-tools" slot="reader-tools" />
   </ExportBar>
-</aside> : <div class="no-print"><slot name="reader-tools" /></div>}
+</aside> : <div class="no-print" data-pagefind-ignore><slot name="reader-tools" /></div>}
 <style>
   .service-rail { min-width: 0; background: var(--paper); }
   .rail-heading .rail-title { font-family: var(--font-text); font-size: var(--step-1); margin: 0; }

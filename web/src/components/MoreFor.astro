@@ -4,7 +4,7 @@ import type { MoreFor as Props } from "../lib/indexes";
 const { heading, links } = Astro.props;
 ---
 
-{links.length > 0 && <section class="more-for no-print" aria-labelledby="more-for-heading">
+{links.length > 0 && <section class="more-for no-print" data-pagefind-ignore aria-labelledby="more-for-heading">
   <h2 class="ui" id="more-for-heading">{heading}</h2>
   <ul>{links.map(link => <li><a href={link.href} lang={link.href.startsWith("/piece/") || link.href.startsWith("/kyriale/") ? "la" : undefined}>{link.title}</a></li>)}</ul>
 </section>}

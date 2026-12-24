@@ -33,7 +33,7 @@ const exportParts = exportLineup(day);
           <span id={`${section.anchor}-h`}>{section.heading}</span>
         </h2>
         {systemsIn.length > 0 && (
-          <p id={captionId} class="sr-only">
+          <p id={captionId} class="sr-only" data-pagefind-ignore>
             {volume}, printed page{pages.length > 1 ? "s" : ""} {pages.join(", ")}: {systemsIn.length} scanned
             music system{systemsIn.length === 1 ? "" : "s"}, images of a 1942 printed score that a screen
             reader cannot read.
@@ -53,12 +53,12 @@ const exportParts = exportLineup(day);
               {(heading || url || exportPart || (item.target && !item.repeat)) && (
                 <div class="part-head">
                   {heading ? <h3 class="item-heading">{heading}</h3> : <span />}
-                  {exportPart && <label class="include ui small no-print" hidden>
+                  {exportPart && <label class="include ui small no-print" data-pagefind-ignore hidden>
                     <input type="checkbox" data-inline-part={exportPart.id} aria-label={`In PDF: ${exportPart.label}`} checked />
                     In PDF
                   </label>}
                   {url && (
-                    <a class="chant-link ui no-print" href={url} target="_blank" rel="noopener">
+                    <a class="chant-link ui no-print" data-pagefind-ignore href={url} target="_blank" rel="noopener">
                       Chant<span class="sr-only"> for {name} (GregoBase, opens in new tab)</span>
                     </a>
                   )}
@@ -74,7 +74,7 @@ const exportParts = exportLineup(day);
               {entry && (
                 <div class="chant-notation" hidden data-chant-id={entry.id} data-incipit={entry.incipit}
                      data-annotation={annotation} data-mode={mode}>
-                  <p class="chant-credit ui small muted">Chant from <a href={url ?? "https://gregobase.selapa.net"}>GregoBase</a></p>
+                  <p class="chant-credit ui small muted" data-pagefind-ignore>Chant from <a href={url ?? "https://gregobase.selapa.net"}>GregoBase</a></p>
                 </div>
               )}
               {item.source.type === "note" && (

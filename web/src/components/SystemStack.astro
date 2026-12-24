@@ -1,6 +1,6 @@
 ---
 import { jumpTargets, pagesLabel, systemUrlStem, volumeLabel, sectionName } from "../lib/catalog";
-import { annotationFor, chantEntry } from "../lib/chants";
+import { annotationFor, chantEntry, modeName } from "../lib/chants";
 import type { JumpTarget, Piece } from "../lib/catalog";
 import { segmentKey, segments } from "../lib/typeset";
 import ReportLinks from "./ReportLinks.astro";
@@ -61,7 +61,7 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
   )
 ) : (
   <figure class="systems" id={id} role="group" aria-labelledby={captionId}>
-    <figcaption id={captionId} class="sr-only">
+    <figcaption id={captionId} class="sr-only" data-pagefind-ignore>
       {piece.division === "ordinary-form" ? (
         <>{piece.title}, assembled from Nova Organi Harmonia sources for the Graduale Romanum (1974) assignment. Each borrowed section identifies its printed NOH source. The music is shown as {piece.systems.length} scanned systems from the 1942 edition and cannot be read by a screen reader.</>
       ) : (
@@ -88,19 +88,23 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
           const exportPart = k > 0 ? undefined : exportParts.find(s => s.pieceSlug === piece.slug && s.source?.slug === source.slug && s.source.start === source.index);
           const entry = chantEntry(start.chantId);
           const [annotation, mode] = entry ? annotationFor(entry.part, entry.mode) : ["", ""];
+          // Indexed with the heading, so a search for "mode II" finds it.
+          const searchMode = modeName(start.printed, entry?.mode ?? (start.kind === "chant" ? piece.mode : null));
           return (
             <>
               <div class="part-head">
                 {start.kind === "chant"
-                  ? <span class="chant-only-label ui small muted" id={start.anchor}>Chant</span>
-                  : <h2 class={`movement-heading ${start.kind}`} id={start.anchor}>{start.label}{printedAs(start) && (
+                  ? <span class="chant-only-label ui small muted" id={start.anchor}
+                      data-pagefind-weight="6" data-pagefind-index-attrs="data-search-mode" data-search-mode={searchMode}>Chant</span>
+                  : <h2 class={`movement-heading ${start.kind}`} id={start.anchor}
+                      data-pagefind-index-attrs="data-search-mode" data-search-mode={searchMode}>{start.label}{printedAs(start) && (
                       <span class="printed-as"> · {printedAs(start)}</span>)}</h2>}
-                {exportPart && <label class="include ui small no-print" hidden>
+                {exportPart && <label class="include ui small no-print" data-pagefind-ignore hidden>
                   <input type="checkbox" data-inline-part={exportPart.id} aria-label={`In PDF: ${exportPart.label}`} checked />
                   In PDF
                 </label>}
                 {start.chantUrl && (
-                  <a class="chant-link ui no-print" href={start.chantUrl} target="_blank" rel="noopener">
+                  <a class="chant-link ui no-print" data-pagefind-ignore href={start.chantUrl} target="_blank" rel="noopener">
                     {start.kind === "chant" ? "GregoBase" : "Chant"}<span class="sr-only"> for the {start.label} (GregoBase, opens in new tab)</span>
                   </a>
                 )}
@@ -117,7 +121,7 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
               {entry && (
                 <div class="chant-notation" hidden data-chant-id={entry.id} data-incipit={entry.incipit}
                      data-annotation={annotation} data-mode={mode}>
-                  <p class="chant-credit ui small muted">Chant from <a href={start.chantUrl ?? "https://gregobase.selapa.net"}>GregoBase</a></p>
+                  <p class="chant-credit ui small muted" data-pagefind-ignore>Chant from <a href={start.chantUrl ?? "https://gregobase.selapa.net"}>GregoBase</a></p>
                 </div>
               )}
             </>
@@ -126,7 +130,7 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
       })}
       <div class={seg.render ? "segment typeset-segment" : "segment"} data-typeset={seg.render ? "" : undefined}
            data-typeset-key={seg.render ? segmentKey(piece, seg.start) : undefined}>
-        {seg.render && <a class="ui small no-print" href={`/corrections/?target=${encodeURIComponent(`typeset:${seg.render.file}`)}&seen=${seg.render.hash}`}>Report a music error</a>}
+        {seg.render && <a class="ui small no-print" data-pagefind-ignore href={`/corrections/?target=${encodeURIComponent(`typeset:${seg.render.file}`)}&seen=${seg.render.hash}`}>Report a music error</a>}
         {seg.render && (
           <div class="typeset">
             <picture>
@@ -135,7 +139,7 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
                    loading={eagerImages.has(seg.start) ? "eager" : "lazy"}
                    fetchpriority={eagerImages.get(seg.start) === 1 ? "high" : "auto"} decoding="async" data-first-system={seg.start + 1} />
             </picture>
-            <p class="typeset-note ui small muted no-print">
+            <p class="typeset-note ui small muted no-print" data-pagefind-ignore>
               <span class="typeset-state">{seg.render.proofread ? "Typeset, proofread" : "Typeset, not yet proofread"}</span>
               · <a href="/about/#typeset">from the volunteers' transcription</a>
               · <button type="button" class="link show-scan">Show the scan<span class="sr-only"> of the {partName(seg.start)}</span></button>
