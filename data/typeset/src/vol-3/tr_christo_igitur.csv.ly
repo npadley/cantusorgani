@@ -39,11 +39,15 @@ Chri -- sto í -- gi -- tur
 \set stanza = " * " pas -- so in car -- ne, _ _ _ 
 et vos e -- á -- dem co -- gi -- ta -- ti -- ó -- ne ar -- má -- mi -- ni: _ _ _ _ _ 
 qui -- a qui pas -- sus est in car -- _ ne, _ 
-dé -- si -- it a pec -- cá -- _ _ tis. _ ℣. 
+dé -- si -- it a pec -- cá -- _ _ tis. _ 
+\set stanza = "℣. "
+
 Sem -- per mor -- ti -- fi -- ca -- ti -- ó -- nem _ Je -- _ _ _ _ su _ 
 in cór -- po -- re no -- _ stro cir -- cum -- fe -- rén -- tes, _ _ _ _ 
 ut et vi -- ta Je -- su ma -- ni -- fe -- sté -- _ tur _ _ 
-in cor -- pó -- ri -- bus _ no -- stris. _ ℣. 
+in cor -- pó -- ri -- bus _ no -- stris. _ 
+\set stanza = "℣. "
+
 A -- spi -- ci -- én -- _ _ _ _ _ tes 
 in au -- ctó -- rem fí -- _ _ de -- i _ _ _ _ 
 et con -- sum -- ma -- tó -- rem Je -- sum, _ _ _ _ _ 
@@ -62,7 +66,7 @@ chantMusic = {
  g'4 g'4 ( d'4) f'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( f'4) g'4 g'4 ( bes'4) bes'4 ( a'4) bes'4 ( c''4) c''4 ( f'4) g'4 ( bes'4 a'4 g'4) \divisioMinima
  g'4 ( a'4 g'4 f'4 g'4) bes'4 ( bes'4) ~ bes'4 ( g'4.) c''4 ( bes'4) ~ bes'4 ( a'4 g'4) g'4 ( bes'4 g'4) ~ g'4 ( f'4) \divisioMaior
  f'4 g'4 ( bes'4) bes'4 g'4 a'4 ( bes'4) c''4 ( bes'4 c''4) g'4 \divisioMinima
- g'4 g'4 ( c''4) bes'4 bes'4 ( \tiny a' g' 4) g'4 ( f'4) a'4 ( a'4 g'4) a'4 ( bes'4) c''4 ( g'4) ~ g'4 ( f'4) \divisioMaxima
+ g'4 g'4 ( c''4) bes'4 bes'4 ( \once \tweak #'font-size #-4 a' g'4) g'4 ( f'4) a'4 ( a'4 g'4) a'4 ( bes'4) c''4 ( g'4) ~ g'4 ( f'4) \divisioMaxima
  f'4 f'4 a'4 ( bes'4) g'4 g'4 ( a'4) g'4 \divisioMinima
  g'4 g'4 g'4 g'4 ( f'4) g'4 ( a'\prall bes'4 c''4) bes'4 ( a'4) bes'4 ( c''4) ~ c''4 ( bes'4) \divisioMaior
  bes'4 ( c''4) bes'4 ( bes'4 a'4) g'4 ( f'4 g'4) f'4 ( bes'4) a'4 ( bes'4) c''4 ( bes'4 c''4) g'4 g'4 a'4 ( a'4 g'4) \finalis
@@ -71,7 +75,7 @@ chantMusic = {
  g'4 g'4 bes'4 ( a'4) bes'4 ( c''4) c''4 ( bes'4 c''4) bes'4 ( a'4 bes'4) f'4 f'4 ( g'4) a'4 ( g'4) a'4 ( a'4 g'4) a'4 ( bes'4) c''4 ( g'4) ~ g'4 ( f'4) \divisioMaxima
  f'4 f'4 a'4 ( bes'4) g'4 g'4 g'4 g'4 g'4 ( a'4) g'4 g'4 \divisioMinima
  g'4 g'4 g'4 bes'4 ( a'4) bes'4 ( a'4 g'4) g'4 \divisioMaior
- g'4 g'4 g'4 g'4 ( a'4) g'4 g'4 g'4 ( f'4) g'4 ( a'\prall bes'4 c''4)  bes'4 ( aes'4 c''4.) d''4 ( e''4 c''4) ~ c''4 ( bes'4) \divisioMaior
+ g'4 g'4 g'4 g'4 ( a'4) g'4 g'4 g'4 ( f'4) g'4 ( a'\prall bes'4 c''4)  bes'4 ( a'4 c''4.) d''4 ( ees''4 c''4) ~ c''4 ( bes'4) \divisioMaior
  bes'4 ( c''4 bes'4) ~ bes'4 ( a'4) g'4 ( f'4) g'4 g'4 f'4 g'4 ( a'4) g'4 g'4 ( f'4) bes'4 a'4 ( bes'4) c''4 ( bes'4 c''4)  g'4 g'4 ( f'4) g'4 bes'4 ( bes'4) c''4 ( d''4 c''4 a'4 bes'4) \divisioMinima
  a'4 ( bes'4) d''4 ( c''4 bes'4) ~ bes'4 ( a'4 g'4) a'4 ( a'4 g'4) \finalis
 
@@ -135,7 +139,7 @@ a2 ~ a2 g2 ~ g2 ~ g2*7/4 ~ g2*4/2 ~ g4 ~ g2 ~ g4 \finalis
 r2*8/2 g2 ~ g2 ~ g2 ~ g2 ~ g2*4/2 \divisioMinima
 c2*5/2 d2 ees2*7/4 d2*4/2 c2 d2*3/2 ~ \divisioMaior
 d4 ~ d2 ees2 f2 g2*3/2 ~ g4 ~ \divisioMinima
-g4 h2*3/2 g2*3/2 a2 bes2*3/2 ~ bes2*3/2 a2*3/2 ~ \divisioMaxima
+g4 ~ g2*3/2 ~ g2*3/2 a2 bes2*3/2 ~ bes2*3/2 a2*3/2 ~ \divisioMaxima
 a2 g2*3/2 ~ g2*3/2 ~ \divisioMinima
 g2*3/2 a2 bes2*4/2 ~ bes2*3/2 ~ bes2*3/2 ~ \divisioMaior
 bes2 ~ bes2*3/2 ~ bes2*3/2 a2 g2 ~ g2*3/2 ~ g2 ~ g2 ~ g4 \finalis
