@@ -35,24 +35,24 @@ global = {
 }
 
 chantText = \lyricmode {
-Al -- le -- _ _ lú -- _ ia, 
+Al -- le -- _ _ _ lú -- _ ia, 
 \set stanza = " * " 
-al -- le -- _ _ lú -- _ ia. 
-_ _ _ _
+al -- le -- _ _ _ lú -- _ ia. 
+_ _ _ _ _ _
 \set stanza = "℣. " 
-Re -- plé -- ti fru -- _ _ ctu ju -- stí -- ti -- æ 
-per Je -- sum Chri -- stum, 
+Re -- plé -- ti fru -- _ _ ctu ju -- stí -- _ ti -- æ 
+per Je -- sum _ Chri -- stum, 
 in gló -- _ _ ri -- am et lau -- _ dem 
-\set stanza = " * " De -- _ _ i. _ _ }
+\set stanza = " * " De -- _ i. _ _ _ _ }
 
 chantMusic = {
 \tieDown   e'4 ( fis'4 a'4) a'4 b'4 ( gis'4 fis'4) a'4. gis'4 ( a'4 fis'4) fis'4 ( e'4) gis'4 ( gis'4 \once \tweak #'font-size #-4 fis' ) fis'4 \divisioMaior
   e'4 ( fis'4 a'4) a'4 b'4 ( gis'4 fis'4) a'4. gis'4 ( a'4 fis'4) fis'4 ( e'4) gis'4 ( gis'4 \once \tweak #'font-size #-4 fis' ) fis'4 \divisioMaior
- a'4 ( b'4 cis''4 b'4 a'4) b'4 ( a'4 a'4) gis'4 ( a'\prall b'4) gis'4 ( a'4 fis'4 gis'\prall a'4 gis'4 e'4 gis'\prall a'4 fis'4) \finalis
- fis'4 ( cis''4) a'4 ( b'\prall cis''4 b'4) b'4 ( a'4) a'4. gis'4 ( a'\prall b'4) gis'4 ( a'4 fis'4) fis'4 fis'4 ( b'4) b'4 ( a'4 gis'4 fis'4 gis'\prall a'4 gis'4) fis'4 ( gis'4) fis'4 ( e'4) \divisioMaior
- fis'4 ( a'4 gis'4) a'4 ( b'4) gis'4 ( fis'4 gis'\prall a'4 gis'4) fis'4 ( gis'4 fis'4 e'4 fis'4) fis'4 \divisioMaxima
+ a'4 ( b'4 cis''4 b'4 a'4) b'4 ( a'4 a'4) gis'4 ( a'\prall b'4) gis'4 ( a'4 fis'4) gis'\prall ( a'4 gis'4 e'4) gis'\prall ( a'4 fis'4) \finalis
+ fis'4 ( cis''4) a'4 ( b'\prall cis''4 b'4) b'4 ( a'4) a'4. gis'4 ( a'\prall b'4) gis'4 ( a'4 fis'4) fis'4 fis'4 ( b'4) b'4 ( a'4 gis'4 fis'4) gis'\prall ( a'4 gis'4) fis'4 ( gis'4) fis'4 ( e'4) \divisioMaior
+ fis'4 ( a'4 gis'4) a'4 ( b'4) gis'4 ( fis'4) gis'\prall ( a'4 gis'4) fis'4 ( gis'4 fis'4 e'4 fis'4) fis'4 \divisioMaxima
  e'4 ( fis'4 a'4) a'4. gis'4 ( a'4 fis'4) gis'4 ( fis'4) e'4 ( fis'4) fis'4 \divisioMinima
- fis'4 fis'4 ( e'4) gis'4 ( gis'4 \once \tweak #'font-size #-4 fis' ) fis'4  a'4 ( b'4 a'4) cis''4 ( b'4) ~ b'4 ( a'4) a'4. gis'4 ( a'\prall b'4) gis'4 ( a'4 fis'4 gis'\prall a'4 gis'4 e'4 gis'\prall a'4 fis'4) \finalis
+ fis'4 fis'4 ( e'4) gis'4 ( gis'4 \once \tweak #'font-size #-4 fis' ) fis'4  a'4 ( b'4 a'4) cis''4 ( b'4) ~ b'4 ( a'4) a'4. gis'4 ( a'\prall b'4) gis'4 ( a'4 fis'4) gis'\prall ( a'4 gis'4 e'4) gis'\prall ( a'4 fis'4) \finalis
 
 }
 
