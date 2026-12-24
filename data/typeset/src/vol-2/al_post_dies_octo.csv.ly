@@ -35,7 +35,7 @@ global = {
 }
 
 chantText = \lyricmode {
-Al -- le -- _ lú -- _ _ ia. 
+Al -- le -- _ lú -- _ ia. 
 \set stanza = " * " _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ _ _ _
 \set stanza = "℣. " 
@@ -45,7 +45,7 @@ ste -- tit Je -- sus
 in mé -- _ _ _ di -- o di -- sci -- pu -- ló -- rum su -- ó -- rum, 
 et di -- xit: _ 
 \set stanza = " * " Pax _ vo -- bis. 
-_ _ _ _ _ _ 
+_ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
@@ -65,7 +65,7 @@ chantMusic = {
  d'4 d'4 d'4 ( e'4.) d'4 ( e'4 d'4 c'4) \divisioMinima
  c'4 ( e'4) g'4 ( e'4) g'4 ( a'4 b'4) a'4 \divisioMaior \forceBreak
 
- g'4 ( a'4) b'4 ( g'4.) b'4 ( a'4) b'4 ( a'4 g'4.) e'4 ( g'4 fis'4) d'4 e'4 ( e'4 d'4) \divisioMaior
+ g'4 ( a'4) b'4 ( g'4.) b'4 ( a'4) b'4 ( a'4 g'4.) e'4 ( g'4 fis'4 d'4) e'4 ( e'4 d'4) \divisioMaior
  c'4 ( e'4) g'4 g'4 a'4 ( b'4 g'4.) b'4 ( a'4) b'4 ( a'4 g'4.) e'4 ( g'4 fis'4 d'4) e'4 ( e'4 d'4) \divisioMinima \forceBreak
 
  c'4 ( e'4) g'4 ( g'4) a'4 ( b'4 a'4 g'4) ~ g'4 ( fis'4 e'4 d'4) e'4 ( e'4 d'4) \finalis
