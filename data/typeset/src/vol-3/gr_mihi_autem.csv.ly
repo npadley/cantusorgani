@@ -40,7 +40,8 @@ Mi -- hi au -- tem
 ni -- _ si in cru -- ce _ Dó -- mi -- ni no -- _ _ stri _ Je -- su _ Chri -- sti: _ _ _ _ 
 per quem mi -- hi mun -- _ _ dus _ 
 cru -- ci -- fí -- _ _ xus _ _ est, _ 
-et e -- go mun -- do. _ _ _ _ _ ℣. 
+et e -- go mun -- do. _ _ _ _ _ 
+\set stanza = "℣. " 
 Non ju -- di -- cá -- vi me sci -- re á -- li -- quid in -- ter vos, _ _ _ _ _ _ 
 ni -- _ _ si Je -- sum _ _ Chri -- stum, 
 \set stanza = " * " 

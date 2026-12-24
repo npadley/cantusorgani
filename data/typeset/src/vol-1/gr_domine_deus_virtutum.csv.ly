@@ -39,7 +39,8 @@ Do -- mi -- ne
 \set stanza = " * " De -- us vir -- tú -- _ _ _ tum, 
 con -- vér -- _ te _ _ nos: _ _ _ _ _ _ _ 
 et os -- tén -- de _ fá -- ci -- em tu -- _ am, _ 
-et sal -- _ vi é -- ri -- _ mus. _ _ _ _ _ _ _ ℣. 
+et sal -- _ vi é -- ri -- _ mus. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Ex -- ci -- ta Dó -- _ _ _ _ _ _ _ _ _ mi -- ne, 
 po -- tén -- ti -- am tu -- am, 
 et ve -- _ _ _ _ _ _ _ _ ni, 

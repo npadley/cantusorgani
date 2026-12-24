@@ -43,7 +43,8 @@ quæ -- rá -- mus spá -- ti -- um pæ -- ni -- tén -- ti -- æ,
 et in -- ve -- ní -- re non _ _ pos -- sí -- mus. 
 \set stanza = " * " 
 At -- tén -- de Dó -- mi -- ne, et mi -- se -- ré -- re: _ _ _ 
-qui -- a pec -- cá -- vi -- mus _ ti -- bi. ℣. 
+qui -- a pec -- cá -- vi -- mus _ ti -- bi. 
+\set stanza = "℣. " 
 Ad -- _ ju -- va nos, De -- us sa -- lu -- tá -- ris no -- ster: 
 et pro -- pter ho -- nó -- rem nó -- mi -- nis tu -- i, Dó -- mi -- ne, lí -- be -- _ ra nos. 
 \set stanza = " * " 

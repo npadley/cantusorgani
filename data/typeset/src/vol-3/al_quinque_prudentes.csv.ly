@@ -37,7 +37,8 @@ global = {
 chantText = \lyricmode {
 Al -- le -- _ _ lú -- ia, 
 \set stanza = " * " al -- le -- _ _ lú -- ia. _ _ _ 
-_ _ _ _ _ _ _ ℣. 
+_ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Quin -- que pru -- _ dén -- tes vír -- gi -- nes 
 ac -- ce -- pé -- runt ó -- _ _ _ le -- um 
 in va -- sis su -- is cum lam -- pá -- _ di -- bus: 

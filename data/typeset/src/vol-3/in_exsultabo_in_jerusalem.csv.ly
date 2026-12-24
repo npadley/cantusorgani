@@ -42,7 +42,8 @@ et non au -- di -- é -- tur in e -- o ul -- tra vox fle -- tus et vox cla -- m�
 E -- léc -- ti me -- _ i non la -- bo -- rá -- bunt fru -- stra, _ _ _ 
 ne -- que ge -- ne -- rá -- bunt in con -- tur -- ba -- ti -- ó -- _ ne: 
 qui -- a se -- men be -- ne -- di -- ctó -- rum Dó -- mi -- ni est, 
-et ne -- pó -- tes e -- ó -- rum cum e -- _ is. T.P. 
+et ne -- pó -- tes e -- ó -- rum cum e -- _ is. 
+\set stanza = "T.P. " 
 Al -- le -- lú -- _ ia, al -- le -- lú -- _ ia. 
 \set stanza = "Ps. " 
 De -- us áu -- ri -- bus no -- stris au -- dí -- vi -- mus: 

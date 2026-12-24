@@ -40,9 +40,11 @@ For -- ti -- tú -- do _ me -- a, _ _ _
 et laus me -- _ a Dó -- mi -- nus, _ _ _ _ _ _ 
 et fa -- ctus est mi -- hi in sa -- _ lú -- tem: _ _ _ 
 i -- ste _ De -- us me -- us, _ _ _ _ 
-et glo -- ri -- fi -- cá -- _ _ bo e -- um. _ _ _ _ _ ℣. 
+et glo -- ri -- fi -- cá -- _ _ bo e -- um. _ _ _ _ _ 
+\set stanza = "℣. " 
 Dó -- mi -- nus qua -- si vir pu -- gná -- _ _ tor, 
-O -- mní -- _ po -- tens no -- men e -- jus. _ _ _ _ _ ℣. 
+O -- mní -- _ po -- tens no -- men e -- jus. _ _ _ _ _ 
+\set stanza = "℣. " 
 Dó -- mi -- nus cón -- te -- rens bel -- _ _ _ la: 
 Dó -- _ mi -- nus 
 \set stanza = " * " no -- men est il -- li. _ _ _ _ _ _ _ _ _ _ _ }

@@ -39,7 +39,8 @@ Vi -- di
 \set stanza = " * " ci -- vi -- tá -- _ tem san -- ctam, Je -- rú -- sa -- lem no -- vam, 
 de -- scen -- dén -- tem de cœ -- lo a De -- o, 
 pa -- rá -- tam sic -- ut spon -- _ _ sam 
-or -- ná -- tam vi -- ro _ su -- _ o. T.P. 
+or -- ná -- tam vi -- ro _ su -- _ o. 
+\set stanza = "T.P. " 
 Al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
 \set stanza = "Ps. " 
 E -- ru -- ctá -- vit cor me -- um ver -- bum bo -- num: 

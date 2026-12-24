@@ -40,7 +40,8 @@ Te -- nu -- í -- sti _ _
 in vo -- _ lun -- tá -- te tu -- _ _ a _ 
 de -- du -- xí -- _ _ sti _ _ me: _ 
 et cum gló -- ri -- _ a _ _ _ _ _ _ 
-as -- _ sum -- psí -- sti me. _ _ _ _ _ ℣. 
+as -- _ sum -- psí -- sti me. _ _ _ _ _ 
+\set stanza = "℣. " 
 Quam _ _ bo -- nus Is -- ra -- el De -- _ _ _ _ _ _ us _ _ _ _ _ 
 re -- _ _ _ _ _ ctis _ cor -- _ _ _ _ _ _ de! 
 me -- i au -- _ tem pe -- ne -- mo -- _ _ _ _ _ ti _ sunt _ pe -- _ _ _ des, _ _ _ _ 

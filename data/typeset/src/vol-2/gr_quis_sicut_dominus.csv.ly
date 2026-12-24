@@ -39,7 +39,8 @@ Quis sic -- ut Dó -- _ _ _ mi -- nus
 \set stanza = " * " 
 De -- us _ no -- ster 
 qui in al -- tis há -- bi -- tat: 
-hu -- mí -- li -- _ a ré -- spí -- cit in cœ -- lo et in ter -- ra? _ _ _ _ _ _ _ _ ℣. 
+hu -- mí -- li -- _ a ré -- spí -- cit in cœ -- lo et in ter -- ra? _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Sús -- ci -- tans _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 a _ ter -- ra ín -- o -- pem, 
 et de stér -- co -- re _ _ _ 

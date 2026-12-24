@@ -39,7 +39,8 @@ Pro -- pí -- ti -- us e -- sto _
 \set stanza = " * " Dó -- _ mi -- ne _ _ _ 
 pec -- cá -- _ tis no -- stris: 
 ne quan -- do di -- cant gen -- _ tes: _ _ _ _ 
-U -- _ bi est De -- us e -- ó -- rum? _ _ _ _ _ ℣. 
+U -- _ bi est De -- us e -- ó -- rum? _ _ _ _ _ 
+\set stanza = "℣. " 
 Ad -- ju -- va nos, De -- us sa -- lu -- tá -- ris no -- ster: _ _ _ _ _ _ _ _ _ _ _ _ 
 et prop -- ter ho -- nó -- _ _ _ _ _ rem _ _ _ 
 nó -- mi -- nis tu -- i Dó -- mi -- ne, 

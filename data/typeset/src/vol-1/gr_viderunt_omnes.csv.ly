@@ -39,7 +39,8 @@ Vi -- dé -- runt o -- _ _ mnes
 \set stanza = " * " fi -- nes ter -- _ rae _ _ _ 
 sa -- lu -- tá -- re _ De -- _ _ i _ no -- stri: _ 
 ju -- bi -- lá -- te De -- _ o _ 
-o -- _ mnis _ ter -- ra. _ _ _ _ _ ℣. 
+o -- _ mnis _ ter -- ra. _ _ _ _ _ 
+\set stanza = "℣. " 
 No -- tum fe -- cit Dó -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ mi -- nus 
 sa -- lu -- tá -- _ re su -- _ um: 
 an -- te con -- spé -- ctum gén -- ti -- um 

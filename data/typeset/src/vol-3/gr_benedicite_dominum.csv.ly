@@ -39,7 +39,8 @@ Be -- ne -- _ dí -- ci -- te _ _
 \set stanza = " * " Dó -- mi -- num _ _ _ 
 o -- mnes An -- ge -- li e -- _ _ _ jus: _ _ _ _ _ _ _ _ _ _ 
 po -- tén -- tes vir -- tú -- _ te, _ _ _ 
-qui fá -- _ ci -- _ tis ver -- bum e -- jus. _ _ _ _ _ _ _ _ _ _ _ _ ℣. 
+qui fá -- _ ci -- _ tis ver -- bum e -- jus. _ _ _ _ _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Bé -- ne -- dic _ _ _ á -- ni -- ma me -- a Dó -- mi -- num, _ _ _ _ _ _ _ _ _ _ 
 et ó -- mni -- a in -- te -- ri -- ó -- _ _ _ _ _ _ ra me -- _ _ _ _ a _ _ _ 
 no -- men _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 

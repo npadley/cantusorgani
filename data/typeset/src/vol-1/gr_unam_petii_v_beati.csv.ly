@@ -39,7 +39,8 @@ U -- nam pé -- ti -- i
 \set stanza = " * " a Dó -- _ mi -- no, _ _ _ 
 hanc re -- quí -- _ ram: 
 ut in -- há -- bi -- tem in do -- mo Dó -- _ _ mi -- ni 
-óm -- ni -- bus di -- é -- bus vi -- tæ me -- æ. _ _ _ _ ℣ 
+óm -- ni -- bus di -- é -- bus vi -- tæ me -- æ. _ _ _ _ 
+\set stanza = "℣. " 
 Be -- á -- _ _ ti qui há -- bi -- tant in do -- mo tu -- a, Dó -- mi -- ne: _ _ _ 
 in sǽ -- cu -- la sæ -- cu -- ló -- _ _ _ _ _ rum _ _ _ 
 \set stanza = " * " 

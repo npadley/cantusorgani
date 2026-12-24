@@ -39,7 +39,8 @@ Pro -- té -- ctor no -- _ ster _ _ _ _
 \set stanza = " * " 
 á -- _ _ _ spi -- ce De -- _ _ _ us, 
 et ré -- _ spi -- ce 
-su -- per ser -- vos tu -- os. _ _ _ _ _ _ _ ℣. 
+su -- per ser -- vos tu -- os. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Dó -- mi -- ne De -- us vir -- tú -- tum, _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 ex -- áu -- _ _ _ di pre -- _ _ _ ces 
 ser -- vó -- rum 

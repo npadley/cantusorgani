@@ -39,7 +39,8 @@ An -- ge -- lis
 \set stanza = " * " su -- _ _ _ is 
 man -- dá -- _ vit _ _ de te, _ _ _ _ _ _ _ 
 ut cu -- stó -- di -- ant _ _ _ _ _ te _ _ _ _ _ 
-in ó -- mni -- bus _ vi -- is tu -- _ is. _ _ _ _ _ _ _ ℣. 
+in ó -- mni -- bus _ vi -- is tu -- _ is. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 In má -- ni -- bus por -- tá -- _ _ _ _ _ _ _ _ _ _ bunt te, 
 ne un -- quam of -- fén -- _ _ _ _ _ _ _ _ das 
 ad lá -- pi -- dem _ 

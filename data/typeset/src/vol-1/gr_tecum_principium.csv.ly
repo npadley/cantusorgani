@@ -41,7 +41,8 @@ vir -- tú -- _ _ tis _ tu -- _ æ: _ _ _ _ _
 in splen -- dó -- ri -- bus _ san -- ctó -- _ _ _ rum, _ 
 ex ú -- te -- ro _ _ 
 an -- te lu -- cí -- _ _ _ _ _ fe -- rum _ _ _ _ _ 
-gé -- _ nu -- i _ te. _ _ _ _ _ _ _ ℣. 
+gé -- _ nu -- i _ te. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Di -- xit Dó -- mi -- nus Dó -- mi -- no me -- _ _ _ _ _ _ _ _ _ _ o: 
 Se -- _ de a dex -- tris me -- _ _ _ _ _ _ _ _ _ is: 
 do -- nec po -- nam _ i -- ni -- mí -- _ cos _ tu -- _ os _ _ _ 

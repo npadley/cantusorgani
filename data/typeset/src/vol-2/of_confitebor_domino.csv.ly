@@ -40,7 +40,8 @@ Con -- fi -- té -- bor
 et in mé -- di -- o mul -- tó -- _ rum lau -- dá -- bo e -- _ _ _ _ um, 
 qui á -- sti -- _ tit ad déx -- _ te -- ram páu -- pe -- ris, _ _ _ 
 ut sal -- _ _ vam fá -- _ ce -- ret _ a per -- se -- _ _ quén -- ti -- bus 
-á -- _ ni -- mam me -- am. T.P. 
+á -- _ ni -- mam me -- am. 
+\set stanza = "T.P. " 
 Al -- le -- _ _ _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {

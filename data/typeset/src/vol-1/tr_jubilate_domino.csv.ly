@@ -39,11 +39,14 @@ Ju -- bi -- lá -- _ te _
 \set stanza = " * " Dó -- _ mi -- no _ _ 
 o -- mnis ter -- ra: _ _ _ _ _ _ 
 ser -- ví -- te _ Dó -- mi -- no _ 
-in _ _ læ -- tí -- _ _ _ _ _ _ ti -- a. _ ℣. 
+in _ _ læ -- tí -- _ _ _ _ _ _ ti -- a. _ 
+\set stanza = "℣. " 
 In -- trá -- te in con -- spé -- ctu e -- _ _ jus, 
-in ex -- sul -- ta -- ti -- _ ó -- ne. _ _ _ ℣. 
+in ex -- sul -- ta -- ti -- _ ó -- ne. _ _ _ 
+\set stanza = "℣. " 
 Sci -- tó -- te quod _ Dó -- mi -- nus _ 
-i -- _ _ pse est De -- _ _ _ _ _ us. _ ℣ 
+i -- _ _ pse est De -- _ _ _ _ _ us. _ 
+\set stanza = "℣. " 
 I -- pse fe -- _ cit nos, 
 et _ non i -- pse nos: _ _ _ _ _ _ _ _ _ 
 nos au -- tem pó -- _ pu -- lus _ e -- jus, _ _ _ 

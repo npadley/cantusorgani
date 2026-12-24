@@ -40,7 +40,8 @@ E -- go
 mi -- se -- ré -- _ _ re me -- i: _ _ _ 
 sa -- na á -- ni -- mam _ _ me -- _ _ am, _ _ _ _ _ 
 quó -- ni -- am pec -- cá -- vi ti -- _ bi. _ _ _ _ _ 
-_ _ _ _ ℣. 
+_ _ _ _ 
+\set stanza = "℣. " 
 Be -- á -- _ _ tus qui in -- tél -- li -- git _ _ _ 
 su -- per e -- gé -- _ _ _ _ _ num _ _ et páu -- _ pe -- rem: _ _ _ 
 in di -- e ma -- _ _ _ la _ _ _ _ _ 

@@ -39,7 +39,8 @@ A sum -- mo
 \set stanza = " * " cœ -- _ _ _ lo 
 e -- grés -- _ si -- o _ e -- _ jus: _ _ _ _ _ 
 et oc -- cúr -- sus _ e -- _ _ jus _ 
-us -- que ad sum -- mum e -- _ jus. _ _ _ _ _ _ _ ℣. 
+us -- que ad sum -- mum e -- _ jus. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Cœ -- li e -- nár -- _ _ _ _ _ _ _ _ _ rant 
 gló -- ri -- am De -- _ _ _ _ _ _ _ _ i 
 et ó -- pe -- ra má -- nu -- um e -- _ _ _ jus _ _ _ _ _ 

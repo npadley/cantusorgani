@@ -41,7 +41,8 @@ qua -- si pu -- píl -- lam ó -- cu -- li su -- i.
 Sic -- ut á -- qui -- la ex -- pán -- dit a -- las su -- _ as, 
 et as -- súmp -- _ _ sit e -- am, 
 at -- que por -- tá -- vit in hú -- me -- ris _ su -- is: 
-Dó -- mi -- nus so -- _ lus dux e -- _ _ jus fu -- it. T.P. 
+Dó -- mi -- nus so -- _ lus dux e -- _ _ jus fu -- it. 
+\set stanza = "T.P. " 
 Al -- le -- _ _ _ lú -- ia. }
 
 chantMusic = {

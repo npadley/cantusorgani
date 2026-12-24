@@ -39,10 +39,12 @@ Con -- tri -- stá -- tus _ sum _ _ _ _
 \set stanza = " * " 
 in ex -- er -- ci -- ta -- ti -- ó -- ne me -- _ _ a, _ _ _ _ 
 et con -- tur -- bá -- tus sum a vo -- ce i -- ni -- mí -- _ ci, _ _ 
-et a tri -- bu -- la -- ti -- ó -- ne pec -- ca -- tó -- _ _ _ _ ris. _ ℣. 
+et a tri -- bu -- la -- ti -- ó -- ne pec -- ca -- tó -- _ _ _ _ ris. _ 
+\set stanza = "℣. " 
 Quó -- ni -- am de -- cli -- na -- vé -- runt in me _ _ _ _ 
 in -- i -- qui -- tá -- _ tes: _ _ 
-et in i -- _ _ ra mo -- lé -- sti e -- rant _ mi -- hi. _ ℣. 
+et in i -- _ _ ra mo -- lé -- sti e -- rant _ mi -- hi. _ 
+\set stanza = "℣. " 
 E -- go au -- _ _ _ _ _ _ _ _ tem 
 ad De -- um cla -- má -- vi: _ _ _ _ 
 et Dó -- _ mi -- nus _ _ 

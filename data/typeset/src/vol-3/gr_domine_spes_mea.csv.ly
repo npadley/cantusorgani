@@ -40,7 +40,8 @@ Do -- mi -- ne,
 a ju -- ven -- tú -- te me -- a: _ _ _ 
 in te con -- fir -- má -- tus sum ex ú -- te -- ro: _ _ _ _ _ 
 de ven -- tre ma -- _ tris me -- æ _ 
-tu es pro -- té -- _ _ ctor me -- _ _ _ us. _ _ _ _ _ ℣. 
+tu es pro -- té -- _ _ ctor me -- _ _ _ us. _ _ _ _ _ 
+\set stanza = "℣. " 
 Me au -- tem pro -- pter in -- no -- cén -- _ _ _ ti -- am 
 su -- sce -- pí -- _ _ _ _ sti: 
 et con -- fir -- má -- _ sti me in con -- spé -- _ _ _ ctu tu -- o 

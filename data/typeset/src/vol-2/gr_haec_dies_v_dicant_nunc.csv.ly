@@ -40,7 +40,8 @@ Hæc _ _ _ di -- _ _ es,
 quam fe -- cit _ _ Dó -- mi -- nus: _ _ _ 
 ex -- sul -- té -- _ _ _ _ mus, _ _ _ _ _ 
 et læ -- té -- _ mur 
-in e -- _ a. _ _ _ _ _ _ _ ℣. 
+in e -- _ a. _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Di -- cant nunc, qui red -- émp -- ti sunt a Dó -- _ mi -- _ no: _ _ _ _ _ 
 quos red -- é -- mit de ma -- nu in -- i -- mí -- _ _ _ _ _ _ _ _ ci, 
 et de re -- gi -- ó -- _ _ _ ni -- bus _ _ _ _ _ 

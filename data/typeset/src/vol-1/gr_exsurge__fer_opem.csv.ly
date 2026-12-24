@@ -39,7 +39,8 @@ Ex -- súr -- ge
 \set stanza = " * " Dó -- _ _ _ _ _ mi -- ne, _ _ _ _ _ _ 
 fer o -- _ pem _ _ no -- _ _ _ bis: _ _ _ 
 et lí -- _ be -- _ _ _ ra nos _ _ _ _ _ 
-pro -- pter _ no -- _ men _ tu -- _ _ _ _ _ _ _ um. _ _ _ ℣. 
+pro -- pter _ no -- _ men _ tu -- _ _ _ _ _ _ _ um. _ _ _ 
+\set stanza = "℣. " 
 De -- us, áu -- ri -- _ bus no -- stris _ au -- dí -- _ _ vi -- _ _ _ _ mus: _ _ 
 pa -- tres no -- _ _ _ stri 
 an -- nun -- ti -- a -- vé -- _ _ runt no -- _ _ bis _ _ _ 

@@ -40,7 +40,8 @@ Sal -- _ _ vos fac _ _ nos,
 et cón -- gre -- ga -- _ nos _ _ de na -- ti -- ó -- ni -- bus: _ _ _ _ _ _ _ _ _ _ 
 ut con -- fi -- te -- á -- mur _ 
 nó -- _ mi -- _ ni _ san -- _ cto _ tu -- _ o, _ _ _ 
-et gló -- ri -- _ é -- _ mur in gló -- _ ri -- a tu -- a. _ _ _ _ _ _ _ _ _ _ _ _ ℣. 
+et gló -- ri -- _ é -- _ mur in gló -- _ ri -- a tu -- a. _ _ _ _ _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Tu, Dó -- mi -- ne, _ _ _ 
 pa -- ter no -- ster, _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 et re -- dém -- _ _ _ _ _ _ _ _ ptor no -- _ _ ster: 

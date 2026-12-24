@@ -39,7 +39,8 @@ Pro -- pe est Dó -- mi -- nus _ _ _ _ _ _ _ _ _
 \set stanza = " * " 
 ó -- mni -- bus in -- vo -- cán -- ti -- bus e -- _ _ _ _ _ _ um: 
 ó -- mni -- bus qui ín -- vo -- cant e -- _ _ um 
-in ve -- ri -- tá -- _ te. _ _ _ _ _ _ _ _ _ _ _ ℣. 
+in ve -- ri -- tá -- _ te. _ _ _ _ _ _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Lau -- dem Dó -- mi -- ni _ _ _ _ _ _ _ _ 
 lo -- qué -- tur _ _ os _ me -- um: _ _ _ 
 et be -- ne -- dí -- cat o -- _ mnis ca -- ro _ _ _ 

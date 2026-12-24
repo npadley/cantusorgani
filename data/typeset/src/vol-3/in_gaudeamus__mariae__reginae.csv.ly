@@ -39,7 +39,8 @@ Gau -- de -- á -- mus
 \set stanza = " * " o -- mnes in Dó -- mi -- no, 
 di -- em fe -- stum ce -- le -- brán -- tes sub ho -- nó -- re _ be -- á -- tæ Ma -- rí -- æ Vír -- gi -- nis Re -- gí -- næ: 
 de cu -- jus so -- lem -- ni -- tá -- _ te gau -- dent An -- _ ge -- li, 
-et col -- láu -- dant Fí -- li -- um _ _ De -- i. T.P. 
+et col -- láu -- dant Fí -- li -- um _ _ De -- i. 
+\set stanza = "T.P. " 
 Al -- le -- lú -- ia, al -- le -- _ _ lú -- ia. 
 \set stanza = "Ps. " 
 Ef -- fún -- dit cor me -- um ver -- bum bo -- num: 

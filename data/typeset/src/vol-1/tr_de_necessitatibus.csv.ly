@@ -40,14 +40,16 @@ De ne -- ces -- si -- tá -- ti -- _ bus
 é -- ri -- pe me, _ Dó -- _ mi -- ne: _ _ _ _ _ 
 vi -- _ de _ _ hu -- mi -- li -- tá -- _ tem me -- _ _ _ am, _ 
 et la -- bó -- rem _ me -- _ _ _ _ um: _ 
-et di -- mít -- te ó -- mni -- a _ pec -- cá -- ta me -- a. _ _ _ ℣. 
+et di -- mít -- te ó -- mni -- a _ pec -- cá -- ta me -- a. _ _ _ 
+\set stanza = "℣. " 
 Ad te Dó -- mi -- _ ne 
 le -- vá -- vi á -- ni -- mam me -- am: 
 De -- us me -- _ _ us, _ 
 in te con -- fí -- _ do, 
 non e -- ru -- bé -- _ _ _ _ _ _ scam: _ 
 ne -- que ir -- rí -- de -- ant _ me _ _ 
-in -- _ _ i -- mí -- ci me -- _ _ i. _ _ _ _ _ _ ℣. 
+in -- _ _ i -- mí -- ci me -- _ _ i. _ _ _ _ _ _ 
+\set stanza = "℣. " 
 Et -- e -- _ _ _ _ nim 
 u -- ni -- vér -- _ _ _ _ _ _ _ _ _ si 
 qui te ex -- spé -- _ ctant, 

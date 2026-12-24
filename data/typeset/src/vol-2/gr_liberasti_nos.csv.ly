@@ -39,7 +39,8 @@ Li -- be -- rá -- sti nos,
 \set stanza = " * " Dó -- mi -- ne, _ _ _ 
 ex af -- fli -- gén -- ti -- bus _ nos: _ _ _ 
 et e -- os qui nos o -- dé -- _ _ runt, 
-con -- fu -- _ _ _ dí -- sti. _ _ _ _ _ ℣. 
+con -- fu -- _ _ _ dí -- sti. _ _ _ _ _ 
+\set stanza = "℣. " 
 In De -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ o 
 lau -- dá -- bi -- mur to -- _ ta _ di -- _ _ e, _ _ _ _ 
 et nó -- mi -- ni tu -- o _ _ _ 
