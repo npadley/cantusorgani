@@ -39,7 +39,7 @@ Al -- le -- lú -- ia,
 \set stanza = " * " al -- le -- lú -- ia. _ _ _ _ _ _
 \set stanza = "℣. " 
 Re -- _ _ gná -- vit Dó -- mi -- nus su -- per o -- mnes gen -- tes: 
-De -- _ us se -- det su -- per se -- _ dem 
+De -- _ us se -- det su -- per se -- _ _ dem 
 \set stanza = " * " san -- ctam su -- am. _ _ _ _ _ _ }
 
 chantMusic = {
