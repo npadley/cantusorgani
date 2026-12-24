@@ -2,6 +2,5730 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0506",
+      "target": "sections:missa-pro-defunctis-i",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VI",
+          "title": "Requiem",
+          "ref": "noh5/0209/000",
+          "chant": 766
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. I",
+          "title": "Requiem",
+          "ref": "noh5/0211/001",
+          "chant": 1261
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Absolve Domine",
+          "ref": "noh5/0213/000",
+          "chant": "none"
+        },
+        {
+          "kind": "sequence",
+          "title": "Dies irae",
+          "ref": "noh5/0215/000",
+          "chant": 1198
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Domine Jesu Christe",
+          "ref": "noh5/0220/000",
+          "chant": 1199
+        },
+        {
+          "kind": "communion",
+          "title": "Lux aeterna",
+          "ref": "noh5/0223/002",
+          "chant": 241
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VI",
+          "title": "Requiem",
+          "ref": "noh5/0209/000",
+          "chant": 766
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Requiem",
+          "ref": "noh5/0211/001",
+          "chant": 1261
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Absolve Domine",
+          "ref": "noh5/0213/000",
+          "chant": "none"
+        },
+        {
+          "kind": "sequence",
+          "title": "Dies irae",
+          "ref": "noh5/0215/000",
+          "chant": 1198
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Domine Jesu Christe",
+          "ref": "noh5/0220/000",
+          "chant": 1199
+        },
+        {
+          "kind": "communion",
+          "title": "Lux aeterna",
+          "ref": "noh5/0223/002",
+          "chant": 241
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0505",
+      "target": "sections:missa-pro-sponso-et-sponsa",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Deus Israel",
+          "ref": "noh4/0259/000",
+          "chant": 551
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Uxor tua",
+          "ref": "noh4/0260/002",
+          "chant": 311
+        },
+        {
+          "kind": "alleluia",
+          "title": "Mittat vobis",
+          "ref": "noh4/0261/005",
+          "chant": 191
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VI",
+          "title": "Ecce sic benedicetur",
+          "ref": "noh4/0263/000",
+          "chant": 144
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "In te speravi",
+          "ref": "noh4/0266/001",
+          "chant": 967
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Ecce sic benedicetur",
+          "ref": "noh4/0267/000",
+          "chant": 490
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Deus Israel",
+          "ref": "noh4/0259/000",
+          "chant": 551
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Uxor tua",
+          "ref": "noh4/0260/002",
+          "chant": 311
+        },
+        {
+          "kind": "alleluia",
+          "title": "Mittat vobis",
+          "ref": "noh4/0261/005",
+          "chant": 191
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Ecce sic benedicetur",
+          "ref": "noh4/0263/000",
+          "chant": 144
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "In te speravi",
+          "ref": "noh4/0266/001",
+          "chant": 967
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Ecce sic benedicetur",
+          "ref": "noh4/0267/000",
+          "chant": 490
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0504",
+      "target": "sections:missa-contra-paganos",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 138,
+          "borrowed_from": "dominica-in-sexagesima",
+          "borrowed_ref": "noh1/0165/003",
+          "chant": 529
+        },
+        {
+          "kind": "gradual",
+          "title": "Sciant gentes",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 140,
+          "borrowed_from": "dominica-in-sexagesima",
+          "borrowed_ref": "noh1/0167/000",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 16,
+          "borrowed_from": "dominica-iii-adventus",
+          "borrowed_ref": "noh1/0042/002",
+          "chant": 539
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. I",
+          "title": "Adjuva nos",
+          "ref": "noh4/0243/001",
+          "chant": 380
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Deus virtutum",
+          "ref": "noh4/0245/003",
+          "chant": 539
+        },
+        {
+          "kind": "offertory",
+          "title": "Populum humilem",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 170,
+          "borrowed_from": "dominica-viii-post-pentecosten",
+          "borrowed_ref": "noh2/0202/001",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 249,
+          "borrowed_from": "dominica-xxi-post-pentecosten",
+          "borrowed_ref": "noh2/0281/001",
+          "chant": 1290
+        }
+      ],
+      "value": [
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "title": "Adjuva nos",
+          "ref": "noh4/0243/001",
+          "chant": 380
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Deus virtutum",
+          "ref": "noh4/0245/003",
+          "chant": 539
+        },
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 138,
+          "borrowed_from": "dominica-in-sexagesima",
+          "borrowed_ref": "noh1/0165/003",
+          "chant": 529
+        },
+        {
+          "kind": "alleluia",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 16,
+          "borrowed_from": "dominica-iii-adventus",
+          "borrowed_ref": "noh1/0042/002",
+          "chant": 539
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 249,
+          "borrowed_from": "dominica-xxi-post-pentecosten",
+          "borrowed_ref": "noh2/0281/001",
+          "chant": 1290
+        },
+        {
+          "kind": "gradual",
+          "title": "Sciant gentes",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 140,
+          "borrowed_from": "dominica-in-sexagesima",
+          "borrowed_ref": "noh1/0167/000",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "Populum humilem",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 170,
+          "borrowed_from": "dominica-viii-post-pentecosten",
+          "borrowed_ref": "noh2/0202/001",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0503",
+      "target": "sections:missa-pro-remissione-peccatorum",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 156,
+          "borrowed_from": "noh1-p156",
+          "borrowed_ref": "noh1/0183/005",
+          "chant": 533
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 194,
+          "borrowed_from": "sabbato-quattuor-temporum-quadragesim",
+          "borrowed_ref": "noh1/0221/003",
+          "chant": 332
+        },
+        {
+          "kind": "alleluia",
+          "title": "Deus judex justus",
+          "ref": "noh4/0239/003",
+          "chant": 1264
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Domine exaudi",
+          "ref": "noh4/0240/004",
+          "chant": 461
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Petite sine Alleluia",
+          "ref": "noh4/0241/001",
+          "chant": 422
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 156,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0183/005",
+          "chant": 533
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 194,
+          "borrowed_from": "sabbato-quattuor-temporum-quadragesim",
+          "borrowed_ref": "noh1/0221/003",
+          "chant": 332
+        },
+        {
+          "kind": "alleluia",
+          "title": "Deus judex justus",
+          "ref": "noh4/0239/003",
+          "chant": 1264
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. III",
+          "title": "Domine exaudi",
+          "ref": "noh4/0240/004",
+          "chant": 461
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Petite sine Alleluia",
+          "ref": "noh4/0241/001",
+          "chant": 422
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0502",
+      "target": "sections:missa-ad-tollendum-schisma",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Salvos nos fac",
+          "ref": "noh4/0229/000",
+          "chant": 575
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VII",
+          "title": "Rogate quae ad pacem",
+          "ref": "noh4/0230/003",
+          "chant": 180
+        },
+        {
+          "kind": "alleluia",
+          "title": "Lauda Jerusalem",
+          "ref": "noh4/0231/004",
+          "chant": 641
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VII",
+          "title": "Notus in Judaea",
+          "ref": "noh4/0232/002",
+          "chant": 421
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Qui posuit fines",
+          "ref": "noh4/0234/000",
+          "chant": 700
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Det vobis",
+          "ref": "noh4/0235/000",
+          "chant": 1272
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Unus panis",
+          "ref": "noh4/0235/005",
+          "chant": 147
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Salvos nos fac",
+          "ref": "noh4/0229/000",
+          "chant": 575
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VII",
+          "title": "Rogate quae ad pacem",
+          "ref": "noh4/0230/003",
+          "chant": 180
+        },
+        {
+          "kind": "alleluia",
+          "title": "Lauda Jerusalem",
+          "ref": "noh4/0231/004",
+          "chant": 641
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Notus in Judaea",
+          "ref": "noh4/0232/002",
+          "chant": 421
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Qui posuit fines",
+          "ref": "noh4/0234/000",
+          "chant": 700
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Det vobis",
+          "ref": "noh4/0235/000",
+          "chant": 1272
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Unus panis",
+          "ref": "noh4/0235/005",
+          "chant": 147
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0501",
+      "target": "sections:missa-pro-eligendo-summo-pontifice",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Suscitabo",
+          "ref": "noh4/0221/002",
+          "chant": 1286
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Pontifex sacerdos",
+          "ref": "noh4/0223/000",
+          "chant": 546
+        },
+        {
+          "kind": "alleluia",
+          "title": "Sacerdos sit sanctus",
+          "ref": "noh4/0224/003",
+          "chant": 679
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VII",
+          "title": "Surge Domine",
+          "ref": "noh4/0226/000",
+          "chant": 597
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 43,
+          "borrowed_from": "dominica-ii-post-pascha",
+          "borrowed_ref": "noh2/0075/003",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Non participentur",
+          "ref": "noh4/0227/004",
+          "chant": 690
+        },
+        {
+          "kind": "communion",
+          "title": "Veste sancta",
+          "ref": "noh4/0228/002",
+          "chant": 145
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Suscitabo",
+          "ref": "noh4/0221/002",
+          "chant": 1286
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Pontifex sacerdos",
+          "ref": "noh4/0223/000",
+          "chant": 546
+        },
+        {
+          "kind": "alleluia",
+          "title": "Sacerdos sit sanctus",
+          "ref": "noh4/0224/003",
+          "chant": 679
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Surge Domine",
+          "ref": "noh4/0226/000",
+          "chant": 597
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 43,
+          "borrowed_from": "dominica-ii-post-pascha",
+          "borrowed_ref": "noh2/0075/003",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Non participentur",
+          "ref": "noh4/0227/004",
+          "chant": 690
+        },
+        {
+          "kind": "communion",
+          "title": "Veste sancta",
+          "ref": "noh4/0228/002",
+          "chant": 145
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0500",
+      "target": "sections:missa-de-sancta-maria-in-sabbato-a-nativitate-usque-ad-purificat",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 115,
+          "borrowed_from": "commune-virginum-pro-virgine-tantum-2",
+          "borrowed_ref": "noh4/0146/004",
+          "chant": 124
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 79,
+          "borrowed_from": "dominica-infra-octavam-nativitatis",
+          "borrowed_ref": "noh1/0105/003",
+          "chant": 1308
+        },
+        {
+          "kind": "alleluia",
+          "title": "Post partum",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 186,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
+          "borrowed_ref": "noh4/0218/003",
+          "chant": "none"
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Gaude Maria",
+          "ref": "noh4/0210/000",
+          "chant": 18
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Felix namque es",
+          "ref": "noh4/0212/000",
+          "chant": 280
+        },
+        {
+          "kind": "communion",
+          "title": "Beata viscera",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 187,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
+          "borrowed_ref": "noh4/0220/005",
+          "chant": "none"
+        }
+      ],
+      "value": [
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Gaude Maria",
+          "ref": "noh4/0210/000",
+          "chant": 18
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Felix namque es",
+          "ref": "noh4/0212/000",
+          "chant": 280
+        },
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 115,
+          "borrowed_from": "commune-virginum-pro-virgine-tantum-2",
+          "borrowed_ref": "noh4/0146/004",
+          "chant": 124
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 79,
+          "borrowed_from": "dominica-infra-octavam-nativitatis",
+          "borrowed_ref": "noh1/0105/003",
+          "chant": 1308
+        },
+        {
+          "kind": "alleluia",
+          "title": "Post partum",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 186,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
+          "borrowed_ref": "noh4/0218/003",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "title": "Beata viscera",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 187,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
+          "borrowed_ref": "noh4/0220/005",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0499",
+      "target": "sections:feria-vi-missa-de-passione-d-n-jesu-christi",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Humiliavit",
+          "ref": "noh4/0197/001",
+          "chant": 523
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Improperium",
+          "ref": "noh4/0199/000",
+          "chant": 780
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ave Rex noster",
+          "ref": "noh4/0201/000",
+          "chant": 199
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. I",
+          "title": "Vere languores",
+          "ref": "noh4/0202/003",
+          "chant": 978
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Insurrexerunt",
+          "ref": "noh4/0205/004",
+          "chant": 426
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Foderunt",
+          "ref": "noh4/0206/005",
+          "chant": 84
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Humiliavit",
+          "ref": "noh4/0197/001",
+          "chant": 523
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Improperium",
+          "ref": "noh4/0199/000",
+          "chant": 780
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ave Rex noster",
+          "ref": "noh4/0201/000",
+          "chant": 199
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "title": "Vere languores",
+          "ref": "noh4/0202/003",
+          "chant": 978
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Insurrexerunt",
+          "ref": "noh4/0205/004",
+          "chant": 426
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Foderunt",
+          "ref": "noh4/0206/005",
+          "chant": 84
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0498",
+      "target": "sections:feria-v-missa-de-ss-eucharistiae-sacramento",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Cibavit sine Alleluia",
+          "ref": "noh4/0182/003",
+          "chant": 62
+        },
+        {
+          "kind": "gradual",
+          "title": "Oculi omnium",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 116,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0148/000",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "title": "Caro mea",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 118,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0150/000",
+          "chant": "none"
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VII",
+          "title": "Ab ortu solis",
+          "ref": "noh4/0183/004",
+          "chant": 644
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 126,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0158/001",
+          "chant": 645
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 127,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0159/000",
+          "chant": 10950
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Cibavit sine Alleluia",
+          "ref": "noh4/0182/003",
+          "chant": 62
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Ab ortu solis",
+          "ref": "noh4/0183/004",
+          "chant": 644
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 126,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0158/001",
+          "chant": 645
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 127,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0159/000",
+          "chant": 10950
+        },
+        {
+          "kind": "gradual",
+          "title": "Oculi omnium",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 116,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0148/000",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "title": "Caro mea",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 118,
+          "borrowed_from": "noh2-p114",
+          "borrowed_ref": "noh2/0150/000",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0497",
+      "target": "sections:feria-iii-missa-de-angelis",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 354,
+          "borrowed_from": "in-dedicatione-s-mich-lis-archangelis",
+          "borrowed_ref": "noh3/0387/000",
+          "chant": 985
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Laudate Dominum",
+          "ref": "noh4/0169/000",
+          "chant": 348
+        },
+        {
+          "kind": "alleluia",
+          "title": "In conspectu",
+          "ref": "noh4/0170/004",
+          "chant": 550
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Benedicte Dominum",
+          "ref": "noh4/0172/000",
+          "chant": 949
+        },
+        {
+          "kind": "offertory",
+          "title": "Stetit Angelus",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 360,
+          "borrowed_from": null,
+          "borrowed_ref": null,
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. II",
+          "title": "Angeli Archangeli",
+          "ref": "noh4/0174/000",
+          "chant": 599
+        }
+      ],
+      "value": [
+        {
+          "kind": "gradual",
+          "label": "Grad. III",
+          "title": "Laudate Dominum",
+          "ref": "noh4/0169/000",
+          "chant": 348
+        },
+        {
+          "kind": "alleluia",
+          "title": "In conspectu",
+          "ref": "noh4/0170/004",
+          "chant": 550
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Benedicte Dominum",
+          "ref": "noh4/0172/000",
+          "chant": 949
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. II",
+          "title": "Angeli Archangeli",
+          "ref": "noh4/0174/000",
+          "chant": 599
+        },
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 354,
+          "borrowed_from": "in-dedicatione-s-mich-lis-archangelis",
+          "borrowed_ref": "noh3/0387/000",
+          "chant": 985
+        },
+        {
+          "kind": "offertory",
+          "title": "Stetit Angelus",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 360,
+          "borrowed_from": "in-dedicatione-s-mich-lis-archangelis",
+          "borrowed_ref": "noh3/0393/000",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0496",
+      "target": "sections:commune-virginum-pro-virgine-tantum",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Dilexisti",
+          "ref": "noh4/0138/000",
+          "chant": 629
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Specie tua",
+          "ref": "noh4/0139/003",
+          "chant": 174
+        },
+        {
+          "kind": "alleluia",
+          "title": "Adducentur",
+          "ref": "noh4/0141/002",
+          "chant": 208
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Audi filia et vide",
+          "ref": "noh4/0142/004",
+          "chant": 738
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 110,
+          "borrowed_from": "commune-virginum-pro-virgine-tantum",
+          "borrowed_ref": "noh4/0141/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Filiae regum",
+          "ref": "noh4/0144/005",
+          "chant": 1333
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Quinque prudentes",
+          "ref": "noh4/0145/005",
+          "chant": 1301
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Dilexisti",
+          "ref": "noh4/0138/000",
+          "chant": 629
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Specie tua",
+          "ref": "noh4/0139/003",
+          "chant": 174
+        },
+        {
+          "kind": "alleluia",
+          "title": "Adducentur",
+          "ref": "noh4/0141/002",
+          "chant": 208
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Audi filia et vide",
+          "ref": "noh4/0142/004",
+          "chant": 738
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 110,
+          "borrowed_from": "commune-virginum-pro-virgine-tantum",
+          "borrowed_ref": "noh4/0141/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. III",
+          "title": "Filiae regum",
+          "ref": "noh4/0144/005",
+          "chant": 1333
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Quinque prudentes",
+          "ref": "noh4/0145/005",
+          "chant": 1301
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0495",
+      "target": "sections:commune-virginum-pro-virgine-et-martyre-2",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Me exspectaverunt",
+          "ref": "noh4/0130/000",
+          "chant": 938
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Adjuvabit eam",
+          "ref": "noh4/0131/003",
+          "chant": 1373
+        },
+        {
+          "kind": "alleluia",
+          "title": "Haec est virgo",
+          "ref": "noh4/0135/000",
+          "chant": 500
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 93,
+          "borrowed_from": "commune-virginum-pro-virgine-et-martyre",
+          "borrowed_ref": "noh4/0124/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VII",
+          "title": "Diffusa est",
+          "ref": "noh4/0136/000",
+          "chant": 177
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Feci judicium",
+          "ref": "noh4/0137/001",
+          "chant": 844
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Me exspectaverunt",
+          "ref": "noh4/0130/000",
+          "chant": 938
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Adjuvabit eam",
+          "ref": "noh4/0131/003",
+          "chant": 1373
+        },
+        {
+          "kind": "alleluia",
+          "title": "Haec est virgo",
+          "ref": "noh4/0135/000",
+          "chant": 500
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 93,
+          "borrowed_from": "commune-virginum-pro-virgine-et-martyre",
+          "borrowed_ref": "noh4/0124/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Diffusa est",
+          "ref": "noh4/0136/000",
+          "chant": 177
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Feci judicium",
+          "ref": "noh4/0137/001",
+          "chant": 844
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0494",
+      "target": "sections:commune-confessoris-non-pontificis",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VI",
+          "title": "Os justi",
+          "ref": "noh4/0107/005",
+          "chant": 1374
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. I",
+          "title": "Justus ut palma",
+          "ref": "noh4/0109/000",
+          "chant": 34
+        },
+        {
+          "kind": "alleluia",
+          "title": "Beatus vir qui suffert",
+          "ref": "noh4/0110/004",
+          "chant": 724
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 14,
+          "borrowed_from": "commune-unius-martyris-pontificis-alia-missa",
+          "borrowed_ref": "noh4/0045/004",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 73,
+          "borrowed_from": "commune-doctorum",
+          "borrowed_ref": "noh4/0104/004",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Veritas mea",
+          "ref": "noh4/0111/004",
+          "chant": 630
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. III",
+          "title": "Beatus servus",
+          "ref": "noh4/0112/002",
+          "chant": 1154
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VI",
+          "title": "Os justi",
+          "ref": "noh4/0107/005",
+          "chant": 1374
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Justus ut palma",
+          "ref": "noh4/0109/000",
+          "chant": 34
+        },
+        {
+          "kind": "alleluia",
+          "title": "Beatus vir qui suffert",
+          "ref": "noh4/0110/004",
+          "chant": 724
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 14,
+          "borrowed_from": "commune-unius-martyris-pontificis-alia-missa",
+          "borrowed_ref": "noh4/0045/004",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 73,
+          "borrowed_from": "commune-doctorum",
+          "borrowed_ref": "noh4/0104/004",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Veritas mea",
+          "ref": "noh4/0111/004",
+          "chant": 630
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. III",
+          "title": "Beatus servus",
+          "ref": "noh4/0112/002",
+          "chant": 1154
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0493",
+      "target": "sections:commune-unius-martyris-non-pontificis-alia-missa",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VII",
+          "title": "Laetabitur justus",
+          "ref": "noh4/0055/000",
+          "chant": 251
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Justus cum ceciderit",
+          "ref": "noh4/0056/003",
+          "chant": 764
+        },
+        {
+          "kind": "alleluia",
+          "label": "II.",
+          "title": "Qui sequitur me",
+          "ref": "noh4/0057/004",
+          "chant": 1201
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 14,
+          "borrowed_from": "commune-unius-martyris-pontificis-alia-missa",
+          "borrowed_ref": "noh4/0045/004",
+          "chant": 7670
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Posuisti Domine",
+          "ref": "noh4/0058/004",
+          "chant": 487
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Qui mihi ministrat",
+          "ref": "noh4/0059/005",
+          "chant": 685
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Laetabitur justus",
+          "ref": "noh4/0055/000",
+          "chant": 251
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Justus cum ceciderit",
+          "ref": "noh4/0056/003",
+          "chant": 764
+        },
+        {
+          "kind": "alleluia",
+          "label": "II.",
+          "title": "Qui sequitur me",
+          "ref": "noh4/0057/004",
+          "chant": 1201
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 14,
+          "borrowed_from": "commune-unius-martyris-pontificis-alia-missa",
+          "borrowed_ref": "noh4/0045/004",
+          "chant": 7670
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Posuisti Domine",
+          "ref": "noh4/0058/004",
+          "chant": 487
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Qui mihi ministrat",
+          "ref": "noh4/0059/005",
+          "chant": 685
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0492",
+      "target": "sections:commune-unius-martyris-pontificis-alia-missa",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Sacerdotes Dei",
+          "ref": "noh4/0042/001",
+          "chant": 227
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Gloria et honore",
+          "ref": "noh4/0043/003",
+          "chant": 1206
+        },
+        {
+          "kind": "alleluia",
+          "title": "Hic est sacerdos",
+          "ref": "noh4/0045/000",
+          "chant": 1118
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Beatus vir qui timet",
+          "ref": "noh4/0045/004",
+          "chant": 7670
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VII",
+          "title": "Inveni David",
+          "ref": "noh4/0047/004",
+          "chant": 779
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Posuisti Domine",
+          "ref": "noh4/0048/003",
+          "chant": 586
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Sacerdotes Dei",
+          "ref": "noh4/0042/001",
+          "chant": 227
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Gloria et honore",
+          "ref": "noh4/0043/003",
+          "chant": 1206
+        },
+        {
+          "kind": "alleluia",
+          "title": "Hic est sacerdos",
+          "ref": "noh4/0045/000",
+          "chant": 1118
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Beatus vir qui timet",
+          "ref": "noh4/0045/004",
+          "chant": 7670
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Inveni David",
+          "ref": "noh4/0047/004",
+          "chant": 779
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Posuisti Domine",
+          "ref": "noh4/0048/003",
+          "chant": 586
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0491",
+      "target": "sections:in-vigilia-unius-apostoli",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "title": "Ego autem sicut",
+          "ref": "noh4/0032/000",
+          "chant": 163
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 78,
+          "borrowed_from": "commune-confessoris-non-pontificis",
+          "borrowed_ref": "noh4/0109/000",
+          "chant": 34
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 22,
+          "borrowed_from": "commune-unius-martyris-non-pontificis",
+          "borrowed_ref": "noh4/0053/003",
+          "chant": 407
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Magna est gloria",
+          "ref": "noh4/0033/004",
+          "chant": 365
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "title": "Ego autem sicut",
+          "ref": "noh4/0032/000",
+          "chant": 163
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 78,
+          "borrowed_from": "commune-confessoris-non-pontificis",
+          "borrowed_ref": "noh4/0109/000",
+          "chant": 34
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 22,
+          "borrowed_from": "commune-unius-martyris-non-pontificis",
+          "borrowed_ref": "noh4/0053/003",
+          "chant": 407
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Magna est gloria",
+          "ref": "noh4/0033/004",
+          "chant": 365
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0490",
+      "target": "sections:s-josaphat-episcopi-et-martyris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Gaudeamus",
+          "ref": "noh3/0469/000",
+          "chant": 417
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 4,
+          "borrowed_from": "commune-unius-martyris-pontificis",
+          "borrowed_ref": "noh4/0035/002",
+          "chant": 827
+        },
+        {
+          "kind": "alleluia",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 14,
+          "borrowed_from": "commune-unius-martyris-pontificis-alia-missa",
+          "borrowed_ref": "noh4/0045/000",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Majorem caritatem",
+          "ref": "noh3/0471/000",
+          "chant": 401
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 85,
+          "borrowed_from": "noh1-p82",
+          "borrowed_ref": "noh1/0111/003",
+          "chant": 556
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Gaudeamus",
+          "ref": "noh3/0469/000",
+          "chant": 417
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 4,
+          "borrowed_from": "commune-unius-martyris-pontificis",
+          "borrowed_ref": "noh4/0035/002",
+          "chant": 827
+        },
+        {
+          "kind": "alleluia",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 14,
+          "borrowed_from": "commune-unius-martyris-pontificis-alia-missa",
+          "borrowed_ref": "noh4/0045/000",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Majorem caritatem",
+          "ref": "noh3/0471/000",
+          "chant": 401
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 85,
+          "borrowed_from": "noh1-p82",
+          "borrowed_ref": "noh1/0111/003",
+          "chant": 556
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0489",
+      "target": "sections:noh3-p415",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Dignus est Agnus",
+          "ref": "noh3/0450/000",
+          "chant": 128
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Dominabitur",
+          "ref": "noh3/0451/003",
+          "chant": 583
+        },
+        {
+          "kind": "alleluia",
+          "title": "Potestas ejus",
+          "ref": "noh3/0453/000",
+          "chant": 746
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Ipse invocabit me",
+          "ref": "noh3/0454/003",
+          "chant": 483
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Postula a me",
+          "ref": "noh3/0457/003",
+          "chant": 390
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Sedebit Dominus",
+          "ref": "noh3/0458/002",
+          "chant": 1229
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Dignus est Agnus",
+          "ref": "noh3/0450/000",
+          "chant": 128
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Dominabitur",
+          "ref": "noh3/0451/003",
+          "chant": 583
+        },
+        {
+          "kind": "alleluia",
+          "title": "Potestas ejus",
+          "ref": "noh3/0453/000",
+          "chant": 746
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Ipse invocabit me",
+          "ref": "noh3/0454/003",
+          "chant": 483
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Postula a me",
+          "ref": "noh3/0457/003",
+          "chant": 390
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Sedebit Dominus",
+          "ref": "noh3/0458/002",
+          "chant": 1229
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0488",
+      "target": "sections:s-joannis-cantii-confessoris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Miseratio",
+          "ref": "noh3/0437/000",
+          "chant": 970
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Confiteantur Domino",
+          "ref": "noh3/0438/003",
+          "chant": 971
+        },
+        {
+          "kind": "alleluia",
+          "title": "Manum suam",
+          "ref": "noh3/0440/002",
+          "chant": 792
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Justitia indutus",
+          "ref": "noh3/0442/000",
+          "chant": 515
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Date et dabitur",
+          "ref": "noh3/0443/000",
+          "chant": 1003
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Miseratio",
+          "ref": "noh3/0437/000",
+          "chant": 970
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Confiteantur Domino",
+          "ref": "noh3/0438/003",
+          "chant": 971
+        },
+        {
+          "kind": "alleluia",
+          "title": "Manum suam",
+          "ref": "noh3/0440/002",
+          "chant": 792
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Justitia indutus",
+          "ref": "noh3/0442/000",
+          "chant": 515
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Date et dabitur",
+          "ref": "noh3/0443/000",
+          "chant": 1003
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0487",
+      "target": "sections:s-josephi-calasanctii-confessoris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Venite filii",
+          "ref": "noh3/0373/000",
+          "chant": 695
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 72,
+          "borrowed_from": "commune-doctorum",
+          "borrowed_ref": "noh4/0103/002",
+          "chant": 511
+        },
+        {
+          "kind": "alleluia",
+          "title": "Beatus vir qui suffert",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 79,
+          "borrowed_from": "commune-confessoris-non-pontificis",
+          "borrowed_ref": "noh4/0110/004",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Desiderium pauperum",
+          "ref": "noh3/0374/000",
+          "chant": 1331
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Sinite parvulos",
+          "ref": "noh3/0374/003",
+          "chant": 643
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Venite filii",
+          "ref": "noh3/0373/000",
+          "chant": 695
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Desiderium pauperum",
+          "ref": "noh3/0374/000",
+          "chant": 1331
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VIII",
+          "title": "Sinite parvulos",
+          "ref": "noh3/0374/003",
+          "chant": 643
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 72,
+          "borrowed_from": "commune-doctorum",
+          "borrowed_ref": "noh4/0103/002",
+          "chant": 511
+        },
+        {
+          "kind": "alleluia",
+          "title": "Beatus vir qui suffert",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 79,
+          "borrowed_from": "commune-confessoris-non-pontificis",
+          "borrowed_ref": "noh4/0110/004",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0486",
+      "target": "sections:vigilia-s-laurentii-martyris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Dispersit",
+          "ref": "noh3/0342/001",
+          "chant": 544
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Dispersit",
+          "ref": "noh3/0343/004",
+          "chant": 1212
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VII",
+          "title": "Oratio mea",
+          "ref": "noh3/0345/003",
+          "chant": 185
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 23,
+          "borrowed_from": "commune-unius-martyris-non-pontificis",
+          "borrowed_ref": "noh4/0054/003",
+          "chant": 89
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Dispersit",
+          "ref": "noh3/0342/001",
+          "chant": 544
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Dispersit",
+          "ref": "noh3/0343/004",
+          "chant": 1212
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Oratio mea",
+          "ref": "noh3/0345/003",
+          "chant": 185
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 23,
+          "borrowed_from": "commune-unius-martyris-non-pontificis",
+          "borrowed_ref": "noh4/0054/003",
+          "chant": 89
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0485",
+      "target": "sections:in-vigilia-ss-petri-et-pauli-apostolorum",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Dicit Dominus Petro",
+          "ref": "noh3/0269/000",
+          "chant": 1366
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 203,
+          "borrowed_from": "s-barnab-apostoli",
+          "borrowed_ref": "noh3/0236/003",
+          "chant": 351
+        },
+        {
+          "kind": "offertory",
+          "title": "Mihi autem",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 8,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0041/004",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Simon Joannis",
+          "ref": "noh3/0270/004",
+          "chant": 846
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Dicit Dominus Petro",
+          "ref": "noh3/0269/000",
+          "chant": 1366
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Simon Joannis",
+          "ref": "noh3/0270/004",
+          "chant": 846
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 203,
+          "borrowed_from": "s-barnab-apostoli",
+          "borrowed_ref": "noh3/0236/003",
+          "chant": 351
+        },
+        {
+          "kind": "offertory",
+          "title": "Mihi autem",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 8,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0041/004",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0484",
+      "target": "sections:ss-gervasio-et-protasio",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Dilexisti",
+          "ref": "noh3/0247/000",
+          "chant": 629
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 42,
+          "borrowed_from": "commune-plurimorum-martyrum",
+          "borrowed_ref": "noh4/0073/000",
+          "chant": 174
+        },
+        {
+          "kind": "alleluia",
+          "title": "Haec est vera",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 176,
+          "borrowed_from": "ss-nerei-achillei-et-domitill-virginis-atque-pancratii-martyrum",
+          "borrowed_ref": "noh3/0209/005",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "Laetamini",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 41,
+          "borrowed_from": "ss-fabiani-et-sebastiani-martyrum",
+          "borrowed_ref": "noh3/0074/002",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 208,
+          "borrowed_from": "s-basilidus",
+          "borrowed_ref": "noh3/0241/004",
+          "chant": 1301
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Dilexisti",
+          "ref": "noh3/0247/000",
+          "chant": 629
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 42,
+          "borrowed_from": "commune-plurimorum-martyrum",
+          "borrowed_ref": "noh4/0073/000",
+          "chant": 174
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 208,
+          "borrowed_from": "s-basilidus",
+          "borrowed_ref": "noh3/0241/004",
+          "chant": 1301
+        },
+        {
+          "kind": "alleluia",
+          "title": "Haec est vera",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 176,
+          "borrowed_from": "ss-nerei-achillei-et-domitill-virginis-atque-pancratii-martyrum",
+          "borrowed_ref": "noh3/0209/005",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "Laetamini",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 41,
+          "borrowed_from": "ss-fabiani-et-sebastiani-martyrum",
+          "borrowed_ref": "noh3/0074/002",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0483",
+      "target": "sections:ss-viti-modesti-atque-crescenti-martyrum",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Multae tribulationes",
+          "ref": "noh3/0244/000",
+          "chant": 248
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Exsultabunt sancti",
+          "ref": "noh3/0245/001",
+          "chant": 963
+        },
+        {
+          "kind": "alleluia",
+          "title": "Sancti tui Domine",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 40,
+          "borrowed_from": "ss-fabiani-et-sebastiani-martyrum",
+          "borrowed_ref": "noh3/0073/001",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 47,
+          "borrowed_from": "commune-plurimorum-martyrum",
+          "borrowed_ref": "noh4/0078/000",
+          "chant": 919
+        },
+        {
+          "kind": "communion",
+          "title": "Justorum animae",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 189,
+          "borrowed_from": "ss-marcellini-petri-atque-erasmi-martyrum",
+          "borrowed_ref": "noh3/0222/000",
+          "chant": "none"
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Multae tribulationes",
+          "ref": "noh3/0244/000",
+          "chant": 248
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Exsultabunt sancti",
+          "ref": "noh3/0245/001",
+          "chant": 963
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 47,
+          "borrowed_from": "commune-plurimorum-martyrum",
+          "borrowed_ref": "noh4/0078/000",
+          "chant": 919
+        },
+        {
+          "kind": "alleluia",
+          "title": "Sancti tui Domine",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 40,
+          "borrowed_from": "ss-fabiani-et-sebastiani-martyrum",
+          "borrowed_ref": "noh3/0073/001",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "title": "Justorum animae",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 189,
+          "borrowed_from": "ss-marcellini-petri-atque-erasmi-martyrum",
+          "borrowed_ref": "noh3/0222/000",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0482",
+      "target": "sections:s-francisci-caracciolo-confessoris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Factum est cor meum",
+          "ref": "noh3/0223/000",
+          "chant": 1313
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Quemadmodum",
+          "ref": "noh3/0224/001",
+          "chant": 398
+        },
+        {
+          "kind": "alleluia",
+          "title": "Defecit caro",
+          "ref": "noh3/0225/003",
+          "chant": 594
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 76,
+          "borrowed_from": "commune-doctorum",
+          "borrowed_ref": "noh4/0107/000",
+          "chant": 777
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. III",
+          "title": "Quam magna",
+          "ref": "noh3/0226/002",
+          "chant": 6
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Factum est cor meum",
+          "ref": "noh3/0223/000",
+          "chant": 1313
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Quemadmodum",
+          "ref": "noh3/0224/001",
+          "chant": 398
+        },
+        {
+          "kind": "alleluia",
+          "title": "Defecit caro",
+          "ref": "noh3/0225/003",
+          "chant": 594
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 76,
+          "borrowed_from": "commune-doctorum",
+          "borrowed_ref": "noh4/0107/000",
+          "chant": 777
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. III",
+          "title": "Quam magna",
+          "ref": "noh3/0226/002",
+          "chant": 6
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0481",
+      "target": "sections:s-philippi-neri-confessoris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Caritas Dei sine Alleluia",
+          "ref": "noh3/0217/000",
+          "chant": 530
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 162,
+          "borrowed_from": "dominica-vii-post-pentecosten",
+          "borrowed_ref": "noh2/0194/000",
+          "chant": 1022
+        },
+        {
+          "kind": "alleluia",
+          "title": "De excelso",
+          "ref": "noh3/0218/004",
+          "chant": 194
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Concaluit cor",
+          "ref": "noh3/0219/003",
+          "chant": 237
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Viam mandatorum",
+          "ref": "noh3/0220/003",
+          "chant": 1253
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Cor meum",
+          "ref": "noh3/0221/001",
+          "chant": 1367
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Caritas Dei sine Alleluia",
+          "ref": "noh3/0217/000",
+          "chant": 530
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 162,
+          "borrowed_from": "dominica-vii-post-pentecosten",
+          "borrowed_ref": "noh2/0194/000",
+          "chant": 1022
+        },
+        {
+          "kind": "alleluia",
+          "title": "De excelso",
+          "ref": "noh3/0218/004",
+          "chant": 194
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Concaluit cor",
+          "ref": "noh3/0219/003",
+          "chant": 237
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Viam mandatorum",
+          "ref": "noh3/0220/003",
+          "chant": 1253
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Cor meum",
+          "ref": "noh3/0221/001",
+          "chant": 1367
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0480",
+      "target": "sections:s-justini-martyris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Narraverunt",
+          "ref": "noh3/0175/000",
+          "chant": 831
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "I.",
+          "title": "Sapientia hujus mundi",
+          "ref": "noh3/0176/002",
+          "chant": 334
+        },
+        {
+          "kind": "alleluia",
+          "key": "paschal-2",
+          "label": "I.",
+          "title": "Verumtamen existimo",
+          "ref": "noh3/0177/003",
+          "chant": "none"
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Sapientia hujus mundi",
+          "ref": "noh3/0179/000",
+          "chant": 1345
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "title": "Non judicavi",
+          "ref": "noh3/0181/000",
+          "chant": 969
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VII",
+          "title": "Non enim judicavi",
+          "ref": "noh3/0183/000",
+          "chant": 285
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Reposita est",
+          "ref": "noh3/0183/004",
+          "chant": 400
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Narraverunt",
+          "ref": "noh3/0175/000",
+          "chant": 831
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "I.",
+          "title": "Sapientia hujus mundi",
+          "ref": "noh3/0176/002",
+          "chant": 334
+        },
+        {
+          "kind": "alleluia",
+          "key": "paschal-2",
+          "label": "I.",
+          "title": "Verumtamen existimo",
+          "ref": "noh3/0177/003",
+          "chant": "none"
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Sapientia hujus mundi",
+          "ref": "noh3/0179/000",
+          "chant": 1345
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "title": "Non judicavi",
+          "ref": "noh3/0181/000",
+          "chant": 969
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Non enim judicavi",
+          "ref": "noh3/0183/000",
+          "chant": 285
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Reposita est",
+          "ref": "noh3/0183/004",
+          "chant": 400
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0479",
+      "target": "sections:ss-septem-fundat-ord-servorum-b-m-v",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "Justi decantaverunt",
+          "ref": "noh3/0121/003",
+          "chant": 312
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Electi mei",
+          "ref": "noh3/0123/000",
+          "chant": 1084
+        },
+        {
+          "kind": "alleluia",
+          "title": "Sapientiam ipsorum",
+          "ref": "noh3/0124/003",
+          "chant": 706
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 45,
+          "borrowed_from": "commune-plurimorum-martyrum",
+          "borrowed_ref": "noh4/0076/002",
+          "chant": 305
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Non derelinquet",
+          "rubric": "Tempore Paschali omittitur Graduale, et ejus loco dicitur: Alleluia, alleluia. ℣. Sapientiam, ut supra; deinde:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing: Alleluia, alleluia. Verse: Sapientiam, as above; then:",
+          "ref": "noh3/0125/004",
+          "chant": 1379
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VII",
+          "title": "Adducam eos",
+          "ref": "noh3/0126/004",
+          "chant": 1275
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 203,
+          "borrowed_from": "ss-primi-et-feliciani-martyrum",
+          "borrowed_ref": "noh3/0236/001",
+          "chant": 470
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "Justi decantaverunt",
+          "ref": "noh3/0121/003",
+          "chant": 312
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Electi mei",
+          "ref": "noh3/0123/000",
+          "chant": 1084
+        },
+        {
+          "kind": "alleluia",
+          "title": "Sapientiam ipsorum",
+          "ref": "noh3/0124/003",
+          "chant": 706
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 45,
+          "borrowed_from": "commune-plurimorum-martyrum",
+          "borrowed_ref": "noh4/0076/002",
+          "chant": 305
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Non derelinquet",
+          "rubric": "Tempore Paschali omittitur Graduale, et ejus loco dicitur: Alleluia, alleluia. ℣. Sapientiam, ut supra; deinde:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing: Alleluia, alleluia. Verse: Sapientiam, as above; then:",
+          "ref": "noh3/0125/004",
+          "chant": 1379
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Adducam eos",
+          "ref": "noh3/0126/004",
+          "chant": 1275
+        },
+        {
+          "kind": "communion",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 203,
+          "borrowed_from": "ss-primi-et-feliciani-martyrum",
+          "borrowed_ref": "noh3/0236/001",
+          "chant": 470
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0478",
+      "target": "sections:s-thomae-apostoli",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 4,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0037/003",
+          "chant": 475
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 2,
+          "borrowed_from": "in-vigilia-s-andreae-apostoli",
+          "borrowed_ref": "noh3/0035/004",
+          "chant": 148
+        },
+        {
+          "kind": "alleluia",
+          "title": "Gaudete justi",
+          "ref": "noh3/0060/000",
+          "chant": 216
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "In omnem terram",
+          "ref": "noh3/0061/000",
+          "chant": 570
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Mitte manum",
+          "ref": "noh3/0061/004",
+          "chant": 589
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 4,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0037/003",
+          "chant": 475
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh3",
+          "borrowed_page": 2,
+          "borrowed_from": "in-vigilia-s-andreae-apostoli",
+          "borrowed_ref": "noh3/0035/004",
+          "chant": 148
+        },
+        {
+          "kind": "alleluia",
+          "title": "Gaudete justi",
+          "ref": "noh3/0060/000",
+          "chant": 216
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "In omnem terram",
+          "ref": "noh3/0061/000",
+          "chant": 570
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Mitte manum",
+          "ref": "noh3/0061/004",
+          "chant": 589
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0477",
+      "target": "sections:in-conceptione-immaculata-beat-mari-virginis",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Gaudens gaudebo",
+          "ref": "noh3/0050/000",
+          "chant": 622
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Benedicta es tu",
+          "ref": "noh3/0051/004",
+          "chant": 713
+        },
+        {
+          "kind": "alleluia",
+          "title": "Tota pulchra es Maria",
+          "ref": "noh3/0053/000",
+          "chant": 1057
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "ref": "noh3/0054/001",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Tu gloria Jerusalem",
+          "rubric": "Tempore Paschali omittitur Graduale, et ejus loco dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing:",
+          "ref": "noh3/0055/004",
+          "chant": 1023
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Ave Maria",
+          "ref": "noh3/0057/000",
+          "chant": 210
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Gloriosa dicta",
+          "ref": "noh3/0058/000",
+          "chant": 1004
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Gaudens gaudebo",
+          "ref": "noh3/0050/000",
+          "chant": 622
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Benedicta es tu",
+          "ref": "noh3/0051/004",
+          "chant": 713
+        },
+        {
+          "kind": "alleluia",
+          "title": "Tota pulchra es Maria",
+          "ref": "noh3/0053/000",
+          "chant": 1057
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "ref": "noh3/0054/001",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Tu gloria Jerusalem",
+          "rubric": "Tempore Paschali omittitur Graduale, et ejus loco dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing:",
+          "ref": "noh3/0055/004",
+          "chant": 1023
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Ave Maria",
+          "ref": "noh3/0057/000",
+          "chant": 210
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Gloriosa dicta",
+          "ref": "noh3/0058/000",
+          "chant": 1004
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0476",
+      "target": "sections:dominica-xxi-post-pentecosten",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "In voluntate",
+          "ref": "noh2/0275/001",
+          "chant": 1047
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Domine refugium",
+          "ref": "noh2/0276/005",
+          "chant": 1108
+        },
+        {
+          "kind": "alleluia",
+          "title": "In exitu Israel",
+          "ref": "noh2/0278/003",
+          "chant": 1380
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Vir erat",
+          "ref": "noh2/0279/004",
+          "chant": 1363
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "In salutari tuo",
+          "ref": "noh2/0281/001",
+          "chant": 1290
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "In voluntate",
+          "ref": "noh2/0275/001",
+          "chant": 1047
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Domine refugium",
+          "ref": "noh2/0276/005",
+          "chant": 1108
+        },
+        {
+          "kind": "alleluia",
+          "title": "In exitu Israel",
+          "ref": "noh2/0278/003",
+          "chant": 1380
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Vir erat",
+          "ref": "noh2/0279/004",
+          "chant": 1363
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "In salutari tuo",
+          "ref": "noh2/0281/001",
+          "chant": 1290
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0475",
+      "target": "sections:dominica-xix-post-pentecosten",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Salus populi",
+          "ref": "noh2/0266/000",
+          "chant": 389
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 198,
+          "borrowed_from": "sabbato-quattuor-temporum-quadragesim",
+          "borrowed_ref": "noh1/0225/003",
+          "chant": 44
+        },
+        {
+          "kind": "alleluia",
+          "title": "Confitemini",
+          "ref": "noh2/0267/004",
+          "chant": 1192
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VII",
+          "title": "Si ambulavero",
+          "ref": "noh2/0268/004",
+          "chant": 616
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Tu mandasti",
+          "ref": "noh2/0270/000",
+          "chant": 479
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Salus populi",
+          "ref": "noh2/0266/000",
+          "chant": 389
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 198,
+          "borrowed_from": "sabbato-quattuor-temporum-quadragesim",
+          "borrowed_ref": "noh1/0225/003",
+          "chant": 44
+        },
+        {
+          "kind": "alleluia",
+          "title": "Confitemini",
+          "ref": "noh2/0267/004",
+          "chant": 1192
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Si ambulavero",
+          "ref": "noh2/0268/004",
+          "chant": 616
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Tu mandasti",
+          "ref": "noh2/0270/000",
+          "chant": 479
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0474",
+      "target": "sections:dominica-xvii-post-pentecosten",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Justus es Domine",
+          "ref": "noh2/0248/005",
+          "chant": 1284
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Beata gens",
+          "ref": "noh2/0250/000",
+          "chant": 1044
+        },
+        {
+          "kind": "alleluia",
+          "title": "Domine exaudi",
+          "ref": "noh2/0251/003",
+          "chant": 595
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Oravi Deum",
+          "ref": "noh2/0252/002",
+          "chant": 652
+        },
+        {
+          "kind": "communion",
+          "title": "Vovete",
+          "ref": "noh2/0253/005",
+          "chant": 1134
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Justus es Domine",
+          "ref": "noh2/0248/005",
+          "chant": 1284
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Beata gens",
+          "ref": "noh2/0250/000",
+          "chant": 1044
+        },
+        {
+          "kind": "alleluia",
+          "title": "Domine exaudi",
+          "ref": "noh2/0251/003",
+          "chant": 595
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Oravi Deum",
+          "ref": "noh2/0252/002",
+          "chant": 652
+        },
+        {
+          "kind": "communion",
+          "title": "Vovete",
+          "ref": "noh2/0253/005",
+          "chant": 1134
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0473",
+      "target": "sections:dominica-xvi-post-pentecosten",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VII",
+          "title": "Miserere mihi",
+          "ref": "noh2/0244/003",
+          "chant": 335
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 127,
+          "borrowed_from": "dominica-iii-post-epiphaniam",
+          "borrowed_ref": "noh1/0154/001",
+          "chant": 1173
+        },
+        {
+          "kind": "alleluia",
+          "title": "Cantate Domino",
+          "ref": "noh2/0246/000",
+          "chant": 1077
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VI",
+          "title": "Domine in auxilium",
+          "ref": "noh2/0247/001",
+          "chant": 993
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Domine memorabor",
+          "ref": "noh2/0248/000",
+          "chant": 1318
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Miserere mihi",
+          "ref": "noh2/0244/003",
+          "chant": 335
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 127,
+          "borrowed_from": "dominica-iii-post-epiphaniam",
+          "borrowed_ref": "noh1/0154/001",
+          "chant": 1173
+        },
+        {
+          "kind": "alleluia",
+          "title": "Cantate Domino",
+          "ref": "noh2/0246/000",
+          "chant": 1077
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VI",
+          "title": "Domine in auxilium",
+          "ref": "noh2/0247/001",
+          "chant": 993
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Domine memorabor",
+          "ref": "noh2/0248/000",
+          "chant": 1318
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0472",
+      "target": "sections:dominica-xiv-post-pentecosten",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "Protector noster",
+          "ref": "noh2/0232/004",
+          "chant": 1071
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Bonum est confidere",
+          "ref": "noh2/0234/002",
+          "chant": 547
+        },
+        {
+          "kind": "alleluia",
+          "title": "Venite exsultemus",
+          "ref": "noh2/0235/004",
+          "chant": 1246
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Immittet Angelus",
+          "ref": "noh2/0236/005",
+          "chant": 747
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VIII",
+          "title": "Primum quaerite",
+          "ref": "noh2/0238/000",
+          "chant": 868
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Protector noster",
+          "ref": "noh2/0232/004",
+          "chant": 1071
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Bonum est confidere",
+          "ref": "noh2/0234/002",
+          "chant": 547
+        },
+        {
+          "kind": "alleluia",
+          "title": "Venite exsultemus",
+          "ref": "noh2/0235/004",
+          "chant": 1246
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Immittet Angelus",
+          "ref": "noh2/0236/005",
+          "chant": 747
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VIII",
+          "title": "Primum quaerite",
+          "ref": "noh2/0238/000",
+          "chant": 868
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0471",
+      "target": "sections:dominica-x-post-pentecosten",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Dum clamarem",
+          "ref": "noh2/0208/001",
+          "chant": 299
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. I",
+          "title": "Custodi me",
+          "ref": "noh2/0210/000",
+          "chant": 1088
+        },
+        {
+          "kind": "alleluia",
+          "title": "Te decet hymnus",
+          "ref": "noh2/0212/000",
+          "chant": 1052
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 6,
+          "borrowed_from": "dominica-i-adventus",
+          "borrowed_ref": "noh1/0032/005",
+          "chant": 962
+        },
+        {
+          "kind": "communion",
+          "title": "Acceptabis sacrificium",
+          "ref": "noh2/0213/002",
+          "chant": "none"
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Dum clamarem",
+          "ref": "noh2/0208/001",
+          "chant": 299
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. I",
+          "title": "Custodi me",
+          "ref": "noh2/0210/000",
+          "chant": 1088
+        },
+        {
+          "kind": "alleluia",
+          "title": "Te decet hymnus",
+          "ref": "noh2/0212/000",
+          "chant": 1052
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 6,
+          "borrowed_from": "dominica-i-adventus",
+          "borrowed_ref": "noh1/0032/005",
+          "chant": 962
+        },
+        {
+          "kind": "communion",
+          "title": "Acceptabis sacrificium",
+          "ref": "noh2/0213/002",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0470",
+      "target": "sections:dominica-iv-post-pentecosten",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "title": "Dominus illuminatio",
+          "ref": "noh2/0181/002",
+          "chant": 874
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 194,
+          "borrowed_from": "sabbato-quattuor-temporum-quadragesim",
+          "borrowed_ref": "noh1/0221/003",
+          "chant": 332
+        },
+        {
+          "kind": "alleluia",
+          "title": "Deus qui sedes",
+          "ref": "noh2/0182/005",
+          "chant": 727
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Illumina",
+          "ref": "noh2/0184/002",
+          "chant": 708
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Dominus firmamentum",
+          "ref": "noh2/0185/001",
+          "chant": 512
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "title": "Dominus illuminatio",
+          "ref": "noh2/0181/002",
+          "chant": 874
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 194,
+          "borrowed_from": "sabbato-quattuor-temporum-quadragesim",
+          "borrowed_ref": "noh1/0221/003",
+          "chant": 332
+        },
+        {
+          "kind": "alleluia",
+          "title": "Deus qui sedes",
+          "ref": "noh2/0182/005",
+          "chant": 727
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Illumina",
+          "ref": "noh2/0184/002",
+          "chant": 708
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. II",
+          "title": "Dominus firmamentum",
+          "ref": "noh2/0185/001",
+          "chant": 512
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0469",
+      "target": "sections:die-iii-infra-octavam-pentecostes",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Accipite",
+          "ref": "noh2/0120/002",
+          "chant": 1278
+        },
+        {
+          "kind": "alleluia",
+          "n": 1,
+          "title": "Spiritus Sanctus",
+          "ref": "noh2/0122/000",
+          "chant": 1197
+        },
+        {
+          "kind": "alleluia",
+          "n": 2,
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 79,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0111/005",
+          "chant": "none"
+        },
+        {
+          "kind": "sequence",
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 81,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0113/000",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "Portas caeli",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 20,
+          "borrowed_from": "die-vi-infra-octavam-pasch",
+          "borrowed_ref": "noh2/0052/004",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Spiritus qui",
+          "ref": "noh2/0122/004",
+          "chant": 333
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Accipite",
+          "ref": "noh2/0120/002",
+          "chant": 1278
+        },
+        {
+          "kind": "alleluia",
+          "n": 1,
+          "title": "Spiritus Sanctus",
+          "ref": "noh2/0122/000",
+          "chant": 1197
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VIII",
+          "title": "Spiritus qui",
+          "ref": "noh2/0122/004",
+          "chant": 333
+        },
+        {
+          "kind": "alleluia",
+          "n": 2,
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 79,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0111/005",
+          "chant": "none"
+        },
+        {
+          "kind": "sequence",
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 81,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0113/000",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "Portas caeli",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 20,
+          "borrowed_from": "die-vi-infra-octavam-pasch",
+          "borrowed_ref": "noh2/0052/004",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0468",
+      "target": "sections:die-ii-infra-octavam-pentecostes",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Cibavit eos",
+          "ref": "noh2/0117/002",
+          "chant": 715
+        },
+        {
+          "kind": "alleluia",
+          "n": 1,
+          "title": "Loquebantur",
+          "ref": "noh2/0118/004",
+          "chant": 101
+        },
+        {
+          "kind": "alleluia",
+          "n": 2,
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 79,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0111/005",
+          "chant": "none"
+        },
+        {
+          "kind": "sequence",
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 81,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0113/000",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "Intonuit de caelo",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 16,
+          "borrowed_from": "die-iii-infra-octavam-pasch",
+          "borrowed_ref": "noh2/0048/000",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Spiritus Sanctus",
+          "ref": "noh2/0120/000",
+          "chant": 1151
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Cibavit eos",
+          "ref": "noh2/0117/002",
+          "chant": 715
+        },
+        {
+          "kind": "alleluia",
+          "n": 1,
+          "title": "Loquebantur",
+          "ref": "noh2/0118/004",
+          "chant": 101
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VIII",
+          "title": "Spiritus Sanctus",
+          "ref": "noh2/0120/000",
+          "chant": 1151
+        },
+        {
+          "kind": "alleluia",
+          "n": 2,
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 79,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0111/005",
+          "chant": "none"
+        },
+        {
+          "kind": "sequence",
+          "title": "Veni Sancte Spiritus",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 81,
+          "borrowed_from": "dominica-pentecostes",
+          "borrowed_ref": "noh2/0113/000",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "Intonuit de caelo",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 16,
+          "borrowed_from": "die-iii-infra-octavam-pasch",
+          "borrowed_ref": "noh2/0048/000",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0467",
+      "target": "sections:dominica-pentecostes",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Spiritus Domini cum Alleluia",
+          "ref": "noh2/0109/000",
+          "chant": 861
+        },
+        {
+          "kind": "alleluia",
+          "n": 1,
+          "title": "Emitte Spiritum",
+          "ref": "noh2/0110/005",
+          "chant": 99
+        },
+        {
+          "kind": "alleluia",
+          "n": 2,
+          "title": "Veni Sancte Spiritus",
+          "ref": "noh2/0111/005",
+          "chant": 181
+        },
+        {
+          "kind": "sequence",
+          "title": "Veni Sancte Spiritus et emitte",
+          "ref": "noh2/0113/000",
+          "chant": 68
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Confirma hoc cum Alleluia",
+          "ref": "noh2/0115/003",
+          "chant": 361
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Factus est cum Alleluia",
+          "ref": "noh2/0116/003",
+          "chant": 1041
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Spiritus Domini cum Alleluia",
+          "ref": "noh2/0109/000",
+          "chant": 861
+        },
+        {
+          "kind": "alleluia",
+          "n": 1,
+          "title": "Emitte Spiritum",
+          "ref": "noh2/0110/005",
+          "chant": 99
+        },
+        {
+          "kind": "alleluia",
+          "n": 2,
+          "title": "Veni Sancte Spiritus",
+          "ref": "noh2/0111/005",
+          "chant": 181
+        },
+        {
+          "kind": "sequence",
+          "title": "Veni Sancte Spiritus et emitte",
+          "ref": "noh2/0113/000",
+          "chant": 68
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Confirma hoc cum Alleluia",
+          "ref": "noh2/0115/003",
+          "chant": 361
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Factus est cum Alleluia",
+          "ref": "noh2/0116/003",
+          "chant": 1041
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0466",
+      "target": "sections:die-vi-infra-octavam-pasch-2",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Eduxit eos",
+          "ref": "noh2/0059/001",
+          "chant": 758
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Haec dies",
+          "ref": "noh2/0060/003",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "title": "Dicite in gentibus",
+          "ref": "noh2/0061/003",
+          "chant": 627
+        },
+        {
+          "kind": "sequence",
+          "title": "Victimae paschali",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 5,
+          "borrowed_from": "dominica-resurrectionis",
+          "borrowed_ref": "noh2/0037/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Erit vobis",
+          "ref": "noh2/0062/002",
+          "chant": 151
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Data est mihi",
+          "ref": "noh2/0063/004",
+          "chant": "none"
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Eduxit eos",
+          "ref": "noh2/0059/001",
+          "chant": 758
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. II",
+          "title": "Haec dies",
+          "ref": "noh2/0060/003",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "title": "Dicite in gentibus",
+          "ref": "noh2/0061/003",
+          "chant": 627
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Erit vobis",
+          "ref": "noh2/0062/002",
+          "chant": 151
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Data est mihi",
+          "ref": "noh2/0063/004",
+          "chant": "none"
+        },
+        {
+          "kind": "sequence",
+          "title": "Victimae paschali",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 5,
+          "borrowed_from": "dominica-resurrectionis",
+          "borrowed_ref": "noh2/0037/002",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0465",
+      "target": "sections:die-v-infra-octavam-pasch",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VII",
+          "title": "Victricem manum",
+          "ref": "noh2/0054/000",
+          "chant": 1332
+        },
+        {
+          "kind": "gradual",
+          "title": "Haec dies",
+          "ref": "noh2/0055/002",
+          "chant": 975
+        },
+        {
+          "kind": "alleluia",
+          "title": "Surrexit Christus qui",
+          "ref": "noh2/0056/004",
+          "chant": 215
+        },
+        {
+          "kind": "sequence",
+          "title": "Victimae paschali",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 5,
+          "borrowed_from": "dominica-resurrectionis",
+          "borrowed_ref": "noh2/0037/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "title": "In die solemnitatis",
+          "ref": "noh2/0057/002",
+          "chant": 1129
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Populus acquisitionis",
+          "ref": "noh2/0058/002",
+          "chant": 1219
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Victricem manum",
+          "ref": "noh2/0054/000",
+          "chant": 1332
+        },
+        {
+          "kind": "gradual",
+          "title": "Haec dies",
+          "ref": "noh2/0055/002",
+          "chant": 975
+        },
+        {
+          "kind": "alleluia",
+          "title": "Surrexit Christus qui",
+          "ref": "noh2/0056/004",
+          "chant": 215
+        },
+        {
+          "kind": "offertory",
+          "title": "In die solemnitatis",
+          "ref": "noh2/0057/002",
+          "chant": 1129
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Populus acquisitionis",
+          "ref": "noh2/0058/002",
+          "chant": 1219
+        },
+        {
+          "kind": "sequence",
+          "title": "Victimae paschali",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 5,
+          "borrowed_from": "dominica-resurrectionis",
+          "borrowed_ref": "noh2/0037/002",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0464",
+      "target": "sections:feria-ii-hebdomad-sanct",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "Judica Domine",
+          "ref": "noh1/0353/000",
+          "chant": 226
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Exsurge",
+          "ref": "noh1/0354/001",
+          "chant": 783
+        },
+        {
+          "kind": "tract",
+          "title": "Domine non secundum",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": null,
+          "borrowed_ref": null,
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Eripe me de inimicis",
+          "ref": "noh1/0356/000",
+          "chant": 411
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Erubescant et revereantur",
+          "ref": "noh1/0357/000",
+          "chant": 196
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. IV",
+          "title": "Judica Domine",
+          "ref": "noh1/0353/000",
+          "chant": 226
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Exsurge",
+          "ref": "noh1/0354/001",
+          "chant": 783
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. III",
+          "title": "Eripe me de inimicis",
+          "ref": "noh1/0356/000",
+          "chant": 411
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Erubescant et revereantur",
+          "ref": "noh1/0357/000",
+          "chant": 196
+        },
+        {
+          "kind": "tract",
+          "title": "Domine non secundum",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0187/002",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0463",
+      "target": "sections:feria-ii-infra-hebd-passionis",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Miserere mihi",
+          "ref": "noh1/0308/002",
+          "chant": 138
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Deus exaudi",
+          "ref": "noh1/0309/001",
+          "chant": 621
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0187/002",
+          "chant": 425
+        },
+        {
+          "kind": "offertory",
+          "title": "Domine convertere",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 132,
+          "borrowed_from": "dominica-ii-post-pentecosten",
+          "borrowed_ref": "noh2/0164/000",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. II",
+          "title": "Dominus virtutum",
+          "ref": "noh1/0311/000",
+          "chant": 81
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Miserere mihi",
+          "ref": "noh1/0308/002",
+          "chant": 138
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Deus exaudi",
+          "ref": "noh1/0309/001",
+          "chant": 621
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. III",
+          "title": "Dominus virtutum",
+          "ref": "noh1/0311/000",
+          "chant": 81
+        },
+        {
+          "kind": "tract",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0187/002",
+          "chant": 425
+        },
+        {
+          "kind": "offertory",
+          "title": "Domine convertere",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 132,
+          "borrowed_from": "dominica-ii-post-pentecosten",
+          "borrowed_ref": "noh2/0164/000",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0462",
+      "target": "sections:feria-iii-infra-hebd-iv-quadragesim",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Exaudi Deus",
+          "ref": "noh1/0285/003",
+          "chant": 904
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. I",
+          "title": "Exsurge",
+          "ref": "noh1/0287/000",
+          "chant": 152
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 211,
+          "borrowed_from": "dominica-xv-post-pentecosten",
+          "borrowed_ref": "noh2/0243/000",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Laetabimur",
+          "ref": "noh1/0289/000",
+          "chant": 1296
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Exaudi Deus",
+          "ref": "noh1/0285/003",
+          "chant": 904
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. III",
+          "title": "Exsurge",
+          "ref": "noh1/0287/000",
+          "chant": 152
+        },
+        {
+          "kind": "offertory",
+          "borrowed_volume": "noh2",
+          "borrowed_page": 211,
+          "borrowed_from": "dominica-xv-post-pentecosten",
+          "borrowed_ref": "noh2/0243/000",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Laetabimur",
+          "ref": "noh1/0289/000",
+          "chant": 1296
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0461",
+      "target": "sections:dominica-iv-in-quadragesim",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "title": "Laetare Jerusalem",
+          "ref": "noh1/0277/002",
+          "chant": 653
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VII",
+          "title": "Laetatus sum",
+          "ref": "noh1/0279/000",
+          "chant": 1011
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Qui confidunt",
+          "ref": "noh1/0280/001",
+          "chant": 1377
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Laudate Dominum",
+          "ref": "noh1/0282/000",
+          "chant": 899
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Jerusalem quae",
+          "ref": "noh1/0283/000",
+          "chant": 1353
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "title": "Laetare Jerusalem",
+          "ref": "noh1/0277/002",
+          "chant": 653
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VII",
+          "title": "Laetatus sum",
+          "ref": "noh1/0279/000",
+          "chant": 1011
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Qui confidunt",
+          "ref": "noh1/0280/001",
+          "chant": 1377
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Laudate Dominum",
+          "ref": "noh1/0282/000",
+          "chant": 899
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Jerusalem quae",
+          "ref": "noh1/0283/000",
+          "chant": 1353
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0460",
+      "target": "sections:feria-ii-infra-hebd-iii-quadragesim",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "In Deo laudabo",
+          "ref": "noh1/0258/000",
+          "chant": 839
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VII",
+          "title": "Deus vitam meam",
+          "ref": "noh1/0259/002",
+          "chant": 118
+        },
+        {
+          "kind": "tract",
+          "title": "Domine non secundum",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0187/002",
+          "chant": 425
+        },
+        {
+          "kind": "offertory",
+          "title": "Exaudi Deus",
+          "ref": "noh1/0261/003",
+          "chant": 842
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Quis dabit",
+          "ref": "noh1/0262/002",
+          "chant": 931
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "In Deo laudabo",
+          "ref": "noh1/0258/000",
+          "chant": 839
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VIII",
+          "title": "Deus vitam meam",
+          "ref": "noh1/0259/002",
+          "chant": 118
+        },
+        {
+          "kind": "tract",
+          "title": "Domine non secundum",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0187/002",
+          "chant": 425
+        },
+        {
+          "kind": "offertory",
+          "title": "Exaudi Deus",
+          "ref": "noh1/0261/003",
+          "chant": 842
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Quis dabit",
+          "ref": "noh1/0262/002",
+          "chant": 931
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0459",
+      "target": "sections:feria-ii-infra-hebd-ii-quadragesim",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Redime me",
+          "ref": "noh1/0236/003",
+          "chant": 1314
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Adjutor meus",
+          "ref": "noh1/0237/005",
+          "chant": 851
+        },
+        {
+          "kind": "tract",
+          "title": "Domine non secundum",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0187/002",
+          "chant": 425
+        },
+        {
+          "kind": "offertory",
+          "title": "Benedicam Dominum",
+          "ref": "noh1/0239/001",
+          "chant": 143
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. II",
+          "title": "Domine Dominus noster",
+          "ref": "noh1/0240/000",
+          "chant": 998
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Redime me",
+          "ref": "noh1/0236/003",
+          "chant": 1314
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Adjutor meus",
+          "ref": "noh1/0237/005",
+          "chant": 851
+        },
+        {
+          "kind": "tract",
+          "title": "Domine non secundum",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 160,
+          "borrowed_from": "feria-iv-cinerum",
+          "borrowed_ref": "noh1/0187/002",
+          "chant": 425
+        },
+        {
+          "kind": "offertory",
+          "title": "Benedicam Dominum",
+          "ref": "noh1/0239/001",
+          "chant": 143
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. II",
+          "title": "Domine Dominus noster",
+          "ref": "noh1/0240/000",
+          "chant": 998
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0458",
+      "target": "sections:dominica-i-in-quadragesim",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Invocabit me",
+          "ref": "noh1/0194/003",
+          "chant": 327
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Angelis suis",
+          "ref": "noh1/0196/000",
+          "chant": 834
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Qui habitat",
+          "ref": "noh1/0197/003",
+          "chant": 889
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VI",
+          "title": "Scapulis suis",
+          "ref": "noh1/0205/004",
+          "chant": 294
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Scapulis suis",
+          "ref": "noh1/0206/002",
+          "chant": 1100
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Invocabit me",
+          "ref": "noh1/0194/003",
+          "chant": 327
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Angelis suis",
+          "ref": "noh1/0196/000",
+          "chant": 834
+        },
+        {
+          "kind": "tract",
+          "label": "Tract.",
+          "title": "Qui habitat",
+          "ref": "noh1/0197/003",
+          "chant": 889
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Scapulis suis",
+          "ref": "noh1/0205/004",
+          "chant": 294
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Scapulis suis",
+          "ref": "noh1/0206/002",
+          "chant": 1100
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0457",
+      "target": "sections:dominica-in-sexagesima",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Exsurge",
+          "ref": "noh1/0165/003",
+          "chant": 529
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Sciant gentes",
+          "ref": "noh1/0167/000",
+          "chant": 1265
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Commovisti",
+          "ref": "noh1/0168/004",
+          "chant": 1178
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Perfice gressus",
+          "ref": "noh1/0170/003",
+          "chant": 265
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Introibo",
+          "ref": "noh1/0171/003",
+          "chant": 554
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Exsurge",
+          "ref": "noh1/0165/003",
+          "chant": 529
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Sciant gentes",
+          "ref": "noh1/0167/000",
+          "chant": 1265
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Commovisti",
+          "ref": "noh1/0168/004",
+          "chant": 1178
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Perfice gressus",
+          "ref": "noh1/0170/003",
+          "chant": 265
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VIII",
+          "title": "Introibo",
+          "ref": "noh1/0171/003",
+          "chant": 554
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0456",
+      "target": "sections:dominica-in-septuagesima",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "Circumdederunt me",
+          "ref": "noh1/0158/000",
+          "chant": 1168
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. I",
+          "title": "Adjutor in opportunitatibus",
+          "ref": "noh1/0159/004",
+          "chant": 222
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VI",
+          "title": "De profundis",
+          "ref": "noh1/0161/004",
+          "chant": 926
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Bonum est confiteri",
+          "ref": "noh1/0164/002",
+          "chant": 1194
+        },
+        {
+          "kind": "communion",
+          "title": "Illumina faciem",
+          "ref": "noh1/0165/000",
+          "chant": 640
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "Circumdederunt me",
+          "ref": "noh1/0158/000",
+          "chant": 1168
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. III",
+          "title": "Adjutor in opportunitatibus",
+          "ref": "noh1/0159/004",
+          "chant": 222
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "De profundis",
+          "ref": "noh1/0161/004",
+          "chant": 926
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Bonum est confiteri",
+          "ref": "noh1/0164/002",
+          "chant": 1194
+        },
+        {
+          "kind": "communion",
+          "title": "Illumina faciem",
+          "ref": "noh1/0165/000",
+          "chant": 640
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0455",
+      "target": "sections:in-epiphania-domini",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Ecce advenit",
+          "ref": "noh1/0126/000",
+          "chant": 403
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Omnes de Saba",
+          "ref": "noh1/0127/000",
+          "chant": 205
+        },
+        {
+          "kind": "alleluia",
+          "title": "Vidimus stellam",
+          "ref": "noh1/0128/002",
+          "chant": 524
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Reges Tharsis",
+          "ref": "noh1/0129/002",
+          "chant": 1147
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. V",
+          "title": "Vidimus stellam",
+          "ref": "noh1/0130/002",
+          "chant": 918
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Ecce advenit",
+          "ref": "noh1/0126/000",
+          "chant": 403
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Omnes de Saba",
+          "ref": "noh1/0127/000",
+          "chant": 205
+        },
+        {
+          "kind": "alleluia",
+          "title": "Vidimus stellam",
+          "ref": "noh1/0128/002",
+          "chant": 524
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Reges Tharsis",
+          "ref": "noh1/0129/002",
+          "chant": 1147
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Vidimus stellam",
+          "ref": "noh1/0130/002",
+          "chant": 918
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0454",
+      "target": "sections:noh1-p82",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Gaudeamus",
+          "ref": "noh1/0108/000",
+          "chant": 74
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 62,
+          "borrowed_from": "commune-confessoris-pontificis",
+          "borrowed_ref": "noh4/0093/000",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ego sum pastor",
+          "ref": "noh1/0109/002",
+          "chant": 1220
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VII",
+          "title": "Posuisti Domine",
+          "ref": "noh1/0110/003",
+          "chant": 487
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Ego sum pastor",
+          "ref": "noh1/0111/003",
+          "chant": 556
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Gaudeamus",
+          "ref": "noh1/0108/000",
+          "chant": 74
+        },
+        {
+          "kind": "gradual",
+          "borrowed_volume": "noh4",
+          "borrowed_page": 62,
+          "borrowed_from": "commune-confessoris-pontificis",
+          "borrowed_ref": "noh4/0093/000",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ego sum pastor",
+          "ref": "noh1/0109/002",
+          "chant": 1220
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. VIII",
+          "title": "Posuisti Domine",
+          "ref": "noh1/0110/003",
+          "chant": 487
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Ego sum pastor",
+          "ref": "noh1/0111/003",
+          "chant": 556
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0453",
+      "target": "sections:dominica-infra-octavam-nativitatis",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VI",
+          "title": "Dum medium silentium",
+          "ref": "noh1/0104/000",
+          "chant": 564
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Speciosus",
+          "ref": "noh1/0105/003",
+          "chant": 1308
+        },
+        {
+          "kind": "alleluia",
+          "title": "Dominus regnavit decorem",
+          "ref": "noh1/0106/002",
+          "chant": 714
+        },
+        {
+          "kind": "offertory",
+          "title": "Deus enim firmavit",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 58,
+          "borrowed_from": "noh1-p54",
+          "borrowed_ref": "noh1/0084/003",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Tolle puerum",
+          "ref": "noh1/0107/003",
+          "chant": 1282
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Dum medium silentium",
+          "ref": "noh1/0104/000",
+          "chant": 564
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Speciosus",
+          "ref": "noh1/0105/003",
+          "chant": 1308
+        },
+        {
+          "kind": "alleluia",
+          "title": "Dominus regnavit decorem",
+          "ref": "noh1/0106/002",
+          "chant": 714
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VII",
+          "title": "Tolle puerum",
+          "ref": "noh1/0107/003",
+          "chant": 1282
+        },
+        {
+          "kind": "offertory",
+          "title": "Deus enim firmavit",
+          "borrowed_volume": "noh1",
+          "borrowed_page": 58,
+          "borrowed_from": "noh1-p54",
+          "borrowed_ref": "noh1/0084/003",
+          "chant": "none"
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0452",
+      "target": "sections:sabbato-temporum-adventus",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Veni et ostende",
+          "ref": "noh1/0050/000",
+          "chant": 169
+        },
+        {
+          "kind": "gradual",
+          "n": 1,
+          "label": "Grad. II",
+          "title": "A summo caelo",
+          "ref": "noh1/0051/000",
+          "chant": 698
+        },
+        {
+          "kind": "gradual",
+          "n": 2,
+          "label": "2. Grad. I",
+          "title": "In sole posuit",
+          "ref": "noh1/0052/003",
+          "chant": 203
+        },
+        {
+          "kind": "gradual",
+          "n": 3,
+          "label": "3. Grad. II",
+          "title": "Domine Deus virtutum",
+          "ref": "noh1/0054/000",
+          "chant": 38
+        },
+        {
+          "kind": "gradual",
+          "n": 4,
+          "label": "4. Grad. II",
+          "title": "Excita Domine",
+          "ref": "noh1/0055/002",
+          "chant": 506
+        },
+        {
+          "kind": "hymn",
+          "label": "Hymn. VIII",
+          "title": "Benedictus es",
+          "ref": "noh1/0057/002",
+          "chant": 1589
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Qui regis Israel",
+          "ref": "noh1/0061/002",
+          "chant": 1157
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. III",
+          "title": "Exsulta satis",
+          "ref": "noh1/0063/001",
+          "chant": 929
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Ecce Dominus veniet",
+          "ref": "noh1/0063/005",
+          "chant": 88
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Veni et ostende",
+          "ref": "noh1/0050/000",
+          "chant": 169
+        },
+        {
+          "kind": "gradual",
+          "n": 1,
+          "label": "Grad. II",
+          "title": "A summo caelo",
+          "ref": "noh1/0051/000",
+          "chant": 698
+        },
+        {
+          "kind": "gradual",
+          "n": 2,
+          "label": "2. Grad. II",
+          "title": "In sole posuit",
+          "ref": "noh1/0052/003",
+          "chant": 203
+        },
+        {
+          "kind": "gradual",
+          "n": 3,
+          "label": "3. Grad. II",
+          "title": "Domine Deus virtutum",
+          "ref": "noh1/0054/000",
+          "chant": 38
+        },
+        {
+          "kind": "gradual",
+          "n": 4,
+          "label": "4. Grad. II",
+          "title": "Excita Domine",
+          "ref": "noh1/0055/002",
+          "chant": 506
+        },
+        {
+          "kind": "hymn",
+          "label": "Hymn. VII",
+          "title": "Benedictus es",
+          "ref": "noh1/0057/002",
+          "chant": 1589
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "title": "Qui regis Israel",
+          "ref": "noh1/0061/002",
+          "chant": 1157
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. III",
+          "title": "Exsulta satis",
+          "ref": "noh1/0063/001",
+          "chant": 929
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Ecce Dominus veniet",
+          "ref": "noh1/0063/005",
+          "chant": 88
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0451",
+      "target": "sections:dominica-ii-adventus",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VI",
+          "title": "Populus Sion",
+          "ref": "noh1/0034/000",
+          "chant": 356
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Ex Sion species",
+          "ref": "noh1/0035/002",
+          "chant": 1268
+        },
+        {
+          "kind": "alleluia",
+          "title": "Laetatus sum",
+          "ref": "noh1/0037/000",
+          "chant": 292
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Deus tu convertens",
+          "ref": "noh1/0038/000",
+          "chant": 631
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Jerusalem surge",
+          "ref": "noh1/0039/000",
+          "chant": 966
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VII",
+          "title": "Populus Sion",
+          "ref": "noh1/0034/000",
+          "chant": 356
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Ex Sion species",
+          "ref": "noh1/0035/002",
+          "chant": 1268
+        },
+        {
+          "kind": "alleluia",
+          "title": "Laetatus sum",
+          "ref": "noh1/0037/000",
+          "chant": 292
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "Deus tu convertens",
+          "ref": "noh1/0038/000",
+          "chant": 631
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Jerusalem surge",
+          "ref": "noh1/0039/000",
+          "chant": 966
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0450",
+      "target": "sections:dominica-i-adventus",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Ad te levavi",
+          "ref": "noh1/0029/000",
+          "chant": 132
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Universi",
+          "ref": "noh1/0030/004",
+          "chant": 1169
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ostende nobis",
+          "ref": "noh1/0031/004",
+          "chant": 1115
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. I",
+          "title": "Ad te Domine",
+          "ref": "noh1/0032/005",
+          "chant": 962
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Dominus dabit",
+          "ref": "noh1/0033/004",
+          "chant": 1036
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. VIII",
+          "title": "Ad te levavi",
+          "ref": "noh1/0029/000",
+          "chant": 132
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Universi",
+          "ref": "noh1/0030/004",
+          "chant": 1169
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ostende nobis",
+          "ref": "noh1/0031/004",
+          "chant": 1115
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. II",
+          "title": "Ad te Domine",
+          "ref": "noh1/0032/005",
+          "chant": 962
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Dominus dabit",
+          "ref": "noh1/0033/004",
+          "chant": 1036
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0449",
+      "target": "sections:s-margarit-mari-alaquoque-virginis",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Sub umbra",
+          "ref": "noh3/0428/000",
+          "chant": 1195
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Aquae multae",
+          "ref": "noh3/0429/002",
+          "chant": 790
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ego dilecto",
+          "ref": "noh3/0431/000",
+          "chant": 1307
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VII",
+          "ref": "noh3/0431/004",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Venite comedite",
+          "rubric": "Tempore autem Paschali omittitur Graduale et ejus loco dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing:",
+          "ref": "noh3/0433/003",
+          "chant": 882
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Quid bonum",
+          "ref": "noh3/0435/003",
+          "chant": 618
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Ego dilecto",
+          "ref": "noh3/0436/002",
+          "chant": 459
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Sub umbra",
+          "ref": "noh3/0428/000",
+          "chant": 1195
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. V",
+          "title": "Aquae multae",
+          "ref": "noh3/0429/002",
+          "chant": 790
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ego dilecto",
+          "ref": "noh3/0431/000",
+          "chant": 1307
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "ref": "noh3/0431/004",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Venite comedite",
+          "rubric": "Tempore autem Paschali omittitur Graduale et ejus loco dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing:",
+          "ref": "noh3/0433/003",
+          "chant": 882
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Quid bonum",
+          "ref": "noh3/0435/003",
+          "chant": 618
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. IV",
+          "title": "Ego dilecto",
+          "ref": "noh3/0436/002",
+          "chant": 459
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0448",
+      "target": "sections:s-alfonsi-mari-de-ligorio-episcopi-confessoris-et-ecclesi-doctor",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Spiritus Domini super me",
+          "ref": "noh3/0322/000",
+          "chant": 214
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. IV",
+          "title": "Memor fui",
+          "ref": "noh3/0323/002",
+          "chant": 73
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ipse est directus",
+          "ref": "noh3/0325/003",
+          "chant": 1094
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VII",
+          "ref": "noh3/0327/002",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Ecce quam bonum",
+          "rubric": "Tempore Paschali, omisso Graduali, dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and sing:",
+          "ref": "noh3/0330/001",
+          "chant": 1078
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. V",
+          "title": "Honora Dominum",
+          "ref": "noh3/0332/002",
+          "chant": 1116
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Sacerdos magnus",
+          "ref": "noh3/0333/004",
+          "chant": 1196
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Spiritus Domini super me",
+          "ref": "noh3/0322/000",
+          "chant": 214
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. IV",
+          "title": "Memor fui",
+          "ref": "noh3/0323/002",
+          "chant": 73
+        },
+        {
+          "kind": "alleluia",
+          "title": "Ipse est directus",
+          "ref": "noh3/0325/003",
+          "chant": 1094
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "ref": "noh3/0327/002",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Ecce quam bonum",
+          "rubric": "Tempore Paschali, omisso Graduali, dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and sing:",
+          "ref": "noh3/0330/001",
+          "chant": 1078
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Honora Dominum",
+          "ref": "noh3/0332/002",
+          "chant": 1116
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. I",
+          "title": "Sacerdos magnus",
+          "ref": "noh3/0333/004",
+          "chant": 1196
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0447",
+      "target": "sections:s-antonii-mari-zaccaria-confessoris",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Sermo meus",
+          "ref": "noh3/0290/001",
+          "chant": 1349
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VII",
+          "title": "Testis mihi",
+          "ref": "noh3/0291/004",
+          "chant": 155
+        },
+        {
+          "kind": "alleluia",
+          "title": "Repleti fructu",
+          "ref": "noh3/0293/002",
+          "chant": 96
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VII",
+          "ref": "noh3/0294/000",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Repletus sum",
+          "rubric": "Tempore Paschali omittitur Graduale, et ejus loco dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing:",
+          "ref": "noh3/0296/001",
+          "chant": 1142
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "In conspectu Angelorum",
+          "ref": "noh3/0297/004",
+          "chant": 662
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Imitatores",
+          "ref": "noh3/0298/003",
+          "chant": 201
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr.",
+          "title": "Sermo meus",
+          "ref": "noh3/0290/001",
+          "chant": 1349
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. VII",
+          "title": "Testis mihi",
+          "ref": "noh3/0291/004",
+          "chant": 155
+        },
+        {
+          "kind": "alleluia",
+          "title": "Repleti fructu",
+          "ref": "noh3/0293/002",
+          "chant": 96
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. VIII",
+          "ref": "noh3/0294/000",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Repletus sum",
+          "rubric": "Tempore Paschali omittitur Graduale, et ejus loco dicitur:",
+          "rubric_translation": "During Paschaltide, omit the Gradual and in its place sing:",
+          "ref": "noh3/0296/001",
+          "chant": 1142
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert.",
+          "title": "In conspectu Angelorum",
+          "ref": "noh3/0297/004",
+          "chant": 662
+        },
+        {
+          "kind": "communion",
+          "label": "Comm. VI",
+          "title": "Imitatores",
+          "ref": "noh3/0298/003",
+          "chant": 201
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0446",
+      "target": "sections:pretiosissimi-sanguinis-domini-nostri-jesu-christi",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. II",
+          "title": "Redemisti nos Domine",
+          "ref": "noh3/0277/000",
+          "chant": 123
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. III",
+          "title": "Hic est qui venit",
+          "ref": "noh3/0278/004",
+          "chant": 1263
+        },
+        {
+          "kind": "alleluia",
+          "title": "Si testimonium",
+          "ref": "noh3/0280/005",
+          "chant": 1038
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "ref": "noh3/0281/005",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Erit autem sanguis",
+          "ref": "noh3/0285/001",
+          "chant": 875
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Calix benedictionis",
+          "ref": "noh3/0286/000",
+          "chant": 320
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Christus semel",
+          "ref": "noh3/0287/000",
+          "chant": 1019
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. III",
+          "title": "Redemisti nos Domine",
+          "ref": "noh3/0277/000",
+          "chant": 123
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad. III",
+          "title": "Hic est qui venit",
+          "ref": "noh3/0278/004",
+          "chant": 1263
+        },
+        {
+          "kind": "alleluia",
+          "title": "Si testimonium",
+          "ref": "noh3/0280/005",
+          "chant": 1038
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "ref": "noh3/0281/005",
+          "chant": "none"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Erit autem sanguis",
+          "ref": "noh3/0285/001",
+          "chant": 875
+        },
+        {
+          "kind": "offertory",
+          "label": "Offert. IV",
+          "title": "Calix benedictionis",
+          "ref": "noh3/0286/000",
+          "chant": 320
+        },
+        {
+          "kind": "communion",
+          "label": "Comm.",
+          "title": "Christus semel",
+          "ref": "noh3/0287/000",
+          "chant": 1019
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
+      "id": "c-0445",
+      "target": "sections:noh2-p133",
+      "field": "sections",
+      "was": [
+        {
+          "kind": "introit",
+          "label": "Intr. I",
+          "title": "Cogitationes Cordis cum Alleluia",
+          "ref": "noh2/0165/000",
+          "chant": 1320
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Dulcis et rectus",
+          "ref": "noh2/0166/002",
+          "chant": 1035
+        },
+        {
+          "kind": "alleluia",
+          "title": "Tollite jugum",
+          "ref": "noh2/0167/004",
+          "chant": 907
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "ref": "noh2/0169/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "n": 1,
+          "label": "Offert. VIII",
+          "title": "Improperium",
+          "ref": "noh2/0172/005",
+          "chant": 628
+        },
+        {
+          "kind": "offertory",
+          "n": 2,
+          "label": "Offert. VI",
+          "ref": "noh2/0174/000",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "title": "Unus militum",
+          "ref": "noh2/0175/001",
+          "chant": 1356
+        }
+      ],
+      "value": [
+        {
+          "kind": "introit",
+          "label": "Intr. V",
+          "title": "Cogitationes Cordis cum Alleluia",
+          "ref": "noh2/0165/000",
+          "chant": 1320
+        },
+        {
+          "kind": "gradual",
+          "label": "Grad.",
+          "title": "Dulcis et rectus",
+          "ref": "noh2/0166/002",
+          "chant": 1035
+        },
+        {
+          "kind": "alleluia",
+          "title": "Tollite jugum",
+          "ref": "noh2/0167/004",
+          "chant": 907
+        },
+        {
+          "kind": "tract",
+          "label": "Tract. II",
+          "ref": "noh2/0169/002",
+          "chant": "none"
+        },
+        {
+          "kind": "offertory",
+          "n": 1,
+          "label": "Offert. VIII",
+          "title": "Improperium",
+          "ref": "noh2/0172/005",
+          "chant": 628
+        },
+        {
+          "kind": "offertory",
+          "n": 2,
+          "label": "Offert. VI",
+          "ref": "noh2/0174/000",
+          "chant": "none"
+        },
+        {
+          "kind": "communion",
+          "title": "Unus militum",
+          "ref": "noh2/0175/001",
+          "chant": 1356
+        }
+      ],
+      "date": "2026-12-24",
+      "by": "editor"
+    },
+    {
       "id": "c-0444",
       "target": "pairing:alii-cantus-ad-libitum-gloria-ambr/gloria",
       "field": "chant",
