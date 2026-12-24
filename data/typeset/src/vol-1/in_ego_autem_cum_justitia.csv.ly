@@ -39,7 +39,8 @@ E -- go au -- tem
 \set stanza = " * " cum ju -- stí -- _ ti -- a ap -- _ pa -- ré -- bo 
 in con -- spé -- _ ctu tu -- o: _ 
 sa -- ti -- á -- bor, 
-dum ma -- ni -- fe -- stá -- bi -- tur gló -- ri -- a tu -- a. _ Ps. 
+dum ma -- ni -- fe -- stá -- bi -- tur gló -- ri -- a tu -- a. _ 
+\set stanza = "Ps. " 
 Ex -- áu -- di Dó -- mi -- ne ju -- stí -- ti -- am me -- am: 
 \set stanza = " * " 
 in -- tén -- de de -- pre -- ca -- ti -- ó -- nem me -- am. 
@@ -60,13 +61,13 @@ chantMusic = {
  g'4 a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 ( d''4) b'4 b'4 b'4 ( a'4) a'4 ( b'4) \divisioMaxima
  a'4 ( \once \tweak #'font-size #-4 g' ) a'4 ( b'4) b'4 b'4 b'4 b'4 \forceBreak
  b'4 ( d''4 b'4) a'4 g'4 g'4 ( g'4 g'4) e'4 \finalis
-  g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
+  g'4 a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
  b'4 b'4 \forceBreak
- b'4 d''4 b'4 b'4 b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima
- a'4 g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
- b'4 b'4 d''4 \forceBreak
- b'4 b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima
- a'4 g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 d''4 b'4 a'4 g'4 g'4 g'4 g'4 e'4 \finalis
+ b'4 ( d''4) b'4 b'4 b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima
+ a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
+ b'4 b'4 ( d''4) \forceBreak
+ b'4 b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima
+ a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 ( d''4 b'4) a'4 g'4 g'4 ( g'4 g'4) e'4 \finalis
 
 }
 

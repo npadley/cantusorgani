@@ -39,7 +39,8 @@ Ex -- áu -- di nos
 \set stanza = " * " Dó -- mi -- ne, 
 quó -- ni -- am be -- ní -- gna est mi -- se -- ri -- cór -- _ di -- a tu -- a: 
 se -- cún -- dum mul -- ti -- tú -- _ di -- nem mi -- se -- ra -- ti -- ó -- num tu -- á -- rum 
-ré -- spi -- ce nos, _ Dó -- mi -- ne. Ps. 
+ré -- spi -- ce nos, _ Dó -- mi -- ne. 
+\set stanza = "Ps. " 
 Sal -- vum me fac De -- us: quó -- ni -- am in -- tra -- vé -- runt a -- quæ 
 \set stanza = " * " 
 us -- que ad á -- ni -- mam me -- am. 
@@ -57,19 +58,19 @@ a'4 c''4 c''4 ( c''4 c''4) \divisioMinima
  g'4 a'4 a'4 c''4 ( c''4 c''4) a'4 ( g'4) g'4 \divisioMinima
  g'4 g'4 g'4 g'4 g'4 ( b'4 a'4) g'4 g'4 ( g'4 g'4) e'4 ( g'4 a'4) g'4 ( a'4 g'4 fis'4) \divisioMaior \forceBreak
 
- fis'4 ( a'4 b'4) a'4 ( g'4) g'4 ( fis'4) g'4 ( g'4) ~ g'4 ( e'4 a'4) g'4 ( a'4 g'4 e'4) e'4 ( d'4) d'4 \finalis
+ fis'4 ( a'4 b'4) a'4 ( g'4) g'4 ( fis'4) g'4 ( g'4) g'4 ( e'4 a'4) g'4 ( a'4 g'4 e'4) e'4 ( d'4) d'4 \finalis
  d'4 ( g'4 fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 \divisioMinima \forceBreak
 
  a'4 a'4 a'4 a'4 a'4 a'4 ( c''4) b'4 b'4 ( a'4) a'4 ( b'4) \divisioMaxima
  a'4 ( fis'4) g'4 ( a'4) a'4 a'4 ( b'\prall c''4) a'4 g'4 \forceBreak
  g'4 ( g'4 g'4) e'4 ( d'4) \finalis
-  d'4 g'4 fis'4 g'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
- a'4 a'4 a'4 c''4 b'4 b'4 \forceBreak
- b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima
- a'4 fis'4 g'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
- a'4 a'4 c''4 b'4 b'4 \once \tweak #'font-size #-4 a'  a'4 b'4 \divisioMaxima \forceBreak
+  d'4 ( g'4 fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
+ a'4 a'4 a'4 ( c''4) b'4 b'4 \forceBreak
+ b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima
+ a'4 ( fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
+ a'4 a'4 ( c''4) b'4 b'4 ( \once \tweak #'font-size #-4 a')  a'4 ( b'4) \divisioMaxima \forceBreak
 
- a'4 fis'4 g'4 a'4 a'4 a'4 a'4 a'4 a'4 b'\prall c''4 a'4 g'4 g'4 g'4 g'4 e'4 d'4 \finalis
+ a'4 ( fis'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 ( b'\prall c''4) a'4 g'4 g'4 ( g'4 g'4) e'4 ( d'4) \finalis
 
 }
 

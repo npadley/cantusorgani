@@ -40,9 +40,10 @@ Dum _ san -- cti -- fi -- cá -- tus
 con -- gre -- gá -- bo _ vos de u -- ni -- vér -- sis ter -- ris: 
 et ef -- fún -- _ dam su -- per _ vos 
 a -- _ quam mun -- dam, 
-et mun -- da -- bí -- mi -- _ ni 
+et mun -- da -- bí -- mi -- ni 
 ab ó -- _ mni -- bus in -- qui -- na -- mén -- tis ve -- _ stris: 
-et da -- _ bo vo -- bis spí -- ri -- tum _ _ no -- vum. Ps. 
+et da -- _ bo vo -- bis spí -- ri -- tum _ no -- vum. 
+\set stanza = "Ps. " 
 Be -- ne -- dí -- cam Dó -- mi -- num in o -- mni tem -- pó -- re: 
 \set stanza = " * " 
 sem -- per laus e -- jus in o -- re me -- o. 
@@ -65,19 +66,19 @@ f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 ( f'4) \divisioMaxima
 f'4 ( g'4 f'4 ees'4 d'4 ees'4) ees'4 ( d'4) \divisioMinima
  d'4 ( \once \tweak #'font-size #-4 ees' ) d'4 ( ees'4) d'4 d'4 ( ees'4 g'4) g'4 ( a'\prall bes'4) f'4 ( ees'4) f'4 ( ees'4 c'4) c'4 \divisioMaxima
  f'4 ( \once \tweak #'font-size #-4 bes' ) \forceBreak
-bes'4. ~ bes'4 ( bes'4 bes'4) f'4 g'4 ees'4 \divisioMinima
+bes'4. bes'4 ( bes'4 bes'4) f'4 g'4 ees'4 \divisioMinima
  ees'4 ( g'4) f'4 g'4 ( f'4) ~ f'4 ( ees'4) f'4 ( g'4 f'4) d'4 ( f'4 ees'4 ees'4) ees'4 ( d'4) \finalis \forceBreak
 
  f'4 g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 c''4 bes'4 bes'4 a'4 ( g'4) bes'4 ( bes'4 bes'4) \divisioMaxima \forceBreak
 
  a'4 ( \once \tweak #'font-size #-4 f' ) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 ( bes'4 a'4) g'4 ( f'4) g'4 a'4 f'4 ( g'4) \finalis
-  f'4 g'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima \forceBreak
+  f'4 g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima \forceBreak
 
- bes'4 bes'4 c''4 bes'4 bes'4 a'4 \once \tweak #'font-size #-4 g'  bes'4 bes'4 bes'4 \divisioMaxima
- a'4 f'4 g'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima \forceBreak
+ bes'4 bes'4 c''4 bes'4 bes'4 a'4 ( \once \tweak #'font-size #-4 g')  bes'4 ( bes'4 bes'4) \divisioMaxima
+ a'4 ( f'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima \forceBreak
 
- bes'4 c''4 bes'4 a'4 \once \tweak #'font-size #-4 g'  bes'4 bes'4 bes'4 \divisioMaxima
- a'4 f'4 g'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 a'4 g'4 f'4 g'4 a'4 f'4 g'4 \finalis
+ bes'4 c''4 bes'4 a'4 ( \once \tweak #'font-size #-4 g')  bes'4 ( bes'4 bes'4) \divisioMaxima
+ a'4 ( f'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 ( bes'4 a'4) g'4 ( f'4) g'4 a'4 f'4 ( g'4) \finalis
 
 }
 

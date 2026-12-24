@@ -40,7 +40,8 @@ E -- sto mi -- hi
 et in lo -- cum re -- fú -- gi -- i, ut sal -- vum me fá -- ci -- as: 
 quó -- ni -- am fir -- ma -- mén -- tum me -- um, et re -- fú -- gi -- um me -- um es tu: 
 et pro -- pter no -- men tu -- um dux mi -- hi e -- ris, 
-et e -- nú -- _ tri -- es me. Ps. 
+et e -- nú -- _ tri -- es me. 
+\set stanza = "Ps. " 
 In te Dó -- mi -- ne spe -- rá -- vi, non con -- fún -- dar in æ -- tér -- num: 
 \set stanza = " * " 
 in ju -- stí -- ti -- a tu -- a lí -- be -- ra me. 
@@ -67,12 +68,12 @@ chantMusic = {
  b'4 a'4  c''4 b'4 a'4 g'4 \divisioMaxima
  g'4 a'4 ( b'4) b'4 ( d''4) a'4 g'4 g'4 a'4 g'4 ( e'4) g'4 a'4 g'4 \finalis \forceBreak
 
-  g'4 a'4 a'4 g'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
+  g'4 ( a'4) a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
  b'4 a'4  c''4 b'4 b'4 a'4 g'4 \divisioMaxima
- g'4 a'4 b'4 \forceBreak
+ g'4 a'4 ( b'4) \forceBreak
  b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
  a'4  c''4 b'4 a'4 g'4 \divisioMaxima
- g'4 a'4 b'4 b'4 d''4 a'4 g'4 g'4 a'4 g'4 e'4 g'4 a'4 g'4 \finalis
+ g'4 a'4 ( b'4) b'4 ( d''4) a'4 g'4 g'4 a'4 g'4 ( e'4) g'4 a'4 g'4 \finalis
 
 }
 

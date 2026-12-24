@@ -39,7 +39,8 @@ Gau -- de -- á -- mus
 \set stanza = " * " o -- mnes in Dó -- mi -- no, 
 di -- em fe -- stum ce -- le -- brán -- tes sub ho -- nó -- _ re San -- ctó -- rum ó -- mni -- um: 
 de quo -- rum so -- lem -- ni -- tá -- _ te gau -- dent An -- _ ge -- li, 
-et col -- láu -- dant Fí -- li -- um _ De -- i. Ps. 
+et col -- láu -- dant Fí -- li -- um _ De -- i. 
+\set stanza = "Ps. " 
 Ex -- sul -- tá -- te ju -- sti in Dó -- mi -- no 
 \set stanza = " * " 
 re -- ctos de -- cet col -- lau -- dá -- ti -- o. 
@@ -60,7 +61,7 @@ chantMusic = {
  g'4 a'4 ( b'4) b'4 b'4 b'4 ( d''4) b'4 b'4 b'4 b'4 ( a'4) a'4 ( b'4) \divisioMaxima
  a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 ( d''4 b'4) a'4 g'4 g'4 ( g'4 g'4) e'4 \finalis
   g'4 a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
- b'4 b'4 b'4 d''4 b'4 b'4 b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4) \divisioMaxima
+ b'4 b'4 b'4 ( d''4) b'4 b'4 b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4) \divisioMaxima
  a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
  b'4 b'4 ( d''4) b'4 b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4) \divisioMaxima
  a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 ( d''4 b'4) a'4 g'4 g'4 ( g'4 g'4) e'4 ( d'4) e'4 ( g'4) \finalis

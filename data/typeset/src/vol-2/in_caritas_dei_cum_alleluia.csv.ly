@@ -39,7 +39,8 @@ Ca -- ri -- tas De -- i
 \set stanza = " * " dif -- fú -- _ _ sa est 
 in cór -- di -- bus no -- stris, al -- le -- lú -- ia: 
 per in -- ha -- bi -- tán -- _ _ _ tem Spí -- ri -- tum e -- jus in no -- _ bis, 
-al -- le -- _ lú -- ia, al -- le -- _ _ lú -- ia. Ps. 
+al -- le -- _ lú -- ia, al -- le -- _ _ _ lú -- ia. 
+\set stanza = "Ps. " 
 Bé -- ne -- dic á -- ni -- ma me -- a Dó -- mi -- no: 
 \set stanza = " * " 
 et ó -- mni -- a quæ in -- tra me sunt, nó -- mi -- ni san -- cto e -- jus. 

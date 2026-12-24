@@ -36,9 +36,10 @@ global = {
 
 chantText = \lyricmode {
 O -- mnis ter -- ra 
-\set stanza = " * " ad -- ó -- _ ret _ _ te, De -- _ us, 
+\set stanza = " * " ad -- ó -- ret _ _ te, De -- us, 
 et psal -- lat ti -- bi: 
-psal -- _ mum di -- cat nó -- _ mi -- ni tu -- _ o Al -- tís -- si -- _ me. Ps. 
+psal -- _ mum di -- cat nó -- _ _ mi -- ni tu -- _ o Al -- tís -- si -- _ me. 
+\set stanza = "Ps. " 
 Ju -- bi -- lá -- te De -- o o -- mnis ter -- ra, 
 \set stanza = " * " 
 psal -- mum dí -- ci -- te nó -- mi -- ni e -- jus: da -- te gló -- ri -- am lau -- di e -- jus. 
@@ -52,7 +53,7 @@ chantMusic = {
  a'4 ( b'4) b'4 ( d''4) ~ d''4 ( a'4) b'4 ( a'4) g'4 ( g'4) e'4 ( fis'4 e'4) fis'4 ( g'4 a'\prall b'4 ) \forceBreak
 a'4 ( b'4 g'4) ~ g'4 ( fis'4 g'4) g'4 ( fis'4) \divisioMaior
  g'4 ( g'4 g'4) fis'4 ( g'4 a'\prall b'4) b'4 ( a'4) a'4 ( fis'4 g'4) fis'4 ( e'4) \divisioMaxima
- g'4. ~ g'4 ( g'4 g'4) e'4 ( g'4 fis'4 ) \forceBreak
+ g'4. g'4 ( g'4 g'4) e'4 ( g'4 fis'4 ) \forceBreak
 fis'4 ( g'4 b'4) b'4 \divisioMinima
  b'4 ( a'4) b'4 d''4 ( d''4) b'4 ( cis''4 a'4) b'4 ( a'4)  fis'4 ( g'4) b'4 ( c''4 a'4) a'4 \divisioMinima
  g'4 ( g'4 g'4) fis'4 ( g'4 a'4) g'4 ( b'4 a'4 g'4 ) \forceBreak
@@ -61,13 +62,13 @@ a'4 ( g'4 fis'4) fis'4 \finalis
  b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 \forceBreak
  b'4 b'4 \divisioMinima
  b'4 b'4 b'4 b'4 b'4 a'4 ( \once \tweak #'font-size #-4 g' ) a'4 ( b'4) a'4 fis'4 \finalis
-  b'4 a'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima \forceBreak
+  b'4 ( a'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima \forceBreak
 
- b'4 b'4 b'4 a'4 a'4 cis''4 cis''4 b'4 cis''4 b'4 \divisioMaxima
- b'4 a'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima \forceBreak
+ b'4 b'4 b'4 ( a'4) a'4 ( cis''4) cis''4 b'4 ( cis''4) b'4 \divisioMaxima
+ b'4 ( a'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima \forceBreak
 
- b'4 a'4 a'4 cis''4 cis''4 b'4 cis''4 b'4 \divisioMaxima
- b'4 a'4 a'4 b'4 b'4 b'4 b'4 b'4 b'4 a'4 g'4 a'4 b'4 a'4 fis'4 \finalis
+ b'4 ( a'4) a'4 ( cis''4) cis''4 b'4 ( cis''4) b'4 \divisioMaxima
+ b'4 ( a'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 a'4 ( g'4) a'4 ( b'4) a'4 fis'4 \finalis
 
 }
 
