@@ -39,7 +39,8 @@ Tol -- li -- te
 \set stanza = " * " hó -- sti -- as, _ _ _ 
 et in -- tro -- í -- te in á -- _ _ tri -- a _ e -- _ jus: _ 
 a -- do -- rá -- te Dó -- mi -- num 
-in au -- _ la san -- _ cta e -- jus. _ _ _ _ _ ℣. 
+in au -- _ la san -- _ cta e -- jus. _ _ _ _ _
+\set stanza = "℣. " 
 Re -- ve -- lá -- bit Dó -- _ _ _ _ _ _ _ _ mi -- nus 
 con -- dén -- _ _ _ _ _ sa: _ 
 et in tem -- plo e -- _ _ _ _ jus 

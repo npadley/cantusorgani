@@ -40,7 +40,8 @@ Al -- le -- lú -- _ ia,
 al -- le -- lú -- _ ia. 
 _ _ _ _ _ _ 
 _ _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ _ _ _ ℣. 
+_ _ _ _ _ _ _ _ _ _ _ _
+\set stanza = "℣. " 
 De pro -- fún -- _ dis cla -- má -- _ _ vi _ _ 
 ad te, _ _ Dó -- mi -- ne: 
 Dó -- _ mi -- ne ex -- áu -- di _ _ 

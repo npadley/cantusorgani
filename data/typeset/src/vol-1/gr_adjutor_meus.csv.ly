@@ -39,7 +39,8 @@ Ad -- jú -- tor _ _ me -- us,
 \set stanza = " * " 
 et li -- be -- rá -- tor me -- us _ _ _ e -- sto: _ _ 
 Dó -- _ mi -- _ ne, _ _ _ _ _ _ 
-ne tar -- dá -- ve -- _ ris. _ _ _ _ _ ℣. 
+ne tar -- dá -- ve -- _ ris. _ _ _ _ _
+\set stanza = "℣. " 
 Con -- fun -- dán -- _ _ tur, _ _ 
 et re -- ve -- re -- án -- _ _ _ _ _ _ tur 
 in -- i -- mí -- ci me -- _ _ _ _ _ _ i, _ _ _ _ 

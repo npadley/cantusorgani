@@ -37,7 +37,8 @@ global = {
 chantText = \lyricmode {
 U -- ni -- vér -- _ _ _ si 
 \set stanza = " * " qui te ex -- spé -- ctant, _ _ _ 
-non con -- fun -- dén -- tur, _ _ Dó -- mi -- ne. _ _ _ _ _ ℣. 
+non con -- fun -- dén -- tur, _ _ Dó -- mi -- ne. _ _ _ _ _
+\set stanza = "℣. " 
 Vi -- as tu -- as, Dó -- mi -- ne, _ _ _ _ _ _ _ _ _ _ _ _ 
 no -- tas fac _ _ mi -- _ _ _ _ hi: _ _ _ 
 et sé -- _ _ mi -- tas tu -- _ _ _ _ as 

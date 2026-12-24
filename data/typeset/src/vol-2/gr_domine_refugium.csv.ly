@@ -39,7 +39,8 @@ Do -- mi -- ne,
 \set stanza = " * " re -- fú -- _ _ gi -- um 
 fa -- _ ctus es _ no -- _ bis, _ _ _ _ _ 
 a ge -- ne -- ra -- ti -- ó -- _ _ _ _ ne _ _ _ _ _ 
-et _ pro -- gé -- ni -- e. _ _ _ _ _ _ _ ℣. 
+et _ pro -- gé -- ni -- e. _ _ _ _ _ _ _
+\set stanza = "℣. " 
 Pri -- ús -- quam mon -- _ _ _ _ _ _ _ _ _ tes 
 fí -- e -- rent, aut for -- ma -- ré -- tur ter -- _ _ _ _ _ _ _ _ ra et or -- bis: 
 a sǽ -- _ _ _ cu -- lo, _ _ _ _ _ 
