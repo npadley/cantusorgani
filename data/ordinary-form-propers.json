@@ -254,7 +254,12 @@
         {
           "gregobase_id": 608,
           "incipit": "Signa eos",
-          "lender": null,
+          "lender": {
+            "part": "communion",
+            "ref": "noh3/0341/004",
+            "slug": "ss-cyriaci-largi-et-smaragdi-martyrum",
+            "variant": ""
+          },
           "slot": "communio",
           "variant": "year-b",
           "years": [
@@ -517,8 +522,8 @@
           "incipit": "Dilexisti",
           "lender": {
             "part": "introit",
-            "ref": "noh3/0247/000",
-            "slug": "ss-gervasio-et-protasio",
+            "ref": "noh4/0138/000",
+            "slug": "commune-virginum-pro-virgine-tantum",
             "variant": ""
           },
           "slot": "introitus",
@@ -4349,8 +4354,8 @@
           "incipit": "Beatus servus",
           "lender": {
             "part": "communion",
-            "ref": "noh3/0241/004",
-            "slug": "s-basilidus",
+            "ref": "noh4/0112/002",
+            "slug": "commune-confessoris-non-pontificis",
             "variant": ""
           },
           "slot": "communio",
