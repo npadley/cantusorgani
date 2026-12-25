@@ -36,19 +36,18 @@ global = {
 
 chantText = \lyricmode {
 Tol -- li -- te 
-\set stanza = " * " hó -- sti -- as, _ _ _ 
-et in -- tro -- í -- te in á -- _ _ tri -- a _ e -- _ jus: _ 
+\set stanza = " * " hó -- sti -- as, _ _ 
+et in -- tro -- í -- te in á -- _ tri -- a _ e -- _ _ jus: _ 
 a -- do -- rá -- te Dó -- mi -- num 
-in au -- _ la san -- _ cta e -- jus. _ _ _ _ _ ℣. 
+in au -- _ la san -- _ cta e -- jus. _ _ _ _ _
+\set stanza = "℣. " 
 Re -- ve -- lá -- bit Dó -- _ _ _ _ _ _ _ _ mi -- nus 
-con -- dén -- _ _ _ _ _ sa: _ 
-et in tem -- plo e -- _ _ _ _ jus 
+con -- dén -- _ _ _ _ sa: _ 
+et in tem -- plo e -- _ jus 
 o -- mnes di -- cent 
 \set stanza = " * " gló -- _ ri -- am. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
- % The word slots count a tied slur group as its own group.
- \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   ees'4 ( f'4) f'4 ( g'4 f'4) ees'4 \divisioMinima
  ees'4 ( f'\prall g'4 f'4 g'4) ees'4 ( f'\prall g'4 f'4) f'4 ( ees'4 f'\prall g'4 f'4) g'4 ( bes'4 g'4 f'4 ees'4 d'4) ees'4 ( f'4) ~ f'4 ( ees'4) \divisioMaior \forceBreak
 
@@ -58,17 +57,17 @@ ees'4 ( g'4 f'4) bes'4. c''4 ( d''4 c''4 c''4) bes'4 ( c''4 bes'4 bes'4) g'4 ( a
  g'4 bes'4 c''4 ( d''4) c''4 bes'4 ( c''4) c''4 ( bes'4) bes'4 \divisioMaior \forceBreak
 
  g'4 g'4 ( f'4) g'4 ( f'4 ees'4 f'4) f'4 ( ees'4) \divisioMinima
- ees'4 ( g'4 f'4) bes'4 ( a'4 bes'4) g'4 ees'4 ( f'4) ees'4 ( g'4 f'4) bes'4.  bes'4 ( bes'4) ~ bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis \forceBreak
+ ees'4 ( g'4 f'4) bes'4 ( a'4 bes'4) g'4 ees'4 ( f'4) ees'4 ( g'4 f'4) bes'4.  bes'4 ( bes'4) bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis \forceBreak
 
  ees'4 g'4 ( f'4) f'4 ( bes'4) bes'4 \divisioMinima
- c''4 ( bes'4) bes'4 ( bes'4) ~ bes'4 ( g'4) bes'4 ( bes'4) c''4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( f'4.)  g'4 ( aes'4 f'4 ees'4) bes'4 ( bes'4) c''4 ( bes'4) bes'4 \divisioMaior \forceBreak
+ c''4 ( bes'4) bes'4 ( bes'4) bes'4 ( g'4) bes'4 ( bes'4) c''4 ( bes'4) bes'4 ( bes'4) bes'4 ( f'4.)  g'4 ( aes'4 f'4 ees'4) bes'4 ( bes'4) c''4 ( bes'4) bes'4 \divisioMaior \forceBreak
 
  bes'4 c''4 ( bes'4) ees''4 ( ees''4 bes'4) c''4 ( bes'4) ees''4 ( ees''4) ees''4 ( c''4) ~ c''4 ( \once \tweak #'font-size #-4 bes' ) bes'4 ( c''4 bes'4 bes'4) g'4 ( a'4 g'4) \divisioMaxima
  g'4 bes'4 c''4 ( d''4) c''4 ( bes'4 ) \forceBreak
 g'4 ( g'4 f'4 g'4) ~ g'4 ( f'4 g'4) bes'4 ( g'4) ~ g'4 ( f'4) ~ f'4 ( ees'4 f'4) f'4 ( ees'4) \divisioMaior
  ees'4 ees'4 ees'4 ( g'4 f'4 ees'4) f'4 ( g'4)  g'4 ( bes'4 a'4 g'4 ) \forceBreak
 bes'4 ( bes'4 bes'4) bes'4 bes'4 ( bes'4 g'4) \divisioMinima
-  aes'4 ( g'4) aes'4 ( f'4 ees'4.) g'4 ( aes'4 f'4 ees'4.) g'4 ( f'4) bes'4.  bes'4 ( bes'4) ~ bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
+  aes'4 ( g'4) aes'4 ( f'4 ees'4.) g'4 ( aes'4 f'4 ees'4.) g'4 ( f'4) bes'4.  bes'4 ( bes'4) bes'4 ( g'4 g'4) ees'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \finalis
 
 }
 

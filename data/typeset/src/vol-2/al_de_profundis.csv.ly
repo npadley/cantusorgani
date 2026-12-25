@@ -40,18 +40,17 @@ Al -- le -- lú -- _ ia,
 al -- le -- lú -- _ ia. 
 _ _ _ _ _ _ 
 _ _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ _ _ _ ℣. 
-De pro -- fún -- _ dis cla -- má -- _ _ vi _ _ 
-ad te, _ _ Dó -- mi -- ne: 
+_ _ _ _ _ _ _ _ _ _ _
+\set stanza = "℣. " 
+De pro -- fún -- _ dis cla -- má -- _ vi _ _ 
+ad te, _ Dó -- mi -- ne: 
 Dó -- _ mi -- ne ex -- áu -- di _ _ 
 \set stanza = " * " 
 vo -- cem me -- am. _ _ _ _ _ _ 
 _ _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
- % The word slots count a tied slur group as its own group.
- \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 ( e'4) d'4 d'4 ( g'4 fis'4) a'4 ( b'4) a'4 \divisioMaior
  d'4 ( e'4) d'4 d'4 ( g'4 fis'4) a'4 ( b'4) a'4 \divisioMaior
  g'4 ( a'4) c''4 ( b'4) c''4 ( b'4 a'4 ) \forceBreak

@@ -51,10 +51,10 @@ et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
 \tieDown   g'4 a'4 ( b'4) b'4 b'4 \divisioMinima
- b'4 b'4 b'4 d''4 ( d''4 d''4) b'4 ( a'4) a'4  cis''4 ( b'4) cis''4 ( a'4) g'4 g'4 ( a'4 b'4) b'4 \divisioMaior \forceBreak
+ b'4 b'4 b'4 d''4 ( d''4 d''4) b'4 ( a'4) a'4  c''4 ( b'4) c''4 ( a'4) g'4 g'4 ( a'4 b'4) b'4 \divisioMaior \forceBreak
 
- g'4 g'4  b'4 ( g'4) b'4 ( cis''4 a'4) g'4 g'4 ( fis'4) g'4 ( g'4 g'4) e'4 ( fis'4 e'4) \divisioMaxima
- g'4 b'4  a'4 ( b'4 cis''4 a'4 g'4 f'4 g'\prall a'4 g'4 a'4) a'4 ( g'4) \divisioMaior \forceBreak
+ g'4 g'4  b'4 ( g'4) b'4 ( c''4 a'4) g'4 g'4 ( fis'4) g'4 ( g'4 g'4) e'4 ( fis'4 e'4) \divisioMaxima
+ g'4 b'4  a'4 ( b'4 c''4 a'4 g'4 fis'4 g'\prall a'4 g'4 a'4) a'4 ( g'4) \divisioMaior \forceBreak
 
  g'4 g'4 g'4 g'4 a'4 g'4 a'4 ( b'4) b'4 a'4 ( g'4) g'4 g'4 ( fis'4) g'4 ( g'4 g'4) e'4 ( fis'4 e'4) \finalis \forceBreak
 

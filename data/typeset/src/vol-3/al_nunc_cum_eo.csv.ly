@@ -35,16 +35,17 @@ global = {
 }
 
 chantText = \lyricmode {
-Al -- le -- lú -- ia. _ _ 
-\set stanza = " * " _ _ _ _ _ _ ℣. 
-Nunc cum e -- _ o _ _ 
-re -- _ _ _ _ _ _ gnas 
+Al -- le -- lú -- ia. _ 
+\set stanza = " * " _ _ _ _ _ _ _ _ _
+\set stanza = "℣. " 
+Nunc cum e -- o _ _ 
+re -- _ _ _ _ _ gnas 
 \set stanza = " * " 
 in æ -- ter -- _ num. _ }
 
 chantMusic = {
 \tieDown   f'4 g'4 bes'4 ( \once \tweak #'font-size #-4 c'' ) c''4 ( bes'4) c''4 ( a'4) ~ a'4 ( g'4) \divisioMinima
- bes'4. c''4 ( d''4 c''4) f'4 ( g'4) bes'4 ( g'4.) bes'4. a'4 ( bes'4 f'4) bes'4 ( bes'4) bes'4 ( g'4 a'\prall bes'4 g'4) \finalis
+ bes'4. c''4 ( d''4 c''4) f'4 ( g'4) bes'4 ( g'4.) bes'4. a'4 ( bes'4 f'4) bes'4 ( bes'4) bes'4 ( g'4) a'\prall ( bes'4 g'4) \finalis
  bes'4 ( c''4) c''4 d''4 ( c''4) ~ c''4 ( bes'4 c''4) c''4. bes'4 ( bes'4) g'4 ( a'4 g'4) \divisioMaior
  g'4 bes'4 ( bes'4) c''4 ( d''4 bes'4 g'4) c''4 ( bes'4 a'4 f'4 g'4) bes'4 ( g'4 bes'4) ~ bes'4 ( g'4) a'4 ( f'4) f'4 \divisioMaior
  bes'4 ( bes'4) bes'4 ( c''4) c''4 ( bes'4) d''4 ( c''4 d''4) d''4 ( d''4 c''4 bes'4 a'4 f'4.) g'4 ( a'\prall bes'4 g'4) \finalis

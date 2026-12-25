@@ -39,11 +39,15 @@ Non ju -- di -- cá -- vi
 \set stanza = " * " me _ sci -- re _ _ _ 
 á -- _ li -- quid in -- _ ter vos _ _ _ _ _ 
 ni -- si Je -- sum Chri -- _ stum, _ _ 
-et hunc cru -- ci -- _ fí -- xum. _ ℣. 
+et hunc cru -- ci -- _ fí -- xum. _ 
+\set stanza = "℣. "
+
 Ló -- qui -- mur De -- i sa -- pi -- én -- _ _ ti -- am _ _ 
 in my -- sté -- ri -- o, _ _ _ _ 
 quæ abs -- cón -- di -- ta est, _ _ _ _ 
-quam præ -- de -- sti -- ná -- vit De -- _ us _ _ an -- te sǽ -- cu -- la in gló -- _ ri -- am no -- stram. _ ℣. 
+quam præ -- de -- sti -- ná -- vit De -- _ us _ _ an -- te sǽ -- cu -- la in gló -- _ ri -- am no -- stram. _ 
+\set stanza = "℣. "
+
 Quam ne -- _ _ _ _ _ _ _ _ mo prín -- ci -- pum hu -- jus sǽ -- cu -- li _ _ _ _ _ 
 co -- gnó -- _ _ _ _ _ _ vit. _ 
 Si e -- nim co -- gno -- vís -- _ sent, _ _ 
@@ -69,7 +73,7 @@ chantMusic = {
  f'4 ( g'4) bes'4 c''4 ( bes'4) ~ bes'4 ( g'4) bes'4 ( bes'4) c''4 ( d''4 bes'4) ~ bes'4 ( a'4) c''4 ( bes'4) ~ bes'4 ( a'4) ~ a'4 ( g'4 a'\prall bes'4 a'4 bes'4) a'4 ( g'4) \divisioMinima
  bes'4 ( c''4) bes'4 bes'4 bes'4 ( bes'4 \once \tweak #'font-size #-4 a' ) c''4 bes'4 ( bes'4 a'4) g'4 ( f'4) f'4 ( g'4) a'4 ( g'4) a'4 ( a'4 g'4) a'4 ( bes'4) c''4 ( g'4) ~ g'4 ( f'4) \divisioMaior
  bes'4 ( c''4) bes'4 ( c''4 bes'4 g'4) ~ g'4 ( f'4.) bes'4 ( c''4 bes'4 g'4) ~ g'4 ( f'4.) bes'4 ( a'4 g'4) c''4 ( bes'4) ~ bes'4 ( a'4 g'4) g'4 ( bes'4 g'4) ~ g'4 ( f'4) \divisioMaxima
- f'4 a'4 ( bes'4) g'4 g'4 ( a'4) g'4 g'4 ( f'4) g'4 ( a'\prall bes'4 c''4)  bes'4 ( aes'4 c''4.) d''4 ( e''4 c''4) ~ c''4 ( bes'4) \divisioMaior
+ f'4 a'4 ( bes'4) g'4 g'4 ( a'4) g'4 g'4 ( f'4) g'4 ( a'\prall bes'4 c''4)  bes'4 ( a'4 c''4.) d''4 ( ees''4 c''4) ~ c''4 ( bes'4) \divisioMaior
  a'4 ( bes'4) c''4 ( d''4 bes'4 g'4) g'4 g'4 ( a'4) g'4 g'4 g'4 g'4 g'4 ( a'\prall bes'4 a'4 g'4 f'4) \divisioMinima
  g'4 g'4 ( a'\prall bes'4 a'4) bes'4. a'4 ( bes'4) c''4 ( bes'4 c''4) g'4 ( f'4 g'4) g'4 bes'4 ( bes'4) c''4 ( d''4 c''4 a'4 bes'4) \divisioMinima
  a'4 ( bes'4) d''4 ( c''4 bes'4) ~ bes'4 ( a'4 g'4) a'4 ( a'4 g'4) \finalis
@@ -114,7 +118,7 @@ r2 a2*3/2 bes2*3/2 c'2 bes2*4/2 c'2*3/2 d'2*3/2 \divisioMinima
 c'2 bes2 ~ bes2 ~ \divisioMinima
 bes4 d'2 bes2*3/2 ~ bes4 ~ bes2*4/2 ~ bes2*4/2 c'2 bes4 \finalis
 r2 d'2 c'2*3/2 bes2*4/2 a2*6/2 c'2 ~ c'2*5/2 bes2 \divisioMinima
-besb2 bes2 ~ bes2*4/2 ~ bes2*3/2 a2 ~ a2 bes2 ~ bes2*3/2 c'2*3/2 ~ c'2*3/2 \divisioMaior
+bes2 bes2 ~ bes2*4/2 ~ bes2*3/2 a2 ~ a2 bes2 ~ bes2*3/2 c'2*3/2 ~ c'2*3/2 \divisioMaior
 bes2 a2*3/2 bes2 c'2*3/4 bes2*3/2 ~ bes2*7/4 ~ bes2*4/2 ~ bes2*4/2 ~ bes2 a2*3/2 ~ \divisioMaxima
 a4 c'2*3/2 ~ c'2*3/2 bes2 c'2*4/2 ~ c'2 ~ c'2*7/4 d'2*3/2 \divisioMaior
 c'2 bes2*4/2 ~ bes4 ~ bes2*4/2 ~ bes2 c'2*4/2 a2 \divisioMinima
