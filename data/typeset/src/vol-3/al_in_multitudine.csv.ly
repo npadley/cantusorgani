@@ -37,17 +37,16 @@ global = {
 chantText = \lyricmode {
 Al -- _ le -- lú -- ia, 
 \set stanza = " * " al -- _ le -- lú -- ia. 
-_ _ _ _ _ _ _ _ _ ℣. 
-In mul -- ti -- tú -- di -- ne pres -- by -- te -- ró -- _ _ rum pru -- dén -- ti -- um _ sta, 
+_ _ _ _ _ _ _ _ _ _
+\set stanza = "℣. " 
+In mul -- ti -- tú -- di -- ne pres -- by -- te -- ró -- _ rum pru -- dén -- ti -- um _ sta, 
 et sa -- pi -- én -- ti -- æ il -- ló -- _ rum ex cor -- de con -- jún -- ge -- re: 
-ut om -- nem nar -- ra -- ti -- ó -- nem De -- _ _ i 
+ut om -- nem nar -- ra -- ti -- ó -- nem De -- _ i 
 pos -- _ sis 
 \set stanza = " * " au -- dí -- re. 
-_ _ _ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
- % The word slots count a tied slur group as its own group.
- \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   f'4 ( f'4 c'4.) f'4 ( g'4 a'\prall bes'4) g'4 ( f'4) g'4 ( ees'4 f'4) f'4 \divisioMinima
   f'4 ( f'4 c'4.) f'4 ( g'4 a'\prall bes'4) g'4 ( f'4) g'4 ( ees'4 f'4) f'4 \divisioMaior
  f'4 ( a'4) c''4 ( c''4 bes'4 a'4 g'4.) bes'4 ( f'4) g'4 ( d'4) ees'4 ( d'4 c'4) \divisioMinima

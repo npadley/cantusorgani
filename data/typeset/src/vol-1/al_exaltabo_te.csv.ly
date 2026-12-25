@@ -37,18 +37,17 @@ global = {
 chantText = \lyricmode {
 Al -- le -- _ _ lú -- _ _ _ ia. 
 \set stanza = " * " 
-_ _ _ _ _ _ _ _ _ _ _ _ _ ℣ 
+_ _ _ _ _ _ _ _ _ _ _ _
+\set stanza = "℣. " 
 Ex -- al -- tá -- bo te, De -- us me -- us _ _ Rex, 
-et be -- ne -- dí -- _ _ cam nó -- mi -- _ _ _ _ _ _ ni san -- cto tu -- o Je -- _ _ _ _ su, 
+et be -- ne -- dí -- _ cam nó -- mi -- _ _ _ _ _ ni san -- cto tu -- o Je -- _ _ _ _ su, 
 in _ _ sǽ -- cu -- _ lum 
 et in _ _ sǽ -- _ _ cu -- lum 
 \set stanza = " * " 
-sǽ -- _ _ _ _ _ _ _ _ _ _ _ _ cu -- _ li. }
+sǽ -- _ _ _ _ _ _ _ _ _ _ _ cu -- li. }
 
 chantMusic = {
- % The word slots count a tied slur group as its own group.
- \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
-\tieDown   d'4 d'4 ( fis'4) a'4 ( a'4 gis'4) a'4 ( gis'4 fis'4) e'4 a'4 ( a'4) ~ a'4 ( gis'4 fis'4) gis'4 ( a'4 b'4) a'4 ( b'4 a'4 gis'4 fis'4) \divisioMaior
+\tieDown   d'4 d'4 ( fis'4) a'4 ( a'4 gis'4) a'4 ( gis'4 fis'4) e'4 a'4 ( a'4) a'4 ( gis'4 fis'4) gis'4 ( a'4 b'4) a'4 ( b'4 a'4 gis'4 fis'4) \divisioMaior
  a'4 ( gis'4 a'4) fis'4 ( b'4 a'4 b'4. ) \forceBreak
 a'4 ( cis''4 b'4) cis''4 ( b'4 a'4) ~ a'4 ( gis'4 fis'4 e'4) a'4. \divisioMinima
  fis'4 ( d'4) fis'4 ( e'4) a'4. b'4 ( a'4) ~ a'4 ( gis'4 fis'4) ~ fis'4 ( e'4) \divisioMinima
@@ -58,12 +57,12 @@ a'4 ( cis''4 b'4) cis''4 ( b'4 a'4) ~ a'4 ( gis'4 fis'4 e'4) a'4. \divisioMinima
  a'4 b'4 a'4 b'4 ( gis'4) a'4 ( b'4 a'4 gis'4) a'4 ( gis'4 fis'4 gis'4) gis'4 ( fis'4) \divisioMaior
  fis'4 ( e'4) a'4 b'4 ( cis''4 ) \forceBreak
 cis''4 ( b'4 a'4) ~ a'4 ( gis'4 fis'4) b'4 ( cis''4 b'4 a'4) b'4 ( a'4) \divisioMinima
- fis'4 ( b'4 a'4 b'4) cis''4 ( b'4) ~ b'4 ( a'4) b'4 ( b'4) a'4 ( a'4) ~ a'4 ( gis'4 e'4) fis'4 ( e'4 ) \forceBreak
+ fis'4 ( b'4 a'4 b'4) cis''4 ( b'4) ~ b'4 ( a'4) b'4 ( b'4) a'4 ( a'4) a'4 ( gis'4 e'4) fis'4 ( e'4 ) \forceBreak
 fis'4 ( gis'\prall a'4 gis'4 fis'4 gis'4) gis'4 ( fis'4) fis'4 ( \once \tweak #'font-size #-4 gis' ) fis'4 fis'4 ( gis'4) fis'4 \divisioMinima
- fis'4 ( e'4) fis'4 a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( e'4) ~ e'4 ( d'4) d'4 ( e'4) \divisioMaior
+ fis'4 ( e'4) fis'4 a'4 ( a'4) a'4 ( fis'4) a'4 ( e'4) ~ e'4 ( d'4) d'4 ( e'4) \divisioMaior
  e'4 ( fis'4 e'4 ) \forceBreak
 fis'4 ( e'4 d'4) e'4 ( fis'4) a'4 a'4 b'4 ( b'4 a'4) a'4 \divisioMaior
- d'4 d'4 ( e'4) a'4 ( a'4 gis'4) a'4 ( gis'4 fis'4) e'4 a'4 ( a'4) ~ a'4 ( gis'4 fis'4) gis'4 ( a'4 b'4 ) \forceBreak
+ d'4 d'4 ( e'4) a'4 ( a'4 gis'4) a'4 ( gis'4 fis'4) e'4 a'4 ( a'4) a'4 ( gis'4 fis'4) gis'4 ( a'4 b'4 ) \forceBreak
 a'4 ( b'4 a'4 gis'4 fis'4) \divisioMaior
  a'4 ( gis'4 a'4) fis'4 ( b'4 a'4 b'4.) a'4 ( cis''4 b'4) cis''4 ( b'4 a'4) ~ a'4 ( gis'4 fis'4 e'4) a'4. \divisioMinima
  fis'4 ( d'4) fis'4 ( e'4) a'4. b'4 ( a'4) ~ a'4 ( gis'4 fis'4) ~ fis'4 ( e'4) \divisioMinima \forceBreak

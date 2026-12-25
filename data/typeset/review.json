@@ -15,10 +15,10 @@
    "file": "vol-1/al_vita_nostra.csv.ly",
    "status": "proposed",
    "target": "part:noh1-p104/alleluia:paschal",
-   "hash": "75b8e3e30aff2cce04720a19db72c920",
+   "hash": "0849acc6f2f2acd0f5f8122761e03b09",
    "melody": 0.672,
    "words": 0.478,
-   "incipit": "Al lelúia ℣ Vi ta nostra est abscón",
+   "incipit": "Allelúia Vita nostra est abscón dita cum Chri",
    "page": 110,
    "candidates": [
     {
@@ -204,10 +204,10 @@
    "file": "vol-2/al_venite_ad_me.csv.ly",
    "status": "proposed",
    "target": "part:dominica-viii-post-pentecosten/alleluia",
-   "hash": "d8035adb37402dcff4247a26d6f12756",
+   "hash": "a81b2923ef42ee8ba2261c625a17845d",
    "melody": 0.541,
    "words": 0.4,
-   "incipit": "Allelú ia ℣ Vení te ad me o",
+   "incipit": "Allelú ia Vení te ad me o mnes",
    "page": 139,
    "candidates": [
     {
@@ -378,25 +378,6 @@
    ]
   },
   {
-   "file": "vol-2/in_eduxit_eos.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 129:11: error: not a note name: l",
-   "excerpt": {
-    "first": 126,
-    "line": 129,
-    "lines": [
-     "b,4 g,2 b,2 ~ b,2 ~ b,4 ~ b,4 r2 cis'2*3/2 b2*3/2 ~ b2*3/2 ~ \\divisioMinima",
-     "b2 fis2 ~ fis2*3/2 b2 ~ b4 \\divisioMaxima",
-     "d2 cis2 b,l2*4/2 b,2 ~ b,4 \\divisioMinima",
-     "cis2 ~ cis2*3/2 d2*3/2 \\divisioMaxima",
-     "cis2 ~ cis2 b,2*5/2 ~ b,2 ~ b,2 ~ b,4 ~ b,4 \\finalis",
-     "}",
-     ""
-    ]
-   }
-  },
-  {
    "file": "vol-2/in_exaudivit.csv.ly",
    "status": "proposed",
    "target": "part:dominica-xxi-post-pentecosten/introit",
@@ -427,63 +408,6 @@
      "words": 0.596
     }
    ]
-  },
-  {
-   "file": "vol-2/in_omnia_quae_fecisti.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 130:47: error: badly placed octave marks",
-   "excerpt": {
-    "first": 127,
-    "line": 130,
-    "lines": [
-     "g2 ~ g2*4/2 ~ g2*3/2 d2*3/2 ~ d4 ~ \\divisioMinima",
-     "d4 ees2*3/2 d2*3/2 c2*4/2 g,2 \\divisioMaxima",
-     "r4 bes,2*5/2 ~ bes,2*4/2 c2*3/2 bes,2*4/2 bes,'2*3/2 d2*3/2 ~ d2 c2 bes,2*5/2 ~ bes,4 c2*6/2 f2*3/2 d2*5/2 f2*4/2 bes2*3/2 g2 a4 \\divisioMinima",
-     "g2*4/2 ees2*3/2 d2 c2*3/2 ~ c4 \\divisioMaxima",
-     "a,2 g,2*3/4 ~ g,2*4/2 a,2*3/2 g,4 ~ \\divisioMinima",
-     "g,4 ~ g,2*6/2 c2*5/2 d2*3/2 bes,2*4/2 ees2*3/2 \\divisioMinima",
-     "c2*6/2 d4 ~ d2*4/2 bes,2*3/2 g,2*4/2 ~ g,2*3/2 ~ g,2*4/2 ~ g,2 \\finalis"
-    ]
-   }
-  },
-  {
-   "file": "vol-2/in_protector_noster.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 90:30: error: undefined character or shorthand: ;",
-   "excerpt": {
-    "first": 87,
-    "line": 90,
-    "lines": [
-     "e'4 d'4 ~ d'2*4/2 b2*5/2 ~ b2 ~ \\divisioMaior",
-     "b2*4/2 d'2*3/2 ~ d'2*3/2 ~ d'2*3/2 ~ d'2*6/2 ~ d'2 c'2 d'2 \\finalis",
-     "fis'2 e'2 <fis' e'>2*4/2 <fis; d;>2*6/2 fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 ~ \\divisioMaxima",
-     "fis'2 e'2 ~ e'2*3/2 d'2*3/2 ~ d'2*3/2 ~ d'2 ~ \\divisioMinima",
-     "d'4 fis'2 e'2 ~ e'2*3/2 c'4 fis'2 e'2*3/2 <fis' e'>2*3/2 fis'2*5/2 ~ fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 ~ \\divisioMaxima",
-     "fis'2 e'2 ~ e'2*4/2 d'2*3/2 \\divisioMinima",
-     "cis'2 e'2*3/2 ~ e'2 d'4 \\divisioMaxima"
-    ]
-   }
-  },
-  {
-   "file": "vol-2/in_vocem_jucunditatis.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 142:1: error: syntax error, unexpected '\\''",
-   "excerpt": {
-    "first": 139,
-    "line": 142,
-    "lines": [
-     "b2 a2*3/2 ~ a2 ~ a2*3/2 \\divisioMaxima",
-     "e2 a2*6/2 ~ a2*3/2 \\divisioMinima",
-     "'a4 d2 ~ d2 a2*3/2 \\divisioMaxima",
-     "e2 ~ e2*6/2 d2*3/2 e2*3/2 ~ e4 a,2 \\finalis",
-     "}",
-     "",
-     "voiceLines = {"
-    ]
-   }
   },
   {
    "file": "vol-2/of_confitebor_domino.csv.ly",
@@ -548,44 +472,6 @@
      "words": 0.289
     }
    ]
-  },
-  {
-   "file": "vol-2/of_meditabor_cum_alleluia.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 73:12: error: syntax error, unexpected '\\''",
-   "excerpt": {
-    "first": 70,
-    "line": 73,
-    "lines": [
-     "c'2 d'2*3/2 ees'2*4/2 ~ ees'2 c'2*3/2 ~ c'4 \\divisioMaior",
-     "f'2*3/2 g'2*3/2 d'2 ~ d'2*3/4 g'2 ees'2 f'2 ees'2*4/2 ~ \\divisioMinima",
-     "ees'2*3/2 1'4 d'2*4/2 ~ d'2 f'2*3/2 ees'2 ~ ees'2*3/2 d'4 \\divisioMaior",
-     "c'2*3/2 d'2*3/2 f'2*11/4 ~ f'2 ees'2 d'2 c'2 ~ c'2*3/2 bes4 \\finalis",
-     "}",
-     "",
-     "tenorMusic = {"
-    ]
-   }
-  },
-  {
-   "file": "vol-2/of_oravi_deum.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 117:18: error: not a note name: df",
-   "excerpt": {
-    "first": 114,
-    "line": 117,
-    "lines": [
-     "c4 e2 d2*3/2 ~ d2 c2*3/2 ~ c2*3/2 ~ c2*4/2 ~ c2*4/2 g,2*3/2 ~ g,4 \\divisioMaxima",
-     "r2 c2*4/2 e2 d2*3/2 bes,2*3/2 c2*3/4 ~ \\divisioMaior",
-     "c2*5/2 f2 e2*3/2 df2 a,2 ~ a,2 c2 \\divisioMinima",
-     "e2 a2*4/2 f2*3/2 d2*4/2 a,2*3/2 c2 \\divisioMinima",
-     "e2*3/2 ~ e2 ~ e2*3/4 d2 ~ d2*3/2 b,2 ~ \\divisioMaior",
-     "b,4 d2*3/2 ~ d2*7/4 a,2 ~ a,2*4/2 e2*9/4 ~ e2 ~ e2*7/4 d2*3/2 a,2*4/2 ~ a,2*3/2 ~ a,2 ~ a,2*3/2 ~ a,4 \\finalis",
-     "}"
-    ]
-   }
   },
   {
    "file": "vol-2/se_lauda_sion.csv.ly",
@@ -674,10 +560,10 @@
    "file": "vol-3/al_habet_in_vestimento.csv.ly",
    "status": "proposed",
    "target": "part:s-barnab-apostoli/alleluia",
-   "hash": "b01182f3413dd7cdae0b23bb28d8c2ba",
+   "hash": "edb5830e6e20e9dd2e506cd98296bab8",
    "melody": 0.518,
    "words": 0.27,
-   "incipit": "Alle lúia ℣ Ha bet in vestimén to",
+   "incipit": "Alle lúia Ha bet in vestimén to et",
    "page": 421,
    "candidates": [
     {
@@ -1067,25 +953,6 @@
    }
   },
   {
-   "file": "vol-3/of_lauda_jerusalem.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 104:1: error: not a note name: y",
-   "excerpt": {
-    "first": 101,
-    "line": 104,
-    "lines": [
-     "f2 ~ f2*3/2 d2*3/2 ~ d2*4/2 ~ d2*7/4 ~ d2*4/2 ~ d2*3/2 ~ \\divisioMinima",
-     "d2*4/2 c2*7/4 bes,2*4/2 ~ bes,4 g,2*4/2 ~ g,2*3/2 \\finalis",
-     "y2*0/2 d2 ~ d2*3/4 g2*4/2 ~ g2 ~ g2*3/2 g,2*3/2 \\finalis",
-     "}",
-     "",
-     "voiceLines = {",
-     "\\voiceLineStyle"
-    ]
-   }
-  },
-  {
    "file": "vol-3/of_venite_filii.csv.ly",
    "status": "proposed",
    "target": "part:s-joannis-bosco-confessoris/offertory",
@@ -1116,25 +983,6 @@
      "words": 0.317
     }
    ]
-  },
-  {
-   "file": "vol-3/re_obtulerunt.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 106:4: error: not a note name: t",
-   "excerpt": {
-    "first": 103,
-    "line": 106,
-    "lines": [
-     "b2 cis'2 d'2*4/2 ~ \\divisioMinima",
-     "d'4 ~ d'2*4/2 cis'2*3/2 b2 a2 ~ a4 ~ a2*3/2 ~ \\divisioMaior",
-     "a4 t4 cis'2 d'2 cis'2 r2*7/2 \\divisioMaxima",
-     "b4 ~ b2*3/2 a2 gis2 fis2 ~ fis2 ~ \\divisioMaior",
-     "fis4 gis2*3/2 a2*6/2 ~ a4 ~ a2 ~ a2*3/2 b2*4/2 a4 gis4 \\finalis",
-     "a2 \\finalis",
-     "r2 b2*3/2 cis'2 ~ cis'2*4/2 ~ cis'2 b4 ~ b2*4/2 a2 ~ \\divisioMaxima"
-    ]
-   }
   },
   {
    "file": "vol-3/tr_bonum_est_confiteri.csv.ly",
@@ -1169,25 +1017,6 @@
    ]
   },
   {
-   "file": "vol-3/tr_christo_igitur.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 141:4: error: not a note name: h",
-   "excerpt": {
-    "first": 138,
-    "line": 141,
-    "lines": [
-     "c2*5/2 d2 ees2*7/4 d2*4/2 c2 d2*3/2 ~ \\divisioMaior",
-     "d4 ~ d2 ees2 f2 g2*3/2 ~ g4 ~ \\divisioMinima",
-     "g4 h2*3/2 g2*3/2 a2 bes2*3/2 ~ bes2*3/2 a2*3/2 ~ \\divisioMaxima",
-     "a2 g2*3/2 ~ g2*3/2 ~ \\divisioMinima",
-     "g2*3/2 a2 bes2*4/2 ~ bes2*3/2 ~ bes2*3/2 ~ \\divisioMaior",
-     "bes2 ~ bes2*3/2 ~ bes2*3/2 a2 g2 ~ g2*3/2 ~ g2 ~ g2 ~ g4 \\finalis",
-     "r2*3/2 a2*4/2 g2*4/2 ~ g2 ~ g2 ~ g2*5/2 ~ g2 \\divisioMaior"
-    ]
-   }
-  },
-  {
    "file": "vol-3/tr_contristatus_sum.csv.ly",
    "status": "proposed",
    "target": "part:s-joannis-leonardi-confessoris/tract",
@@ -1201,25 +1030,6 @@
      "words": null
     }
    ]
-  },
-  {
-   "file": "vol-3/tr_non_judicavi.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 118:1: error: not a note name: besb",
-   "excerpt": {
-    "first": 115,
-    "line": 118,
-    "lines": [
-     "bes4 d'2 bes2*3/2 ~ bes4 ~ bes2*4/2 ~ bes2*4/2 c'2 bes4 \\finalis",
-     "r2 d'2 c'2*3/2 bes2*4/2 a2*6/2 c'2 ~ c'2*5/2 bes2 \\divisioMinima",
-     "besb2 bes2 ~ bes2*4/2 ~ bes2*3/2 a2 ~ a2 bes2 ~ bes2*3/2 c'2*3/2 ~ c'2*3/2 \\divisioMaior",
-     "bes2 a2*3/2 bes2 c'2*3/4 bes2*3/2 ~ bes2*7/4 ~ bes2*4/2 ~ bes2*4/2 ~ bes2 a2*3/2 ~ \\divisioMaxima",
-     "a4 c'2*3/2 ~ c'2*3/2 bes2 c'2*4/2 ~ c'2 ~ c'2*7/4 d'2*3/2 \\divisioMaior",
-     "c'2 bes2*4/2 ~ bes4 ~ bes2*4/2 ~ bes2 c'2*4/2 a2 \\divisioMinima",
-     "bes4 a2*4/2 g2*7/4 a2*3/2 bes2*3/2 ~ bes4 ~ bes2 ~ bes2*3/2 ~ bes2 \\divisioMinima"
-    ]
-   }
   },
   {
    "file": "vol-5/ad-libitum/agnus_dei_ad_libitum_II.ly",

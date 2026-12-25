@@ -40,7 +40,7 @@ Me -- di -- tá -- _ _ bor
 quæ di -- lé -- xi val -- de: 
 et le -- vá -- bo _ ma -- _ nus me -- as _ _ _ _ ad man -- dá -- ta tu -- _ a, 
 quæ di -- lé -- _ _ _ _ _ _ _ xi, _ _ 
-al -- le -- _ _ _ _ _ lú -- ia. }
+al -- le -- _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -50,8 +50,8 @@ chantMusic = {
 
  bes'4 ( a'4) bes'4 bes'4 ( d''4 c''4) bes'4 ( d''4 c''4) bes'4 ( a'4 \once \tweak #'font-size #-4 g' ) g'4 \divisioMaxima
  f'4 g'4 bes'4 ( bes'4 c''4) bes'4 ~ bes'4 ( bes'4 bes'4) \divisioMinima
- g'4 ( bes'4) ~ bes'4 ( bes'4 bes'4 \forceBreak
-) f'4 ( g'4) g'4 ( bes'4) bes'4 ( bes'4 bes'4) c''4 ( bes'4) c''4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( g'4 f'4 g'4) \divisioMinima
+ g'4 ( bes'4) ~ bes'4 ( bes'4 bes'4) \forceBreak
+ f'4 ( g'4) g'4 ( bes'4) bes'4 ( bes'4 bes'4) c''4 ( bes'4) c''4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( g'4 f'4 g'4) \divisioMinima
  f'4 g'4 bes'4 ( c''4 bes'4) bes'4 ( c''4 a'4 bes'4) g'4 ( a'4 g'4) ~ g'4 ( f'4) f'4 \divisioMaior \forceBreak
 
  bes'4 ( a'4) bes'4 bes'4 ( d''4 c''4 bes'4) ~ bes'4 ( g'4.) c''4 ( bes'4) c''4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( g'4 f'4 ees'4) \divisioMinima
@@ -69,7 +69,7 @@ d'2 ~ d'2*4/2 ees'2*3/2 \divisioMinima
 d'2 ~ d'2*3/2 c'2 bes2 d'2*3/2 g'2 f'2 ees'2 d'2*4/2 \divisioMinima
 c'2 d'2*3/2 ees'2*4/2 ~ ees'2 c'2*3/2 ~ c'4 \divisioMaior
 f'2*3/2 g'2*3/2 d'2 ~ d'2*3/4 g'2 ees'2 f'2 ees'2*4/2 ~ \divisioMinima
-ees'2*3/2 1'4 d'2*4/2 ~ d'2 f'2*3/2 ees'2 ~ ees'2*3/2 d'4 \divisioMaior
+ees'2*3/2 ~ ees'4 d'2*4/2 ~ d'2 f'2*3/2 ees'2 ~ ees'2*3/2 d'4 \divisioMaior
 c'2*3/2 d'2*3/2 f'2*11/4 ~ f'2 ees'2 d'2 c'2 ~ c'2*3/2 bes4 \finalis
 }
 

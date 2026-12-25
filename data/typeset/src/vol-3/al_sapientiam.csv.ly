@@ -36,13 +36,14 @@ global = {
 
 chantText = \lyricmode {
 Al -- le -- lú -- _ ia, 
-\set stanza = " * " al -- le -- lú -- _ ia. _ _ _ 
-_ _ _ _ _ _ ℣. 
-Sa -- pi -- én -- ti -- am _ _ _ _ _ _ _ _ _ i -- psó -- _ rum 
-nar -- _ _ _ rent pó -- _ _ _ pu -- li, 
-et lau -- _ _ _ dem _ e -- ó -- rum _ _ _ nún -- _ _ _ ti -- et 
+\set stanza = " * " al -- le -- lú -- _ ia. _ _ _ _ _ _ 
+_ _ _ _ _ _
+\set stanza = "℣. " 
+Sa -- pi -- én -- ti -- am _ _ _ _ _ _ _ _ _ i -- psó -- _ _ rum 
+nar -- _ _ rent pó -- _ _ _ pu -- li, 
+et lau -- _ _ dem e -- ó -- rum _ _ nún -- _ _ _ ti -- et 
 \set stanza = " * " 
-Ec -- clé -- _ si -- a. _ _ _ 
+Ec -- clé -- _ si -- a. _ _ _ _ _ _ 
 _ _ _ _ _ _ }
 
 chantMusic = {
@@ -50,17 +51,17 @@ chantMusic = {
   ees'4 f'4 g'4 ( f'4)  c''4 ( des''4) c''4 \divisioMinima
  bes'4 ( c''4 bes'4 aes'4) c''4. aes'4 ( bes'4 aes'4 g'4) bes'4 ( aes'4 g'4 f'4) \divisioMaior
  ees'4 ( g'4) bes'4 ( bes'4 g'4 aes'4.) f'4 ( g'4 f'4 ees'4) \divisioMinima
- ees'4 aes'4 ( aes'4) g'4 ( bes'4) c''4 ( aes'4 g'4 ees'4 g'\prall aes'4 f'4) \finalis
+ ees'4 aes'4 ( aes'4) g'4 ( bes'4) c''4 ( aes'4 g'4 ees'4) g'\prall ( aes'4 f'4) \finalis
  ees'4 f'4 f'4 ( c''4) c''4 c''4 ees''4 ( c''4 bes'4) c''4 ( bes'4 g'4) aes'4 ( bes'4) \divisioMinima
   g'4 ( bes'4) des''4 ( c''4 bes'4) c''4 ( aes'4 f'4 g'4) \divisioMinima
- bes'4 ( c''4 aes'4 g'4.) bes'4 ( c''4 aes'4) ~ aes'4 ( aes'4 f'4 aes'4 g'4 f'4)  aes'4 ( bes'\prall c''4 des''4) c''4 ( bes'4 aes'4 bes'\prall c''4 bes'4 aes'4) bes'4 ( c''4) bes'4 \divisioMaior
+ bes'4 ( c''4 aes'4 g'4.) bes'4 ( c''4 aes'4) aes'4 ( aes'4 f'4 aes'4 g'4 f'4)  aes'4 ( bes'\prall c''4 des''4) c''4 ( bes'4 aes'4) bes'\prall ( c''4 bes'4 aes'4) bes'4 ( c''4) bes'4 \divisioMaior
  aes'4 ( c''4) ~ c''4 ( bes'4) c''4 ( bes'4 aes'4) bes'4 ( aes'4 g'4) f'4 f'4 ( aes'4 g'4 aes'4.) g'4 ( aes'4) c''4 ( bes'4 g'4) aes'4 ( f'4) ees'4 ( f'4) f'4 \divisioMaxima
- ees'4 ( f'4) f'4 ( aes'4) ~ aes'4 ( f'4) aes'4 ( g'4 f'4) ~ f'4 ( g'4 aes'4 bes'4) bes'4 ( c''4) ~ c''4 ( bes'4) bes'4 bes'4 ( aes'4) aes'4 ( c''4) ~ c''4 ( bes'4) c''4 ( bes'4 aes'4) bes'4 ( aes'4 g'4) \divisioMinima
+ ees'4 ( f'4) f'4 ( aes'4) ~ aes'4 ( f'4) aes'4 ( g'4 f'4) f'4 ( g'4 aes'4 bes'4) bes'4 ( c''4) ~ c''4 ( bes'4) bes'4 bes'4 ( aes'4) aes'4 ( c''4) ~ c''4 ( bes'4) c''4 ( bes'4 aes'4) bes'4 ( aes'4 g'4) \divisioMinima
  f'4 ( aes'4 g'4 aes'4.) g'4 ( aes'4) c''4 ( bes'4 g'4) aes'4 ( f'4) ees'4 ( f'4) f'4 \divisioMaior
- ees'4 ( f'4) aes'4 ( g'4)  c''4 ( des''4) c''4 c''4 \divisioMinima
+ ees'4 ( f'4) g'4 ( f'4)  c''4 ( des''4) c''4 c''4 \divisioMinima
  bes'4 ( c''4 bes'4 aes'4) c''4. aes'4 ( bes'4 aes'4 g'4) bes'4 ( aes'4 g'4 f'4) \divisioMaior
  ees'4 ( g'4) bes'4 ( bes'4 g'4 aes'4.) f'4 ( g'4 f'4 ees'4) \divisioMinima
- ees'4 aes'4 ( aes'4) g'4 ( bes'4) c''4 ( aes'4 g'4 ees'4 g'\prall aes'4 f'4) \finalis
+ ees'4 aes'4 ( aes'4) g'4 ( bes'4) c''4 ( aes'4 g'4 ees'4) g'\prall ( aes'4 f'4) \finalis
 
 }
 

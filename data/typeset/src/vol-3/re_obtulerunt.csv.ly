@@ -41,7 +41,9 @@ par _ _ túr -- tu -- _ rum,
 aut du -- os pul -- _ los co -- _ lum _ bá -- rum: 
 \set stanza = " * " 
 Sic -- ut scri -- ptum est _ _ _ 
-in le -- ge _ _ Dó -- mi -- _ ni. ℣. 
+in le -- ge _ _ Dó -- mi -- _ ni. 
+\set stanza = "℣. "
+
 Post -- quam au -- _ tem im -- plé -- ti sunt di -- es pur -- ga -- ti -- ó -- nis Ma -- rí -- æ, 
 se -- cún -- dum le -- gem Mó -- y -- si, 
 tu -- lé -- runt Je -- sum in Je -- rú -- sa -- lem, 
@@ -65,7 +67,7 @@ chantMusic = {
  a'4 b'4 ( cis''4) b'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 ( b'4) a'4 \divisioMaior
  a'4 a'4 a'4 ( gis'4) a'4 ( b'4) gis'4 ( a'4) fis'4 fis'4 ( gis'\prall a'4 gis'4) gis'4 ( fis'4) \divisioMaxima
  fis'4 e'4 ( fis'4) fis'4 fis'4 fis'4 fis'4 e'4 fis'4 ( gis'4) fis'4 fis'4 \divisioMaior
- fis'4 fis'4 fis'4 fis'4 fis'4 ( gis'\prall a'4 gis'4 fis'4 e'4) fis'4 a'4 ( gis'4) a'4 ( b'4 a'4) a'4 ( gis'4 fis'4 gis'4) fis'4 e'4 \finalis
+ fis'4 fis'4 fis'4 fis'4 fis'4 ( gis'\prall a'4 gis'4 fis'4 e'4) fis'4 a'4 ( gis'4) a'4 ( b'4 a'4) a'4 ( gis'4 fis'4 gis'4) fis'4 ( e'4) \finalis
  e'4 fis'4 \finalis
  e'4 ( fis'4) a'4 ( a'4 b'4) a'4 a'4 a'4 ( gis'4) a'4 ( b'4) gis'4 ( a'4) fis'4 fis'4 ( gis'\prall a'4 gis'4) gis'4 ( fis'4) \divisioMaxima
  fis'4 e'4 ( fis'4) fis'4 ( gis'\prall a'4 gis'4 fis'4 e'4) fis'4 a'4 ( gis'4) a'4 ( b'4 a'4) a'4 ( gis'4 fis'4 gis'4) fis'4 ( e'4) \finalis
@@ -102,7 +104,7 @@ a2 ~ a2 ~ a2*3/2 gis2 fis2*3/4 ~ fis2*4/2 ~ fis2*3/2 gis2 \divisioMaior
 fis4 ~ fis2 b2 a2*3/2 gis2 fis2 ~ fis4 b2 cis'2*4/2 b4 a4 \finalis
 b2 cis'2 d'2*4/2 ~ \divisioMinima
 d'4 ~ d'2*4/2 cis'2*3/2 b2 a2 ~ a4 ~ a2*3/2 ~ \divisioMaior
-a4 t4 cis'2 d'2 cis'2 r2*7/2 \divisioMaxima
+a4 b4 cis'2 d'2 cis'2 r2*7/2 \divisioMaxima
 b4 ~ b2*3/2 a2 gis2 fis2 ~ fis2 ~ \divisioMaior
 fis4 gis2*3/2 a2*6/2 ~ a4 ~ a2 ~ a2*3/2 b2*4/2 a4 gis4 \finalis
 a2 \finalis
