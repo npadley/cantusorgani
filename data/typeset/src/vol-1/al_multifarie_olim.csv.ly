@@ -45,7 +45,7 @@ no -- vís -- si -- me di -- é -- _ _ bus i -- _ _ stis
 lo -- cú -- tus est no -- _ _ _ _ _ _ bis 
 in Fí -- li -- o _ _ _ 
 \set stanza = " * " su -- _ _ o. _ _ 
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   d'4 ( e'4) d'4. c'4 ( e'4) g'4 ( d'4) e'4 ( d'4) c'4 ( e'4) g'4 ( fis'4 e'4) a'4 ( b'4) a'4 \divisioMinima
