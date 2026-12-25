@@ -41,7 +41,7 @@ sic -- ut mons Si -- on: _ _ _ _ _ _ _ _
 non com -- mo -- vé -- _ _ _ _ _ bi -- tur in æ -- tér -- _ _ num, _ _ _ _ _ 
 qui há -- bi -- tat _ in Je -- rú -- _ sa -- lem. _ _ _ 
 \set stanza = "℣. " 
-Mon -- _ _ _ _ _ _ _ _ _ tes _ 
+Mon -- _ _ _ _ _ _ _ _ _ _ tes _ 
 in cir -- cú -- i -- tu e -- _ _ jus _ _ _ _ _ 
 et Dó -- mi -- nus _ _ _ _ 
 in cir -- cú -- _ i -- tu pó -- pu -- li su -- i, _ _ _ _ _ _ _ 

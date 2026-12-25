@@ -35,15 +35,15 @@ global = {
 }
 
 chantText = \lyricmode {
-Dó -- mi -- ne _ _ _ _ _ _ _ 
+Dó -- mi -- ne _ _ _ _ _ _ _ _ 
 \set stanza = " * " De -- us vir -- tú -- _ tum, 
 con -- vér -- te _ nos: _ _ _ _ _ _ _ _ 
 et o -- stén -- de fá -- _ ci -- em tu -- am, 
 et sal -- vi é -- _ ri -- mus: _ _ _ 
 so -- net _ vox tu -- a _ 
-in _ áu -- ri -- bus me -- _ _ _ _ _ _ _ _ is. _ 
+in _ áu -- ri -- bus me -- _ _ _ _ _ _ _ _ _ _ is. _ 
 \set stanza = "℣. " 
-Vox _ e -- nim tu -- a dul -- _ _ _ cis, 
+Vox e -- nim tu -- a dul -- _ _ _ cis, 
 et fá -- ci -- es tu -- a _ _ _ _ _ _ 
 de -- có -- ra _ ni -- mis. _ _ _ 
 \set stanza = "℣. " 
@@ -70,7 +70,7 @@ g'4 ( f'4) bes'4 ( bes'4 g'4) bes'4 ( f'4) ~ f'4 ( ees'4) \divisioMaxima
  bes'4. c''4 ( d''4 a'4) bes'4 ( c''4 a'4) bes'4 ( g'4) ~ g'4 ( f'4)  g'4 ( aes'4 f'4 ees'4) \divisioMinima
   g'4 bes'4 ( g'4 ) \forceBreak
 a'4 ( f'4) f'4 g'4 ( g'4 f'4) \finalis
- f'4 g'\prall ( a'4) bes'4 bes'4 bes'4 a'4 ( bes'4) bes'4 bes'4 ( c''4 bes'4 f'4) g'4 ( f'4) g'4 ( a'\prall bes'4 a'4 g'4) a'4 ( bes'4 g'4 ) \forceBreak
+ f'4 ( g'\prall a'4 bes'4) bes'4 bes'4 a'4 ( bes'4) bes'4 bes'4 ( c''4 bes'4 f'4) g'4 ( f'4) g'4 ( a'\prall bes'4 a'4 g'4) a'4 ( bes'4 g'4 ) \forceBreak
 g'4 ( f'4) \divisioMaxima
  f'4 ( g'4 f'4) ees'4 ( f'4) f'4 f'4 ( bes'4) bes'4 bes'4 ( bes'4) ~ bes'4 ( c''4 g'4) ~ g'4 ( f'4) g'4 ( f'4) bes'4 ( bes'4 g'4) bes'4 ( f'4) ~ f'4 ( ees'4) \divisioMaior
  f'4 ( g'4) ees'4 ( f'4 ) \forceBreak

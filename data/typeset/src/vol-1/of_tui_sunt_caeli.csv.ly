@@ -40,7 +40,7 @@ Tu -- i sunt
 et tu -- a est _ _ ter -- _ ra: 
 or -- bem ter -- _ rá -- _ rum, 
 et ple -- ni -- tú -- di -- nem e -- _ _ _ _ _ jus tu fun -- dá -- sti: 
-ju -- stí -- _ _ _ ti -- a et _ ju -- dí -- _ _ ci -- um 
+ju -- stí -- _ _ _ ti -- a et ju -- dí -- _ _ ci -- um 
 præ -- pa -- rá -- ti -- o _ se -- _ _ _ dis _ _ _ tu -- æ. }
 
 chantMusic = {

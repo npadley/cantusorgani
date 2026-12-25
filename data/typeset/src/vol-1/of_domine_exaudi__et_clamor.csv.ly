@@ -40,7 +40,7 @@ Do -- mi -- ne,
 et cla -- mor _ me -- _ _ _ _ us 
 ad te _ per -- vé -- ni -- at: 
 ne a -- vér -- _ _ tas fá -- _ _ _ ci -- em tu -- _ am 
-a me. _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ }
+a me. _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

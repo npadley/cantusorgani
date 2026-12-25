@@ -45,10 +45,10 @@ In -- trá -- te in con -- spé -- ctu e -- _ _ jus,
 in ex -- sul -- ta -- ti -- _ ó -- ne. _ _ _ 
 \set stanza = "℣. " 
 Sci -- tó -- te quod _ Dó -- mi -- nus _ 
-i -- _ _ pse est De -- _ _ _ _ _ us. _ 
+i -- _ _ pse est De -- _ _ _ _ _ _ us. _ 
 \set stanza = "℣. " 
 I -- pse fe -- _ cit nos, 
-et _ non i -- pse nos: _ _ _ _ _ _ _ _ _ 
+et _ non i -- pse nos: _ _ _ _ _ _ _ _ _ _ 
 nos au -- tem pó -- _ pu -- lus _ e -- jus, _ _ _ 
 et o -- ves pá -- _ scu -- æ 
 \set stanza = " * " e -- jus. _ _ _ _ _ _ _ _ _ _ _ }
@@ -62,7 +62,7 @@ chantMusic = {
  f'4 g'4 ( ees'4 f'4) f'4 ( g'4) bes'4 ( a'4) bes'4 g'4 ( a'\prall bes'4) a'4 ( bes'4 g'4) ~ g'4 ( f'4) \divisioMaior \forceBreak
 
   ees'4 ( g'4) aes'4 ( g'4) aes'4 ( \once \tweak #'font-size #-4 f' ) bes'4 bes'4. a'4 ( bes'4 f'4.)  bes'4 ( bes'4 g'4 f'4) g'4 ( aes'4 f'4 ees'4) \divisioMinima
-  g'4 ( bes'4) g'4 ( a'4) f'4 ( ees'4) f'4 f'4 g'4 ( g'4 f'4) \finalis \forceBreak
+  g'4 bes'4 ( g'4) a'4 ( f'4) ees'4 ( f'4) f'4 g'4 ( g'4 f'4) \finalis \forceBreak
 
  f'4 f'4 ( g'\prall a'4 bes'4) bes'4 bes'4 bes'4 bes'4 ( bes'4 a'4) f'4 g'4 ( f'4) g'4 ( a'\prall bes'4 a'4 g'4) a'4 ( bes'4 g'4) g'4 ( f'4) \divisioMaior
  ees'4 ees'4 ( g'4 bes'4 ) \forceBreak

@@ -39,7 +39,7 @@ Lau -- dá -- _ te _
 \set stanza = " * " Dó -- _ mi -- num _ _ 
 o -- mnes gen -- tes: _ _ _ _ _ _ 
 et col -- lau -- dá -- te _ e -- um _ _ _ 
-o -- _ _ mnes pó -- _ _ _ _ _ pu -- li. _ 
+o -- _ _ mnes pó -- _ _ _ _ _ _ pu -- li. _ 
 \set stanza = "℣. " 
 Quó -- ni -- am con -- fir -- má -- _ ta est su -- per nos _ _ _ 
 mi -- se -- ri -- cór -- di -- a e -- _ _ jus: _ _ _ _ _ 

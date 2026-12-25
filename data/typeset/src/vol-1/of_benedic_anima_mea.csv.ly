@@ -39,7 +39,7 @@ Bé -- ne -- dic
 \set stanza = " * " á -- ni -- ma me -- a Dó -- mi -- no, 
 et no -- li ob -- _ li -- ví -- sci o -- mnes re -- tri -- bu -- ti -- ó -- nes _ e -- jus: 
 et re -- no -- vá -- bi -- tur, sic -- ut á -- _ _ qui -- læ, 
-ju -- vén -- _ _ _ _ _ _ _ _ _ tus _ tu -- a. }
+ju -- vén -- _ _ _ _ _ _ _ _ _ _ tus _ tu -- a. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

@@ -39,8 +39,8 @@ A -- ni -- ma
 \set stanza = " * " no -- _ _ _ _ _ _ _ stra, 
 sic -- ut pas -- _ ser, e -- ré -- _ pta est _ 
 de lá -- que -- o _ ve -- nán -- ti -- um: 
-lá -- que -- _ us con -- trí -- tus _ est, 
-et _ _ nos _ li -- be -- rá -- _ _ _ ti _ _ su -- mus. _ _ _ _ }
+lá -- que -- _ _ us con -- trí -- tus _ est, 
+et _ _ nos _ li -- be -- rá -- _ _ _ ti _ _ _ su -- mus. _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

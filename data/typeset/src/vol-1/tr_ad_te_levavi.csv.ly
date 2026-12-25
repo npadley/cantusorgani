@@ -38,19 +38,19 @@ chantText = \lyricmode {
 Ad te le -- _ vá -- vi _ _ _ 
 \set stanza = " * " 
 ó -- _ cu -- los _ _ me -- os, 
-qui há -- _ bi -- tas in cœ -- _ _ _ _ _ _ _ _ _ _ _ _ _ lis. _ 
+qui há -- _ bi -- tas in cœ -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ lis. _ 
 \set stanza = "℣. " 
 Ec -- ce sic -- _ ut ó -- cu -- li ser -- vó -- rum 
-in má -- ni -- bus _ do -- mi -- nó -- _ _ rum su -- ó -- rum: _ _ _ _ _ 
+in má -- ni -- bus _ do -- mi -- nó -- _ _ rum su -- ó -- rum: _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Et sic -- _ ut ó -- cu -- li an -- cíl -- læ 
-in má -- ni -- bus _ dó -- _ _ mi -- næ su -- æ: _ _ _ _ _ 
+in má -- ni -- bus _ dó -- _ _ mi -- næ su -- æ: _ _ _ _ _ _ 
 \set stanza = "℣. " 
 I -- _ _ _ _ ta _ ó -- _ cu -- li _ _ no -- stri 
 ad Dó -- mi -- num De -- _ _ um no -- strum, _ _ _ _ _ _ _ _ 
 do -- nec mi -- _ se -- re -- á -- tur _ no -- stri. _ _ _ 
 \set stanza = "℣. " 
-Mi -- se -- ré -- re no -- _ bis Dó -- mi -- ne, _ _ _ _ _ _ _ _ 
+Mi -- se -- ré -- re no -- _ bis Dó -- mi -- ne, _ _ _ _ _ _ _ _ _ _ 
 mi -- _ se -- ré -- re 
 \set stanza = " * " no -- bis. _ _ _ _ _ _ _ _ _ _ _ }
 

@@ -41,7 +41,7 @@ læ -- ti -- fi -- cán -- tes cor -- _ da,
 et dul -- ci -- ó -- _ _ ra 
 su -- per mel et fa -- _ _ _ vum: 
 nam _ et ser -- vus tu -- us 
-cu -- stó -- _ di -- et _ _ e -- _ _ _ a. }
+cu -- stó -- _ di -- et _ _ e -- _ _ _ _ a. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

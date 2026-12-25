@@ -41,7 +41,7 @@ vel -- ut a -- _ quam, in cir -- cú -- i -- tu _ Je -- rú -- sa -- lem. _ _ _ 
 \set stanza = "℣. " 
 Et non e -- rat qui se -- _ _ _ _ _ _ _ _ pe -- lí -- _ _ _ _ ret. _ 
 \set stanza = "℣. " 
-Vín -- di -- ca, Dó -- _ mi -- _ ne, sán -- gui -- nem _ san -- ctó -- rum _ _ _ _ _ _ _ _ tu -- _ ó -- rum, _ _ _ 
+Vín -- di -- ca, Dó -- _ mi -- _ ne, sán -- gui -- nem _ san -- ctó -- rum _ _ _ _ _ _ _ _ _ tu -- _ ó -- rum, _ _ _ 
 qui ef -- fú -- _ sus est 
 \set stanza = " * " su -- per ter -- _ _ _ _ _ _ ram. _ _ _ _ }
 

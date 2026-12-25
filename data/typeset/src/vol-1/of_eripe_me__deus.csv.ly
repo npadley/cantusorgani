@@ -35,12 +35,12 @@ global = {
 }
 
 chantText = \lyricmode {
-E -- ri -- pe _ _ _ me 
+E -- ri -- pe _ _ _ _ me 
 \set stanza = " * " 
-de in -- i -- mí -- cis _ _ me -- _ _ is, _ _ 
-De -- _ _ us _ me -- us 
+de in -- i -- mí -- cis _ _ me -- _ is, _ _ 
+De -- _ _ us me -- us 
 et ab in -- sur -- gén -- _ _ _ _ _ _ _ _ _ ti -- bus _ _ in me _ _ _ 
-lí -- be -- ra _ _ me, Dó -- _ _ _ _ _ _ mi -- ne. }
+lí -- be -- ra _ me, Dó -- _ _ _ _ _ mi -- ne. }
 
 chantMusic = {
 \tieDown   d'4 ( e'4) d'4 e'4 ( d'4) e'4 g'4 ( g'4 fis'4) g'4 ( g'4 fis'4) g'4 ( a'\prall b'4 a'4 b'4) b'4 ( a'4) \divisioMaior
