@@ -54,7 +54,7 @@ et con -- sum -- ma -- tó -- rem Je -- sum, _ _ _ _ _
 qui pro -- pó -- si -- to si -- bi gáu -- di -- o, su -- stí -- nu -- it cru -- cem, 
 con -- fu -- si -- ó -- ne con -- tém -- _ pta, _ _ 
 at -- _ que in dé -- xte -- ra se -- dis De -- i _ 
-\set stanza = " * " se -- det. _ _ _ _ _ _ }
+\set stanza = " * " se -- det. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

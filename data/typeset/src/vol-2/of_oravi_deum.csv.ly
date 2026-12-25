@@ -44,7 +44,7 @@ il -- lú -- mi -- na fá -- ci -- em tu -- am
 su -- _ _ per san -- ctu -- á -- _ ri -- um tu -- _ um: 
 et pro -- pí -- ti -- us in -- tén -- _ de 
 pó -- pu -- lum _ i -- stum, _ _ _ su -- per quem in -- vo -- cá -- tum est no -- men tu -- _ _ um, 
-De -- _ _ _ _ _ _ _ _ _ _ _ _ _ us. }
+De -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ us. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

@@ -43,7 +43,7 @@ se -- ras por -- tá -- _ rum tu -- á -- rum, _
 be -- ne -- dí -- xit fí -- li -- is tu -- _ is 
 \set stanza = " &dagger; " in te, _ _ 
 al -- le -- lú -- ia, 
-al -- le -- _ _ _ _ _ _ _ _ _ _ _ lú -- ia. _ _ 
+al -- le -- _ _ _ _ _ _ _ _ _ _ _ _ lú -- ia. _ _ 
 \set stanza = " Extra T.P. &dagger; " in te. _ _ _ _ _ }
 
 chantMusic = {

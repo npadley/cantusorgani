@@ -40,7 +40,7 @@ Me -- di -- tá -- _ _ bor
 quæ di -- lé -- xi val -- de: 
 et le -- vá -- bo _ ma -- _ nus me -- as _ _ _ _ ad man -- dá -- ta tu -- _ a, 
 quæ di -- lé -- _ _ _ _ _ _ _ xi, _ _ 
-al -- le -- _ _ _ _ _ lú -- ia. }
+al -- le -- _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
