@@ -18,6 +18,8 @@ def source(music: str, words: str) -> str:
     ("d'4 ( e'4 f'4) g'4", 2),
     ("d'4 r4 e'4 \\divisioMinima f'4. \\forceBreak", 3),
     ("fis'4 ( gis'\\prall a'4) ees''4", 2),
+    ("d''4. 4 e''4", 3),
+    ("\\key e \\minor d'4 \\once \\override NoteHead.transparent = ##t e'2", 2),
     ("d'4 ( \\once \\tweak #'font-size #-4 e' ) f'4 \\bar \"\" g'4", 3),
 ])
 def test_note_groups_slurs_and_settings_counts_one_per_syllable(music: str, groups: int) -> None:
@@ -32,6 +34,10 @@ def test_note_groups_tied_slur_groups_count_only_when_the_source_says_so() -> No
 
 def test_word_slots_labels_and_hyphens_are_not_sung() -> None:
     assert word_slots('Al -- le -- lú -- ia. _ _ \\set stanza = " * " \\set stanza = "℣. " Tu es __') == 8
+
+
+def test_word_slots_an_override_is_not_a_word() -> None:
+    assert word_slots("\\once \\override LyricText.self-alignment-X = #LEFT A -- men.") == 2
 
 
 def test_read_words_one_slot_short_does_not_fit() -> None:

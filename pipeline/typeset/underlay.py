@@ -8,6 +8,10 @@ so by leaving `tieMelismaBusy` out of `melismaBusyProperties`.
 
 When there are more slots than groups, or fewer, some words are set early or
 late. Equal counts are strong evidence, not proof: two faults can cancel.
+
+A slur end typed after a command (`\\normalsize )`) is counted as written, though
+LilyPond may drop it. Only `chantText` is read, not a second text such as the
+`chantTextA` and `chantTextB` of an Ite.
 """
 
 from __future__ import annotations
@@ -17,9 +21,11 @@ from dataclasses import dataclass
 
 _COMMENT = re.compile(r"%\{.*?%\}|%[^\n]*", re.DOTALL)
 _BUSY = re.compile(r"\\set\s+(?:\w+\.)?melismaBusyProperties\s*=\s*#'\(([^)]*)\)")
+#: `\\override X.y = #1`, `\\key e \\minor`: neither notes nor words.
+_OVERRIDE = re.compile(r"\\override\s+\S+\s*=\s*\S+|\\key\s+[a-g]\w*")
 #: Settings whose values would read as notes: \\tweak #'font-size #-4, \\bar "".
 _SETTING = re.compile(r"\\tweak\s+#?'?[\w.-]+\s+#-?[\d.]+|\\bar\s*\"[^\"]*\"|\\[A-Za-z]+")
-_MUSIC = re.compile(r"<[^>]*>[\d.*/]*|[a-g](?:es|is)*[',]*[\d.*/]*|[rs][\d.*/]*|[()~]")
+_MUSIC = re.compile(r"<[^>]*>[\d.*/]*|[a-g](?:es|is)*[',]*[\d.*/]*|[rs][\d.*/]*|(?<=\s)\d+\.*(?!\S)|[()~]")
 _STANZA = re.compile(r"\\set\s+stanza\s*=\s*\"[^\"]*\"|\\[A-Za-z]+(?:\.[A-Za-z]+)*")
 _WORD = re.compile(r"\"[^\"]*\"|\S+")
 _NOT_A_SLOT = frozenset({"--", "__", "{", "}"})
@@ -57,7 +63,7 @@ def note_groups(music: str) -> int:
     busy = _BUSY.search(music)
     tie_carries = busy is None or "tieMelismaBusy" in busy.group(1).split()
     notes: list[set[str]] = []
-    for token in _MUSIC.findall(_SETTING.sub(" ", _BUSY.sub(" ", music))):
+    for token in _MUSIC.findall(_SETTING.sub(" ", _OVERRIDE.sub(" ", _BUSY.sub(" ", music)))):
         if token in "()~":
             if notes:
                 notes[-1].add(token)
@@ -78,7 +84,7 @@ def note_groups(music: str) -> int:
 
 def word_slots(words: str) -> int:
     """How many syllables and `_` the text (comments removed) has; labels set with \\set stanza are not sung."""
-    return sum(1 for word in _WORD.findall(_STANZA.sub(" ", words)) if word not in _NOT_A_SLOT)
+    return sum(1 for word in _WORD.findall(_STANZA.sub(" ", _OVERRIDE.sub(" ", words))) if word not in _NOT_A_SLOT)
 
 
 def read(text: str) -> Underlay | None:
