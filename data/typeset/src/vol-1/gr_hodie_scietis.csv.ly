@@ -59,7 +59,7 @@ chantMusic = {
  e'4 ( d'4) fis'4 ( e'4 fis'4) fis'4 ( e'4 fis'4) fis'4 ( d'4) e'4 ( fis'4) a'4 ( a'4 fis'4 e'4.) fis'4 ( gis'\prall a'4 ) \forceBreak
 b'4 ( a'4 a'4) fis'4 ( gis'4 fis'4) \divisioMaxima
  fis'4 e'4 a'4 ( a'4) a'4 ( cis''4 b'4) b'4 ( a'4) ~ a'4 ( fis'4) \divisioMaior
- fis'4 a'4 ( fis'4 ( gis'\prall a'4) b'4 ( fis'4) b'4 ( cis''4 ) \forceBreak
+ fis'4 a'4 ( fis'4 gis'\prall a'4) b'4 ( fis'4) b'4 ( cis''4 ) \forceBreak
 a'4 ( fis'4) a'4. gis'4 ( a'4 fis'4 e'4 fis'4) \divisioMaior
  a'4 a'4 ( fis'4 a'4) a'4 ( a'4 a'4) a'4 ( fis'4 gis'\prall a'4 b'4.) a'4 ( b'4) cis''4 ( a'4 a'4) b'4 ( b'4 a'4) \divisioMaxima \forceBreak
 
@@ -87,7 +87,7 @@ b'4 ( cis''4 a'4 fis'4) a'4. gis'4 ( a'4 fis'4 e'4) \divisioMinima
  gis'4 ( a'4) b'4 ( cis''4 a'4 fis'4.) a'4 ( fis'4 e'4) fis'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima \forceBreak
 
  d'4 e'4 ( fis'4) fis'4 a'4 ( gis'4 fis'4 gis'4) e'4 ( fis'4) a'4 ( fis'4) a'4 ( b'4) b'4 ( cis''4 a'4 gis'4) a'4 ( b'4) \divisioMinima
- e'4 ( fis'4 a'4) ~ a'4 ( cis''4 b'4 a'4 gis'4 fis'4 ( gis'\prall a'4 fis'4) \finalis
+ e'4 ( fis'4 a'4) ~ a'4 ( cis''4 b'4 a'4 gis'4 fis'4 gis'\prall a'4 fis'4) \finalis
 
 }
 
