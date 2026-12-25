@@ -37,13 +37,15 @@ global = {
 chantText = \lyricmode {
 Al -- le -- lú -- ia. _ 
 \set stanza = " * " 
-_ _ _ _ _ _ _ ℣. 
-Spí -- ri -- tus est _ _ qui vi -- ví -- fi -- cat: 
+_ _ _ _ _ _ _ _ _
+\set stanza = "℣. " 
+Spí -- ri -- tus est _ qui vi -- ví -- fi -- cat: 
 ca -- ro _ _ au -- tem non prod -- _ _ _ est 
 \set stanza = " * " 
 quid -- _ quam. _ 
-_ _ _ _ _ _ _ _ _ 
-Non repetitur Allelúia. }
+_ _ _ _ _ _ _ _ 
+% Printed after the last bar: Non repetitur Allelúia.
+}
 
 chantMusic = {
 \tieDown   g'4 g'4 g'4 ( a'4 c''4 \tiny b' a' 4) c''4 ( d''4 c''4 g'4.) a'4 ( g'4 f'4 g'4) \divisioMaior

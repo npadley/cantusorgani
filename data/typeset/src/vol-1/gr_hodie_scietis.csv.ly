@@ -39,15 +39,15 @@ Hó -- di -- e
 \set stanza = " * " sci -- é -- _ _ _ tis, 
 qui -- a vé -- _ ni -- et _ Dó -- _ mi -- nus, _ _ _ _ _ 
 et sal -- vá -- bit nos: _ 
-et ma -- _ _ _ ne _ 
+et ma -- _ _ ne _ _ 
 vi -- dé -- bi -- tis _ _ _ 
 gló -- _ ri -- am e -- _ jus. _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Qui re -- gis Is -- ra -- el, in -- tén -- _ _ _ _ _ _ _ _ _ de: 
-qui _ de -- dú -- cis vel -- ut o -- vem Jo -- _ _ _ _ _ _ _ _ seph: 
-qui se -- des _ su -- per Ché -- ru -- bim, _ _ ap -- pá -- _ re _ _ 
+Qui re -- gis Is -- ra -- el, in -- tén -- _ _ _ _ _ _ _ _ _ _ _ de: 
+qui _ de -- dú -- cis vel -- ut o -- vem Jo -- _ _ _ _ _ _ _ _ _ seph: 
+qui se -- des _ su -- per Ché -- ru -- bim, _ _ _ ap -- pá -- _ re _ _ 
 co -- ram Eph -- ra -- im, _ _ _ _ _ _ _ _ 
-Ben -- ja -- min, _ et Ma -- nás -- se. _ _ _ _ }
+Ben -- ja -- min, _ et Ma -- nás -- se. _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -59,7 +59,7 @@ chantMusic = {
  e'4 ( d'4) fis'4 ( e'4 fis'4) fis'4 ( e'4 fis'4) fis'4 ( d'4) e'4 ( fis'4) a'4 ( a'4 fis'4 e'4.) fis'4 ( gis'\prall a'4 ) \forceBreak
 b'4 ( a'4 a'4) fis'4 ( gis'4 fis'4) \divisioMaxima
  fis'4 e'4 a'4 ( a'4) a'4 ( cis''4 b'4) b'4 ( a'4) ~ a'4 ( fis'4) \divisioMaior
- fis'4 a'4 ( fis'4 ( gis'\prall a'4) b'4 ( fis'4) b'4 ( cis''4 ) \forceBreak
+ fis'4 a'4 ( fis'4) ( gis'\prall a'4) b'4 ( fis'4) b'4 ( cis''4 ) \forceBreak
 a'4 ( fis'4) a'4. gis'4 ( a'4 fis'4 e'4 fis'4) \divisioMaior
  a'4 a'4 ( fis'4 a'4) a'4 ( a'4 a'4) a'4 ( fis'4 gis'\prall a'4 b'4.) a'4 ( b'4) cis''4 ( a'4 a'4) b'4 ( b'4 a'4) \divisioMaxima \forceBreak
 
@@ -87,7 +87,7 @@ b'4 ( cis''4 a'4 fis'4) a'4. gis'4 ( a'4 fis'4 e'4) \divisioMinima
  gis'4 ( a'4) b'4 ( cis''4 a'4 fis'4.) a'4 ( fis'4 e'4) fis'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima \forceBreak
 
  d'4 e'4 ( fis'4) fis'4 a'4 ( gis'4 fis'4 gis'4) e'4 ( fis'4) a'4 ( fis'4) a'4 ( b'4) b'4 ( cis''4 a'4 gis'4) a'4 ( b'4) \divisioMinima
- e'4 ( fis'4 a'4) ~ a'4 ( cis''4 b'4 a'4 gis'4 fis'4 ( gis'\prall a'4 fis'4) \finalis
+ e'4 ( fis'4 a'4) ~ a'4 ( cis''4 b'4 a'4 gis'4 fis'4) ( gis'\prall a'4 fis'4) \finalis
 
 }
 

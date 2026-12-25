@@ -39,7 +39,8 @@ Nos au -- _ _ tem
 \set stanza = " * " glo -- ri -- á -- ri o -- pór -- _ tet 
 in cru -- ce Dó -- _ mi -- ni no -- stri Je -- su Chri -- _ sti: 
 in quo est sa -- lus, vi -- ta, et re -- sur -- ré -- cti -- o no -- _ stra: 
-per _ quem sal -- vá -- ti, et li -- be -- rá -- ti su -- _ _ mus. T.P. 
+per _ quem sal -- vá -- ti, et li -- be -- rá -- ti su -- _ _ mus.
+\set stanza = "T.P. " 
 Al -- le -- lú -- ia, al -- le -- _ lú -- ia. 
 \set stanza = "Ps. " 
 De -- us mi -- se -- re -- á -- tur no -- stri, et be -- ne -- dí -- cat no -- bis: 
@@ -70,7 +71,7 @@ chantMusic = {
  a'4 a'4 a'4 ( g'4) g'4 ( b'4) b'4 a'4 ( b'4) a'4 \divisioMaxima
  a'4 ( g'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
  a'4 ( g'4) g'4 ( b'4) b'4 a'4 ( b'4) a'4 \divisioMaxima
- a'4 ( g'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 g'4 ( f'4) g'4 a'4 g'4 e'4 ( g'4 f'4 f'4) \finalis
+ a'4 ( g'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 g'4 ( f'4) g'4 ( a'4) g'4 e'4 ( g'4 f'4 f'4) \finalis
 
 }
 

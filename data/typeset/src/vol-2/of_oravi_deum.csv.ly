@@ -44,7 +44,7 @@ il -- lú -- mi -- na fá -- ci -- em tu -- am
 su -- _ _ per san -- ctu -- á -- _ ri -- um tu -- _ um: 
 et pro -- pí -- ti -- us in -- tén -- _ de 
 pó -- pu -- lum _ i -- stum, _ _ _ su -- per quem in -- vo -- cá -- tum est no -- men tu -- _ _ um, 
-De -- _ _ _ _ _ _ _ _ _ _ _ _ _ us. }
+De -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ us. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -52,13 +52,13 @@ chantMusic = {
 \tieDown   d'4 ( f'4 d'4) e'4 ( e'4 f'4.) d'4 ( g'4 f'4) ~ f'4 ( f'4) ~ f'4 ( d'4 c'4.) d'4 ( f'4 d'4 c'4.) d'4 ( f'4 d'4) e'4 ( f'4) e'4. \divisioMinima \forceBreak
 
  e'4 ( f'4 g'\prall a'4) a'4 ( \once \tweak #'font-size #-4 g' ) g'4 d'4 ( d'4 f'4) \divisioMaior
- e'4 ( e'4 f'4) d'4 ( e'\prall f'4) ~ f'4 ( e'4 d'4 d'4) c'4 d'4 ( f'4 d'4) e'4. f'4 ( a'4 g'4 a'4 \forceBreak
-) e'4 ( g'4 f'4 f'4) f'4. ( e'4.) \divisioMaxima
+ e'4 ( e'4 f'4) d'4 ( e'\prall f'4) ~ f'4 ( e'4 d'4 d'4) c'4 d'4 ( f'4 d'4) e'4. f'4 ( a'4 g'4 a'4) \forceBreak
+ e'4 ( g'4 f'4 f'4) f'4. ( e'4.) \divisioMaxima
  g'4 b'4 ( b'4 c''4) g'4 a'4 g'4 ( a'4 g'4 f'4 e'4 f'4) f'4. ( e'4.) \divisioMaior
  e'4 ( f'\prall g'4 a'4) g'4 \forceBreak
  g'4 ( a'4 g'4 g'4) f'4 ( e'4) e'4 ( g'4 f'4 e'4) e'4 ( e'4 f'4.) \divisioMaxima
- d'4 d'4 ( g'4) a'4 ( g'4) g'4 a'4 ( c''4 b'4) b'4 c''4 ( d''4 c''4 c''4 \forceBreak
-) a'4 ( g'4 a'\prall b'4 a'4 b'4) b'4. ( a'4.) \divisioMaior
+ d'4 d'4 ( g'4) a'4 ( g'4) g'4 a'4 ( c''4 b'4) b'4 c''4 ( d''4 c''4 c''4) \forceBreak
+ a'4 ( g'4 a'\prall b'4 a'4 b'4) b'4. ( a'4.) \divisioMaior
  a'4 c''4 ( c''4) ~ c''4 ( c''4 c''4) g'4 ( a'4) e'4 ( f'4) g'4 a'4 ( g'4 a'4) c''4 ( c''4) a'4 ( g'4) g'4 ( a'4) g'4 ( b'4 a'4) ~ a'4 ( g'4) g'4 \divisioMaxima \forceBreak
 
  g'4 g'4 g'4 ( c''4) d''4 ( c''4) c''4 a'4  f'4 ( g'4 a'4) bes'4 ( g'4 a'4) e'4. \divisioMaior
@@ -113,7 +113,7 @@ c2*5/2 ~ c2*4/2 ~ c2 ~ c2*4/2 d2 ~ d2*3/4 \divisioMaxima
 r4 b,2 ~ b,2*3/2 a,2*4/2 ~ a,2*4/2 e2*3/2 ~ e2*3/2 c2*3/2 ~ \divisioMaior
 c4 e2 d2*3/2 ~ d2 c2*3/2 ~ c2*3/2 ~ c2*4/2 ~ c2*4/2 g,2*3/2 ~ g,4 \divisioMaxima
 r2 c2*4/2 e2 d2*3/2 bes,2*3/2 c2*3/4 ~ \divisioMaior
-c2*5/2 f2 e2*3/2 df2 a,2 ~ a,2 c2 \divisioMinima
+c2*5/2 f2 e2*3/2 d2 a,2 ~ a,2 c2 \divisioMinima
 e2 a2*4/2 f2*3/2 d2*4/2 a,2*3/2 c2 \divisioMinima
 e2*3/2 ~ e2 ~ e2*3/4 d2 ~ d2*3/2 b,2 ~ \divisioMaior
 b,4 d2*3/2 ~ d2*7/4 a,2 ~ a,2*4/2 e2*9/4 ~ e2 ~ e2*7/4 d2*3/2 a,2*4/2 ~ a,2*3/2 ~ a,2 ~ a,2*3/2 ~ a,4 \finalis
