@@ -41,7 +41,7 @@ no -- _ _ _ men tu -- _ _ um, Dó -- mi -- _ ne,
 et o -- mnes re -- ges ter -- ræ _ _ _ 
 gló -- _ ri -- am _ tu -- _ _ _ _ _ _ _ _ am. 
 \set stanza = "℣. " 
-Quó -- ni -- am æ -- di -- fi -- cá -- vit Dó -- mi -- nus _ _ _ _ _ _ _ 
+Quó -- ni -- am æ -- di -- fi -- cá -- vit Dó -- _ mi -- nus _ _ _ _ _ _ 
 _ Si -- on, _ _ _ _ 
 et vi -- dé -- bi -- tur _ _ _ _ _ 
 in ma -- je -- stá -- te 

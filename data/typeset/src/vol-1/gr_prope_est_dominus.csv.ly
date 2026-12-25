@@ -42,10 +42,10 @@ Pro -- pe est Dó -- mi -- nus _ _ _ _ _ _ _ _ _
 in ve -- ri -- tá -- _ te. _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Lau -- dem Dó -- mi -- ni _ _ _ _ _ _ _ _ 
-lo -- qué -- tur _ _ os me -- um: _ _ _ _ 
-et be -- ne -- dí -- cat o -- _ mnis ca -- ro _ _ 
-no -- men _ _ san -- ctum 
-\set stanza = " * " e -- _ jus. _ _ _ _ }
+lo -- qué -- tur _ _ os _ me -- um: _ _ _ 
+et be -- ne -- dí -- cat o -- _ mnis ca -- ro _ _ _ 
+no -- men _ san -- ctum 
+\set stanza = " * " e -- jus. _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
