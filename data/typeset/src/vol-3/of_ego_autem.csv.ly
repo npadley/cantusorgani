@@ -39,7 +39,7 @@ E -- _ go au -- _ _ tem,
 \set stanza = " * " cum mi -- _ _ hi mo -- lé -- _ sti es -- _ sent, 
 in -- du -- é -- bar ci -- lí -- ci -- o. _ 
 Hu -- mi -- li -- á -- bam in je -- jú -- ni -- o _ 
-á -- _ _ _ ni -- mam me -- am: 
+á -- _ _ _ _ ni -- mam me -- am: 
 et o -- rá -- ti -- o me -- a in si -- nu me -- o 
 con -- ver -- _ té -- tur. }
 

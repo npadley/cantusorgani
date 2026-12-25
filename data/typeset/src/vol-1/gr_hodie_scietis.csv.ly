@@ -39,15 +39,15 @@ Hó -- di -- e
 \set stanza = " * " sci -- é -- _ _ _ tis, 
 qui -- a vé -- _ ni -- et _ Dó -- _ mi -- nus, _ _ _ _ _ 
 et sal -- vá -- bit nos: _ 
-et ma -- _ _ _ ne _ 
+et ma -- _ _ ne _ _ 
 vi -- dé -- bi -- tis _ _ _ 
 gló -- _ ri -- am e -- _ jus. _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Qui re -- gis Is -- ra -- el, in -- tén -- _ _ _ _ _ _ _ _ _ de: 
-qui _ de -- dú -- cis vel -- ut o -- vem Jo -- _ _ _ _ _ _ _ _ seph: 
-qui se -- des _ su -- per Ché -- ru -- bim, _ _ ap -- pá -- _ re _ _ 
+Qui re -- gis Is -- ra -- el, in -- tén -- _ _ _ _ _ _ _ _ _ _ _ de: 
+qui _ de -- dú -- cis vel -- ut o -- vem Jo -- _ _ _ _ _ _ _ _ _ seph: 
+qui se -- des _ su -- per Ché -- ru -- bim, _ _ _ ap -- pá -- _ re _ _ 
 co -- ram Eph -- ra -- im, _ _ _ _ _ _ _ _ 
-Ben -- ja -- min, _ et Ma -- nás -- se. _ _ _ _ }
+Ben -- ja -- min, _ et Ma -- nás -- se. _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

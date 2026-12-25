@@ -40,7 +40,7 @@ In -- tel -- li -- ge
 in -- tén -- de vo -- ci o -- ra -- ti -- ó -- nis me -- æ, 
 Rex me -- us, et De -- us me -- _ us: 
 quó -- ni -- am ad te o -- rá -- bo, _ _ 
-Dó -- mi -- _ ne. }
+Dó -- _ mi -- _ ne. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
