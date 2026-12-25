@@ -48,6 +48,8 @@ ac -- cé -- _ le -- _ ra
 _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   ees'4 ees'4 ( f'4 g'4) f'4 ( g'4 a'4 g'4 f'4 bes'4) bes'4 \divisioMinima
  ees'4 ees'4 ( f'4 g'4) f'4 ( g'4 a'4 g'4 f'4 bes'4) bes'4 \divisioMinima \forceBreak
 

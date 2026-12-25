@@ -42,6 +42,8 @@ ni -- _ si fru -- mén -- tum e -- le -- ctó -- rum, _
 et vi -- num gér -- ni -- nans _ vír -- _ _ _ _ _ gi -- nes? }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   ees'4 ( ees'4 f'4)  ees'4 ( f'\prall g'4 aes'4) g'4   g'4 ( aes'4 \tiny g' f' 4) g'4 ( f'4) ~ f'4 ( ees'4 f'4) f'4 ( ees'4) \divisioMaior
  g'4 ( bes'4) bes'4 ( \once \tweak #'font-size #-4 g' ) bes'4 ( d''4 c''4) bes'4 ( a'4) bes'4. ~ bes'4 ( bes'4) ~ bes'4 ( g'4) c''4 ( \tiny bes' a' 4) a'4 \divisioMaior
  g'4 ( bes'4 c''4 a'4) bes'4 ( g'4) g'4 ees'4 ( f'4) f'4 ( g'4 a'\prall bes'4 \tiny a' g' 4) g'4 g'4 g'4 ( f'4)  f'4 ( aes'4 g'4 f'4) g'4 ( f'4) ~ f'4 ( ees'4) \divisioMaxima

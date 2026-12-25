@@ -44,6 +44,8 @@ et pes clau -- _ _ do:
 pa -- _ ter _ _ e -- ram páu -- _ _ pe -- rum. _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 d'4 ( e'4) g'4 ( fis'4 g'4) g'4 g'4 \divisioMinima
  g'4 ( g'4) ~ g'4 ( g'4) ~ g'4 ( e'4) d'4 ( e'4 g'4) g'4 ( fis'4) fis'4 ( a'4 g'4 g'4) \divisioMinima
  e'4 e'4 ( \once \tweak #'font-size #-4 a' ) a'4. g'4 ( b'4 d''4) a'4 ( fis'4) a'4 ( b'4 g'4 e'4) a'4 ( g'4 fis'4) \divisioMaior

@@ -1,11 +1,11 @@
 {
-  "artifact_sha256": "cece76e6437e2e6119747d1b3f2a0e7438df95b9e97c997a3e7f8aca84686c43",
+  "artifact_sha256": "b53d48c4148513ac3eaec71a2cc64c95cbe12bf474c6054ae6e03d983c86ff21",
   "auto_review": {
     "criteria_failed": [],
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-12-20T20:50:12Z"
+    "timestamp": "2026-12-25T00:08:39Z"
   },
   "diagnostics": [],
   "inputs": {
@@ -17,15 +17,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "7dd3efd9e171b4de413bd2606aadfb4eea440a61c7c716d7a962a86d75d34fcf",
+    "source_sha256": "92ae51bf53602f814e344074543d55dba20eea5113d9411913eb8ec9d5d9c98b",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": "e8af44f868688e1a7ab6d4b31905cfdc",
+  "render_hash": "95cf2b98d9a311a2ffd1a07f0d9216e4",
   "review": {
     "accepted_differences": [],
-    "artifact_sha256": "cece76e6437e2e6119747d1b3f2a0e7438df95b9e97c997a3e7f8aca84686c43",
+    "artifact_sha256": "b53d48c4148513ac3eaec71a2cc64c95cbe12bf474c6054ae6e03d983c86ff21",
     "decision": "approve",
-    "inputs_digest": "88a21142d26adf72f876ac5ecde1cd6d15243a72f747ea11a3b714195b418faa",
+    "inputs_digest": "0ed688b4a67feefda07f06bc3b49adacefa2bb0d45c207c9e6225daaa542c495",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -42,7 +42,7 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-12-20T20:50:12Z"
+    "timestamp": "2026-12-25T00:08:39Z"
   },
   "source_path": "data/typeset/src/vol-1/of_exaltabo_te.csv.ly",
   "state": "approved",
@@ -50,8 +50,8 @@
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "414e81f8ed292930fcf2e4bf3c4e3e73e8a03e8f61bf950274da638229643ebe",
-      "mei": "cece76e6437e2e6119747d1b3f2a0e7438df95b9e97c997a3e7f8aca84686c43",
+      "ir": "dd16930b0334574d12a08efe78c93b48ee0ebc743289e2846b59405d078db2c2",
+      "mei": "b53d48c4148513ac3eaec71a2cc64c95cbe12bf474c6054ae6e03d983c86ff21",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },
     "schema_diagnostics": [],
@@ -59,9 +59,9 @@
     "semantic_differences": [],
     "tool_versions": {
       "comparer": "a4b-1",
-      "lxml": "6.2.0.0",
+      "lxml": "6.2.1.0",
       "normalizer": "a4a-1",
-      "schema_validator": "lxml-relaxng 6.2.0"
+      "schema_validator": "lxml-relaxng 6.2.1"
     }
   }
 }

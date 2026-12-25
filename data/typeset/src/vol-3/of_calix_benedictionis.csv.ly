@@ -43,6 +43,8 @@ Et pa -- _ nis quem frán -- gi -- mus, _ _
 non -- _ _ ne _ par -- ti -- ci -- pá -- ti -- o cór -- po -- ris Dó -- mi -- ni _ est? _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 f'4 ( f'4 f'4) g'4 ( f'4 d'4) d'4 ( c'4) \divisioMinima
  d'4 d'4 ( c'4) f'4 ( g'4) f'4 ( e'4) g'4 ( e'4.) g'4 ( a'4 f'4) ~ f'4 ( e'4 d'4) f'4 ( f'4) \divisioMaior
  f'4 ( g'4 f'4) f'4 ( d'4) d'4 ( g'4) g'4 ( a'4 g'4) e'4 ( f'4 g'4 a'4) g'4 ( f'4)  f'4 ( f'4) a'4 ( g'4) bes'4 ( a'4) ~ a'4 ( f'4) \divisioMaior

@@ -41,7 +41,8 @@ u -- ni -- vér -- sa sunt pó -- si -- ta,
 et non est qui pos -- sit re -- sí -- ste -- re vo -- lun -- tá -- ti _ tu -- æ: 
 tu e -- nim fe -- cí -- sti ó -- mni -- a, _ _ 
 cœ -- lum et ter -- ram, et u -- ni -- vér -- sa quæ cœ -- li ám -- bi -- tu _ _ con -- ti -- _ nén -- tur: _ _ _ 
-Dó -- _ mi -- nus u -- ni -- ver -- só -- rum tu _ _ _ es. Ps. 
+Dó -- _ mi -- nus u -- ni -- ver -- só -- rum tu _ _ _ es. 
+\set stanza = "Ps. " 
 Be -- á -- ti im -- ma -- cu -- lá -- ti in vi -- a: 
 \set stanza = " * " 
 qui ám -- bu -- lant in le -- ge Dó -- mi -- ni. 
@@ -51,6 +52,8 @@ Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per,
 et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   e'4 g'4 ( e'4) g'4 fis'4 ( g'4) g'4 fis'4 ( g'4) g'4 \divisioMinima
  g'4 g'4 ( g'4 g'4) fis'4 ( e'4) \divisioMaior
  d'4 e'4 ( d'4) e'4 ( \once \tweak #'font-size #-4 g' ) g'4 \forceBreak
@@ -84,20 +87,20 @@ b'4 ( \once \tweak #'font-size #-4 a' ) a'4 a'4 ( b'4 a'4 b'4) g'4 g'4 ( a'4) g'
 
 altoMusic = {
 e'4 ~ e'2*3/2 ~ e'2*3/2 d'2 e'4 \divisioMinima
-d'4 cis'2*3/2 b2*3/2 ~ b2 ~ b2*3/2 d'2*3/2 b2*4/2 a2*4/2 b2*3/2 \divisioMaxima
+d'4 c'2*3/2 b2*3/2 ~ b2 ~ b2*3/2 d'2*3/2 b2*4/2 a2*4/2 b2*3/2 \divisioMaxima
 r4 e'2*5/2 d'2*4/2 ~ d'2 ~ d'2*4/2 b2*4/2 d'2 ~ \divisioMinima
-d'2*5/2 cis'2*3/2 ~ cis'2*3/2 b2*4/2 ~ b4 \divisioMaxima
-r4 d'2*4/2 ~ d'2*3/2 ~ d'2*5/2 ~ d'2 ~ d'2 b2 d'2*3/2 b2 ~ b2 \divisioMaior
+d'2*5/2 c'2*3/2 ~ c'2*3/2 b2*4/2 ~ b4 \divisioMaxima
+r4 d'2*4/2 ~ d'2*3/2 ~ d'2*5/2 ~ d'2 ~ d'2 b2 ~ b2*3/2 ~ b2 ~ b2 \divisioMaior
 r4 b2*3/2 ~ b2 e'2*3/2 ~ \divisioMinima
-e'4 d'2*3/2 cis'2 b2*4/2 ~ b2*3/2 d'2 ~ d'2 ~ d'2*5/2 ~ d'2*3/2 ~ d'2 a2 ~ \divisioMinima
-a4 ~ a2 ~ a2*3/2 cis'2 b2*3/2 ~ b2*3/2 ~ \divisioMaxima
-b2 ~ b2*4/2 ~ b2*3/2 ~ b2 ~ b2 e'2 d'2 ~ d'2 cis'4 \divisioMinima
+e'4 d'2*3/2 c'2 b2*4/2 ~ b2*3/2 d'2 ~ d'2 ~ d'2*5/2 ~ d'2*3/2 ~ d'2 a2 ~ \divisioMinima
+a4 ~ a2 ~ a2*3/2 c'2 b2*3/2 ~ b2*3/2 \divisioMaxima
+b2 ~ b2*4/2 ~ b2*3/2 ~ b2 ~ b2 e'2 d'2 ~ d'2 c'4 \divisioMinima
 b2*3/2 ~ b2 ~ b2*3/2 cis'2*3/2 d'4 \finalis
-fis'2 e'2 <fis' e'>2 <fis' d'>2 fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 \divisioMaxima
-d'2 e'2*3/2 fis'2 ~ fis'4 e'2 cis'2*3/2 d'4 fis'2 e'2*3/2 <f' e'>2*3/2 <f' d'>2*3/2 ~ \divisioMinima
-<f' d'>2 fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 ~ \divisioMaxima
+fis'2 e'2 ~ <fis' e'>2 <fis'~ d'>2 fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 \divisioMaxima
+d'2 e'2*3/2 fis'2 ~ fis'4 e'2 cis'2*3/2 d'4 fis'2 e'2*3/2 ~ <fis' e'>2*3/2 <fis'~ d'~>2*3/2 \divisioMinima
+<fis'~ d'>2 fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 \divisioMaxima
 fis'2 e'2 ~ e'2*4/2 d'2*3/2 \divisioMinima
-cis'2 e'2*3/2 ~ e'2 d'4 ~ \divisioMaxima
+cis'2 e'2*3/2 ~ e'2 d'4 \divisioMaxima
 d'2 e'2 fis'2*3/2 d'2 ~ d'2 ~ d'2 ~ d'4 e'2*4/2 \finalis
 }
 
@@ -118,7 +121,7 @@ r2*8/2 cis'2 e'2*3/2 ~ e'2 d'4 \divisioMaxima
 fis2 ~ fis2*3/2 ~ fis2 b4 ~ b2 ~ b2*3/2 ~ b4 r2*8/2 b2*3/2 ~ \divisioMinima
 b2 cis'2 e'2*3/2 ~ e'2 d'4 \divisioMaxima
 fis2 ~ fis2 ~ fis2*4/2 ~ fis2*3/2 ~ \divisioMinima
-fis2 ~ fis2*3/2 ~ fis2 ~ fis4 ~ \divisioMaxima
+fis2 ~ fis2*3/2 ~ fis2 ~ fis4 \divisioMaxima
 fis2 ~ fis2 ~ fis2*3/2 ~ fis2 e2 fis2 b4 ~ b2*4/2 \finalis
 }
 
@@ -126,20 +129,20 @@ bassMusic = {
 r2*4/2 b2*3/2 ~ b2 e4 ~ \divisioMinima
 e4 ~ e2*3/2 ~ e2 ~ \divisioMaior
 e4 ~ e2 ~ e2*3/2 b,2*3/2 ~ b,2*4/2 d2*4/2 g,2*3/2 \divisioMaxima
-r4 cis2*5/2 b,2*4/2 d2 ~ d2*4/2 e2*4/2 b,2 ~ \divisioMinima
+r4 c2*5/2 b,2*4/2 d2 ~ d2*4/2 e2*4/2 b,2 ~ \divisioMinima
 b,2*5/2 a,2*3/2 ~ a,2*3/2 e2*4/2 ~ e4 \divisioMaxima
 r4 d2*4/2 ~ d2*3/2 ~ d2*5/2 ~ d2 ~ d2 e2 ~ e2*3/2 ~ e2 b,2 \divisioMaior
-e4 ~ e2*3/2 d2 cis2*3/2 ~ \divisioMinima
-cis4 b,2*3/2 a,2 e,2*3/2 ~ \divisioMinima
+e4 ~ e2*3/2 d2 c2*3/2 ~ \divisioMinima
+c4 b,2*3/2 a,2 e,2*3/2 ~ \divisioMinima
 e,4 b,2*3/2 ~ b,2 ~ b,2 ~ b,2*5/2 d2*3/2 ~ d2 ~ d2 ~ \divisioMinima
-d4 ~ d2 cis2*3/2 a,2 e2*3/2 b,2*3/2 \divisioMaxima
-r2 fis2*4/2 e2*3/2 ~ e2 d2 cis2 b,2 a,2 ~ a,4 \divisioMinima
+d4 ~ d2 c2*3/2 a,2 e2*3/2 b,2*3/2 \divisioMaxima
+r2 fis2*4/2 e2*3/2 ~ e2 d2 c2 b,2 a,2 ~ a,4 \divisioMinima
 e,2*3/2 e2 b,2*3/2 ~ b,2*3/2 ~ b,4 \finalis
 d'2 cis'2 b2 ~ b2 fis2 ~ fis2*3/2 b2 ~ b4 \divisioMaxima
 b,2 cis2*3/2 d2 ~ d4 e2 ~ e2*3/2 b,4 d'2 cis'2*3/2 b2*3/2 ~ b2*3/2 \divisioMinima
 r2 fis2 ~ fis2*3/2 b2 ~ b4 \divisioMaxima
 d2 cis2 b,2*4/2 ~ b,2*3/2 \divisioMinima
-fis,2 ~ fis,2*3/2 b,2 ~ b,4 ~ \divisioMaxima
+fis,2 ~ fis,2*3/2 b,2 ~ b,4 \divisioMaxima
 b,2 cis2 d2*3/2 b,2 ~ b,2 ~ b,2 ~ b,4 e2*4/2 \finalis
 }
 

@@ -119,7 +119,7 @@ const vespersDays = piece.division === "vesperale" || piece.genre === "hymn" ? l
     {!hymnPairingsFor(piece.slug).length && !musicPieces.some((p) => jumpTargets(p).some((t) => t.chantUrl)) && <ChantPair piece={piece} />}
     <PieceNeighbours {...navigation} />
     <MoreFor {...more} />
-    <p class="edit-link small muted ui no-print">
+    <p class="edit-link small muted ui no-print" data-pagefind-ignore>
       <a href={`/corrections/?target=piece:${piece.slug}`}>Report an error</a>
       {/* Hidden until /admin/api/me confirms an editor (scripts/editorLinks.ts). */}
       <span aria-hidden="true" hidden data-editor-only>·</span>

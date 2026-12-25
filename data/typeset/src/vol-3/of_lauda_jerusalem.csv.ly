@@ -47,6 +47,8 @@ al -- le -- _ _ _ _ _ _ _ _ _ _ _ lú -- ia. _ _
 \set stanza = " Extra T.P. &dagger; " in te. _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   ees'4 ( ees'4) ~ ees'4 ( c'4) ees'4 ( g'4 f'4) ~ f'4 ( d'4.) ees'4 ( f'4 ees'4 d'4) ees'4 ( ees'4 ees'4) c'4 ( d'4 c'4) \divisioMaior
  c'4 ( f'4 ees'4) d'4 ( ees'4 f'4 g'4) f'4 f'4. g'4 ( bes'4 a'4) bes'4 ( c''4 bes'4) ~ bes'4 ( a'4) \divisioMinima
  f'4 ( bes'4) g'4 ( f'4) f'4 ( ees'4.) f'4 ( g'4 f'4) g'4 ( ees'4) ~ ees'4 ( d'4) \divisioMaxima

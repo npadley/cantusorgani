@@ -56,6 +56,8 @@ cer -- ví -- _ ces
 \set stanza = " * " pec -- ca -- tó -- _ _ _ _ _ _ rum. _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   g'4 g'4. f'4 ( f'4) f'4 ( d'4) e'4 ( c'4.) ~ c'4 ( d'4) f'4 ( f'4) g'4 a'4 ( c''4 a'4) ~ a'4 ( g'4) \divisioMinima
  g'4 ( a'4) f'4  g'4 ( a'\prall bes'4) bes'4 \forceBreak
  bes'4 ( bes'4) ~ bes'4 ( a'4 g'4) g'4 \divisioMaior

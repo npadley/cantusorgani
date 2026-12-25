@@ -41,6 +41,8 @@ ut e -- á -- tis, et fru -- ctum af -- fe -- rá -- tis:
 et fru -- _ ctus ve -- ster má -- ne -- at. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   a'4 c''4 ( a'4) ~ a'4 ( g'4) \divisioMinima
  b'4 ( a'4 b'\prall c''4) a'4 ( f'4) g'4 ( a'4) g'4 e'4 ( g'4) f'4 ( g'4 f'4 f'4) d'4 \divisioMaior
  f'4 ( e'4) f'4 ( g'4) g'4 ( a'4 f'4 g'4) d'4 \divisioMinima
