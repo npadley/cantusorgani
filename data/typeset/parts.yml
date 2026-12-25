@@ -1455,9 +1455,9 @@
     page: 282
     candidates:
     - target: part:feria-ii-infra-hebd-passionis/gradual
-      melody: 0.992
+      melody: 1.0
       words: 1.0
-    melody: 0.992
+    melody: 1.0
     words: 1.0
     name: Deus exaudi
 - file: vol-1/gr_deus_vitam_meam.csv.ly
@@ -1665,9 +1665,9 @@
     page: 241
     candidates:
     - target: part:feria-iv-infra-hebd-iii-quadragesim/gradual
-      melody: 0.989
+      melody: 1.0
       words: 1.0
-    melody: 0.989
+    melody: 1.0
     words: 1.0
     name: Miserere mihi
 - file: vol-1/gr_misit_dominus.csv.ly
@@ -2042,9 +2042,9 @@
     page: 61
     candidates:
     - target: part:noh1-p60/gradual
-      melody: 0.986
+      melody: 0.995
       words: 1.0
-    melody: 0.986
+    melody: 0.995
     words: 1.0
     name: Viderunt omnes
 - file: vol-1/hy_benedictus_es.csv.ly
@@ -2163,9 +2163,9 @@
     page: 164
     candidates:
     - target: part:feria-vi-post-cineres/introit
-      melody: 0.935
+      melody: 0.956
       words: 1.0
-    melody: 0.935
+    melody: 0.956
     words: 1.0
     name: Audivit Dominus
 - file: vol-1/in_circumdederunt_me.csv.ly
@@ -5863,10 +5863,19 @@
     words: 1.0
     name: Eduxit Dominus
 - file: vol-2/in_eduxit_eos.csv.ly
-  target: null
-  status: broken
+  target: part:die-vi-infra-octavam-pasch-2/introit
+  status: matched
   evidence:
-    error: 'line 129:11: error: not a note name: l'
+    by: page
+    incipit: Edúxit eos Dó minus in spe alle lúia
+    page: 27
+    candidates:
+    - target: part:die-vi-infra-octavam-pasch-2/introit
+      melody: 0.98
+      words: 1.0
+    melody: 0.98
+    words: 1.0
+    name: Eduxit eos
 - file: vol-2/in_exaudi_domine__adjutor.csv.ly
   target: part:dominica-v-post-pentecosten/introit
   status: matched
@@ -6058,15 +6067,33 @@
     words: 1.0
     name: Omnes gentes plaudite
 - file: vol-2/in_omnia_quae_fecisti.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-xx-post-pentecosten/introit
+  status: matched
   evidence:
-    error: 'line 130:47: error: badly placed octave marks'
+    by: page
+    incipit: Omnia quæ fecísti nobis Dómine in vero judício
+    page: 238
+    candidates:
+    - target: part:dominica-xx-post-pentecosten/introit
+      melody: 0.965
+      words: 1.0
+    melody: 0.965
+    words: 1.0
+    name: Omnia quae fecisti
 - file: vol-2/in_protector_noster.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-xiv-post-pentecosten/introit
+  status: matched
   evidence:
-    error: 'line 90:30: error: undefined character or shorthand: ;'
+    by: page
+    incipit: Proté ctor no ster áspice De us et
+    page: 200
+    candidates:
+    - target: part:dominica-xiv-post-pentecosten/introit
+      melody: 0.984
+      words: 1.0
+    melody: 0.984
+    words: 1.0
+    name: Protector noster
 - file: vol-2/in_quasi_modo.csv.ly
   target: part:noh2-p37/introit
   status: matched
@@ -6250,10 +6277,19 @@
     words: 0.993
     name: Viri Galilaei
 - file: vol-2/in_vocem_jucunditatis.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-v-post-pascha/introit
+  status: matched
   evidence:
-    error: 'line 142:1: error: syntax error, unexpected ''\'''''
+    by: page
+    incipit: Vocem jucunditátis annunti áte et audiátur allelúia nuntiáte
+    page: 54
+    candidates:
+    - target: part:dominica-v-post-pascha/introit
+      melody: 0.963
+      words: 1.0
+    melody: 0.963
+    words: 1.0
+    name: Vocem jucunditatis
 - file: vol-2/of_angelus_domini.csv.ly
   target: part:die-ii-infra-octavam-pasch/offertory
   status: matched
@@ -6579,15 +6615,33 @@
     words: 1.0
     name: Lauda anima mea
 - file: vol-2/of_meditabor_cum_alleluia.csv.ly
-  target: null
-  status: broken
+  target: part:feria-iv-quattuor-temporum-pentecostes/offertory
+  status: matched
   evidence:
-    error: 'line 73:12: error: syntax error, unexpected ''\'''''
+    by: page
+    incipit: Meditá bor in mandátis tu is quæ diléxi
+    page: 93
+    candidates:
+    - target: part:feria-iv-quattuor-temporum-pentecostes/offertory
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Meditabor
 - file: vol-2/of_oravi_deum.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-xvii-post-pentecosten/offertory
+  status: matched
   evidence:
-    error: 'line 117:18: error: not a note name: df'
+    by: page
+    incipit: Orá vi Deum meum ego Dániel dicens Exáudi
+    page: 220
+    candidates:
+    - target: part:dominica-xvii-post-pentecosten/offertory
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Oravi Deum
 - file: vol-2/of_populum_humilem.csv.ly
   target: part:dominica-viii-post-pentecosten/offertory
   status: matched
@@ -9944,10 +9998,19 @@
     words: 1.0
     name: Laetamini in Domino
 - file: vol-3/of_lauda_jerusalem.csv.ly
-  target: null
-  status: broken
+  target: part:in-solemnitate-s-joseph/offertory
+  status: matched
   evidence:
-    error: 'line 104:1: error: not a note name: y'
+    by: page
+    incipit: Lau da Jerúsalem Dóminum quóniam confortávit seras portá
+    page: 165
+    candidates:
+    - target: part:in-solemnitate-s-joseph/offertory
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Lauda Jerusalem
 - file: vol-3/of_majorem_caritatem.csv.ly
   target: part:s-josaphat-episcopi-et-martyris/offertory
   status: matched
@@ -10092,10 +10155,19 @@
     melody: 0.975
     words: 1.0
 - file: vol-3/re_obtulerunt.csv.ly
-  target: null
-  status: broken
+  target: part:in-purificatione-beat-mari-virginis/other:4
+  status: matched
   evidence:
-    error: 'line 106:4: error: not a note name: t'
+    by: page
+    incipit: Obtulérunt pro eo Dómino par túrtu rum aut
+    page: 66
+    candidates:
+    - target: part:in-purificatione-beat-mari-virginis/other:4
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Obtulerunt
 - file: vol-3/tr_bonum_est_confiteri.csv.ly
   target: part:s-gabrielis-archangeli/tract
   status: proposed
@@ -10119,10 +10191,19 @@
     melody: 0.872
     words: 0.243
 - file: vol-3/tr_christo_igitur.csv.ly
-  target: null
-  status: broken
+  target: part:s-pauli-a-cruce-confessoris/tract
+  status: matched
   evidence:
-    error: 'line 141:4: error: not a note name: h'
+    by: page
+    incipit: Christo ígitur passo in carne et vos eádem
+    page: 157
+    candidates:
+    - target: part:s-pauli-a-cruce-confessoris/tract
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Christo igitur
 - file: vol-3/tr_contristatus_sum.csv.ly
   target: part:s-joannis-leonardi-confessoris/tract
   status: proposed
@@ -10179,10 +10260,19 @@
     words: 1.0
     name: Laudate... omnes Angeli
 - file: vol-3/tr_non_judicavi.csv.ly
-  target: null
-  status: broken
+  target: part:s-justini-martyris/tract
+  status: matched
   evidence:
-    error: 'line 118:1: error: not a note name: besb'
+    by: page
+    incipit: Non judicávi me scire á liquid in ter
+    page: 148
+    candidates:
+    - target: part:s-justini-martyris/tract
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Non judicavi
 - file: vol-3/tr_nunc_ergo.csv.ly
   target: part:immaculati-cordis-b-mariae-virginis/tract
   status: matched

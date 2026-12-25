@@ -39,7 +39,9 @@ Pro -- té -- _ ctor no -- _ ster
 \set stanza = " * " á -- spi -- ce, De -- _ _ _ us, 
 et ré -- spi -- ce in fá -- ci -- em Chri -- sti _ tu -- i: 
 qui -- a mé -- li -- or est di -- es u -- na in á -- tri -- is tu -- is 
-su -- per míl -- _ _ _ _ li -- a. Ps. 
+su -- per míl -- _ _ _ _ li -- a. 
+\set stanza = "Ps. "
+
 Quam di -- lé -- cta ta -- ber -- ná -- cu -- la tu -- a, Dó -- mi -- ne vir -- tú -- tum! 
 \set stanza = " * " 
 con -- cu -- pí -- scit, et dé -- fi -- cit á -- ni -- ma me -- a in á -- tri -- a Dó -- mi -- ni. 
@@ -52,30 +54,30 @@ chantMusic = {
  % The word slots count a tied slur group as its own group.
  \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   g'4 g'4 ( g'4) ~ g'4 ( e'4) fis'4 ( g'4) a'4 ( b'4) ~ b'4 ( a'4) a'4 \divisioMinima
- a'4 ( d''4 d''4) b'4 a'4 b'4 ( g'4) b'4 ( a'4 \forceBreak
-) b'4 ( g'4) ~ g'4 ( fis'4 g'4) g'4 ( fis'4) \divisioMaior
+ a'4 ( d''4 d''4) b'4 a'4 b'4 ( g'4) b'4 ( a'4) \forceBreak
+ b'4 ( g'4) ~ g'4 ( fis'4 g'4) g'4 ( fis'4) \divisioMaior
  fis'4 ( g'4) a'4 ( b'4) a'4 a'4 \divisioMinima
- a'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( b'4 a'4) g'4 g'4 ( a'4 b'4) d''4 ( d''4) e''4 ( d''4) ~ d''4 ( b'4 \forceBreak
-) b'4 ( a'4 b'\prall cis''4 b'4 cis''4) cis''4 ( b'4) \divisioMaxima
+ a'4 ( \once \tweak #'font-size #-4 b' ) b'4 ( b'4 a'4) g'4 g'4 ( a'4 b'4) d''4 ( d''4) e''4 ( d''4) ~ d''4 ( b'4) \forceBreak
+ b'4 ( a'4 b'\prall cis''4 b'4 cis''4) cis''4 ( b'4) \divisioMaxima
   b'4 ( a'4 b'\prall c''4 b'4) b'4  b'4 ( a'4 b'\prall c''4) b'4 ( a'4) a'4 ( b'4 a'4 g'4) g'4 \divisioMinima \forceBreak
 
  g'4 b'4 b'4 ( cis''\prall d''4 cis''4 b'4 a'4 b'4) b'4 ( a'4) \divisioMinima
  b'4 b'4 a'4 ( fis'4) g'4 ( a'4) fis'4 ( g'4 fis'4 e'4 fis'4) fis'4 ( e'4) \divisioMaior \forceBreak
 
  e'4 ( fis'4 g'4 a'4) a'4 ( b'4) b'4 d''4 ( d''4 a'4 g'4) ~ g'4 ( e'4) g'4 ( b'4 a'4) b'4 ( g'4 a'4) fis'4 ( a'4 g'4 g'4) g'4 ( fis'4) \finalis
- b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4 \forceBreak
-) b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 ( a'4) a'4 ( cis''4) cis''4 b'4 ( cis''4) b'4 \divisioMaxima \forceBreak
+ b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4) \forceBreak
+ b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 ( a'4) a'4 ( cis''4) cis''4 b'4 ( cis''4) b'4 \divisioMaxima \forceBreak
 
  b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
- b'4 b'4 b'4 a'4 ( g'4 \forceBreak
-) a'4 ( b'4) a'4 fis'4 \finalis
+ b'4 b'4 b'4 a'4 ( g'4) \forceBreak
+ a'4 ( b'4) a'4 fis'4 \finalis
   b'4 ( a'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
  b'4 b'4 b'4 ( a'4) a'4 ( cis''4) cis''4 b'4 ( cis''4) b'4 \divisioMaxima \forceBreak
 
  b'4 ( a'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima
  b'4 ( a'4) a'4 ( cis''4) cis''4 b'4 ( cis''4) b'4 \divisioMaxima
- b'4 ( a'4) a'4 ( b'4 \forceBreak
-) b'4 b'4 b'4 b'4 b'4 a'4 ( g'4) a'4 ( b'4) a'4 fis'4 \finalis
+ b'4 ( a'4) a'4 ( b'4) \forceBreak
+ b'4 b'4 b'4 b'4 b'4 a'4 ( g'4) a'4 ( b'4) a'4 fis'4 \finalis
 
 }
 
@@ -86,7 +88,7 @@ d'2 ~ d'2*4/2 ~ d'2*3/2 fis'2*3/2 g'2*3/2 fis'2*3/2 ~ fis'2*3/2 ~ fis'2 g'2*3/2 
 e'2 fis'2*4/2 ~ fis'2*3/2 e'2 ~ \divisioMinima
 e'4 d'4 ~ d'2*4/2 b2*5/2 ~ b2 ~ \divisioMaior
 b2*4/2 d'2*3/2 ~ d'2*3/2 ~ d'2*3/2 ~ d'2*6/2 ~ d'2 c'2 d'2 \finalis
-fis'2 e'2 <fis' e'>2*4/2 <fis; d;>2*6/2 fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 ~ \divisioMaxima
+fis'2 e'2 <fis' e'>2*4/2 <fis' d'>2*6/2 fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 ~ \divisioMaxima
 fis'2 e'2 ~ e'2*3/2 d'2*3/2 ~ d'2*3/2 ~ d'2 ~ \divisioMinima
 d'4 fis'2 e'2 ~ e'2*3/2 c'4 fis'2 e'2*3/2 <fis' e'>2*3/2 fis'2*5/2 ~ fis'2 ~ fis'2*3/2 ~ fis'2 ~ fis'4 ~ \divisioMaxima
 fis'2 e'2 ~ e'2*4/2 d'2*3/2 \divisioMinima
