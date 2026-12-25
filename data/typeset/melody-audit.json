@@ -1,7 +1,7 @@
 {
   "algorithm": "melody-audit-1",
   "algorithm_hash": "83dec6fe8378f73647f0acfe4ccaf8bf33a7e9def632d864353bba9856a31a6f",
-  "source_commit": "29a84b77951e75df71e99751bc742f221e58ea37",
+  "source_commit": "b5c869a9a31a534a11bc2cda30b37457cdbe5e84",
   "lilypond": "2.26.0",
   "items": [
     {
@@ -1037,13 +1037,13 @@
     {
       "file": "vol-1/gr_deus_exaudi.csv.ly",
       "target": "part:feria-ii-infra-hebd-passionis/gradual",
-      "hash": "78de4694ecfc1924a92b5f4acd3eb633",
-      "source_hash": "57ce54057257518ba969fc0eef95ebe3b9450754bf0486545f80f498b6cb4a6f",
-      "event_key": "f782f2d2d3bc3cebbea1d9b5fcf849de72fc1447b82db110261068d8d10d9d9d",
+      "hash": "ee95034cb000866fd72784baec9f9606",
+      "source_hash": "40acd61cfee5f5eaf047ae5f25e36040baba349157cdf1bc568dd37e7d33dee2",
+      "event_key": "1b40504f88787aafaeafba0ede545e2fb41444c72040b677c14d8fcf06400fe9",
       "chant_id": 621,
       "gabc_hash": "9d27a52212a779e13384ed84581b50708885ad7577416033ba6f0ee4ee413272",
       "status": "differences",
-      "difference_kind": "pitch-or-order"
+      "difference_kind": "repeated-attacks"
     },
     {
       "file": "vol-1/gr_deus_vitam_meam.csv.ly",
@@ -1198,13 +1198,13 @@
     {
       "file": "vol-1/gr_miserere_mihi.csv.ly",
       "target": "part:feria-iv-infra-hebd-iii-quadragesim/gradual",
-      "hash": "962e455031fca38d4712bb019e1e811b",
-      "source_hash": "9f19fa93206cf5d7ab69ec3fa28e08a73a456fa2cd45b46b23c1e7f67088e5b9",
-      "event_key": "62bec4366cc96908fe7dbf75a481f86bbb3e4dadb6b76813468815268b21571f",
+      "hash": "c88cf644748b32087f1863b22c252dc1",
+      "source_hash": "274ef709a0138888f38775fbac7553c5aa3742c2febc87636b41d84bc8acbbb2",
+      "event_key": "0d52c9eca78d23dbda43e83d7944802e8fc56a4f89531020c457f6ca70cd9597",
       "chant_id": 562,
       "gabc_hash": "6e2d8a745bbd361b83fcb190fef03ceca91a8302a8336898ddabe35baed8f08f",
       "status": "differences",
-      "difference_kind": "pitch-or-order"
+      "difference_kind": "repeated-attacks"
     },
     {
       "file": "vol-1/gr_misit_dominus.csv.ly",
@@ -1495,9 +1495,9 @@
     {
       "file": "vol-1/gr_viderunt_omnes.csv.ly",
       "target": "part:noh1-p60/gradual",
-      "hash": "8571fcb713c18a8ee91e8775d6ca1f62",
-      "source_hash": "9064e595c8e8a0943ffc36e8af5f40a83508911238434420a8fe31ab20b4f9b6",
-      "event_key": "d43ec20deb865b1fa11e85b4c407d0e75ea47fcb48fdc2bba3275f3b37850661",
+      "hash": "aff7e713901a056ad2cb3e6cc90b5b13",
+      "source_hash": "a056e6d32a15d254c16f0fcdfb7c6dd80fe2d77fcbff1625b9e8cb7bb644f841",
+      "event_key": "b71d61ef05ea8b56b550aa0aa8685bf2a16f83f3800cb6082faaeb27104059ec",
       "chant_id": 1163,
       "gabc_hash": "d8b84063f51fcff7b2c3430081dba296e5e6bb2753d614b36da6bc087855c370",
       "status": "differences",
@@ -1539,9 +1539,9 @@
     {
       "file": "vol-1/in_audivit_dominus.csv.ly",
       "target": "part:feria-vi-post-cineres/introit",
-      "hash": "8c9479a813ec5be54fc27a7d705aeb5b",
-      "source_hash": "db48b7e1af4638478dddd8f7e1e84fe427d393b02ed7da35cd583218fa40b99c",
-      "event_key": "a7463c9a288a73c00571a5712b940e6f151025826993e178997d9bf46d02a6db",
+      "hash": "986f369cd5da6e5fbb3a518a07f20031",
+      "source_hash": "0a869caa0c0659755081ffd07d3ddd5beaf0489695a1241689b458514a1d81a5",
+      "event_key": "d9d014ebb148e3b528c1d8f159b08f45c38cba3fcc766f0afc18e59d4228549f",
       "chant_id": 45,
       "gabc_hash": "ce6702e32be59d54d4db076ce977b061d9659f8ab87bed440910673b5322ae96",
       "status": "differences",
@@ -1649,9 +1649,9 @@
     {
       "file": "vol-1/in_ego_autem_cum_justitia.csv.ly",
       "target": "part:feria-vi-infra-hebd-ii-quadragesim/introit",
-      "hash": "93669083a2df457a60bf8a56020a00f2",
-      "source_hash": "5eefeb1e243f7c081a56db59b97fbe47411a891c96f1a56da481c3bfa8a3c104",
-      "event_key": "c4ac27aece14cf516252b85521b057f551ab85f67d5e08fef48995162f33871c",
+      "hash": "59a303d13e44f1fc7a7fcacf39763f4c",
+      "source_hash": "02c22aa8c4beb41a2f3668bb6bdf3e6939abef3c80c5401c63320c4dfe2c9c8e",
+      "event_key": "38ae151bcdc2f2160c812b24fca572f5754070359997f1c6839dc8e09ebb722e",
       "chant_id": 830,
       "gabc_hash": "e1a5194031697283d1c93bba2be0182b1c9bbcca5238acbe4b76135832115ff6",
       "status": "differences",
@@ -1758,9 +1758,9 @@
     {
       "file": "vol-1/in_hodie_scietis.csv.ly",
       "target": "part:in-vigilia-nativitatis-domini/introit",
-      "hash": "d8fbe9c05270311b832be1d4324e5015",
-      "source_hash": "8cacd1e4ccc018d5739e128f0fad9fcffcc4ad0d02fa8dbea2fa496462b79c32",
-      "event_key": "5e00163edd5fed82f8cf54d74c0937bf4414790959f0c73d01e5cc24402ecaf2",
+      "hash": "484513d95133cb201bff392e3117bc26",
+      "source_hash": "5257fa10524f89001b0e8388aa3ab0df172e3f50b600c7c71649f3fb787dc670",
+      "event_key": "cdb846518c0f036d48d7e9b10fb2a4951453e3bad66cd5ae9eb0e6d005df3574",
       "chant_id": 150,
       "gabc_hash": "428c0fff2ea1e902338b3a5a1874ea7e8df5cdd228cdf293cb42fb16749f5796",
       "status": "differences",
