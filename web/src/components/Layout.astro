@@ -90,7 +90,7 @@ const fullTitle = title === "Cantus Organi" ? title : `${title} — Cantus Organ
     </nav>
     </header>
 
-    <main id="main-content" tabindex="-1" class="page" data-pagefind-ignore={noindex ? "all" : undefined}>
+    <main id="main-content" tabindex="-1" class="page" data-pagefind-body={!noindex || undefined} data-pagefind-ignore={noindex ? "all" : undefined}>
       <slot />
     </main>
 

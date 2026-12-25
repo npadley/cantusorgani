@@ -40,6 +40,8 @@ Gu -- stá -- te
 be -- á -- tus vir, qui _ spe -- rat in _ _ e -- o. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   g'4 a'4 ( c''4) c''4 \divisioMinima
  c''4 c''4 c''4 ( c''4 c''4) a'4 \divisioMinima
  a'4 c''4 ( c''4 c''4) g'4 ( a'4 g'4 f'4 e'4 f'4 ) \forceBreak

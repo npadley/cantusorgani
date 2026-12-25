@@ -6,10 +6,10 @@ const { text } = Astro.props;
 ---
 {text && text.words.length > 0 && (
   <details class="chant-text">
-    <summary class="disclosure-summary ui small"><DisclosureCue />Chant text <span class="muted">· Latin</span></summary>
+    <summary class="disclosure-summary ui small" data-pagefind-ignore><DisclosureCue />Chant text <span class="muted">· Latin</span></summary>
     <div class="words">
       {text.words.map(words => <p lang="la">{words}</p>)}
-      <p class="credit ui small muted">Text source: <a href={text.url}>{text.source}</a></p>
+      <p class="credit ui small muted" data-pagefind-ignore>Text source: <a href={text.url}>{text.source}</a></p>
     </div>
   </details>
 )}

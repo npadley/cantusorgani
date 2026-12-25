@@ -42,6 +42,8 @@ glo -- ri -- fi -- cán -- tes et di -- cén -- tes:
 <<Be -- ne -- dí -- ctus Dó -- mi -- nus>>. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 g'4 ( a'4 f'4) e'4 f'4 d'4 f'4 \divisioMinima
  f'4 g'4 ( a'4) f'4 ( g'4) g'4 ( a'\prall b'4 a'4) ~ a'4 ( g'4) \divisioMinima \forceBreak
 

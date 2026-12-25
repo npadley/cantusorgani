@@ -43,6 +43,8 @@ et ne stá -- tu -- as il -- lis hoc pec -- cá -- tum,
 qui -- a né -- sci -- unt quid fá -- ci -- unt. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown  ees'4 ( f'4 g'4) f'4 f'4  g'4 f'4 ( g'4 f'4) ees'4  g'4 ( \once \tweak #'font-size #-4 aes' ) f'4 \divisioMaior
  f'4 ( bes'4 \tiny a' g' 4) bes'4 ( c''4) c''4 c''4 ( \once \tweak #'font-size #-4 bes' ) c''4 ( bes'4) \divisioMinima \forceBreak
 

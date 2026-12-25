@@ -47,6 +47,8 @@ a tem -- plo san -- cto
 \set stanza = " * " e -- _ jus. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   ees'4 ( ees'4 f'4) ees'4 f'4 ( g'4 f'4 g'4) f'4 ees'4 ( f'4 ees'4 c'4) \divisioMinima
  c'4 c'4 ( f'4 ees'4) f'4 ( g'4) f'4  f'4. g'4 ( a'4 f'4 ees'4) ~ ees'4 ( c'4 ) \forceBreak
 ees'4 ( f'4 ees'4) \divisioMaior

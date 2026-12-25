@@ -46,6 +46,8 @@ a ge -- ne -- ra -- ti -- ó -- ne
 \set stanza = " * " et pro -- gé -- _ ni -- e. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   c'4  ees'4 ( ees'4) f'4 ( g'\prall aes'4) f'4 ( ees'4) ees'4 ( f'4 ees'4 c'4) \divisioMinima
  c'4 ( f'4 ees'4) f'4 ( g'4) f'4  f'4. g'4 ( aes'4 f'4 ees'4) ~ ees'4 ( c'4 ) \forceBreak
 ees'4 ( f'4 ees'4) \divisioMaior

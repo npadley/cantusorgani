@@ -42,6 +42,8 @@ con -- fun -- dán -- _ _ _ _ _ tur o -- _ _ _ _ _ mnes ad -- vér -- sum me, _ 
 qui có -- gi -- tant ser -- vis tu -- is ma -- _ _ _ _ _ la. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown    f'4 ( a'4 bes'4 a'4 g'4) a'4 ( g'4 f'4.) a'4 ( c''4) ~ c''4 ( c''4 c''4) d''4 ( c''4 a'4)  a'4 ( b'4 a'4) a'4 \divisioMaior
  a'4 ( g'4) f'4 g'4 ( a'4 g'4 ) \forceBreak
 a'4. g'4 ( a'4) c''4 ( c''4) c''4 ( c''4 c''4) a'4 ( c''4 g'4) f'4 ( e'4 d'4 f'4) d'4 f'4 ( f'4 f'4) \divisioMinima

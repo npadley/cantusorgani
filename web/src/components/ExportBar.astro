@@ -73,7 +73,7 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
 ---
 
 {segments.length > 0 && (
-  <div class:list={["export no-print ui", { "export--rail": rail }]} data-day-service={dayService ? JSON.stringify(dayService) : undefined} data-rail={rail || undefined} data-title={`${title} — Nova Organi Harmonia`}>
+  <div class:list={["export no-print ui", { "export--rail": rail }]} data-pagefind-ignore data-day-service={dayService ? JSON.stringify(dayService) : undefined} data-rail={rail || undefined} data-title={`${title} — Nova Organi Harmonia`}>
     {rail && segments.length > 1 && <button type="button" data-choose-parts aria-haspopup="dialog" aria-expanded="false" aria-controls="choose-parts-sheet" hidden>Choose parts (<span data-ticked>{ticked.length}</span> of <span data-total-parts>{activeSegments.length}</span>)</button>}
     <PartsTag class="parts" data-part-list={rail || undefined} hidden={rail || segments.length === 1}>
       {!rail && <summary class="disclosure-summary"><DisclosureCue />Choose parts (<span data-ticked>{ticked.length}</span>{" "}of <span data-total-parts>{activeSegments.length}</span>)</summary>}

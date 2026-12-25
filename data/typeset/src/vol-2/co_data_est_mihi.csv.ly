@@ -43,6 +43,8 @@ ba -- pti -- zán -- tes e -- os in nó -- mi -- ne Pa -- tris, et Fí -- li -- 
 al -- le -- lú -- ia, al -- le -- _ _ lú -- ia. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   g'4 g'4 ( fis'4) e'4 g'4 ( a'4) g'4 \divisioMinima
  a'4 ( b'4) g'4 fis'4 ( g'4) d'4 ( fis'4 e'4) e'4 \divisioMaior
  e'4 ( \once \tweak #'font-size #-4 d' )  g'4 ( b'4 ) \forceBreak

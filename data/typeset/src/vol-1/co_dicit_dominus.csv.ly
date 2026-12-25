@@ -46,6 +46,8 @@ Ser -- vá -- sti vi -- num bo -- num us -- _ que ad -- huc.
 Hoc si -- gnum fe -- cit Je -- sus pri -- mum co -- ram di -- scí -- pu -- lis su -- is. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   f'4 ( a'4) a'4  a'4 ( bes'4 a'4 g'4) a'4 ( g'4) ~ g'4 ( f'4 g'4) f'4 ( g'4) \divisioMaior
  d'4 ( \once \tweak #'font-size #-4 f' ) f'4 d'4 ( f'4) f'4 f'4 ( f'4 f'4) d'4 ( f'4 ) \forceBreak
 f'4 ( f'4) g'4 ( f'4) f'4 \divisioMaior

@@ -52,6 +52,8 @@ _ _ _ _ _ _
 _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   c'4 ees'4 ( ees'4) f'4. ees'4 ( g'4 f'4 g'4) g'4 ( bes'4 g'4 a'\prall bes'4 a'4 g'4) ~ g'4 ( f'4.)  g'4 ( aes'4 g'4 f'4) ~ f'4 ( ees'4) \divisioMaior \forceBreak
 
  c'4 ees'4 ( ees'4) f'4. ees'4 ( g'4 f'4 g'4) g'4 ( bes'4 g'4 a'\prall bes'4 a'4 g'4) ~ g'4 ( f'4.)  g'4 ( aes'4 g'4 f'4) ~ f'4 ( ees'4) \divisioMaior

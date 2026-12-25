@@ -440,6 +440,11 @@ def batch_command(
         marks = " (cached)" if name in report.cached else ""
         packet = f" {report.evidence[name] / 'index.html'}" if name in report.evidence else ""
         print(f"{state}: {name}{marks}{packet}")
+    from pipeline.typeset import underlay
+    for source in sources:
+        fit = underlay.read(source.read_text(encoding="utf-8")) if source.is_file() else None
+        if fit is not None and not fit.fits:
+            print(f"info: words: {source}: {fit}, so some words are early or late; compare with the scan")
     print("counts: " + ", ".join(f"{k} {v}" for k, v in report.counts.items()))
     return 1 if report.counts["failed"] else 0
 
