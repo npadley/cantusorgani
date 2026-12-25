@@ -19,6 +19,7 @@ from pipeline.typeset.importer import INCLUDES
 from pipeline.typeset.lilypond import INCLUDE
 from pipeline.typeset.match import PARTS_FILE, SRC, targets
 from pipeline.typeset.source_check import check_file
+from pipeline.typeset.underlay import Underlay, read
 from pipeline.volumes import DATA
 
 STATUSES = frozenset({"matched", "proposed", "melody-differs", "broken", "no-match", "other-setting"})
@@ -58,4 +59,15 @@ def problems(src: Path = SRC, include: Path = INCLUDE, parts: Path = PARTS_FILE,
     return out
 
 
-__all__ = ["STATUSES", "problems"]
+def misfits(src: Path = SRC) -> list[tuple[str, Underlay]]:
+    """Every source with more or fewer word slots than note groups: some of its
+    words are early or late. A review list, not a failure."""
+    out = []
+    for path in sorted(src.rglob("*.ly")):
+        fit = read(path.read_text(encoding="utf-8"))
+        if fit is not None and not fit.fits:
+            out.append((path.relative_to(src).as_posix(), fit))
+    return out
+
+
+__all__ = ["STATUSES", "misfits", "problems"]

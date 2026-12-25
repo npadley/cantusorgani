@@ -44,6 +44,8 @@ mors _ _ _ _ _ _ _ _ _ _ _ _ _ il -- li ul -- tra _
 non do -- _ _ mi -- ná -- bi -- tur. _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   e'4 ( \once \tweak #'font-size #-4 d' ) e'4 g'4 ( a'4 g'4 fis'4 e'4.) g'4 ( fis'4 e'4) ~ e'4 ( d'4)  g'4 ( a'\prall b'4 c''4) b'4 ( g'4 a'4) \divisioMinima
   b'4 ( a'4 g'4) a'4 ( c''4. ) \forceBreak
 b'4 ( c''4 d''4 c''4 b'4 a'4.) b'4 ( a'4 g'4) a'4 ( b'4) ~ b'4 ( a'4 g'4 a'4.) e'4 ( g'4 e'4) ~ e'4 ( d'4) \divisioMinima

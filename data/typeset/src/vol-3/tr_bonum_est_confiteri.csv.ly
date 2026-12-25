@@ -50,6 +50,8 @@ et in o -- pé -- ri -- bus _ _ _ má -- _ nu -- um tu -- á -- _ _ rum
 \set stanza = " * " ex -- sul -- _ tá -- bo. _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   fis'4 e'4 ( fis'4 e'4 cis'4) e'4 ( fis'4.) e'4 ( fis'4) a'4 ( gis'4) a'4 ( a'4 gis'4 fis'4) gis'4 ( gis'4 fis'4) \divisioMaior
  e'4 fis'4 a'4 ( a'4 gis'4) b'4 a'4 ( a'4 gis'4) fis'4 ( e'4) e'4 ( fis'4) gis'4 ( fis'4) gis'4 ( gis'4 fis'4) gis'4 ( a'4) b'4 ( fis'4) ~ fis'4 ( e'4) \divisioMaior
  gis'4 ( a'4) fis'4 ( e'4) fis'4 ( gis'\prall a'4 b'4) a'4 ( b'4) a'4 ( gis'4 a'4) b'4 e'4 e'4 fis'4 a'4 ( gis'4) a'4 b'4 ( fis'4) b'4 ( a'4) ~ a'4 ( gis'4 fis'4) e'4 ( fis'4) fis'4 gis'4 ( gis'4 fis'4) \finalis

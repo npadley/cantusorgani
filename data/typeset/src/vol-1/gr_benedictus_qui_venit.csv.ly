@@ -49,6 +49,8 @@ et est _ mi -- rá -- _ _ _ _ _ _ _ _ _ bi -- le
 in ó -- cu -- lis no -- _ stris. _ _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown  ees'4 g'4 ( bes'4) bes'4 g'4 \divisioMinima
  bes'4 ( a'4) bes'4 ( c''4 bes'4 a'4 g'4) g'4 ( bes'4 f'4 ees'4) f'4 ( g'4 g'4 f'4) \divisioMaior \forceBreak
 
