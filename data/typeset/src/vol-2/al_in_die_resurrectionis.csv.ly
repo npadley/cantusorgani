@@ -46,6 +46,8 @@ in Ga -- li -- lǽ -- _ _ _ am. _ _
 _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 d'4 d'4 ( e'4.) c'4 ( e'4) g'4 ( fis'4 e'4) g'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( d'4) \divisioMinima
  d'4 d'4 d'4 ( e'4.) c'4 ( e'4) g'4 ( fis'4 e'4 ) \forceBreak
 g'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( d'4) \divisioMinima

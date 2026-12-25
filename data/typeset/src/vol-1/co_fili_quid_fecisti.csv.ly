@@ -42,6 +42,8 @@ Et quid est quod me quæ -- re -- bá -- _ tis?
 ne -- sci -- e -- bá -- _ tis qui -- a in his quæ Pa -- tris me -- i sunt, o -- pór -- tet me es -- se? }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   f'4 ( d'4 f'4) f'4 \divisioMinima
  f'4 f'4 ( e'4) g'4 ( a'4) a'4 a'4 ( f'4 g'4) g'4 e'4 ( f'4 d'4) \divisioMaior
  d'4 f'4 ( f'4) d'4 f'4 ( f'4) f'4 ( \once \tweak #'font-size #-4 d' ) \forceBreak

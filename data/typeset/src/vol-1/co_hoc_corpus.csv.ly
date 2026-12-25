@@ -43,6 +43,8 @@ hoc fá -- ci -- te, quo -- ti -- es -- cúm -- que _ sú -- mi -- tis,
 in me -- _ _ am com -- me -- mo -- ra -- ti -- ó -- nem. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   f'4 ( g'4) g'4 ( ees'4 g'4 f'4) f'4 \divisioMinima
  f'4 f'4 ( g'4 d'4) ees'4 ( f'4) f'4 ( g'4) g'4 ( a'4 g'4 f'4) f'4 ( g'4 f'4) f'4 \divisioMaior \forceBreak
 

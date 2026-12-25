@@ -47,6 +47,8 @@ qui quæ -- runt á -- ni -- mam
 \set stanza = " * " me -- _ _ _ _ _ _ am. _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   b4 d'4 ( e'4 fis'4) b4 ( d'4) e'4 ( fis'4) g'4 ( fis'4 fis'4) e'4 ( fis'4 g'4 fis'4 e'4 fis'4) fis'4 ( e'4) \divisioMaior
  e'4 ( \once \tweak #'font-size #-4 d' ) e'4 g'4 ( fis'4) g'4 ( a'4 g'4 e'4 ) \forceBreak
 g'4 ( e'4 fis'\prall g'4) g'4 ( a'4 g'4 e'4) e'4 ( d'4 g'4) fis'4 ( g'4 e'4.) fis'4 ( e'4 d'4) e'4 ( d'4) \divisioMinima

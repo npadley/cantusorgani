@@ -61,6 +61,8 @@ def build_parser() -> argparse.ArgumentParser:
                          help="check the typeset sources (source check), parts.yml and the manifest; needs no LilyPond (CI)")
     tc.add_argument("--remote", metavar="BASE", default=None,
                     help="also check every render the manifest names answers at BASE (PUBLIC_ASSET_BASE)")
+    tc.add_argument("--words", action="store_true",
+                    help="only list the sources whose words do not fit their notes (early or late words); exit 0")
     subs.add_parser("typeset-manifest",
                     help="write data/typeset/manifest.json and review.json from the sources (no LilyPond)")
     tr_ = subs.add_parser("typeset-render", help="render the typeset music not yet published, into build/typeset/out/")
@@ -585,6 +587,14 @@ def main(argv: list[str] | None = None) -> int:
         for line in failed:
             print(f"FAIL  {line}", file=sys.stderr)
         return 1 if failed else 0
+
+    if args.command == "typeset-check" and args.words:
+        from pipeline.typeset.check import misfits
+        listed = misfits()
+        for file, fit in listed:
+            print(f"{file}: {fit}")
+        print(f"{len(listed)} source(s) whose words do not fit their notes")
+        return 0
 
     if args.command == "typeset-check":
         from pipeline.typeset.check import problems

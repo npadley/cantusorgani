@@ -41,6 +41,8 @@ Tól -- li -- te
 \set stanza = " * " cor -- _ de. _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown  e'4 ( gis'4 fis'4) fis'4 fis'4  a'4 ( fis'4 gis'4) a'4 ( fis'4 e'4) gis'4 ( e'4) fis'4 ( gis'4) fis'4 \halfBar a'4 ( fis'4) a'4 ( b'4 cis''4) a'4 ( gis'4 fis'4)  fis'4 ( e'4) g'4 ( fis'4 e'4) \quarterBar \forceBreak
  e'4 ( d'4) fis'4 ( e'4 fis'4) fis'4 ( d'4) e'4 ( fis'4) a'4 ( a'4 fis'4 e'4.) fis'4 ( gis'\prall a'4) b'4 ( a'4 a'4) fis'4 ( gis'4 fis'4) \singleBar a'4 ( a'4) a'4 a'4 ( b'4) b'4 ( a'4) ~ a'4 ( fis'4) fis'4 fis'4 \quarterBar \forceBreak
  a'4 ( fis'4 ( gis'\prall a'4) b'4 ( fis'4) b'4 ( \once \tweak #'font-size #-4 cis'' ) a'4 ( fis'4) a'4 ( a'4 fis'4) fis'4 ( \once \tweak #'font-size #-4 e' ) fis'4 a'4 ( a'4 a'4) a'4 ( fis'4 ( gis'\prall a'4 b'4.) a'4 ( b'4) cis''4 ( a'4 a'4) b'4 ( b'4 a'4) \singleBar \forceBreak

@@ -42,6 +42,8 @@ qua -- si i -- gnis ef -- fúl -- gens,
 et thus _ _ ar -- dens in i -- gne. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   e'4 e'4 ( g'4 \once \tweak #'font-size #-4 fis' ) g'4 g'4 ( \once \tweak #'font-size #-4 a' ) e'4 \divisioMinima
  e'4 e'4 d'4 fis'4 a'4 a'4 fis'4 g'4 ( fis'4) e'4 d'4 ( e'4) e'4 \divisioMaxima
  g'4 a'4 g'4 a'4 ( b'4) b'4 b'4  b'4 ( a'4) b'4 ( c''4 b'4) \divisioMinima

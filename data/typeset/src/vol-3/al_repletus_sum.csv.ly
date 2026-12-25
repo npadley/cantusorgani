@@ -44,6 +44,8 @@ in o -- mni tri -- bu -- la -- ti -- ó -- ne
 \set stanza = " * " no -- stra. _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   fis'4 fis'4 ( e'4) fis'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( a'4 b'4) \divisioMinima
   fis'4 fis'4 ( e'4) fis'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( a'4 b'4) \divisioMinima
  a'4 ( b'4 cis''4.) b'4 ( cis''4 b'4) ~ b'4 ( fis'4) a'4 ( a'4 b'4) \divisioMinima

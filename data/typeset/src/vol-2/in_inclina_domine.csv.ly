@@ -52,6 +52,8 @@ Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per,
 et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 ( e'4)  e'4 ( b'4 c''4) b'4 \divisioMinima
  b'4 ( d''4) ~ d''4 ( b'4) b'4 ( a'4) a'4 ( g'4) \divisioMinima
  a'4 ( \once \tweak #'font-size #-4 b' ) b'4  b'4 ( a'4 c''4 b'4) b'4 \forceBreak

@@ -48,6 +48,8 @@ i -- psa me de -- du -- xé -- runt, et ad -- du -- xé -- runt in mon -- tem sa
 Jú -- di -- ca me. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   e'4 ( g'4 f'4) f'4 e'4 ( f'4 g'4) g'4   g'4 ( bes'4 a'4 g'4) g'4 ( f'4) \divisioMaior
  f'4 f'4 ( f'4) ~ f'4 ( d'4) f'4 ( \once \tweak #'font-size #-4 g' ) g'4 \forceBreak
  c''4 ( c''4) a'4 ( g'4) g'4 ( a'4) c''4 ( b'4) b'4 ( a'4) \divisioMinima

@@ -43,6 +43,8 @@ et cón -- sci -- us me -- us _ in ex -- cél -- _ _ _ sis:
 a -- scén -- _ _ _ _ _ dat ad _ Dó -- _ _ mi -- num de -- pre -- cá -- ti -- o me -- _ _ a. _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   b4 ( cis'\prall d'4) d'4 ( e'4) e'4 e'4  e'4 ( fis'4) a'4 ( fis'4 e'4) a'4 ( gis'4) a'4 ( b'4 a'4) \divisioMinima
  a'4 ( a'4) ~ a'4 ( fis'4) gis'4 ( \tiny fis' e' 4) fis'4 ( e'4) e'4 \divisioMaxima
  d'4 ( e'4) e'4 ( a'4 a'4) a'4 ( gis'4) gis'4 a'4 ( b'4 a'4) b'4 ( a'4 a'4) e'4 ( fis'4) \divisioMinima
