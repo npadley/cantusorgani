@@ -6491,21 +6491,21 @@
   value:
   - kind: introit
     label: Intr. III
-    title: Dilexisti
+    title: Loquetur Dominus
     ref: noh3/0247/000
-    chant: 629
+    chant: 271
   - kind: gradual
     borrowed_volume: noh4
     borrowed_page: 42
     borrowed_from: commune-plurimorum-martyrum
     borrowed_ref: noh4/0073/000
-    chant: 174
+    chant: 888
   - kind: communion
     borrowed_volume: noh3
     borrowed_page: 208
     borrowed_from: s-basilidus
     borrowed_ref: noh3/0241/004
-    chant: 1301
+    chant: 184
   - kind: alleluia
     title: Haec est vera
     borrowed_volume: noh3
@@ -6521,8 +6521,9 @@
     borrowed_ref: noh3/0074/002
     chant: none
   source: editor
-  date: '2026-12-24'
-  note: 'margin label as printed on the scan: Intr. II -> Intr. III (noh3/0247/000)'
+  date: '2026-12-25'
+  note: 'as printed, noh3 pp. 214-215: Intr. III (label was II), Loquetur Dominus; Gloriosus Deus and
+    Posuerunt by reference'
 - id: c-0485
   target: sections:in-vigilia-ss-petri-et-pauli-apostolorum
   field: sections
@@ -8031,3 +8032,134 @@
   date: '2026-12-24'
   note: 'margin label as printed on the scan: Grad. I -> Grad. II (noh5/0211/001); Offert. I -> Offert.
     II (noh5/0220/000)'
+- id: c-0507
+  target: sections:s-basilidus
+  field: sections
+  was:
+  - kind: introit
+    borrowed_volume: noh4
+    borrowed_page: 40
+    borrowed_from: commune-plurimorum-martyrum
+    borrowed_ref: noh4/0071/001
+    chant: 1374
+  - kind: gradual
+    label: Grad. V
+    title: Justus ut palma
+    ref: noh3/0240/000
+    chant: 34
+  - kind: alleluia
+    title: Corpora sanctorum
+    borrowed_volume: noh4
+    borrowed_page: 44
+    borrowed_from: commune-plurimorum-martyrum
+    borrowed_ref: noh4/0075/001
+    chant: none
+  - kind: offertory
+    borrowed_volume: noh4
+    borrowed_page: 53
+    borrowed_from: commune-plurimorum-martyrum-alia-missa
+    borrowed_ref: noh4/0084/000
+    chant: 630
+  - kind: communion
+    label: Comm. I
+    title: Beatus servus
+    ref: noh3/0241/004
+    chant: 1154
+  value:
+  - kind: gradual
+    label: Grad. V
+    title: Vindica Domine
+    ref: noh3/0240/000
+    chant: 3863
+  - kind: communion
+    label: Comm. I
+    title: Posuerunt mortalia
+    ref: noh3/0241/004
+    chant: 184
+  - kind: introit
+    borrowed_volume: noh4
+    borrowed_page: 40
+    borrowed_from: commune-plurimorum-martyrum
+    borrowed_ref: noh4/0071/001
+    chant: 261
+  - kind: offertory
+    borrowed_volume: noh4
+    borrowed_page: 53
+    borrowed_from: commune-plurimorum-martyrum-alia-missa
+    borrowed_ref: noh4/0084/000
+    chant: 33
+  - kind: alleluia
+    title: Corpora sanctorum
+    borrowed_volume: noh4
+    borrowed_page: 44
+    borrowed_from: commune-plurimorum-martyrum
+    borrowed_ref: noh4/0075/001
+    chant: none
+  source: editor
+  date: '2026-12-25'
+  note: 'as printed, noh3 pp. 207-209: Grad. Vindica Domine, Comm. Posuerunt mortalia; Intret and Exsultabunt
+    (Off.) by reference. Gradual 3863 (Vatican), not 206: 206 has the c3 clef in the respond, a third
+    too high against the scan'
+- id: c-0508
+  target: sections:ss-cyriaci-largi-et-smaragdi-martyrum
+  field: sections
+  was:
+  - kind: introit
+    label: Intr. III
+    title: Os justi
+    ref: noh3/0339/000
+    chant: 1374
+  - kind: gradual
+    borrowed_volume: noh3
+    borrowed_page: 428
+    borrowed_from: omnium-sanctorum
+    borrowed_ref: noh3/0463/002
+    chant: 34
+  - kind: alleluia
+    title: Beatus vir qui suffert
+    ref: noh3/0340/003
+    chant: 724
+  - kind: offertory
+    title: Laetamini
+    borrowed_volume: noh3
+    borrowed_page: 41
+    borrowed_from: ss-fabiani-et-sebastiani-martyrum
+    borrowed_ref: noh3/0074/002
+    chant: none
+  - kind: communion
+    label: Comm. VII
+    title: Beatus servus
+    ref: noh3/0341/004
+    chant: 1154
+  value:
+  - kind: introit
+    label: Intr. III
+    title: Timete Dominum
+    ref: noh3/0339/000
+    chant: 808
+  - kind: alleluia
+    title: Fulgebunt justi
+    ref: noh3/0340/003
+    chant: 560
+  - kind: communion
+    label: Comm. VII
+    title: Signa eos
+    ref: noh3/0341/004
+    chant: 608
+  - kind: gradual
+    borrowed_volume: noh3
+    borrowed_page: 428
+    borrowed_from: omnium-sanctorum
+    borrowed_ref: noh3/0463/002
+    chant: 371
+  - kind: offertory
+    title: Laetamini
+    borrowed_volume: noh3
+    borrowed_page: 41
+    borrowed_from: ss-fabiani-et-sebastiani-martyrum
+    borrowed_ref: noh3/0074/002
+    chant: none
+  source: editor
+  date: '2026-12-25'
+  note: 'as printed, noh3 pp. 306-309: Intr. Timete Dominum, All. Fulgebunt justi, Comm. Signa eos; Grad.
+    Timete Dominum by reference'
