@@ -38,13 +38,13 @@ chantText = \lyricmode {
 Al -- le -- _ _ _ lu -- ia, 
 \set stanza = " * " 
 al -- le -- _ _ _ lu -- ia. 
-_ _ _ _ _ _ _ _ _ 
+_ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Ve -- re tu _ _ es 
 Rex abs -- cón -- _ _ _ _ di -- tus, 
-De -- us Is -- _ ra -- el 
+De -- us Is -- ra -- el 
 \set stanza = " * " Sal -- vá -- _ _ _ tor. 
-_ _ _ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   f'4 ( g'4) ees'4 ( d'4 c'4) d'4 ( ees'4) f'4 ( ees'4) g'4 ( f'4) ees'4 ( \once \tweak #'font-size #-4 f' ) f'4 \divisioMaior

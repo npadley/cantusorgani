@@ -35,7 +35,7 @@ global = {
 }
 
 chantText = \lyricmode {
-1 Is -- ra -- el es tu Rex, Da -- ví -- dis et ín -- cly -- ta pro -- les: 
+"1 Is" -- ra -- el es tu Rex, Da -- ví -- dis et ín -- cly -- ta pro -- les: 
 Nó -- mi -- ne qui in Dó -- mi -- ni, Rex be -- ne -- díc -- te, ve -- nis. }
 
 chantMusic = {

@@ -35,7 +35,7 @@ global = {
 }
 
 chantText = \lyricmode {
-2 Cœ -- tus in ex -- cél -- sis te lau -- dat cœ́ -- li -- cus o -- mnis, 
+"2 Cœ" -- tus in ex -- cél -- sis te lau -- dat cœ́ -- li -- cus o -- mnis, 
 Et mor -- tá -- lis ho -- mo, et cun -- cta cre -- á -- ta si -- mul. }
 
 chantMusic = {

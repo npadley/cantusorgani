@@ -39,13 +39,13 @@ Ex -- _ _ súr -- ge _ _
 \set stanza = " * " Dó -- mi -- ne, _ _ _ 
 non præ -- vá -- _ le -- at _ ho -- _ _ _ _ _ _ _ _ mo: 
 ju -- di -- cén -- tur _ gen -- _ tes _ _ _ 
-in con -- spé -- ctu _ _ _ _ _ tu -- o. _ _ _ _ _ _ _ _ _ _ _ _ 
+in con -- spé -- ctu _ _ _ _ _ _ tu -- o. _ _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 In con -- ver -- tén -- _ do in -- i -- mí -- cum me -- um re -- trór _ _ _ sum, _ 
 in -- fir -- ma -- bún -- tur, et per -- í -- bunt _ _ _ _ _ _ _ _ 
 a fá -- ci -- e _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = " * " 
-tu -- _ _ _ _ _ _ _ a _ _ _ _ _ _ _ _ _ _ _ _ }
+tu -- _ _ _ _ _ _ _ a _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

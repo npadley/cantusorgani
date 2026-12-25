@@ -41,7 +41,7 @@ ad cur -- rén -- dam vi -- am:
 a sum -- _ mo cœ -- _ lo 
 e -- grés -- si -- o e -- jus, 
 et oc -- cúr -- sus e -- jus 
-us -- que ad sum -- _ mum e -- _ jus. }
+us -- que ad sum -- _ mum e -- _ _ jus. }
 
 chantMusic = {
 \tieDown   d'4 e'4 g'4 ( g'4) e'4 \divisioMinima

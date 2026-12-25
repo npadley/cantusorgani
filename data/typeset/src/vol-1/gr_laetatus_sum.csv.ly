@@ -42,7 +42,7 @@ in do -- mum Dó -- mi -- ni í -- _ _ _ _ _ bi -- mus
 \set stanza = "℣. " 
 Fi -- at pax _ _ _ _ 
 in vir -- tú -- _ _ _ _ te _ tu -- _ _ a: 
-et a -- bun -- dán -- _ _ _ ti -- a _ _ _ _ 
+et a -- bun -- dán -- _ _ _ _ ti -- a _ _ _ _ 
 \set stanza = " * " 
 in túr -- ri -- _ bus tu -- is. _ _ _ _ _ _ _ _ }
 

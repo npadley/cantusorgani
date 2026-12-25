@@ -37,16 +37,16 @@ global = {
 chantText = \lyricmode {
 Be -- ne -- dí -- ctus 
 \set stanza = " * " qui ve -- nit _ 
-in nó -- _ mi -- ne _ Dó -- mi -- ni: _ 
+in nó -- _ mi -- ne Dó -- mi -- ni: _ 
 De -- us Dó -- _ mi -- nus, _ _ 
-et il -- lú -- xit no -- bis. _ _ _ _ _ _ _ _ _ 
+et il -- lú -- xit no -- bis. _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-A Dó -- mi -- no _ _ _ _ _ 
+A Dó -- mi -- no _ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ 
 fa -- _ ctum _ _ est: 
-et est _ mi -- rá -- _ _ _ _ _ _ _ _ _ bi -- le 
+et est _ mi -- rá -- _ _ _ _ _ _ _ _ _ _ bi -- le 
 \set stanza = " * " 
-in ó -- cu -- lis no -- _ stris. _ _ _ _ _ _ _ _ }
+in ó -- cu -- lis no -- _ stris. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

@@ -41,7 +41,7 @@ al -- le -- _ lú -- _ ia. _
 _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Dó -- _ mi -- nus re -- gná -- _ _ _ vit, 
-ex -- súl -- tet _ ter -- _ ra: _ 
+ex -- súl -- tet _ ter -- _ ra: _ _ 
 læ -- tén -- _ _ _ _ _ _ _ _ _ _ _ _ tur 
 ín -- su -- læ 
 \set stanza = " * " mul -- _ tæ. _ _ _ _ _ _ _ _ _ _ _ _ }

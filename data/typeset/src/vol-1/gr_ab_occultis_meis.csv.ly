@@ -41,8 +41,8 @@ mun -- _ da me _ Dó -- _ mi -- ne: _ _ _ _ _
 et ab a -- li -- é -- _ _ _ _ nis _ _ _ _ _ 
 par -- ce ser -- _ vo tu -- _ o. _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Si me -- i non fú -- e -- rint do -- mi -- ná -- _ _ _ _ _ _ _ _ _ ti 
-tunc im -- ma -- cu -- lá -- tus e -- _ _ _ _ _ _ _ _ ro: 
+Si me -- i non fú -- e -- rint do -- mi -- ná -- _ _ _ _ _ _ _ _ _ _ ti 
+tunc im -- ma -- cu -- lá -- tus e -- _ _ _ _ _ _ _ _ _ ro: 
 et e -- mun -- dá -- _ _ _ bor _ _ _ _ _ 
 a de -- lí -- _ cto 
 \set stanza = " * " má -- xi -- mo. _ _ _ }

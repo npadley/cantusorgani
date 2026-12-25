@@ -37,13 +37,13 @@ global = {
 chantText = \lyricmode {
 Dis -- cér -- ne 
 \set stanza = " * " cau -- sam me -- am, Dó -- _ _ _ mi -- ne: 
-ab hó -- _ _ _ mi -- ne in -- í -- quo et do -- ló -- so é -- ri -- pe _ me. _ _ _ _ _ 
+ab hó -- _ _ mi -- ne in -- í -- quo et do -- ló -- so é -- _ ri -- pe me. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 E -- mít -- te lu -- cem tu -- am, _ _ _ _ _ _ _ 
 et ve -- ri -- tá -- tem _ _ tu -- _ am: _ _ 
-i -- psa _ _ me de -- du -- xé -- runt, 
+i -- psa _ me de -- du -- _ xé -- runt, 
 et ad -- du -- xé -- runt in mon -- tem san -- ctum 
-\set stanza = " * " tu -- _ um. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " tu -- _ um. _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   c'4 ees'4 ( ees'4 \once \tweak #'font-size #-4 f' ) ees'4 \divisioMinima

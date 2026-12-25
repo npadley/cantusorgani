@@ -40,7 +40,7 @@ Jux -- ta ve -- stí -- bu -- lum
 plo -- rá -- _ bunt sa -- cer -- dó -- tes 
 et le -- ví -- tæ mi -- ní -- stri Dó -- mi -- ni, 
 et _ _ di -- cent: 
-Par -- ce Dó -- mi -- ne, par -- ce pó -- pu -- lo tu -- _ o: _ 
+Par -- ce Dó -- mi -- ne, par -- ce pó -- pu -- lo tu -- _ o: _ _ 
 et ne dís -- si -- pes o -- ra cla -- mán -- ti -- um ad te, Dó -- _ _ mi -- _ ne. }
 
 chantMusic = {

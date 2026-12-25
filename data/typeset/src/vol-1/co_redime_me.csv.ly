@@ -37,7 +37,7 @@ global = {
 chantText = \lyricmode {
 Re -- di -- me me, 
 \set stanza = " * " De -- _ us _ _ Is -- ra -- el, _ 
-ex ó -- _ _ mni -- bus an -- gú -- sti -- is me -- _ _ _ is. }
+ex ó -- _ _ mni -- bus an -- gú -- sti -- is me -- _ _ _ _ is. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
