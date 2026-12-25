@@ -41,6 +41,8 @@ pul -- chra ut lu -- na, e -- lé -- cta ut sol,
 ter -- rí -- bi -- lis ut ca -- stró -- rum á -- ci -- es or -- _ _ di -- ná -- ta? }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   g'4 f'4 ( g'4) g'4 g'4 ( d'4) \divisioMinima
  d'4 e'4 ( f'4) g'4 ( a'4) g'4 g'4 \divisioMinima
  g'4 a'4 ( b'4) b'4 ( \once \tweak #'font-size #-4 a' ) c''4 a'4 g'4 f'4 ( a'4 g'4) g'4 \divisioMaxima

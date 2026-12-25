@@ -45,6 +45,8 @@ et præ -- cín -- xit se
 \set stanza = " * " vir -- tú -- te. _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown  f'4 ( g'4) g'4 bes'4 ( bes'4) c''4 ( bes'4 a'4) bes'4 ( c''4) c''4 ( d''4 c''4 bes'4 bes'4) g'4 ( c''4 bes'4) ~ bes'4 ( f'4) g'4 ( a'\prall bes'4 g'4) \divisioMinima
  f'4 ( g'4) g'4 \forceBreak
  bes'4 ( bes'4) c''4 ( bes'4 a'4) bes'4 ( c''4) c''4 ( d''4 c''4 bes'4 bes'4) g'4 ( c''4 bes'4) ~ bes'4 ( f'4) g'4 ( a'\prall bes'4 g'4) \divisioMinima

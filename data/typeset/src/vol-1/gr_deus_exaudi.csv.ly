@@ -48,6 +48,8 @@ et in vir -- tú -- te _ tu -- _ _ _ _ _ a _ _ _ _
 jú -- di -- ca _ _ _ _ _ _ _ _ me. _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   ees'4 ( g'4 f'4) f'4 \divisioMinima
  f'4 ( g'4 f'4 g'4) g'4 ( ees'4) f'4 ( g'4) bes'4 ( bes'4) ~ bes'4 ( g'4) ~ g'4 ( \once \tweak #'font-size #-4 f' )  f'4 ( g'4.) d'4 ( ees'4 f'\prall g'4 aes'4 f'4) ees'4 ( ees'4) c'4 ( d'4 c'4) \divisioMaior \forceBreak
 

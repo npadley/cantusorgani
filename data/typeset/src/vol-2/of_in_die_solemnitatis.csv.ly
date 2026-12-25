@@ -44,6 +44,8 @@ flu -- én -- _ _ _ _ tem lac _ _ et mel,
 al -- le -- _ _ _ _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   d'4 e'4 ( g'4 fis'4) g'4 ( g'4 fis'4) a'4 ( g'4) a'4 ( g'4 fis'4 g'4) g'4 ( fis'4) \divisioMinima
  e'4 fis'4 g'4  a'4 ( cis''4 a'4 b'\prall cis''4) g'4 ( a'4 ) \forceBreak
 g'4 ( g'4 g'4) g'4 ( a'4 g'4 a'4) fis'4 \divisioMaior

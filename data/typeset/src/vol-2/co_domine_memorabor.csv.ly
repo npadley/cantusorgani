@@ -42,6 +42,8 @@ et us -- _ que in se -- né -- _ ctam et sé -- ni -- _ um,
 De -- us, _ ne de -- re -- _ lín -- quas me. }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   f'4 ( g'4 a'4) g'4 g'4 \divisioMinima
  g'4 g'4 ( f'4) g'4 ( g'4 f'4 g'4) d'4 \divisioMinima
  d'4 d'4 g'4 ( f'4 g'4) g'4 ( e'4) f'4 ( d'4 ) \forceBreak

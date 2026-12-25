@@ -82,7 +82,7 @@ const sources = [...new Map(parts.flatMap(part => part.lender ? [[part.lender.pi
     <div id="music" tabindex="-1">
     <SystemStack piece={score} exportParts={exportParts} id="music-proper" />
     <h2 class="ui">Ordinary</h2>
-    <div class="ordinary-choice ui no-print" data-of-mass-choice>
+    <div class="ordinary-choice ui no-print" data-pagefind-ignore data-of-mass-choice>
       <label for="of-mass" data-of-mass-label>Mass setting</label>
       <select id="of-mass" data-of-mass>
         {masses.map(mass => <option value={mass.label} selected={mass.label === suggestion} lang="la">Missa {mass.label}{mass.incipit ? ` — ${mass.incipit}` : ""}{mass.label === suggestion ? " (suggested)" : ""}</option>)}
@@ -90,7 +90,8 @@ const sources = [...new Map(parts.flatMap(part => part.lender ? [[part.lender.pi
       <p class="small muted">The Kyriale heading suggests a setting. Every Mass is available.</p>
     </div>
     {masses.map(mass => (
-      <section class="ordinary" data-ordinary-option={mass.label} hidden={mass.label !== suggestion}>
+      <section class="ordinary" data-ordinary-option={mass.label} hidden={mass.label !== suggestion}
+               data-pagefind-ignore={mass.label !== suggestion || undefined}>
         <p lang="la"><a href={pieceHref(mass)}>Missa {mass.label}{mass.incipit ? ` — ${mass.incipit}` : ""}</a></p>
         <SystemStack piece={mass} exportParts={ordinarySegments.filter(segment => segment.ordinaryOption === mass.label)}
           id={`music-mass-${mass.label}`} anchorPrefix={`mass-${mass.label}-`} hiddenCandidate={mass.label !== suggestion} />

@@ -47,6 +47,8 @@ in me _ _
 \set stanza = " * " Chri -- stus. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
+ % The word slots count a tied slur group as its own group.
+ \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   ees'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( g'\prall aes'4) bes'4 ( aes'4 g'4 \once \tweak #'font-size #-4 f' ) aes'4 ( g'4 f'4 ees'4) aes'4 ( bes'4 \once \tweak #'font-size #-4 c'' ) c''4 \divisioMaxima
   ees'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( g'\prall aes'4) bes'4 ( aes'4 g'4 \once \tweak #'font-size #-4 f' ) aes'4 ( g'4 f'4 ees'4) aes'4 ( bes'4 \once \tweak #'font-size #-4 c'' ) c''4 \divisioMinima
   des''4 ( c''4 bes'4) c''4 ( bes'4 aes'4) bes'4 ( c''4) ~ c''4 ( bes'4 aes'4) bes'4 ( f'4) g'4 ( f'4 ees'4) \divisioMinima

@@ -1,11 +1,11 @@
 {
-  "artifact_sha256": "0fa778fc01f25231534e890ebf337a8b4848e9ed0b7ee9c73ed7a92ace1f58cb",
+  "artifact_sha256": "8c775edb1c6c6e7a8ddd3531a3c83c446da5986bf8f06c201dc0c66a39f44f67",
   "auto_review": {
     "criteria_failed": [],
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-12-24T00:33:41Z"
+    "timestamp": "2026-12-25T00:11:36Z"
   },
   "diagnostics": [],
   "inputs": {
@@ -17,15 +17,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "4d4fcec2b8d985ef58bef978513c25ad8ac562bda5ba48cec191b160ade3a4e6",
+    "source_sha256": "9099a2401810110f269802fed443a46b315f1083ee37aeec64732a2c03e3d06d",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": "fdfc51b28bd04be7dde47fe87a38ed90",
+  "render_hash": "a92846eae7cb66f2124d597cce8ec815",
   "review": {
     "accepted_differences": [],
-    "artifact_sha256": "0fa778fc01f25231534e890ebf337a8b4848e9ed0b7ee9c73ed7a92ace1f58cb",
+    "artifact_sha256": "8c775edb1c6c6e7a8ddd3531a3c83c446da5986bf8f06c201dc0c66a39f44f67",
     "decision": "approve",
-    "inputs_digest": "fc454b1f5b87507b54766e80b06feb003403b104bf35cd9455ac8ea56bd531b8",
+    "inputs_digest": "f26de18aeda80aa1400065c0888608e790423e304e9510ad5d89bff6b89edf7f",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -42,7 +42,7 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-12-24T00:33:41Z"
+    "timestamp": "2026-12-25T00:11:36Z"
   },
   "source_path": "data/typeset/src/vol-2/al_christus_resurgens.csv.ly",
   "state": "approved",
@@ -50,8 +50,8 @@
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "c2cc54bcc3e961b818670f7061ff081996cd02053be4f62b5bbd8ddf646d00ea",
-      "mei": "0fa778fc01f25231534e890ebf337a8b4848e9ed0b7ee9c73ed7a92ace1f58cb",
+      "ir": "62e7115400dc07e48adacd0604f42cc11e994d56c96efa133d8f374e0e067a8e",
+      "mei": "8c775edb1c6c6e7a8ddd3531a3c83c446da5986bf8f06c201dc0c66a39f44f67",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },
     "schema_diagnostics": [],

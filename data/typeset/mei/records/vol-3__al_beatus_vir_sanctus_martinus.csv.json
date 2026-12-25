@@ -1,11 +1,11 @@
 {
-  "artifact_sha256": "6b3a2fc52e4a708d713238e7bf4005e2000e61ad965dd83aecf7c5cf2ec6a258",
+  "artifact_sha256": "0ac6a528e214df50ad7967d59b27e4f1fa6f13d0aceaa7c6ccc133c1db5e7d2a",
   "auto_review": {
     "criteria_failed": [],
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-12-24T00:36:58Z"
+    "timestamp": "2026-12-25T00:20:47Z"
   },
   "diagnostics": [],
   "inputs": {
@@ -17,15 +17,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "8be22e34ac82fd13e8a898664e136f7a9f9e3ca82f4c81c135cfa30e77ee174a",
+    "source_sha256": "2dd81a3831bc3b85b39a1d962bfa02e6cba95b7ffad6af954aee4da8582da978",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": "fc427dc5388ca54370aef02f46f25daa",
+  "render_hash": "4cee8a59c866d21849e68ac439a583f2",
   "review": {
     "accepted_differences": [],
-    "artifact_sha256": "6b3a2fc52e4a708d713238e7bf4005e2000e61ad965dd83aecf7c5cf2ec6a258",
+    "artifact_sha256": "0ac6a528e214df50ad7967d59b27e4f1fa6f13d0aceaa7c6ccc133c1db5e7d2a",
     "decision": "approve",
-    "inputs_digest": "79b8c2ea28480f0468dc70479fde7457e7a21cf9a04d6f5c1973570383bd4e61",
+    "inputs_digest": "aa614d111569614970b3d77a2bdbdc4ecad8df1194436b5ae2622066e6a034a0",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -42,7 +42,7 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-12-24T00:36:58Z"
+    "timestamp": "2026-12-25T00:20:47Z"
   },
   "source_path": "data/typeset/src/vol-3/al_beatus_vir_sanctus_martinus.csv.ly",
   "state": "approved",
@@ -50,8 +50,8 @@
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "91bc9e0e886308f69925ab5e15863537edc3024bd0c70baad4c00721e14107e1",
-      "mei": "6b3a2fc52e4a708d713238e7bf4005e2000e61ad965dd83aecf7c5cf2ec6a258",
+      "ir": "6085741cabe17375a4e867aacc98e0aebc7ff8332d02d42bae35b64fc3b25c27",
+      "mei": "0ac6a528e214df50ad7967d59b27e4f1fa6f13d0aceaa7c6ccc133c1db5e7d2a",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },
     "schema_diagnostics": [],
