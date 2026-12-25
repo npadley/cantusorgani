@@ -6,7 +6,7 @@
     "legacy_slugs": 577,
     "of_lenders": 1016,
     "redirects": 2,
-    "targets": 7623
+    "targets": 7624
   },
   "entity_counts": {
     "relations": 727,
@@ -20,8 +20,8 @@
     "works": 1645
   },
   "input_sha256": {
-    "data/catalog.json": "39158bb6ac291f774d24e1500d0ea4c2d8a5ff8d142e7b4e252c787de8ba46f2",
-    "data/corrections.yml": "87442a7459a1b99df0aa5a4af2f76f504d8c88c8b34a6ba9905be91a9a385931",
+    "data/catalog.json": "6d94d6115a6b13be0a0038e2a1e500a7c5462685028cb15b12ea7544e78aae0f",
+    "data/corrections.yml": "530c88aafdb7faad7da54d3fddf6c7b57845980bade655de274d6b9e3a3792b3",
     "data/good-friday.json": "12bc7c317bb22c81a9e12e6230332f0c24de61555ff047236bb5cfbf3e6e6a9c",
     "data/hymn-pairings.yml": "0ba6636862adf3253a0b4bff5502759a87bf7b4ecd01a6a94232f0bcfa9d59d2",
     "data/identities/aliases.yml": "4af67d5a5ad088d8f43393c732574e27c1fe274a666f367ed04c494f852ae3c2",
@@ -1663,13 +1663,13 @@
     "web/public/_redirects": "1c6d45a36654e8d81945375a9992a9ee63ef9684cf9c9dc8d16f8d4128b3b910"
   },
   "of_lender_counts": {
-    "missing": 72,
-    "resolved": 944
+    "missing": 71,
+    "resolved": 945
   },
   "reference_counts": {
     "chants.json": 2,
-    "corrections-log.json": 130,
-    "corrections.yml": 487,
+    "corrections-log.json": 132,
+    "corrections.yml": 489,
     "good-friday.json": 3,
     "hymn-pairings": 130,
     "ordinary-form": 1016,
@@ -1777,18 +1777,6 @@
         }
       ],
       "legacy_target": "of:ascension/communio:year-a",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:ascension/communio:year-b",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/1/parts/6"
-        }
-      ],
-      "legacy_target": "of:ascension/communio:year-b",
       "reason": "existing missing lender; external chant only",
       "state": "external"
     },

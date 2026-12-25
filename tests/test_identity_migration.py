@@ -169,8 +169,8 @@ def test_every_of_slot_preserves_its_exact_lender_or_missing_state():
             assert item['locator']['system_refs'][0] == lender['ref']
             assert item['setting_ids'] == [row['setting_id']]
             assert item['id'] in settings[row['setting_id']]['source_item_ids']
-    assert missing == 72
-    assert result['migration.json']['of_lender_counts'] == {'resolved': 944, 'missing': 72}
+    assert missing == 71
+    assert result['migration.json']['of_lender_counts'] == {'resolved': 945, 'missing': 71}
     assert not any(evidence['path'] == 'data/ordinary-form-propers.json'
                    for relation in snapshot['relations'] if relation['kind'] == 'borrows'
                    for evidence in relation['evidence'])
