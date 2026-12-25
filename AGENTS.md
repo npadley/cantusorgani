@@ -56,7 +56,9 @@ Config for Matt Pocock's skills. The files are in the docs repo; run
 GitHub Issues on the private `npadley/cantusorgani-docs`. Pass
 `--repo npadley/cantusorgani-docs` to every `gh issue` and `gh label` command.
 Never open an issue in this repo, or describe open work in its PRs, commits or
-files. See `cantusorgani-docs/agents/issue-tracker.md`.
+files. Update the ticket yourself when you start, pause, open a PR or finish, and
+close it once the merge meets its criteria. See
+`cantusorgani-docs/agents/issue-tracker.md` § Keep tickets current.
 
 ### Triage labels
 
