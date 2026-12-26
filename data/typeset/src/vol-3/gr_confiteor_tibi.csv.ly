@@ -41,10 +41,10 @@ qui -- a abs -- con -- dí -- sti hæc _ _
 a sa -- pi -- én -- ti -- bus et pru -- dén -- _ ti -- bus, 
 et re -- ve -- lá -- sti e -- a pár -- vu -- lis. _ _ _ _ 
 \set stanza = "℣. " 
-Dó -- mi -- ne _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Dó -- mi -- ne _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 spes _ me -- a _ _ _ 
 a ju -- ven -- tú -- te 
-\set stanza = " * " me -- _ a. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " me -- _ a. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

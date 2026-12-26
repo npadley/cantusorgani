@@ -40,7 +40,7 @@ O -- rá -- ti -- o
 et íd -- e -- o pe -- _ to, ut de -- _ _ tur lo -- _ _ cus _ vo -- ci me -- æ in cœ -- _ lo: 
 qui -- a i -- bi est ju -- dex me -- us, _ 
 et cón -- sci -- us me -- us _ in ex -- cél -- _ _ _ sis: 
-a -- scén -- _ _ _ _ _ dat ad _ Dó -- _ _ mi -- num de -- pre -- cá -- ti -- o me -- _ _ a. _ _ _ _ _ _ _ }
+a -- scén -- _ _ _ _ _ dat ad _ Dó -- _ _ mi -- num de -- pre -- cá -- ti -- o me -- _ _ a. _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

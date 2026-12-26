@@ -45,7 +45,7 @@ con -- fír -- met _ e -- um.
 Grá -- ti -- as Dó -- mi -- ni in æ -- tér -- num can -- tá -- bo: 
 \set stanza = " * " 
 per o -- mnes ge -- ne -- ra -- ti -- ó -- nes an -- nun -- ti -- á -- bo fi -- de -- li -- tá -- tem tu -- am o -- re me -- o. 
-Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
+Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. _ 
 \set stanza = " * " 
 Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 
 et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }

@@ -41,7 +41,7 @@ fe -- _ cit vir -- _ _ tú -- _ tem,
 déx -- te -- ra _ Dó -- _ mi -- ni ex -- al -- tá -- _ _ _ _ vit me: 
 non mó -- ri -- ar, sed _ vi -- vam, 
 et nar -- rá -- bo ó -- pe -- ra _ _ Dó -- mi -- ni, _ _ 
-al -- le -- _ _ _ _ _ lú -- ia. }
+al -- le -- _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

@@ -49,7 +49,7 @@ E -- go au -- _ _ _ _ _ _ _ _ tem
 ad De -- um cla -- má -- vi: _ _ _ _ 
 et Dó -- _ mi -- nus _ _ 
 \set stanza = " * " 
-sal -- vá -- _ _ bit me. _ _ _ _ _ _ }
+sal -- vá -- _ _ bit me. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

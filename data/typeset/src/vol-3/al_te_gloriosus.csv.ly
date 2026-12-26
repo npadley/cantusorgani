@@ -41,7 +41,7 @@ al -- le -- _ lú -- _ ia.
 _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Te glo -- ri -- ó -- sus _ _ A -- po -- sto -- ló -- rum cho -- rus 
-lau -- _ _ _ _ dat, 
+lau -- _ _ _ _ _ dat, 
 \set stanza = " * " Dó -- _ _ mi -- ne. _ _ _ _ }
 
 chantMusic = {

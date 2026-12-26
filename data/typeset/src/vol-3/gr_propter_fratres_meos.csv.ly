@@ -41,8 +41,8 @@ et pró -- _ _ _ xi -- mos me -- os,
 lo -- qué -- bar pa -- _ cem de _ te. _ _ _ _ _ 
 \set stanza = "℣. " 
 Cu -- stó -- di in -- no -- cén -- ti -- am, _ _ _ _ _ _ _ 
-et vi -- _ _ _ _ _ de æ -- qui -- tá -- _ _ tem: 
-quó -- ni -- am sunt re -- lí -- _ _ _ _ _ _ _ qui -- æ 
+et vi -- _ _ _ _ _ _ de æ -- qui -- tá -- _ _ tem: 
+quó -- ni -- am sunt re -- lí -- _ _ _ _ _ _ _ _ qui -- æ 
 hó -- mi -- ni 
 \set stanza = " * " pa -- cí -- _ _ _ fi -- co. _ _ _ _ _ _ _ _ }
 

@@ -37,10 +37,10 @@ global = {
 chantText = \lyricmode {
 Be -- á -- ti mun -- do cor -- de, 
 \set stanza = " * " quó -- ni -- am i -- psi De -- um vi -- dé -- bunt: 
-be -- á -- ti pa -- cí -- fi -- ci, _ 
-quó -- ni -- am fí -- li -- i De -- i vo -- ca -- bún -- tur: 
-be -- á -- ti qui per -- se -- cu -- ti -- ó -- nem pa -- ti -- ún -- tur pro -- pter _ ju -- stí -- ti -- am, 
-quó -- ni -- am i -- psó -- rum est _ 
+be -- á -- ti pa -- cí -- fi -- ci, 
+quó -- ni -- am fí -- li -- i De -- i vo -- ca -- bún -- tur: _ 
+be -- á -- ti qui per -- se -- cu -- ti -- ó -- nem pa -- ti -- ún -- tur pro -- pter ju -- stí -- ti -- am, 
+quó -- ni -- am i -- psó -- rum est 
 re -- gnum cœ -- ló -- rum. }
 
 chantMusic = {

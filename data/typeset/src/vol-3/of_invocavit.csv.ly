@@ -39,7 +39,7 @@ In -- vo -- cá -- vit
 \set stanza = " * " Al -- tís -- si -- mum po -- tén -- _ _ tem 
 in op -- pu -- gnán -- _ do in -- i -- mí -- _ cos ún -- di -- que, _ _ 
 et au -- dí -- vit il -- _ lum 
-ma -- _ _ _ gnus et san -- _ ctus _ De -- us. }
+ma -- _ _ _ gnus et san -- _ _ ctus _ De -- us. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

@@ -45,7 +45,7 @@ Vi -- si sunt _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ó -- cu -- lis in -- si -- pi -- én -- ti -- um _ mo -- ri: _ _ _ 
 il -- li au -- _ _ _ _ _ tem _ _ _ 
 \set stanza = " * " 
-sunt in pa -- _ ce. _ _ _ _ _ _ _ _ _ }
+sunt in pa -- _ ce. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

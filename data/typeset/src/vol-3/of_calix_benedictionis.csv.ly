@@ -40,7 +40,7 @@ Ca -- _ _ lix
 cu -- i be -- ne -- dí -- ci -- mus, _ _ _ 
 non -- _ _ ne _ com -- mu -- ni -- cá -- ti -- o sán -- gui -- nis Chri -- _ sti est? _ _ 
 Et pa -- _ nis quem frán -- gi -- mus, _ _ 
-non -- _ _ ne _ par -- ti -- ci -- pá -- ti -- o cór -- po -- ris Dó -- mi -- ni _ est? _ }
+non -- _ _ ne _ par -- ti -- ci -- pá -- ti -- o cór -- po -- ris _ Dó -- mi -- ni _ est? _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
