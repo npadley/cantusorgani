@@ -3599,14 +3599,14 @@
   status: matched
   evidence:
     by: page
-    incipit: Domine non secúndum peccáta nostra quæ fécimus nos
+    incipit: Dómine non secúndum peccáta nostra quæ fécimus nos
     page: 160
     candidates:
     - target: part:feria-iv-cinerum/tract
       melody: 1.0
-      words: 0.934
+      words: 1.0
     melody: 1.0
-    words: 0.934
+    words: 1.0
     name: Domine non secundum
 - file: vol-1/tr_effuderunt.csv.ly
   target: part:ss-innocentium/tract
@@ -4409,7 +4409,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia Te decet hymnus Deus
+    incipit: Alle lúia alle lú ia Te decet hymnus
     page: 180
     candidates:
     - target: part:dominica-x-post-pentecosten/alleluia
@@ -5237,7 +5237,7 @@
   status: matched
   evidence:
     by: page
-    incipit: U --nus mílitum láncea latus ejus apéruit et
+    incipit: Unus mílitum láncea latus ejus apéruit et contínuo
     page: 143
     candidates:
     - target: part:noh2-p133/communion
@@ -5349,7 +5349,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Domine Dóminus noster quam admirábi le est nomen
+    incipit: Dómine Dóminus noster quam admirábi le est nomen
     page: 173
     candidates:
     - target: part:dominica-ix-post-pentecosten/gradual
@@ -5413,13 +5413,13 @@
       words: 0.306
     - target: part:dominica-xv-post-pentecosten/gradual
       melody: 0.561
-      words: 0.231
+      words: 0.226
     - target: part:dominica-viii-post-pentecosten/gradual
       melody: 0.534
-      words: 0.14
+      words: 0.137
     - target: part:dominica-xiv-post-pentecosten/gradual
       melody: 0.48
-      words: 0.264
+      words: 0.282
     melody: 0.593
     words: 0.306
 - file: vol-2/gr_esto_mihi.csv.ly
@@ -5431,9 +5431,9 @@
     page: 167
     candidates:
     - target: part:dominica-viii-post-pentecosten/gradual
-      melody: 0.994
+      melody: 1.0
       words: 1.0
-    melody: 0.994
+    melody: 1.0
     words: 1.0
     name: Esto mihi
 - file: vol-2/gr_haec_dies_v_benedictus.csv.ly
@@ -5553,7 +5553,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Liberásti nos Dómine ex affligéntibus nos et eos
+    incipit: Liberásti nos Dómine ex affli géntibus nos et
     page: 256
     candidates:
     - target: part:dominica-xxiii-post-pentecosten/gradual
@@ -5595,7 +5595,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Respíce Dómine in testaméntum tu um et ánimas
+    incipit: Réspice Dómine in testaméntum tu um et ánimas
     page: 196
     candidates:
     - target: part:dominica-xiii-post-pentecosten/gradual
@@ -7046,7 +7046,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia Dispér sit dedit paupé
+    incipit: Alle lúia alle lúia Dispér sit dedit pau
     page: 277
     candidates:
     - target: part:s-hieronymi-emiliani-confessoris/alleluia

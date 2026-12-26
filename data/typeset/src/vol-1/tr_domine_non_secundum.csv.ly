@@ -47,7 +47,7 @@ ne me -- mí -- ne -- _ ris
 in -- i -- qui -- tá -- tum no -- strá -- rum an -- ti -- quá -- _ _ rum: _ _ _ 
 ci -- to an -- tí -- ci -- pent nos mi -- se -- ri -- cór -- di -- æ tu -- _ æ, _ _ 
 qui -- a páu -- _ pe -- res fa -- cti su -- mus _ ni -- mis. _ 
-\set stanza = "Hic genuflectitur. ℣. " 
+\set stanza = "Hic genufl. ℣. " 
 Ad -- ju -- va nos, De -- us sa -- lu -- tá -- ris no -- _ ster: 
 et pro -- pter gló -- ri -- am nó -- mi -- nis tu -- i, Dó -- mi -- ne, lí -- be -- _ _ ra nos: _ _ _ 
 et pro -- pí -- ti -- us e -- sto pec -- cá -- tis no -- _ stris, _ _ 
