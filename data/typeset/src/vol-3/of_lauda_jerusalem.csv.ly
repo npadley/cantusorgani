@@ -43,8 +43,8 @@ se -- ras por -- tá -- _ rum tu -- á -- rum, _
 be -- ne -- dí -- xit fí -- li -- is tu -- _ is 
 \set stanza = " &dagger; " in te, _ _ 
 al -- le -- lú -- ia, 
-al -- le -- _ _ _ _ _ _ _ _ _ _ _ lú -- ia. _ _ 
-Extra T.P. &dagger; in te. _ _ _ _ _ }
+al -- le -- _ _ _ _ _ _ _ _ _ _ _ _ lú -- ia. _ _ 
+\set stanza = " Extra T.P. &dagger; " in te. _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -100,7 +100,7 @@ bes,2 ~ bes,2*3/2 c2 ~ c2 d4 ~ d2 ~ d2*3/4 g2*4/2 ~ g2 \divisioMaxima
 r4 g2*4/2 ~ g2 f4 ~ \divisioMaior
 f2 ~ f2*3/2 d2*3/2 ~ d2*4/2 ~ d2*7/4 ~ d2*4/2 ~ d2*3/2 ~ \divisioMinima
 d2*4/2 c2*7/4 bes,2*4/2 ~ bes,4 g,2*4/2 ~ g,2*3/2 \finalis
-y2*0/2 d2 ~ d2*3/4 g2*4/2 ~ g2 ~ g2*3/2 g,2*3/2 \finalis
+d2 ~ d2*3/4 g2*4/2 ~ g2 ~ g2*3/2 g,2*3/2 \finalis
 }
 
 voiceLines = {

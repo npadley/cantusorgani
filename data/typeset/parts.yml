@@ -22,7 +22,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Beá tus ho mo qui
+    incipit: Allelúia allelúia Beá tus ho mo qui audit
     page: 109
     candidates:
     - target: part:noh1-p104/alleluia:paschal
@@ -41,16 +41,16 @@
     candidates:
     - target: part:sabbato-sancto/alleluia
       melody: 0.131
-      words: 0.114
+      words: 0.095
     melody: 0.131
-    words: 0.114
+    words: 0.095
     name: Confitemini Domino
 - file: vol-1/al_crastina_die.csv.ly
   target: part:in-vigilia-nativitatis-domini/alleluia
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Crástina die delébitur iníquitas terræ
+    incipit: Allelúia allelúia Crástina die delébitur iníquitas terræ et
     page: 46
     candidates:
     - target: part:in-vigilia-nativitatis-domini/alleluia
@@ -78,7 +78,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Dó
+    incipit: Alle lú ia alle lú ia Dó minus
     page: 52
     candidates:
     - target: part:noh1-p49/alleluia
@@ -92,7 +92,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Dó minus regná
+    incipit: Allelú ia allelú ia Dó minus regná vit
     page: 57
     candidates:
     - target: part:noh1-p54/alleluia
@@ -106,7 +106,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Dó
+    incipit: Alle lú ia alle lú ia Dó minus
     page: 128
     candidates:
     - target: part:dominica-iii-post-epiphaniam/alleluia
@@ -134,21 +134,21 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia &zwj;*allelúia ℣ Éxcita Dó mine poténti am
+    incipit: Allelúia &zwj;*allelúia Éxcita Dó mine poténti am tuam
     page: 16
     candidates:
     - target: part:dominica-iii-adventus/alleluia
       melody: 1.0
-      words: 0.95
+      words: 0.955
     melody: 1.0
-    words: 0.95
+    words: 0.955
     name: Excita Domine
 - file: vol-1/al_hic_est_discipulus.csv.ly
   target: part:s-joannis-apostoli-et-evangelist/alleluia
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Hic est discípulus il le
+    incipit: Allelúia allelúia Hic est discípulus il le qui
     page: 72
     candidates:
     - target: part:s-joannis-apostoli-et-evangelist/alleluia
@@ -162,7 +162,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Jubiláte Deo o mnis ter
+    incipit: Allelúia allelúia Jubiláte Deo o mnis ter ra
     page: 115
     candidates:
     - target: part:noh1-p112/alleluia
@@ -176,7 +176,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Lætá tus sum in his
+    incipit: Allelúia allelúia Lætá tus sum in his quæ
     page: 11
     candidates:
     - target: part:dominica-ii-adventus/alleluia
@@ -190,7 +190,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Laudáte Deum omnes Ange li
+    incipit: Allelúia allelúia Laudáte Deum omnes Ange li ejus
     page: 122
     candidates:
     - target: part:dominica-ii-post-epiphaniam/alleluia
@@ -246,7 +246,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Veni Dómine et
+    incipit: Allelú ia allelú ia Veni Dómine et noli
     page: 40
     candidates:
     - target: part:dominica-iv-adventus/alleluia
@@ -260,7 +260,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle luia alle luia ℣ Vere tu es
+    incipit: Alle luia alle luia Vere tu es Rex
     page: 106
     candidates:
     - target: part:noh1-p104/alleluia
@@ -274,7 +274,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Ví de o cælos apér
+    incipit: Allelúia allelúia Ví de o cælos apér tos
     page: 68
     candidates:
     - target: part:s-stephani-protomartyris/alleluia
@@ -288,7 +288,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Ví di mus stellam e
+    incipit: Allelúia allelúia Ví di mus stellam e jus
     page: 101
     candidates:
     - target: part:in-epiphania-domini/alleluia
@@ -323,7 +323,7 @@
       words: 1.0
     - target: part:noh1-p302/other:7
       melody: 0.157
-      words: 0.251
+      words: 0.241
     melody: 1.0
     words: 1.0
     name: Ave Rex noster
@@ -367,9 +367,9 @@
     candidates:
     - target: part:feria-iv-cinerum/other:1
       melody: 0.958
-      words: 0.992
+      words: 1.0
     melody: 0.958
-    words: 0.992
+    words: 1.0
     name: Exaudi nos Domine
 - file: vol-1/an_fulgentibus_palmis.csv.ly
   target: part:noh1-p302/other:7
@@ -384,7 +384,7 @@
       words: 1.0
     - target: part:noh1-p302/other:8
       melody: 0.516
-      words: 0.408
+      words: 0.415
     melody: 1.0
     words: 1.0
     name: Fulgentibus palmis
@@ -470,9 +470,9 @@
     candidates:
     - target: part:noh1-p302/other:5
       melody: 0.491
-      words: 0.942
+      words: 0.931
     melody: 0.491
-    words: 0.942
+    words: 0.931
     name: Omnes collaudant
     note: vol-1/an_omnes_collaudant.csv.ly matched part:noh1-p302/other:5 better
 - file: vol-1/an_pueri_hebraeorum_portantes.csv.ly
@@ -696,7 +696,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Dominus virtú tum ipse est Rex gló
+    incipit: Dominus virtú tum ipse est Rex gló riæ
     page: 284
     candidates:
     - target: part:feria-ii-infra-hebd-passionis/communion
@@ -925,9 +925,9 @@
     candidates:
     - target: part:dominica-ii-adventus/communion
       melody: 1.0
-      words: 0.955
+      words: 0.957
     melody: 1.0
-    words: 0.955
+    words: 0.957
     name: Jerusalem surge
 - file: vol-1/co_justus_dominus.csv.ly
   target: part:feria-iv-infra-hebd-ii-quadragesim/communion
@@ -1345,9 +1345,9 @@
     candidates:
     - target: part:sabbato-temporum-adventus/gradual:1
       melody: 1.0
-      words: 0.981
+      words: 0.982
     melody: 1.0
-    words: 0.981
+    words: 0.982
 - file: vol-1/gr_ab_occultis_meis.csv.ly
   target: part:feria-iii-infra-hebd-iii-quadragesim/gradual
   status: matched
@@ -2136,23 +2136,23 @@
     candidates:
     - target: part:dominica-i-adventus/introit
       melody: 0.867
-      words: 0.742
+      words: 0.745
     melody: 0.867
-    words: 0.742
+    words: 0.745
     name: Ad te levavi
 - file: vol-1/in_adorate_deum.csv.ly
   target: part:dominica-iii-post-epiphaniam/introit
   status: matched
   evidence:
     by: page
-    incipit: Adoráte Deum omnes Ange li ejus audívit et
+    incipit: Adoráte Deum omnes Angeli ejus audí vit et
     page: 126
     candidates:
     - target: part:dominica-iii-post-epiphaniam/introit
       melody: 0.961
-      words: 0.991
+      words: 1.0
     melody: 0.961
-    words: 0.991
+    words: 1.0
     name: Adorate Deum
 - file: vol-1/in_audivit_dominus.csv.ly
   target: part:feria-vi-post-cineres/introit
@@ -2164,9 +2164,9 @@
     candidates:
     - target: part:feria-vi-post-cineres/introit
       melody: 0.935
-      words: 0.991
+      words: 1.0
     melody: 0.935
-    words: 0.991
+    words: 1.0
     name: Audivit Dominus
 - file: vol-1/in_circumdederunt_me.csv.ly
   target: part:dominica-in-septuagesima/introit
@@ -2178,9 +2178,9 @@
     candidates:
     - target: part:dominica-in-septuagesima/introit
       melody: 0.975
-      words: 0.993
+      words: 1.0
     melody: 0.975
-    words: 0.993
+    words: 1.0
     name: Circumdederunt me
 - file: vol-1/in_confessio.csv.ly
   target: part:feria-v-infra-hebd-i-quadragesim/introit
@@ -2192,9 +2192,9 @@
     candidates:
     - target: part:feria-v-infra-hebd-i-quadragesim/introit
       melody: 0.945
-      words: 0.991
+      words: 1.0
     melody: 0.945
-    words: 0.991
+    words: 1.0
     name: Confessio
 - file: vol-1/in_de_necessitatibus.csv.ly
   target: part:feria-vi-quattuor-temporum-quadragesim/introit
@@ -2206,9 +2206,9 @@
     candidates:
     - target: part:feria-vi-quattuor-temporum-quadragesim/introit
       melody: 0.984
-      words: 0.992
+      words: 1.0
     melody: 0.984
-    words: 0.992
+    words: 1.0
     name: De necessitatibus
 - file: vol-1/in_deus_in_nomine_tuo.csv.ly
   target: part:feria-ii-infra-hebd-iv-quadragesim/introit
@@ -2220,9 +2220,9 @@
     candidates:
     - target: part:feria-ii-infra-hebd-iv-quadragesim/introit
       melody: 0.983
-      words: 0.991
+      words: 1.0
     melody: 0.983
-    words: 0.991
+    words: 1.0
     name: Deus in nomine tuo
 - file: vol-1/in_domine_ne_longe.csv.ly
   target: part:noh1-p302/introit
@@ -2234,9 +2234,9 @@
     candidates:
     - target: part:noh1-p302/introit
       melody: 0.961
-      words: 0.99
+      words: 1.0
     melody: 0.961
-    words: 0.99
+    words: 1.0
     name: Domine ne longe
 - file: vol-1/in_domine_refugium.csv.ly
   target: part:feria-iii-infra-hebd-i-quadragesim/introit
@@ -2248,9 +2248,9 @@
     candidates:
     - target: part:feria-iii-infra-hebd-i-quadragesim/introit
       melody: 0.96
-      words: 0.991
+      words: 1.0
     melody: 0.96
-    words: 0.991
+    words: 1.0
     name: Domine refugium
 - file: vol-1/in_dum_medium_silentium.csv.ly
   target: part:dominica-infra-octavam-nativitatis/introit
@@ -2262,9 +2262,9 @@
     candidates:
     - target: part:dominica-infra-octavam-nativitatis/introit
       melody: 0.971
-      words: 0.989
+      words: 0.996
     melody: 0.971
-    words: 0.989
+    words: 0.996
     name: Dum medium silentium
 - file: vol-1/in_dum_sanctificatus.csv.ly
   target: part:feria-iv-infra-hebd-iv-quadragesim/introit
@@ -2276,23 +2276,23 @@
     candidates:
     - target: part:feria-iv-infra-hebd-iv-quadragesim/introit
       melody: 0.963
-      words: 0.993
+      words: 1.0
     melody: 0.963
-    words: 0.993
+    words: 1.0
     name: Dum sanctificatus
 - file: vol-1/in_ecce_advenit.csv.ly
   target: part:in-epiphania-domini/introit
   status: matched
   evidence:
     by: page
-    incipit: Ecce advénit dominátor Dómi nus et regnum in
+    incipit: Ecce advénit dominátor Dóminus et regnum in ma
     page: 99
     candidates:
     - target: part:in-epiphania-domini/introit
       melody: 0.961
-      words: 0.99
+      words: 1.0
     melody: 0.961
-    words: 0.99
+    words: 1.0
     name: Ecce advenit
 - file: vol-1/in_ego_autem_cum_justitia.csv.ly
   target: part:feria-vi-infra-hebd-ii-quadragesim/introit
@@ -2304,9 +2304,9 @@
     candidates:
     - target: part:feria-vi-infra-hebd-ii-quadragesim/introit
       melody: 0.932
-      words: 0.991
+      words: 1.0
     melody: 0.932
-    words: 0.991
+    words: 1.0
     name: Ego autem cum justitia
 - file: vol-1/in_ego_autem_in__speravi.csv.ly
   target: part:feria-iv-infra-hebd-iii-quadragesim/introit
@@ -2318,23 +2318,23 @@
     candidates:
     - target: part:feria-iv-infra-hebd-iii-quadragesim/introit
       melody: 0.935
-      words: 0.991
+      words: 1.0
     melody: 0.935
-    words: 0.991
+    words: 1.0
     name: Ego autem in
 - file: vol-1/in_ego_clamavi.csv.ly
   target: part:feria-iii-infra-hebd-iii-quadragesim/introit
   status: matched
   evidence:
     by: page
-    incipit: Ego clamávi quóniam exaudísti me De us inclína
+    incipit: Ego clamá vi quóniam exaudísti me De us
     page: 236
     candidates:
     - target: part:feria-iii-infra-hebd-iii-quadragesim/introit
       melody: 0.962
-      words: 0.992
+      words: 1.0
     melody: 0.962
-    words: 0.992
+    words: 1.0
     name: Ego clamavi
 - file: vol-1/in_esto_mihi.csv.ly
   target: part:dominica-in-quinquagesima/introit
@@ -2346,9 +2346,9 @@
     candidates:
     - target: part:dominica-in-quinquagesima/introit
       melody: 0.957
-      words: 0.993
+      words: 1.0
     melody: 0.957
-    words: 0.993
+    words: 1.0
     name: Esto mihi
 - file: vol-1/in_etenim_sederunt.csv.ly
   target: part:s-stephani-protomartyris/introit
@@ -2360,9 +2360,9 @@
     candidates:
     - target: part:s-stephani-protomartyris/introit
       melody: 0.954
-      words: 0.992
+      words: 1.0
     melody: 0.954
-    words: 0.992
+    words: 1.0
     name: Etenim sederunt
 - file: vol-1/in_exaudi_deus.csv.ly
   target: part:feria-iii-infra-hebd-iv-quadragesim/introit
@@ -2374,9 +2374,9 @@
     candidates:
     - target: part:feria-iii-infra-hebd-iv-quadragesim/introit
       melody: 0.964
-      words: 0.992
+      words: 1.0
     melody: 0.964
-    words: 0.992
+    words: 1.0
     name: Exaudi Deus
 - file: vol-1/in_exspecta_dominum.csv.ly
   target: part:feria-iii-infra-hebd-passionis/introit
@@ -2388,23 +2388,23 @@
     candidates:
     - target: part:feria-iii-infra-hebd-passionis/introit
       melody: 1.0
-      words: 0.983
+      words: 1.0
     melody: 1.0
-    words: 0.983
+    words: 1.0
     name: Exspecta Dominum
 - file: vol-1/in_exsurge.csv.ly
   target: part:dominica-in-sexagesima/introit
   status: matched
   evidence:
     by: page
-    incipit: Exsúrge quare obdórmis Dómine? exsúr ge et ne
+    incipit: Exsúrge quare obdórmis Dómine? exsúrge et ne repéllas
     page: 138
     candidates:
     - target: part:dominica-in-sexagesima/introit
       melody: 0.957
-      words: 0.994
+      words: 1.0
     melody: 0.957
-    words: 0.994
+    words: 1.0
     name: Exsurge
 - file: vol-1/in_fac_mecum_domine.csv.ly
   target: part:feria-vi-infra-hebd-iii-quadragesim/introit
@@ -2416,9 +2416,9 @@
     candidates:
     - target: part:feria-vi-infra-hebd-iii-quadragesim/introit
       melody: 0.967
-      words: 0.992
+      words: 1.0
     melody: 0.967
-    words: 0.992
+    words: 1.0
     name: Fac mecum Domine
 - file: vol-1/in_gaudeamus__thomae.csv.ly
   target: part:noh1-p82/introit
@@ -2430,9 +2430,9 @@
     candidates:
     - target: part:noh1-p82/introit
       melody: 0.955
-      words: 0.992
+      words: 1.0
     melody: 0.955
-    words: 0.992
+    words: 1.0
     name: Gaudeamus
 - file: vol-1/in_hodie_scietis.csv.ly
   target: part:in-vigilia-nativitatis-domini/introit
@@ -2444,9 +2444,9 @@
     candidates:
     - target: part:in-vigilia-nativitatis-domini/introit
       melody: 0.942
-      words: 0.991
+      words: 1.0
     melody: 0.942
-    words: 0.991
+    words: 1.0
     name: Hodie scietis
 - file: vol-1/in_in_deo_laudabo.csv.ly
   target: part:feria-ii-infra-hebd-iii-quadragesim/introit
@@ -2458,9 +2458,9 @@
     candidates:
     - target: part:feria-ii-infra-hebd-iii-quadragesim/introit
       melody: 0.954
-      words: 0.992
+      words: 1.0
     melody: 0.954
-    words: 0.992
+    words: 1.0
     name: In Deo laudabo
 - file: vol-1/in_in_excelso_throno.csv.ly
   target: part:noh1-p112/introit
@@ -2486,9 +2486,9 @@
     candidates:
     - target: part:feria-iv-hebdomad-sanct/introit
       melody: 1.0
-      words: 0.986
+      words: 0.995
     melody: 1.0
-    words: 0.986
+    words: 0.995
     name: In nomine Domini
 - file: vol-1/in_in_nomine_jesu__ps_domine.csv.ly
   target: part:sanctissimi-nominis-jesu/introit
@@ -2500,9 +2500,9 @@
     candidates:
     - target: part:sanctissimi-nominis-jesu/introit
       melody: 0.954
-      words: 0.989
+      words: 0.996
     melody: 0.954
-    words: 0.989
+    words: 0.996
     name: In nomine Jesu
 - file: vol-1/in_intret_oratio.csv.ly
   target: part:sabbato-quattuor-temporum-quadragesim/introit
@@ -2514,9 +2514,9 @@
     candidates:
     - target: part:sabbato-quattuor-temporum-quadragesim/introit
       melody: 0.946
-      words: 0.99
+      words: 1.0
     melody: 0.946
-    words: 0.99
+    words: 1.0
     name: Intret oratio
 - file: vol-1/in_invocabit_me.csv.ly
   target: part:dominica-i-in-quadragesim/introit
@@ -2528,9 +2528,9 @@
     candidates:
     - target: part:dominica-i-in-quadragesim/introit
       melody: 0.966
-      words: 0.987
+      words: 0.996
     melody: 0.966
-    words: 0.987
+    words: 0.996
     name: Invocabit me
 - file: vol-1/in_judica_domine.csv.ly
   target: part:feria-ii-hebdomad-sanct/introit
@@ -2542,9 +2542,9 @@
     candidates:
     - target: part:feria-ii-hebdomad-sanct/introit
       melody: 1.0
-      words: 0.99
+      words: 1.0
     melody: 1.0
-    words: 0.99
+    words: 1.0
     name: Judica Domine
 - file: vol-1/in_judica_me.csv.ly
   target: part:dominica-i-passionis/introit
@@ -2570,9 +2570,9 @@
     candidates:
     - target: part:dominica-iv-in-quadragesim/introit
       melody: 0.981
-      words: 0.993
+      words: 1.0
     melody: 0.981
-    words: 0.993
+    words: 1.0
     name: Laetare Jerusalem
 - file: vol-1/in_laetetur_cor.csv.ly
   target: part:feria-v-infra-hebd-iv-quadragesim/introit
@@ -2584,9 +2584,9 @@
     candidates:
     - target: part:feria-v-infra-hebd-iv-quadragesim/introit
       melody: 0.966
-      words: 0.991
+      words: 1.0
     melody: 0.966
-    words: 0.991
+    words: 1.0
     name: Laetetur cor
 - file: vol-1/in_lex_domini.csv.ly
   target: part:sabbato-infra-hebd-ii-quadragesim/introit
@@ -2598,9 +2598,9 @@
     candidates:
     - target: part:sabbato-infra-hebd-ii-quadragesim/introit
       melody: 0.938
-      words: 0.987
+      words: 0.996
     melody: 0.938
-    words: 0.987
+    words: 0.996
     name: Lex Domini
 - file: vol-1/in_liberator_meus.csv.ly
   target: part:feria-iv-infra-hebd-passionis/introit
@@ -2612,9 +2612,9 @@
     candidates:
     - target: part:feria-iv-infra-hebd-passionis/introit
       melody: 1.0
-      words: 0.988
+      words: 1.0
     melody: 1.0
-    words: 0.988
+    words: 1.0
     name: Liberator meus
 - file: vol-1/in_meditatio.csv.ly
   target: part:feria-vi-infra-hebd-iv-quadragesim/introit
@@ -2626,9 +2626,9 @@
     candidates:
     - target: part:feria-vi-infra-hebd-iv-quadragesim/introit
       melody: 0.935
-      words: 0.986
+      words: 0.995
     melody: 0.935
-    words: 0.986
+    words: 0.995
     name: Meditatio
 - file: vol-1/in_miserere__conculcavit.csv.ly
   target: part:feria-ii-infra-hebd-passionis/introit
@@ -2640,9 +2640,9 @@
     candidates:
     - target: part:feria-ii-infra-hebd-passionis/introit
       melody: 1.0
-      words: 0.986
+      words: 1.0
     melody: 1.0
-    words: 0.986
+    words: 1.0
     name: Miserere mihi
 - file: vol-1/in_miserere__tribulor.csv.ly
   target: part:feria-vi-infra-hebd-passionis/introit
@@ -2654,9 +2654,9 @@
     candidates:
     - target: part:feria-vi-infra-hebd-passionis/introit
       melody: 1.0
-      words: 0.99
+      words: 1.0
     melody: 1.0
-    words: 0.99
+    words: 1.0
     name: Miserere mihi
 - file: vol-1/in_misereris_omnium.csv.ly
   target: part:feria-iv-cinerum/introit
@@ -2668,9 +2668,9 @@
     candidates:
     - target: part:feria-iv-cinerum/introit
       melody: 0.964
-      words: 0.993
+      words: 1.0
     melody: 0.964
-    words: 0.993
+    words: 1.0
     name: Misereris omnium
 - file: vol-1/in_ne_derelinquas_me.csv.ly
   target: part:feria-iv-infra-hebd-ii-quadragesim/introit
@@ -2682,9 +2682,9 @@
     candidates:
     - target: part:feria-iv-infra-hebd-ii-quadragesim/introit
       melody: 0.967
-      words: 0.991
+      words: 1.0
     melody: 0.967
-    words: 0.991
+    words: 1.0
     name: Ne derelinquas me
 - file: vol-1/in_nos_autem.csv.ly
   target: part:feria-quinta-in-coena-domini/introit
@@ -2696,9 +2696,9 @@
     candidates:
     - target: part:feria-quinta-in-coena-domini/introit
       melody: 1.0
-      words: 0.99
+      words: 1.0
     melody: 1.0
-    words: 0.99
+    words: 1.0
     name: Nos autem
 - file: vol-1/in_oculi_mei.csv.ly
   target: part:dominica-iii-in-quadragesim/introit
@@ -2710,23 +2710,23 @@
     candidates:
     - target: part:dominica-iii-in-quadragesim/introit
       melody: 0.972
-      words: 0.992
+      words: 1.0
     melody: 0.972
-    words: 0.992
+    words: 1.0
     name: Oculi mei
 - file: vol-1/in_omnis_terra.csv.ly
   target: part:dominica-ii-post-epiphaniam/introit
   status: matched
   evidence:
     by: page
-    incipit: Omnis terra adó ret te De us et
+    incipit: Omnis terra adóret te Deus et psallat tibi
     page: 119
     candidates:
     - target: part:dominica-ii-post-epiphaniam/introit
       melody: 0.962
-      words: 0.991
+      words: 1.0
     melody: 0.962
-    words: 0.991
+    words: 1.0
     name: Omnis terra
 - file: vol-1/in_populus_sion.csv.ly
   target: part:dominica-ii-adventus/introit
@@ -2738,9 +2738,9 @@
     candidates:
     - target: part:dominica-ii-adventus/introit
       melody: 0.969
-      words: 0.991
+      words: 1.0
     melody: 0.969
-    words: 0.991
+    words: 1.0
     name: Populus Sion
 - file: vol-1/in_puer_natus_est.csv.ly
   target: part:noh1-p60/introit
@@ -2752,9 +2752,9 @@
     candidates:
     - target: part:noh1-p60/introit
       melody: 0.966
-      words: 0.992
+      words: 1.0
     melody: 0.966
-    words: 0.992
+    words: 1.0
     name: Puer natus est
 - file: vol-1/in_redime_me.csv.ly
   target: part:feria-ii-infra-hebd-ii-quadragesim/introit
@@ -2766,9 +2766,9 @@
     candidates:
     - target: part:feria-ii-infra-hebd-ii-quadragesim/introit
       melody: 0.967
-      words: 0.992
+      words: 1.0
     melody: 0.967
-    words: 0.992
+    words: 1.0
     name: Redime me
 - file: vol-1/in_reminiscere.csv.ly
   target: part:dominica-ii-in-quadragesim/introit
@@ -2780,9 +2780,9 @@
     candidates:
     - target: part:dominica-ii-in-quadragesim/introit
       melody: 0.986
-      words: 0.993
+      words: 1.0
     melody: 0.986
-    words: 0.993
+    words: 1.0
     name: Reminiscere
 - file: vol-1/in_rorate__ps_caeli_enarrant.csv.ly
   target: part:dominica-iv-adventus/introit
@@ -2794,9 +2794,9 @@
     candidates:
     - target: part:dominica-iv-adventus/introit
       melody: 0.936
-      words: 0.982
+      words: 0.991
     melody: 0.936
-    words: 0.982
+    words: 0.991
     name: Rorate caeli… Caeli
 - file: vol-1/in_sicut_oculi.csv.ly
   target: part:feria-ii-infra-hebd-i-quadragesim/introit
@@ -2808,9 +2808,9 @@
     candidates:
     - target: part:feria-ii-infra-hebd-i-quadragesim/introit
       melody: 0.986
-      words: 0.988
+      words: 0.996
     melody: 0.986
-    words: 0.988
+    words: 0.996
     name: Sicut oculi
 - file: vol-1/in_sitientes.csv.ly
   target: part:sabbato-infra-hebd-iv-quadragesim/introit
@@ -2822,9 +2822,9 @@
     candidates:
     - target: part:sabbato-infra-hebd-iv-quadragesim/introit
       melody: 0.96
-      words: 0.991
+      words: 1.0
     melody: 0.96
-    words: 0.991
+    words: 1.0
     name: Sitientes
 - file: vol-1/in_verba_mea.csv.ly
   target: part:sabbato-infra-hebd-iii-quadragesim/introit
@@ -2836,9 +2836,9 @@
     candidates:
     - target: part:sabbato-infra-hebd-iii-quadragesim/introit
       melody: 0.966
-      words: 0.99
+      words: 1.0
     melody: 0.966
-    words: 0.99
+    words: 1.0
     name: Verba mea
 - file: vol-1/of_ad_te_domine.csv.ly
   target: part:dominica-i-adventus/offertory
@@ -3325,9 +3325,9 @@
     candidates:
     - target: part:noh1-p49/offertory
       melody: 1.0
-      words: 0.981
+      words: 0.982
     melody: 1.0
-    words: 0.981
+    words: 0.982
     name: Laetentur caeli
 - file: vol-1/of_laudate_dominum.csv.ly
   target: part:dominica-iv-in-quadragesim/offertory
@@ -3339,9 +3339,9 @@
     candidates:
     - target: part:dominica-iv-in-quadragesim/offertory
       melody: 0.981
-      words: 1.0
+      words: 0.99
     melody: 0.981
-    words: 1.0
+    words: 0.99
     name: Laudate Dominum
 - file: vol-1/of_levabo_oculos.csv.ly
   target: part:feria-ii-infra-hebd-i-quadragesim/offertory
@@ -3563,9 +3563,9 @@
     candidates:
     - target: part:noh1-p302/tract
       melody: 1.0
-      words: 1.0
+      words: 0.999
     melody: 1.0
-    words: 1.0
+    words: 0.999
     name: Deus Deus meus
 - file: vol-1/tr_domine_deus.csv.ly
   target: part:sanctissimi-nominis-jesu/tract
@@ -3604,9 +3604,9 @@
     candidates:
     - target: part:feria-iv-cinerum/tract
       melody: 1.0
-      words: 0.929
+      words: 0.934
     melody: 1.0
-    words: 0.929
+    words: 0.934
     name: Domine non secundum
 - file: vol-1/tr_effuderunt.csv.ly
   target: part:ss-innocentium/tract
@@ -3697,7 +3697,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Angelus Dómini descén
+    incipit: Alle lúia alle lúia Angelus Dómini descén dit
     page: 10
     candidates:
     - target: part:die-ii-infra-octavam-pasch/alleluia
@@ -3711,7 +3711,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Ascéndit Deus in jubila tióne
+    incipit: Allelúia allelúia Ascéndit Deus in jubila tióne et
     page: 67
     candidates:
     - target: part:in-ascensione-domini/alleluia:1
@@ -3725,7 +3725,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Benedíctus es Dómine Deus patrum
+    incipit: Allelúia allelúia Benedíctus es Dómine Deus patrum nostrórum
     page: 108
     candidates:
     - target: part:noh2-p105/alleluia
@@ -3739,7 +3739,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Cantá te Dó
+    incipit: Allelú ia allelú ia Cantá te Dó mino
     page: 214
     candidates:
     - target: part:dominica-xvi-post-pentecosten/alleluia
@@ -3767,7 +3767,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia ℣ Christus resúr gens ex mór
+    incipit: Alle lúia Christus resúr gens ex mór tuis
     page: 52
     candidates:
     - target: part:dominica-iv-post-pascha/alleluia:2
@@ -3781,7 +3781,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Cognovérunt discípuli Dó
+    incipit: Alle lúia alle lúia Cognovérunt discípuli Dó minum
     page: 42
     candidates:
     - target: part:dominica-ii-post-pascha/alleluia:1
@@ -3795,7 +3795,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Confitémini Dó mino
+    incipit: Allelú ia allelú ia Confitémini Dó mino et
     page: 235
     candidates:
     - target: part:dominica-xix-post-pentecosten/alleluia
@@ -3823,7 +3823,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Deus judex ju
+    incipit: Allelú ia allelú ia Deus judex ju stus
     page: 147
     candidates:
     - target: part:dominica-iii-post-pentecosten/alleluia
@@ -3851,7 +3851,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Al lelúia al lelúia ℣ Déxtera Dei fe
+    incipit: Al lelúia al lelúia Déxtera Dei fe cit
     page: 51
     candidates:
     - target: part:dominica-iv-post-pascha/alleluia:1
@@ -3865,7 +3865,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Dícite in géntibus quia Dó
+    incipit: Allelúia allelúia Dícite in géntibus quia Dó minus
     page: 29
     candidates:
     - target: part:die-vi-infra-octavam-pasch-2/alleluia
@@ -3893,7 +3893,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Dómine Deus salútis
+    incipit: Alle lúia alle lúia Dómine Deus salútis meæ
     page: 190
     candidates:
     - target: part:dominica-xii-post-pentecosten/alleluia
@@ -3907,7 +3907,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Dómine exáudi oratió nem meam
+    incipit: Allelúia allelúia Dómine exáudi oratió nem meam et
     page: 219
     candidates:
     - target: part:dominica-xvii-post-pentecosten/alleluia
@@ -3921,7 +3921,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Dómi ne in
+    incipit: Allelú ia allelú ia Dómi ne in virtú
     page: 155
     candidates:
     - target: part:dominica-v-post-pentecosten/alleluia
@@ -3935,7 +3935,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Dó mine refú
+    incipit: Allelú ia allelú ia Dó mine refú gi
     page: 198
     candidates:
     - target: part:dominica-xiii-post-pentecosten/alleluia
@@ -3949,7 +3949,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia ℣ Dó minus in Sina
+    incipit: Alle lú ia Dó minus in Sina in
     page: 68
     candidates:
     - target: part:in-ascensione-domini/alleluia:2
@@ -3963,7 +3963,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia ℣ Dum compleréntur dies Pentecó stes
+    incipit: Allelú ia Dum compleréntur dies Pentecó stes erant
     page: 101
     candidates:
     - target: part:sabbato-quattuor-temporum-pentecostes/alleluia:3
@@ -3980,7 +3980,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia ℣ Ego sum pa stor bo
+    incipit: Allelú ia Ego sum pa stor bo nus
     page: 43
     candidates:
     - target: part:dominica-ii-post-pascha/alleluia:2
@@ -3994,7 +3994,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Emítte Spíri tum tuum et
+    incipit: Allelúia allelúia Emítte Spíri tum tuum et creabún
     page: 78
     candidates:
     - target: part:dominica-pentecostes/alleluia:1
@@ -4022,7 +4022,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia ℣ Exívi a Pa tre et
+    incipit: Alle lúia Exívi a Pa tre et ve
     page: 57
     candidates:
     - target: part:dominica-v-post-pascha/alleluia:2
@@ -4036,7 +4036,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Exsultáte De o adjutóri no
+    incipit: Allelúia allelúia Exsultáte De o adjutóri no stro
     page: 184
     candidates:
     - target: part:dominica-xi-post-pentecosten/alleluia
@@ -4050,7 +4050,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Hæc
+    incipit: Alle lú ia alle lú ia Hæc di
     page: 34
     candidates:
     - target: part:sabbato-in-albis/alleluia:1
@@ -4064,7 +4064,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ In die resurrectiónis
+    incipit: Allelú ia allelú ia In die resurrectiónis meæ
     page: 38
     candidates:
     - target: part:noh2-p37/alleluia:1
@@ -4078,7 +4078,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ In éxitu Is
+    incipit: Alle lúia alle lúia In éxitu Is ra
     page: 246
     candidates:
     - target: part:dominica-xxi-post-pentecosten/alleluia
@@ -4120,7 +4120,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Loquebán tur váriis
+    incipit: Alle lúia alle lúia Loquebán tur váriis linguis
     page: 86
     candidates:
     - target: part:die-ii-infra-octavam-pentecostes/alleluia:1
@@ -4134,7 +4134,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Ma gnus Dó
+    incipit: Allelú ia allelú ia Ma gnus Dó minus
     page: 168
     candidates:
     - target: part:dominica-viii-post-pentecosten/alleluia
@@ -4148,7 +4148,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia ℣ Non vos relín quam ór
+    incipit: Alle lúia Non vos relín quam ór phanos
     page: 72
     candidates:
     - target: part:dominica-post-ascensionem/alleluia:2
@@ -4179,7 +4179,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Omnes gen tes
+    incipit: Allelú ia allelú ia Omnes gen tes pláu
     page: 163
     candidates:
     - target: part:dominica-vii-post-pentecosten/alleluia
@@ -4193,7 +4193,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia ℣ Opor té bat pa ti
+    incipit: Alle lúia Opor té bat pa ti Chri
     page: 48
     candidates:
     - target: part:dominica-iii-post-pascha/alleluia:2
@@ -4207,7 +4207,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Parátum cor meum
+    incipit: Allelú ia allelú ia Parátum cor meum Deus
     page: 240
     candidates:
     - target: part:dominica-xx-post-pentecosten/alleluia
@@ -4221,7 +4221,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Pascha nostrum immolá
+    incipit: Allelú ia allelú ia Pascha nostrum immolá tus
     page: 4
     candidates:
     - target: part:dominica-resurrectionis/alleluia
@@ -4249,7 +4249,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Qui ti ment
+    incipit: Allelú ia allelú ia Qui ti ment Dó
     page: 252
     candidates:
     - target: part:dominica-xxii-post-pentecosten/alleluia
@@ -4263,7 +4263,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Quóniam Deus ma
+    incipit: Allelú ia allelú ia Quóniam Deus ma gnus
     page: 209
     candidates:
     - target: part:dominica-xv-post-pentecosten/alleluia
@@ -4308,7 +4308,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia ℣ Spíri tus e jus
+    incipit: Alle lú ia Spíri tus e jus orná
     page: 101
     candidates:
     - target: part:sabbato-quattuor-temporum-pentecostes/alleluia:2
@@ -4339,7 +4339,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Spíritus Sanctus docébit
+    incipit: Alle lúia alle lúia Spíritus Sanctus docébit vos
     page: 90
     candidates:
     - target: part:die-iii-infra-octavam-pentecostes/alleluia:1
@@ -4353,7 +4353,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Surré
+    incipit: Alle lú ia alle lú ia Surré xit
     page: 56
     candidates:
     - target: part:dominica-v-post-pascha/alleluia:1
@@ -4367,7 +4367,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Surréxit
+    incipit: Alle lú ia alle lú ia Surréxit Christus
     page: 24
     candidates:
     - target: part:die-v-infra-octavam-pasch/alleluia
@@ -4395,7 +4395,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Surré
+    incipit: Alle lú ia alle lú ia Surré xit
     page: 20
     candidates:
     - target: part:die-vi-infra-octavam-pasch/alleluia
@@ -4409,7 +4409,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Te decet hymnus
+    incipit: Alle lúia alle lúia Te decet hymnus Deus
     page: 180
     candidates:
     - target: part:dominica-x-post-pentecosten/alleluia
@@ -4423,29 +4423,29 @@
   status: proposed
   evidence:
     by: kind
-    incipit: Al lelú ia al lelú ia ℣ Ti
+    incipit: Al lelú ia al lelú ia Ti mébunt
     page: 230
     candidates:
     - target: part:dominica-vii-post-pentecosten/alleluia
       melody: 0.502
-      words: 0.472
+      words: 0.459
     - target: part:noh2-p114/alleluia
       melody: 0.452
-      words: 0.472
+      words: 0.459
     - target: part:die-ii-infra-octavam-pentecostes/alleluia:1
       melody: 0.443
-      words: 0.431
+      words: 0.419
     - target: part:dominica-xi-post-pentecosten/alleluia
       melody: 0.438
-      words: 0.389
+      words: 0.392
     melody: 0.502
-    words: 0.472
+    words: 0.459
 - file: vol-2/al_tollite_jugum.csv.ly
   target: part:noh2-p133/alleluia
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Tól lite ju
+    incipit: Alle lúia alle lúia Tól lite ju gum
     page: 135
     candidates:
     - target: part:noh2-p133/alleluia
@@ -4459,7 +4459,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia Hic genuflectitur ℣ Ve ni Sancte
+    incipit: Alle lúia Hic genuflectitur Ve ni Sancte Spí
     page: 79
     candidates:
     - target: part:dominica-pentecostes/alleluia:2
@@ -4495,7 +4495,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Vení te exsulté mus Dómino
+    incipit: Allelúia allelúia Vení te exsulté mus Dómino jubilémus
     page: 203
     candidates:
     - target: part:dominica-xiv-post-pentecosten/alleluia
@@ -4509,7 +4509,7 @@
   status: proposed
   evidence:
     by: kind
-    incipit: Allelúia allelúia ℣ Verba mea áu ribus pér
+    incipit: Allelúia allelúia Verba mea áu ribus pér cipe
     page: 114
     candidates:
     - target: part:noh2-p133/alleluia
@@ -4531,7 +4531,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia ℣ Verbo Dómini cœ li firmáti
+    incipit: Alle lúia Verbo Dómini cœ li firmáti sunt
     page: 92
     candidates:
     - target: part:feria-iv-quattuor-temporum-pentecostes/alleluia:1
@@ -4956,9 +4956,9 @@
     candidates:
     - target: part:dominica-xiii-post-pentecosten/communion
       melody: 1.0
-      words: 0.986
+      words: 0.987
     melody: 1.0
-    words: 0.986
+    words: 0.987
     name: Panem de caelo
 - file: vol-2/co_panis_quem_ego.csv.ly
   target: part:dominica-xv-post-pentecosten/communion
@@ -5018,10 +5018,10 @@
       words: 0.268
     - target: part:dominica-resurrectionis/communion
       melody: 0.432
-      words: 0.118
+      words: 0.134
     - target: part:dominica-post-ascensionem/communion
       melody: 0.424
-      words: 0.157
+      words: 0.173
     melody: 0.48
     words: 0.181
 - file: vol-2/co_populus_acquisitionis.csv.ly
@@ -5062,9 +5062,9 @@
     candidates:
     - target: part:in-ascensione-domini/communion
       melody: 1.0
-      words: 0.967
+      words: 0.968
     melody: 1.0
-    words: 0.967
+    words: 0.968
 - file: vol-2/co_qui_manducat.csv.ly
   target: part:dominica-ix-post-pentecosten/communion
   status: matched
@@ -5284,9 +5284,9 @@
     candidates:
     - target: part:dominica-xvii-post-pentecosten/gradual
       melody: 1.0
-      words: 0.983
+      words: 0.985
     melody: 1.0
-    words: 0.983
+    words: 0.985
     name: Beata gens
 - file: vol-2/gr_benedicam_dominum.csv.ly
   target: part:dominica-xii-post-pentecosten/gradual
@@ -5410,18 +5410,18 @@
     candidates:
     - target: part:dominica-xxi-post-pentecosten/gradual
       melody: 0.593
-      words: 0.311
+      words: 0.306
     - target: part:dominica-xv-post-pentecosten/gradual
       melody: 0.561
-      words: 0.235
+      words: 0.231
     - target: part:dominica-viii-post-pentecosten/gradual
       melody: 0.534
-      words: 0.143
+      words: 0.14
     - target: part:dominica-xiv-post-pentecosten/gradual
       melody: 0.48
-      words: 0.294
+      words: 0.264
     melody: 0.593
-    words: 0.311
+    words: 0.306
 - file: vol-2/gr_esto_mihi.csv.ly
   target: part:dominica-viii-post-pentecosten/gradual
   status: matched
@@ -5628,9 +5628,9 @@
     candidates:
     - target: part:die-iii-infra-octavam-pentecostes/introit
       melody: 0.986
-      words: 0.989
+      words: 0.996
     melody: 0.986
-    words: 0.989
+    words: 0.996
     name: Accipite
 - file: vol-2/in_aqua_sapientiae.csv.ly
   target: part:die-iii-infra-octavam-pasch/introit
@@ -5642,9 +5642,9 @@
     candidates:
     - target: part:die-iii-infra-octavam-pasch/introit
       melody: 0.968
-      words: 0.992
+      words: 1.0
     melody: 0.968
-    words: 0.992
+    words: 1.0
     name: Aqua sapientiae
 - file: vol-2/in_cantate_domino.csv.ly
   target: part:dominica-iv-post-pascha/introit
@@ -5656,9 +5656,9 @@
     candidates:
     - target: part:dominica-iv-post-pascha/introit
       melody: 0.96
-      words: 0.992
+      words: 1.0
     melody: 0.96
-    words: 0.992
+    words: 1.0
     name: Cantate Domino
 - file: vol-2/in_caritas_dei_cum_alleluia.csv.ly
   target: part:sabbato-quattuor-temporum-pentecostes/introit
@@ -5670,9 +5670,9 @@
     candidates:
     - target: part:sabbato-quattuor-temporum-pentecostes/introit
       melody: 0.955
-      words: 0.992
+      words: 1.0
     melody: 0.955
-    words: 0.992
+    words: 1.0
     name: Caritas Dei
 - file: vol-2/in_cibavit_cum_alleluia__corpus_christi.csv.ly
   target: part:noh2-p114/introit
@@ -5684,9 +5684,9 @@
     candidates:
     - target: part:noh2-p114/introit
       melody: 0.967
-      words: 0.991
+      words: 1.0
     melody: 0.967
-    words: 0.991
+    words: 1.0
 - file: vol-2/in_cogitationes_cordis.csv.ly
   target: part:noh2-p133/introit
   status: matched
@@ -5697,9 +5697,9 @@
     candidates:
     - target: part:noh2-p133/introit
       melody: 0.968
-      words: 0.983
+      words: 1.0
     melody: 0.968
-    words: 0.983
+    words: 1.0
     name: Cogitationes Cordis cum Alleluia
 - file: vol-2/in_da_pacem.csv.ly
   target: part:dominica-xviii-post-pentecosten/introit
@@ -5711,9 +5711,9 @@
     candidates:
     - target: part:dominica-xviii-post-pentecosten/introit
       melody: 0.949
-      words: 0.992
+      words: 1.0
     melody: 0.949
-    words: 0.992
+    words: 1.0
     name: Da pacem
 - file: vol-2/in_deus_dum_egredereris.csv.ly
   target: part:feria-iv-quattuor-temporum-pentecostes/introit
@@ -5725,9 +5725,9 @@
     candidates:
     - target: part:feria-iv-quattuor-temporum-pentecostes/introit
       melody: 0.946
-      words: 0.992
+      words: 1.0
     melody: 0.946
-    words: 0.992
+    words: 1.0
     name: Deus dum egredereris
 - file: vol-2/in_deus_in_adjutorium.csv.ly
   target: part:dominica-xii-post-pentecosten/introit
@@ -5739,9 +5739,9 @@
     candidates:
     - target: part:dominica-xii-post-pentecosten/introit
       melody: 0.963
-      words: 0.992
+      words: 1.0
     melody: 0.963
-    words: 0.992
+    words: 1.0
     name: Deus in adjutorium
 - file: vol-2/in_deus_in_loco_sancto.csv.ly
   target: part:dominica-xi-post-pentecosten/introit
@@ -5753,9 +5753,9 @@
     candidates:
     - target: part:dominica-xi-post-pentecosten/introit
       melody: 0.97
-      words: 0.992
+      words: 1.0
     melody: 0.97
-    words: 0.992
+    words: 1.0
     name: Deus in loco sancto
 - file: vol-2/in_dicit_dominus_ego.csv.ly
   target: part:dominica-xxiii-post-pentecosten/introit
@@ -5767,9 +5767,9 @@
     candidates:
     - target: part:dominica-xxiii-post-pentecosten/introit
       melody: 0.966
-      words: 0.992
+      words: 1.0
     melody: 0.966
-    words: 0.992
+    words: 1.0
     name: 'Dicit Dominus : Ego'
 - file: vol-2/in_domine_in_tua_misericordia.csv.ly
   target: part:dominica-iii-post-pentecosten/introit
@@ -5781,18 +5781,18 @@
     candidates:
     - target: part:dominica-iii-post-pentecosten/introit
       melody: 0.597
-      words: 0.6
+      words: 0.616
     - target: part:dominica-xxiii-post-pentecosten/introit
       melody: 0.589
-      words: 0.429
+      words: 0.449
     - target: part:dominica-ix-post-pentecosten/introit
       melody: 0.556
-      words: 0.475
+      words: 0.494
     - target: part:dominica-xi-post-pentecosten/introit
       melody: 0.532
-      words: 0.467
+      words: 0.486
     melody: 0.597
-    words: 0.6
+    words: 0.616
 - file: vol-2/in_dominus_fortitudio.csv.ly
   target: part:dominica-vi-post-pentecosten/introit
   status: matched
@@ -5803,9 +5803,9 @@
     candidates:
     - target: part:dominica-vi-post-pentecosten/introit
       melody: 0.971
-      words: 0.99
+      words: 0.997
     melody: 0.971
-    words: 0.99
+    words: 0.997
 - file: vol-2/in_dominus_illuminatio.csv.ly
   target: part:dominica-iv-post-pentecosten/introit
   status: matched
@@ -5816,9 +5816,9 @@
     candidates:
     - target: part:dominica-iv-post-pentecosten/introit
       melody: 0.97
-      words: 0.992
+      words: 1.0
     melody: 0.97
-    words: 0.992
+    words: 1.0
     name: Dominus illuminatio
 - file: vol-2/in_dum_clamarem.csv.ly
   target: part:dominica-x-post-pentecosten/introit
@@ -5830,9 +5830,9 @@
     candidates:
     - target: part:dominica-x-post-pentecosten/introit
       melody: 0.965
-      words: 0.994
+      words: 1.0
     melody: 0.965
-    words: 0.994
+    words: 1.0
     name: Dum clamarem
 - file: vol-2/in_ecce_deus.csv.ly
   target: part:dominica-ix-post-pentecosten/introit
@@ -5844,9 +5844,9 @@
     candidates:
     - target: part:dominica-ix-post-pentecosten/introit
       melody: 0.972
-      words: 0.992
+      words: 1.0
     melody: 0.972
-    words: 0.992
+    words: 1.0
     name: Ecce Deus
 - file: vol-2/in_eduxit_dominus.csv.ly
   target: part:sabbato-in-albis/introit
@@ -5858,15 +5858,24 @@
     candidates:
     - target: part:sabbato-in-albis/introit
       melody: 0.964
-      words: 0.992
+      words: 1.0
     melody: 0.964
-    words: 0.992
+    words: 1.0
     name: Eduxit Dominus
 - file: vol-2/in_eduxit_eos.csv.ly
-  target: null
-  status: broken
+  target: part:die-vi-infra-octavam-pasch-2/introit
+  status: matched
   evidence:
-    error: 'line 127:11: error: not a note name: l'
+    by: page
+    incipit: Edúxit eos Dó minus in spe alle lúia
+    page: 27
+    candidates:
+    - target: part:die-vi-infra-octavam-pasch-2/introit
+      melody: 0.98
+      words: 1.0
+    melody: 0.98
+    words: 1.0
+    name: Eduxit eos
 - file: vol-2/in_exaudi_domine__adjutor.csv.ly
   target: part:dominica-v-post-pentecosten/introit
   status: matched
@@ -5877,9 +5886,9 @@
     candidates:
     - target: part:dominica-v-post-pentecosten/introit
       melody: 0.983
-      words: 0.991
+      words: 1.0
     melody: 0.983
-    words: 0.991
+    words: 1.0
     name: Exaudi Domine
 - file: vol-2/in_exaudi_domine__tibi.csv.ly
   target: part:dominica-post-ascensionem/introit
@@ -5891,9 +5900,9 @@
     candidates:
     - target: part:dominica-post-ascensionem/introit
       melody: 0.959
-      words: 0.993
+      words: 1.0
     melody: 0.959
-    words: 0.993
+    words: 1.0
     name: Exaudi Domine
 - file: vol-2/in_exaudivit.csv.ly
   target: part:dominica-xxi-post-pentecosten/introit
@@ -5905,18 +5914,18 @@
     candidates:
     - target: part:dominica-xxi-post-pentecosten/introit
       melody: 0.752
-      words: 0.468
+      words: 0.483
     - target: part:dominica-xiv-post-pentecosten/introit
       melody: 0.727
-      words: 0.502
+      words: 0.517
     - target: part:dominica-xix-post-pentecosten/introit
       melody: 0.686
-      words: 0.449
+      words: 0.464
     - target: part:dominica-resurrectionis/introit
       melody: 0.678
-      words: 0.581
+      words: 0.596
     melody: 0.752
-    words: 0.468
+    words: 0.483
 - file: vol-2/in_exsultate_deo.csv.ly
   target: part:feria-iv-quattuor-temporum-septembris/introit
   status: matched
@@ -5927,9 +5936,9 @@
     candidates:
     - target: part:feria-iv-quattuor-temporum-septembris/introit
       melody: 0.96
-      words: 0.993
+      words: 1.0
     melody: 0.96
-    words: 0.993
+    words: 1.0
     name: Exsultate Deo
 - file: vol-2/in_factus_est_dominus.csv.ly
   target: part:dominica-ii-post-pentecosten/introit
@@ -5941,9 +5950,9 @@
     candidates:
     - target: part:dominica-ii-post-pentecosten/introit
       melody: 0.942
-      words: 0.992
+      words: 1.0
     melody: 0.942
-    words: 0.992
+    words: 1.0
     name: Factus est Dominus
 - file: vol-2/in_in_voluntate.csv.ly
   target: part:dominica-xxi-post-pentecosten/introit
@@ -5955,9 +5964,9 @@
     candidates:
     - target: part:dominica-xxi-post-pentecosten/introit
       melody: 0.988
-      words: 0.986
+      words: 0.993
     melody: 0.988
-    words: 0.986
+    words: 0.993
     name: In voluntate
 - file: vol-2/in_inclina_domine.csv.ly
   target: part:dominica-xv-post-pentecosten/introit
@@ -5969,9 +5978,9 @@
     candidates:
     - target: part:dominica-xv-post-pentecosten/introit
       melody: 0.956
-      words: 0.992
+      words: 1.0
     melody: 0.956
-    words: 0.992
+    words: 1.0
     name: Inclina Domine
 - file: vol-2/in_introduxit_vos.csv.ly
   target: part:die-ii-infra-octavam-pasch/introit
@@ -5983,9 +5992,9 @@
     candidates:
     - target: part:die-ii-infra-octavam-pasch/introit
       melody: 0.964
-      words: 0.992
+      words: 1.0
     melody: 0.964
-    words: 0.992
+    words: 1.0
     name: Introduxit vos
 - file: vol-2/in_jubilate_deo.csv.ly
   target: part:dominica-iii-post-pascha/introit
@@ -5997,9 +6006,9 @@
     candidates:
     - target: part:dominica-iii-post-pascha/introit
       melody: 0.967
-      words: 0.993
+      words: 1.0
     melody: 0.967
-    words: 0.993
+    words: 1.0
     name: Jubilate Deo
 - file: vol-2/in_justus_es_domine.csv.ly
   target: part:dominica-xvii-post-pentecosten/introit
@@ -6011,9 +6020,9 @@
     candidates:
     - target: part:dominica-xvii-post-pentecosten/introit
       melody: 0.928
-      words: 0.99
+      words: 1.0
     melody: 0.928
-    words: 0.99
+    words: 1.0
     name: Justus es Domine
 - file: vol-2/in_miserere__ad_te.csv.ly
   target: part:dominica-xvi-post-pentecosten/introit
@@ -6025,9 +6034,9 @@
     candidates:
     - target: part:dominica-xvi-post-pentecosten/introit
       melody: 0.969
-      words: 0.992
+      words: 1.0
     melody: 0.969
-    words: 0.992
+    words: 1.0
     name: Miserere mihi
 - file: vol-2/in_misericordia_domini.csv.ly
   target: part:dominica-ii-post-pascha/introit
@@ -6039,9 +6048,9 @@
     candidates:
     - target: part:dominica-ii-post-pascha/introit
       melody: 0.981
-      words: 0.986
+      words: 0.995
     melody: 0.981
-    words: 0.986
+    words: 0.995
     name: Misericordia Domini
 - file: vol-2/in_omnes_gentes.csv.ly
   target: part:dominica-vii-post-pentecosten/introit
@@ -6053,20 +6062,38 @@
     candidates:
     - target: part:dominica-vii-post-pentecosten/introit
       melody: 0.949
-      words: 0.99
+      words: 1.0
     melody: 0.949
-    words: 0.99
+    words: 1.0
     name: Omnes gentes plaudite
 - file: vol-2/in_omnia_quae_fecisti.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-xx-post-pentecosten/introit
+  status: matched
   evidence:
-    error: 'line 128:47: error: badly placed octave marks'
+    by: page
+    incipit: Omnia quæ fecísti nobis Dómine in vero judício
+    page: 238
+    candidates:
+    - target: part:dominica-xx-post-pentecosten/introit
+      melody: 0.965
+      words: 1.0
+    melody: 0.965
+    words: 1.0
+    name: Omnia quae fecisti
 - file: vol-2/in_protector_noster.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-xiv-post-pentecosten/introit
+  status: matched
   evidence:
-    error: 'line 88:30: error: undefined character or shorthand: ;'
+    by: page
+    incipit: Proté ctor no ster áspice De us et
+    page: 200
+    candidates:
+    - target: part:dominica-xiv-post-pentecosten/introit
+      melody: 0.984
+      words: 1.0
+    melody: 0.984
+    words: 1.0
+    name: Protector noster
 - file: vol-2/in_quasi_modo.csv.ly
   target: part:noh2-p37/introit
   status: matched
@@ -6077,9 +6104,9 @@
     candidates:
     - target: part:noh2-p37/introit
       melody: 0.948
-      words: 0.991
+      words: 1.0
     melody: 0.948
-    words: 0.991
+    words: 1.0
     name: Quasi modo
 - file: vol-2/in_repleatur_os.csv.ly
   target: part:feria-vi-quattuor-temporum-pentecostes/introit
@@ -6091,9 +6118,9 @@
     candidates:
     - target: part:feria-vi-quattuor-temporum-pentecostes/introit
       melody: 0.95
-      words: 0.992
+      words: 1.0
     melody: 0.95
-    words: 0.992
+    words: 1.0
     name: Repleatur os meum
 - file: vol-2/in_respice_domine.csv.ly
   target: part:dominica-xiii-post-pentecosten/introit
@@ -6105,9 +6132,9 @@
     candidates:
     - target: part:dominica-xiii-post-pentecosten/introit
       melody: 0.97
-      words: 0.993
+      words: 1.0
     melody: 0.97
-    words: 0.993
+    words: 1.0
     name: Respice Domine
 - file: vol-2/in_respice_in_me.csv.ly
   target: part:dominica-iii-post-pentecosten/introit
@@ -6119,9 +6146,9 @@
     candidates:
     - target: part:dominica-iii-post-pentecosten/introit
       melody: 0.964
-      words: 0.993
+      words: 1.0
     melody: 0.964
-    words: 0.993
+    words: 1.0
     name: Respice in me
 - file: vol-2/in_resurrexi.csv.ly
   target: part:dominica-resurrectionis/introit
@@ -6133,9 +6160,9 @@
     candidates:
     - target: part:dominica-resurrectionis/introit
       melody: 0.985
-      words: 0.993
+      words: 1.0
     melody: 0.985
-    words: 0.993
+    words: 1.0
     name: Resurrexi
 - file: vol-2/in_salus_populi.csv.ly
   target: part:dominica-xix-post-pentecosten/introit
@@ -6161,9 +6188,9 @@
     candidates:
     - target: part:dominica-xxii-post-pentecosten/introit
       melody: 0.946
-      words: 0.991
+      words: 1.0
     melody: 0.946
-    words: 0.991
+    words: 1.0
     name: Si iniquitates
 - file: vol-2/in_spiritus_domini_cum_alleluia.csv.ly
   target: part:dominica-pentecostes/introit
@@ -6175,9 +6202,9 @@
     candidates:
     - target: part:dominica-pentecostes/introit
       melody: 0.967
-      words: 0.993
+      words: 1.0
     melody: 0.967
-    words: 0.993
+    words: 1.0
     name: Spiritus Domini cum Alleluia
 - file: vol-2/in_suscepimus.csv.ly
   target: part:dominica-viii-post-pentecosten/introit
@@ -6189,9 +6216,9 @@
     candidates:
     - target: part:dominica-viii-post-pentecosten/introit
       melody: 0.955
-      words: 0.993
+      words: 1.0
     melody: 0.955
-    words: 0.993
+    words: 1.0
     name: Suscepimus
 - file: vol-2/in_venite_adoremus.csv.ly
   target: part:sabbato-quattuor-temporum-septembris/introit
@@ -6203,9 +6230,9 @@
     candidates:
     - target: part:sabbato-quattuor-temporum-septembris/introit
       melody: 0.966
-      words: 0.991
+      words: 1.0
     melody: 0.966
-    words: 0.991
+    words: 1.0
     name: Venite adoremus
 - file: vol-2/in_venite_benedicti.csv.ly
   target: part:die-vi-infra-octavam-pasch/introit
@@ -6217,9 +6244,9 @@
     candidates:
     - target: part:die-vi-infra-octavam-pasch/introit
       melody: 0.965
-      words: 0.992
+      words: 1.0
     melody: 0.965
-    words: 0.992
+    words: 1.0
     name: Venite benedicti
 - file: vol-2/in_victricem_manum.csv.ly
   target: part:die-v-infra-octavam-pasch/introit
@@ -6231,9 +6258,9 @@
     candidates:
     - target: part:die-v-infra-octavam-pasch/introit
       melody: 0.966
-      words: 0.992
+      words: 1.0
     melody: 0.966
-    words: 0.992
+    words: 1.0
     name: Victricem manum
 - file: vol-2/in_viri_galilaei.csv.ly
   target: part:in-ascensione-domini/introit
@@ -6245,15 +6272,24 @@
     candidates:
     - target: part:in-ascensione-domini/introit
       melody: 0.966
-      words: 0.985
+      words: 0.993
     melody: 0.966
-    words: 0.985
+    words: 0.993
     name: Viri Galilaei
 - file: vol-2/in_vocem_jucunditatis.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-v-post-pascha/introit
+  status: matched
   evidence:
-    error: 'line 140:1: error: syntax error, unexpected ''\'''''
+    by: page
+    incipit: Vocem jucunditátis annunti áte et audiátur allelúia nuntiáte
+    page: 54
+    candidates:
+    - target: part:dominica-v-post-pascha/introit
+      melody: 0.963
+      words: 1.0
+    melody: 0.963
+    words: 1.0
+    name: Vocem jucunditatis
 - file: vol-2/of_angelus_domini.csv.ly
   target: part:die-ii-infra-octavam-pasch/offertory
   status: matched
@@ -6264,9 +6300,9 @@
     candidates:
     - target: part:die-ii-infra-octavam-pasch/offertory
       melody: 1.0
-      words: 0.987
+      words: 0.988
     melody: 1.0
-    words: 0.987
+    words: 0.988
     name: Angelus Domini descendit
 - file: vol-2/of_ascendit_deus.csv.ly
   target: part:in-ascensione-domini/offertory
@@ -6334,18 +6370,18 @@
     candidates:
     - target: part:dominica-vii-post-pentecosten/offertory
       melody: 0.597
-      words: 0.123
+      words: 0.121
     - target: part:dominica-xix-post-pentecosten/offertory
       melody: 0.532
-      words: 0.254
+      words: 0.25
     - target: part:die-ii-infra-octavam-pasch/offertory
       melody: 0.489
-      words: 0.262
+      words: 0.28
     - target: part:dominica-viii-post-pentecosten/offertory
       melody: 0.475
-      words: 0.262
+      words: 0.258
     melody: 0.597
-    words: 0.123
+    words: 0.121
 - file: vol-2/of_de_profundis.csv.ly
   target: part:dominica-xxiii-post-pentecosten/offertory
   status: matched
@@ -6426,18 +6462,18 @@
     candidates:
     - target: part:dominica-xii-post-pentecosten/offertory
       melody: 0.714
-      words: 0.351
+      words: 0.398
     - target: part:dominica-xvii-post-pentecosten/offertory
       melody: 0.597
-      words: 0.273
+      words: 0.253
     - target: part:die-vi-infra-octavam-pasch-2/offertory
       melody: 0.546
-      words: 0.39
+      words: 0.434
     - target: part:sabbato-in-albis/offertory
       melody: 0.521
-      words: 0.234
+      words: 0.289
     melody: 0.714
-    words: 0.351
+    words: 0.398
 - file: vol-2/of_erit_vobis.csv.ly
   target: part:die-vi-infra-octavam-pasch-2/offertory
   status: matched
@@ -6560,9 +6596,9 @@
     candidates:
     - target: part:die-iii-infra-octavam-pasch/offertory
       melody: 1.0
-      words: 0.987
+      words: 0.988
     melody: 1.0
-    words: 0.987
+    words: 0.988
     name: Intonuit de caelo
 - file: vol-2/of_lauda_anima.csv.ly
   target: part:feria-vi-quattuor-temporum-pentecostes/offertory
@@ -6579,15 +6615,33 @@
     words: 1.0
     name: Lauda anima mea
 - file: vol-2/of_meditabor_cum_alleluia.csv.ly
-  target: null
-  status: broken
+  target: part:feria-iv-quattuor-temporum-pentecostes/offertory
+  status: matched
   evidence:
-    error: 'line 71:12: error: syntax error, unexpected ''\'''''
+    by: page
+    incipit: Meditá bor in mandátis tu is quæ diléxi
+    page: 93
+    candidates:
+    - target: part:feria-iv-quattuor-temporum-pentecostes/offertory
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Meditabor
 - file: vol-2/of_oravi_deum.csv.ly
-  target: null
-  status: broken
+  target: part:dominica-xvii-post-pentecosten/offertory
+  status: matched
   evidence:
-    error: 'line 115:18: error: not a note name: df'
+    by: page
+    incipit: Orá vi Deum meum ego Dániel dicens Exáudi
+    page: 220
+    candidates:
+    - target: part:dominica-xvii-post-pentecosten/offertory
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Oravi Deum
 - file: vol-2/of_populum_humilem.csv.ly
   target: part:dominica-viii-post-pentecosten/offertory
   status: matched
@@ -6799,30 +6853,30 @@
     candidates:
     - target: part:noh2-p133/tract
       melody: 1.0
-      words: 0.988
+      words: 0.989
     melody: 1.0
-    words: 0.988
+    words: 0.989
     name: Misericors et miserator
 - file: vol-3/al_assumpta_est.csv.ly
   target: part:in-assumptione-beat-mari-virginis/alleluia
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia Alle lú ia ℣ Assúmpta
+    incipit: Alle lú ia Alle lú ia Assúmpta est
     page: 322
     candidates:
     - target: part:in-assumptione-beat-mari-virginis/alleluia
       melody: 1.0
-      words: 0.982
+      words: 0.984
     melody: 1.0
-    words: 0.982
+    words: 0.984
     name: Assumpta est
 - file: vol-3/al_beata_es.csv.ly
   target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/alleluia
   status: proposed
   evidence:
     by: kind
-    incipit: Alle lúia alle lúia ℣ Beáta es Virgo
+    incipit: Alle lúia alle lúia Beáta es Virgo María
     page: 450
     candidates:
     - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/alleluia
@@ -6844,7 +6898,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia ℣ Beátam me dicent omnes generatió
+    incipit: Allelú ia Beátam me dicent omnes generatió nes
     page: 335
     candidates:
     - target: part:immaculati-cordis-b-mariae-virginis/alleluia:paschal
@@ -6872,7 +6926,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Beátus vir san
+    incipit: Allelú ia allelú ia Beátus vir san ctus
     page: 432
     candidates:
     - target: part:s-martini-episcopi-et-confessoris/alleluia
@@ -6886,7 +6940,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Christo confí xus
+    incipit: Alle lúia alle lúia Christo confí xus sum
     page: 60
     candidates:
     - target: part:s-ignatii-episcopi-et-martyris/alleluia
@@ -6900,7 +6954,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Chri
+    incipit: Alle lú ia alle lú ia Chri stus
     page: 156
     candidates:
     - target: part:s-pauli-a-cruce-confessoris/alleluia:3
@@ -6914,7 +6968,7 @@
   status: proposed
   evidence:
     by: kind
-    incipit: Alle lú ia ℣ Custódi innocéntiam et vide
+    incipit: Alle lú ia Custódi innocéntiam et vide æquitátem
     page: 234
     candidates:
     - target: part:s-philippi-neri-confessoris/alleluia
@@ -6936,7 +6990,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ De excélso mi
+    incipit: Alle lúia alle lúia De excélso mi sit
     page: 185
     candidates:
     - target: part:s-philippi-neri-confessoris/alleluia
@@ -6950,7 +7004,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ De quacúmque tribulatió ne clamáverint
+    incipit: Allelúia allelúia De quacúmque tribulatió ne clamáverint ad
     page: 163
     candidates:
     - target: part:in-solemnitate-s-joseph/alleluia:1
@@ -6964,7 +7018,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Defé cit caro
+    incipit: Allelú ia allelú ia Defé cit caro mea
     page: 192
     candidates:
     - target: part:s-francisci-caracciolo-confessoris/alleluia
@@ -6978,7 +7032,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Dícite in géntibus
+    incipit: Allelú ia allelú ia Dícite in géntibus quia
     page: 171
     candidates:
     - target: part:in-inventione-s-crucis/alleluia:paschal
@@ -6992,7 +7046,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Dispér sit dedit
+    incipit: Alle lúia alle lúia Dispér sit dedit paupé
     page: 277
     candidates:
     - target: part:s-hieronymi-emiliani-confessoris/alleluia
@@ -7006,7 +7060,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Ecce
+    incipit: Alle lú ia alle lú ia Ecce quam
     page: 297
     candidates:
     - target: part:s-alfonsi-mari-de-ligorio-episcopi-confessoris-et-ecclesi-doctor/alleluia:paschal
@@ -7020,7 +7074,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Ego autem cantá
+    incipit: Allelú ia allelú ia Ego autem cantá bo
     page: 126
     candidates:
     - target: part:s-joannis-a-capistrano-confessoris/alleluia:paschal
@@ -7034,7 +7088,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Ego dilécto meo
+    incipit: Allelú ia allelú ia Ego dilécto meo et
     page: 396
     candidates:
     - target: part:s-margarit-mari-alaquoque-virginis/alleluia
@@ -7062,7 +7116,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Al lelú ia al lelú ia ℣ Gau
+    incipit: Al lelú ia al lelú ia Gau dé
     page: 27
     candidates:
     - target: part:s-thomae-apostoli/alleluia
@@ -7098,7 +7152,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Hæc est ve
+    incipit: Allelú ia allelú ia Hæc est ve ra
     page: 176
     candidates:
     - target: part:ss-nerei-achillei-et-domitill-virginis-atque-pancratii-martyrum/alleluia:shared
@@ -7112,7 +7166,7 @@
   status: melody-differs
   evidence:
     by: page
-    incipit: Alle lúia ℣ In Deo salutáre me um
+    incipit: Alle lúia In Deo salutáre me um et
     page: 385
     candidates:
     - target: part:s-joannis-leonardi-confessoris/alleluia:paschal
@@ -7139,7 +7193,7 @@
   status: proposed
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Lætámini cum Jerúsalem
+    incipit: Alle lúia alle lúia Lætámini cum Jerúsalem et
     page: 199
     candidates:
     - target: part:s-bonifatii-episc-et-mart/alleluia
@@ -7155,7 +7209,7 @@
   status: proposed
   evidence:
     by: page
-    incipit: Alle lú ia ℣ Missus est Angelus Dómini
+    incipit: Alle lú ia Missus est Angelus Dómini sanctus
     page: 413
     candidates:
     - target: part:s-raph-lis-archangeli/alleluia:paschal
@@ -7168,7 +7222,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia ℣ Non derelínquet Dóminus sanctos
+    incipit: Alle lú ia Non derelínquet Dóminus sanctos suos
     page: 92
     candidates:
     - target: part:ss-septem-fundat-ord-servorum-b-m-v/alleluia:paschal
@@ -7205,7 +7259,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Ostén de mi
+    incipit: Allelú ia allelú ia Ostén de mi hi
     page: 82
     candidates:
     - target: part:in-apparitione-b-mariae-virginis-immaculatae/alleluia
@@ -7233,7 +7287,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Per te De
+    incipit: Allelú ia allelú ia Per te De i
     page: 271
     candidates:
     - target: part:in-commemoratione-beat-mari-virgine-de-monte-carmelo/alleluia
@@ -7247,7 +7301,7 @@
   status: proposed
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Po tens in ter ra
+    incipit: Allelúia allelúia Po tens in ter ra e
     page: 325
     candidates:
     - target: part:s-joachim-confessoris-patris-b-mari-virginis/alleluia
@@ -7260,7 +7314,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Potéstas ejus poté
+    incipit: Alle lúia alle lúia Potéstas ejus poté stas
     page: 418
     candidates:
     - target: part:noh3-p415/alleluia
@@ -7274,7 +7328,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Pro ómnibus mórtuus
+    incipit: Allelú ia allelú ia Pro ómnibus mórtuus est
     page: 153
     candidates:
     - target: part:s-pauli-a-cruce-confessoris/alleluia:1
@@ -7288,7 +7342,7 @@
   status: melody-differs
   evidence:
     by: page
-    incipit: Alle lúia ℣ Qui ad justí tiam erúdiunt
+    incipit: Alle lúia Qui ad justí tiam erúdiunt mul
     page: 179
     candidates:
     - target: part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/alleluia
@@ -7301,7 +7355,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Qui fa cit
+    incipit: Allelú ia allelú ia Qui fa cit An
     page: 112
     candidates:
     - target: part:s-gabrielis-archangeli/alleluia:paschal
@@ -7315,7 +7369,7 @@
   status: melody-differs
   evidence:
     by: page
-    incipit: Allelú ia ℣ Quia factus es suscéptor meus
+    incipit: Allelú ia Quia factus es suscéptor meus et
     page: 126
     candidates:
     - target: part:s-joannis-a-capistrano-confessoris/alleluia:paschal
@@ -7328,7 +7382,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Quinque pru déntes
+    incipit: Alle lúia alle lúia Quinque pru déntes vírgines
     page: 42
     candidates:
     - target: part:s-agnetis-virginis-et-martyris/alleluia
@@ -7356,7 +7410,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Replétus sum consolatióne superabúndo gáu
+    incipit: Allelúia allelúia Replétus sum consolatióne superabúndo gáu dio
     page: 263
     candidates:
     - target: part:s-antonii-mari-zaccaria-confessoris/alleluia:paschal
@@ -7370,7 +7424,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Sancte Míchael Archángele defénde nos
+    incipit: Allelúia allelúia Sancte Míchael Archángele defénde nos in
     page: 358
     candidates:
     - target: part:in-dedicatione-s-mich-lis-archangelis/alleluia
@@ -7384,7 +7438,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Sancte Paule Apóstole prædicátor veritátis
+    incipit: Allelúia allelúia Sancte Paule Apóstole prædicátor veritátis et
     page: 243
     candidates:
     - target: part:in-commemoratione-sancti-pauli-apostoli/alleluia
@@ -7398,7 +7452,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Sapiéntia
+    incipit: Alle lú ia alle lú ia Sapiéntia hu
     page: 143
     candidates:
     - target: part:s-justini-martyris/alleluia:paschal
@@ -7426,7 +7480,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia ℣ Si fílii et hærédes hærédes quidem
+    incipit: Allelúia Si fílii et hærédes hærédes quidem Dei
     page: 154
     candidates:
     - target: part:s-pauli-a-cruce-confessoris/alleluia:2
@@ -7440,7 +7494,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Si testimónium hóminum
+    incipit: Alle lúia alle lúia Si testimónium hóminum accípimus
     page: 247
     candidates:
     - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/alleluia
@@ -7454,7 +7508,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Sicut olíva fructífera
+    incipit: Alle lúia alle lúia Sicut olíva fructífera in
     page: 384
     candidates:
     - target: part:s-joannis-leonardi-confessoris/alleluia:paschal
@@ -7468,7 +7522,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Stabat san cta María cœli
+    incipit: Allelúia allelúia Stabat san cta María cœli Re
     page: 133
     candidates:
     - target: part:septem-dolorum-b-mariae-virginis-in-quadragesima/alleluia:1
@@ -7482,7 +7536,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Tamquam prodí gium
+    incipit: Allelú ia allelú ia Tamquam prodí gium factus
     page: 381
     candidates:
     - target: part:s-joannis-leonardi-confessoris/alleluia
@@ -7496,7 +7550,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia ℣ Tanto témpore vobiscum sum et non
+    incipit: Allelúia Tanto témpore vobiscum sum et non cognovístis
     page: 168
     candidates:
     - target: part:ss-philippi-et-jacobi-apostolorum/alleluia
@@ -7510,7 +7564,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Te
+    incipit: Alle lú ia alle lú ia Te gloriósus
     page: 338
     candidates:
     - target: part:s-bartholom-i-apostoli/alleluia
@@ -7524,7 +7578,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Tu es Pe trus et
+    incipit: Allelúia allelúia Tu es Pe trus et super
     page: 240
     candidates:
     - target: part:ss-apostolorum-petri-et-pauli/alleluia
@@ -7571,9 +7625,9 @@
     candidates:
     - target: part:in-purificatione-beat-mari-virginis/other:2
       melody: 0.784
-      words: 0.645
+      words: 0.641
     melody: 0.784
-    words: 0.645
+    words: 0.641
     name: Exsurge Domine adjuva
 - file: vol-3/an_lumen_ad_revelationem.1.csv.ly
   target: part:in-purificatione-beat-mari-virginis/other:1
@@ -7724,9 +7778,9 @@
     candidates:
     - target: part:in-dedicatione-s-mich-lis-archangelis/communion
       melody: 1.0
-      words: 0.973
+      words: 1.0
     melody: 1.0
-    words: 0.973
+    words: 1.0
     name: Benedicite omnes Angeli
 - file: vol-3/co_brachia_peccatorum.csv.ly
   target: part:s-joannis-damasceni-confessoris/communion
@@ -7759,9 +7813,9 @@
     - target: part:s-gabrielis-a-virgine-perdolente-confessoris/communion
       melody: 0.681
       words: 0.324
-    - target: part:s-theresiae-a-jesu-infante-virginis/communion
-      melody: 0.653
-      words: 0.257
+    - target: part:s-basilidus/communion
+      melody: 0.667
+      words: 0.343
     melody: 1.0
     words: 1.0
     name: Caro mea vere
@@ -7789,9 +7843,9 @@
     candidates:
     - target: part:s-theresiae-a-jesu-infante-virginis/communion
       melody: 1.0
-      words: 0.987
+      words: 1.0
     melody: 1.0
-    words: 0.987
+    words: 1.0
     name: Circumduxit eam
 - file: vol-3/co_contra_spem.csv.ly
   target: part:s-joannis-bosco-confessoris/communion
@@ -7817,9 +7871,9 @@
     candidates:
     - target: part:s-philippi-neri-confessoris/communion
       melody: 1.0
-      words: 0.958
+      words: 1.0
     melody: 1.0
-    words: 0.958
+    words: 1.0
     name: Cor meum
 - file: vol-3/co_date_et_dabitur.csv.ly
   target: part:s-joannis-cantii-confessoris/communion
@@ -7887,9 +7941,9 @@
     candidates:
     - target: part:immaculati-cordis-b-mariae-virginis/communion
       melody: 1.0
-      words: 0.983
+      words: 1.0
     melody: 1.0
-    words: 0.983
+    words: 1.0
     name: Dixit Jesus matri suae
 - file: vol-3/co_domine_quinque_talenta.csv.ly
   target: part:s-petri-chrysologi-episcopi-confessoris-et-ecclesi-doctoris/communion
@@ -8083,9 +8137,9 @@
     candidates:
     - target: part:s-joseph-sponsi-b-m-v-confessoris/communion
       melody: 1.0
-      words: 0.979
+      words: 1.0
     melody: 1.0
-    words: 0.979
+    words: 1.0
     name: Joseph fili David
 - file: vol-3/co_justorum_animae.csv.ly
   target: part:ss-marcellini-petri-atque-erasmi-martyrum/communion
@@ -8158,17 +8212,18 @@
     name: Per signum Crucis
 - file: vol-3/co_posuerunt.csv.ly
   target: part:s-basilidus/communion
-  status: melody-differs
+  status: matched
   evidence:
     by: page
     incipit: Posuérunt mortália servórum tuórum Dómine escas volátí libus
     page: 208
     candidates:
     - target: part:s-basilidus/communion
-      melody: 0.328
-      words: 0.232
-    melody: 0.328
-    words: 0.232
+      melody: 1.0
+      words: 0.993
+    melody: 1.0
+    words: 0.993
+    name: Posuerunt mortalia
 - file: vol-3/co_quae_est_ista.csv.ly
   target: part:in-vigilia-immaculatae-conceptionis-b-m-v/communion
   status: matched
@@ -8207,9 +8262,9 @@
     candidates:
     - target: part:s-francisci-caracciolo-confessoris/communion
       melody: 1.0
-      words: 0.972
+      words: 1.0
     melody: 1.0
-    words: 0.972
+    words: 1.0
     name: Quam magna
 - file: vol-3/co_qui_me_dignatus_est.csv.ly
   target: part:s-agath-virginis-et-martyris/communion
@@ -8235,9 +8290,9 @@
     candidates:
     - target: part:s-bonifatii-episc-et-mart/communion
       melody: 1.0
-      words: 0.978
+      words: 1.0
     melody: 1.0
-    words: 0.978
+    words: 1.0
     name: Qui vicerit
 - file: vol-3/co_quicumque_fecerit.csv.ly
   target: part:ss-quadraginta-martyrum/communion
@@ -8325,17 +8380,18 @@
     name: Sedebit Dominus
 - file: vol-3/co_signa_eos.csv.ly
   target: part:ss-cyriaci-largi-et-smaragdi-martyrum/communion
-  status: proposed
+  status: matched
   evidence:
     by: page
     incipit: Signa eos qui in me cre dunt hæc
     page: 308
     candidates:
     - target: part:ss-cyriaci-largi-et-smaragdi-martyrum/communion
-      melody: 0.644
-      words: 0.306
-    melody: 0.644
-    words: 0.306
+      melody: 1.0
+      words: 0.989
+    melody: 1.0
+    words: 0.989
+    name: Signa eos
 - file: vol-3/co_simon_joannis.csv.ly
   target: part:in-vigilia-ss-petri-et-pauli-apostolorum/communion
   status: matched
@@ -8472,9 +8528,9 @@
     candidates:
     - target: part:in-apparitione-b-mariae-virginis-immaculatae/communion
       melody: 1.0
-      words: 0.968
+      words: 1.0
     melody: 1.0
-    words: 0.968
+    words: 1.0
     name: Visitasti terram
 - file: vol-3/co_vos_estis_lux.csv.ly
   target: part:s-petri-chrysologi-episcopi-confessoris-et-ecclesi-doctoris/communion
@@ -8489,13 +8545,13 @@
       words: 0.242
     - target: part:in-commemoratione-beat-mari-virgine-de-monte-carmelo/communion
       melody: 0.725
-      words: 0.342
+      words: 0.358
     - target: part:b-mariae-virginis-reginae/communion
       melody: 0.725
-      words: 0.342
+      words: 0.358
     - target: part:maternitatis-beat-mari-virginis/communion
       melody: 0.681
-      words: 0.292
+      words: 0.308
     melody: 0.841
     words: 0.242
 - file: vol-3/co_vos_qui_secuti__dicit.csv.ly
@@ -8788,9 +8844,9 @@
     candidates:
     - target: part:immaculati-cordis-b-mariae-virginis/introit
       melody: 0.975
-      words: 0.984
+      words: 1.0
     melody: 0.975
-    words: 0.984
+    words: 1.0
     name: Adeamus
 - file: vol-3/in_adjutor.csv.ly
   target: part:in-solemnitate-s-joseph/introit
@@ -8816,9 +8872,9 @@
     candidates:
     - target: part:in-dedicatione-s-mich-lis-archangelis/introit
       melody: 0.946
-      words: 0.984
+      words: 1.0
     melody: 0.946
-    words: 0.984
+    words: 1.0
     name: Benedicite Dominum
 - file: vol-3/in_christo_confixus_sum.csv.ly
   target: part:s-pauli-a-cruce-confessoris/introit
@@ -8830,9 +8886,9 @@
     candidates:
     - target: part:s-pauli-a-cruce-confessoris/introit
       melody: 0.987
-      words: 0.993
+      words: 1.0
     melody: 0.987
-    words: 0.993
+    words: 1.0
     name: Christo confixus sum
 - file: vol-3/in_clamaverunt_justi.csv.ly
   target: part:ss-quadraginta-martyrum/introit
@@ -8844,9 +8900,9 @@
     candidates:
     - target: part:ss-quadraginta-martyrum/introit
       melody: 0.966
-      words: 0.991
+      words: 1.0
     melody: 0.966
-    words: 0.991
+    words: 1.0
     name: Clamaverunt justi
 - file: vol-3/in_confessio.csv.ly
   target: part:s-laurentii-martyris/introit
@@ -8858,9 +8914,9 @@
     candidates:
     - target: part:s-laurentii-martyris/introit
       melody: 0.945
-      words: 0.991
+      words: 1.0
     melody: 0.945
-    words: 0.991
+    words: 1.0
     name: Confessio
 - file: vol-3/in_de_ventre_matris.csv.ly
   target: part:in-nativitate-s-joannis-baptist/introit
@@ -8872,9 +8928,9 @@
     candidates:
     - target: part:in-nativitate-s-joannis-baptist/introit
       melody: 0.955
-      words: 0.993
+      words: 1.0
     melody: 0.955
-    words: 0.993
+    words: 1.0
     name: De ventre matris
 - file: vol-3/in_dedit_illi.csv.ly
   target: part:s-joannis-bosco-confessoris/introit
@@ -8886,9 +8942,9 @@
     candidates:
     - target: part:s-joannis-bosco-confessoris/introit
       melody: 0.953
-      words: 0.991
+      words: 1.0
     melody: 0.953
-    words: 0.991
+    words: 1.0
     name: Dedit illi
 - file: vol-3/in_dicit_dominus_petro.csv.ly
   target: part:in-vigilia-ss-petri-et-pauli-apostolorum/introit
@@ -8900,9 +8956,9 @@
     candidates:
     - target: part:in-vigilia-ss-petri-et-pauli-apostolorum/introit
       melody: 0.988
-      words: 0.991
+      words: 0.997
     melody: 0.988
-    words: 0.991
+    words: 0.997
     name: Dicit Dominus Petro
 - file: vol-3/in_dicit_dominus_sermones.csv.ly
   target: part:s-clementis-pap-et-martyris/introit
@@ -8914,9 +8970,9 @@
     candidates:
     - target: part:s-clementis-pap-et-martyris/introit
       melody: 0.962
-      words: 0.992
+      words: 1.0
     melody: 0.962
-    words: 0.992
+    words: 1.0
     name: 'Dicit Dominus : Sermones'
 - file: vol-3/in_dignus_est_agnus.csv.ly
   target: part:noh3-p415/introit
@@ -8928,9 +8984,9 @@
     candidates:
     - target: part:noh3-p415/introit
       melody: 0.958
-      words: 0.992
+      words: 1.0
     melody: 0.958
-    words: 0.992
+    words: 1.0
     name: Dignus est Agnus
 - file: vol-3/in_dilectio_dei.csv.ly
   target: part:s-josephi-de-cupertino-confessoris/introit
@@ -8942,9 +8998,9 @@
     candidates:
     - target: part:s-josephi-de-cupertino-confessoris/introit
       melody: 0.966
-      words: 0.993
+      words: 1.0
     melody: 0.966
-    words: 0.993
+    words: 1.0
     name: Dilectio Dei
 - file: vol-3/in_dispersit.csv.ly
   target: part:vigilia-s-laurentii-martyris/introit
@@ -8956,9 +9012,9 @@
     candidates:
     - target: part:vigilia-s-laurentii-martyris/introit
       melody: 0.953
-      words: 0.991
+      words: 1.0
     melody: 0.953
-    words: 0.991
+    words: 1.0
     name: Dispersit
 - file: vol-3/in_dominus_secus_mare.csv.ly
   target: part:in-vigilia-s-andreae-apostoli/introit
@@ -8998,9 +9054,9 @@
     candidates:
     - target: part:maternitatis-beat-mari-virginis/introit
       melody: 0.932
-      words: 0.99
+      words: 1.0
     melody: 0.932
-    words: 0.99
+    words: 1.0
     name: Ecce Virgo
 - file: vol-3/in_effusum_est.csv.ly
   target: part:s-hieronymi-emiliani-confessoris/introit
@@ -9012,9 +9068,9 @@
     candidates:
     - target: part:s-hieronymi-emiliani-confessoris/introit
       melody: 0.951
-      words: 0.991
+      words: 1.0
     melody: 0.951
-    words: 0.991
+    words: 1.0
     name: Effusum est
 - file: vol-3/in_ego_autem_in__gaudebo.csv.ly
   target: part:s-joannis-a-capistrano-confessoris/introit
@@ -9026,9 +9082,9 @@
     candidates:
     - target: part:s-joannis-a-capistrano-confessoris/introit
       melody: 0.944
-      words: 0.99
+      words: 1.0
     melody: 0.944
-    words: 0.99
+    words: 1.0
     name: Ego autem in
 - file: vol-3/in_exclamaverunt.csv.ly
   target: part:ss-philippi-et-jacobi-apostolorum/introit
@@ -9040,9 +9096,9 @@
     candidates:
     - target: part:ss-philippi-et-jacobi-apostolorum/introit
       melody: 0.941
-      words: 0.986
+      words: 0.995
     melody: 0.941
-    words: 0.986
+    words: 0.995
     name: Exclamaverunt
 - file: vol-3/in_exsultabo_in_jerusalem.csv.ly
   target: part:s-bonifatii-episc-et-mart/introit
@@ -9054,9 +9110,9 @@
     candidates:
     - target: part:s-bonifatii-episc-et-mart/introit
       melody: 0.969
-      words: 0.989
+      words: 1.0
     melody: 0.969
-    words: 0.989
+    words: 1.0
     name: Exsultabo in Jerusalem
 - file: vol-3/in_extuli_electum.csv.ly
   target: part:s-pii-x-papae-et-confessoris/introit
@@ -9068,18 +9124,18 @@
     candidates:
     - target: part:s-pii-x-papae-et-confessoris/introit
       melody: 0.958
-      words: 0.992
+      words: 1.0
     - target: part:in-conceptione-immaculata-beat-mari-virginis/introit
       melody: 0.817
-      words: 0.407
+      words: 0.426
     - target: part:s-antonii-mari-zaccaria-confessoris/introit
       melody: 0.676
-      words: 0.504
+      words: 0.521
     - target: part:s-theresiae-a-jesu-infante-virginis/introit
       melody: 0.669
-      words: 0.457
+      words: 0.475
     melody: 0.958
-    words: 0.992
+    words: 1.0
     name: Extuli electum
 - file: vol-3/in_gaudeamus__agathae.csv.ly
   target: part:s-agath-virginis-et-martyris/introit
@@ -9091,9 +9147,9 @@
     candidates:
     - target: part:s-agath-virginis-et-martyris/introit
       melody: 0.955
-      words: 0.992
+      words: 1.0
     melody: 0.955
-    words: 0.992
+    words: 1.0
     name: Gaudeamus
 - file: vol-3/in_gaudeamus__annae.csv.ly
   target: part:s-agath-virginis-et-martyris/introit
@@ -9105,18 +9161,18 @@
     candidates:
     - target: part:s-agath-virginis-et-martyris/introit
       melody: 0.955
-      words: 0.941
+      words: 0.948
     - target: part:in-commemoratione-beat-mari-virgine-de-monte-carmelo/introit
       melody: 0.955
-      words: 0.964
+      words: 0.972
     - target: part:omnium-sanctorum/introit
       melody: 0.955
-      words: 0.81
+      words: 0.813
     - target: part:s-josaphat-episcopi-et-martyris/introit
       melody: 0.955
-      words: 0.806
+      words: 0.809
     melody: 0.955
-    words: 0.941
+    words: 0.948
 - file: vol-3/in_gaudeamus__josaphat.csv.ly
   target: part:s-josaphat-episcopi-et-martyris/introit
   status: matched
@@ -9127,9 +9183,9 @@
     candidates:
     - target: part:s-josaphat-episcopi-et-martyris/introit
       melody: 0.956
-      words: 0.992
+      words: 1.0
     melody: 0.956
-    words: 0.992
+    words: 1.0
     name: Gaudeamus
 - file: vol-3/in_gaudeamus__mariae__reginae.csv.ly
   target: part:b-mariae-virginis-reginae/introit
@@ -9141,18 +9197,18 @@
     candidates:
     - target: part:b-mariae-virginis-reginae/introit
       melody: 0.963
-      words: 0.986
+      words: 1.0
     - target: part:s-josaphat-episcopi-et-martyris/introit
       melody: 0.812
-      words: 0.734
+      words: 0.744
     - target: part:s-agath-virginis-et-martyris/introit
       melody: 0.8
-      words: 0.808
+      words: 0.818
     - target: part:in-commemoratione-beat-mari-virgine-de-monte-carmelo/introit
       melody: 0.8
-      words: 0.846
+      words: 0.856
     melody: 0.963
-    words: 0.986
+    words: 1.0
     name: Gaudeamus... Mariae... Reginae
 - file: vol-3/in_gaudeamus__sanctorum_omnium.csv.ly
   target: part:omnium-sanctorum/introit
@@ -9164,9 +9220,9 @@
     candidates:
     - target: part:omnium-sanctorum/introit
       melody: 0.955
-      words: 0.992
+      words: 1.0
     melody: 0.955
-    words: 0.992
+    words: 1.0
     name: Gaudeamus
 - file: vol-3/in_gaudens_gaudebo__quasi.csv.ly
   target: part:in-conceptione-immaculata-beat-mari-virginis/introit
@@ -9178,9 +9234,9 @@
     candidates:
     - target: part:in-conceptione-immaculata-beat-mari-virginis/introit
       melody: 0.963
-      words: 0.993
+      words: 1.0
     melody: 0.963
-    words: 0.993
+    words: 1.0
     name: Gaudens gaudebo
 - file: vol-3/in_illuxerunt.csv.ly
   target: part:in-transfiguratione-domini/introit
@@ -9192,9 +9248,9 @@
     candidates:
     - target: part:in-transfiguratione-domini/introit
       melody: 0.915
-      words: 0.991
+      words: 1.0
     melody: 0.915
-    words: 0.991
+    words: 1.0
     name: Illuxerunt
 - file: vol-3/in_in_nomine_jesu__ps_gloriabuntur.csv.ly
   target: part:s-ignatii-confessoris/introit
@@ -9206,9 +9262,9 @@
     candidates:
     - target: part:s-ignatii-confessoris/introit
       melody: 0.954
-      words: 0.989
+      words: 0.996
     melody: 0.954
-    words: 0.989
+    words: 0.996
     name: In nomine Jesu
 - file: vol-3/in_in_sermonibus.csv.ly
   target: part:s-joannis-leonardi-confessoris/introit
@@ -9220,9 +9276,9 @@
     candidates:
     - target: part:s-joannis-leonardi-confessoris/introit
       melody: 0.961
-      words: 0.983
+      words: 1.0
     melody: 0.961
-    words: 0.983
+    words: 1.0
     name: In sermonibus
 - file: vol-3/in_judicant_sancti.csv.ly
   target: part:omnium-sanctorum/introit
@@ -9234,9 +9290,9 @@
     candidates:
     - target: part:omnium-sanctorum/introit
       melody: 0.608
-      words: 0.735
+      words: 0.754
     melody: 0.608
-    words: 0.735
+    words: 0.754
 - file: vol-3/in_justi_decantaverunt.csv.ly
   target: part:ss-septem-fundat-ord-servorum-b-m-v/introit
   status: matched
@@ -9247,9 +9303,9 @@
     candidates:
     - target: part:ss-septem-fundat-ord-servorum-b-m-v/introit
       melody: 0.976
-      words: 0.993
+      words: 1.0
     melody: 0.976
-    words: 0.993
+    words: 1.0
     name: Justi decantaverunt
 - file: vol-3/in_justi_epulentur.csv.ly
   target: part:s-marii-et-soc-mart/introit
@@ -9261,9 +9317,9 @@
     candidates:
     - target: part:s-marii-et-soc-mart/introit
       melody: 0.943
-      words: 0.991
+      words: 1.0
     melody: 0.943
-    words: 0.991
+    words: 1.0
     name: Justi epulentur
 - file: vol-3/in_laudate_pueri.csv.ly
   target: part:ss-septem-fratrum-martyrum-ac-rufin-et-secund-virginum-et-martyr/introit
@@ -9275,9 +9331,9 @@
     candidates:
     - target: part:ss-septem-fratrum-martyrum-ac-rufin-et-secund-virginum-et-martyr/introit
       melody: 0.949
-      words: 0.991
+      words: 1.0
     melody: 0.949
-    words: 0.991
+    words: 1.0
     name: Laudate pueri
 - file: vol-3/in_loquebar__ps_bonum_est.csv.ly
   target: part:decollatione-s-joannis-baptist/introit
@@ -9289,9 +9345,9 @@
     candidates:
     - target: part:decollatione-s-joannis-baptist/introit
       melody: 0.966
-      words: 0.992
+      words: 1.0
     melody: 0.966
-    words: 0.992
+    words: 1.0
     name: Loquebar
 - file: vol-3/in_loquebar__ps_laudate.csv.ly
   target: part:s-francisci-xaverii-confessoris/introit
@@ -9303,23 +9359,24 @@
     candidates:
     - target: part:s-francisci-xaverii-confessoris/introit
       melody: 0.968
-      words: 0.993
+      words: 1.0
     melody: 0.968
-    words: 0.993
+    words: 1.0
     name: Loquebar
 - file: vol-3/in_loquetur_dominus.csv.ly
   target: part:ss-gervasio-et-protasio/introit
-  status: melody-differs
+  status: matched
   evidence:
     by: page
     incipit: Loquétur Dóminus pacem in ple bem suam et
     page: 214
     candidates:
     - target: part:ss-gervasio-et-protasio/introit
-      melody: 0.583
-      words: 0.514
-    melody: 0.583
-    words: 0.514
+      melody: 0.942
+      words: 1.0
+    melody: 0.942
+    words: 1.0
+    name: Loquetur Dominus
 - file: vol-3/in_majorem.csv.ly
   target: part:s-camilli-de-lellis-confessoris/introit
   status: matched
@@ -9330,9 +9387,9 @@
     candidates:
     - target: part:s-camilli-de-lellis-confessoris/introit
       melody: 0.963
-      words: 0.991
+      words: 1.0
     melody: 0.963
-    words: 0.991
+    words: 1.0
     name: Majorem hac dilectionem
 - file: vol-3/in_mihi_autem_absit_ps_memento.csv.ly
   target: part:s-ignatii-episcopi-et-martyris/introit
@@ -9344,9 +9401,9 @@
     candidates:
     - target: part:s-ignatii-episcopi-et-martyris/introit
       melody: 0.963
-      words: 0.991
+      words: 1.0
     melody: 0.963
-    words: 0.991
+    words: 1.0
     name: Mihi autem absit
 - file: vol-3/in_mihi_autem_absit_ps_voce.csv.ly
   target: part:impressionis-stigmatum-s-francisci/introit
@@ -9358,9 +9415,9 @@
     candidates:
     - target: part:impressionis-stigmatum-s-francisci/introit
       melody: 0.963
-      words: 0.992
+      words: 1.0
     melody: 0.963
-    words: 0.992
+    words: 1.0
     name: Mihi autem absit
 - file: vol-3/in_mihi_autem_nimis.csv.ly
   target: part:s-andre-apostoli/introit
@@ -9372,9 +9429,9 @@
     candidates:
     - target: part:s-andre-apostoli/introit
       melody: 0.958
-      words: 0.992
+      words: 1.0
     melody: 0.958
-    words: 0.992
+    words: 1.0
     name: Mihi autem nimis
 - file: vol-3/in_minuisti_eum.csv.ly
   target: part:s-aloisii-gonzag-confessoris/introit
@@ -9386,9 +9443,9 @@
     candidates:
     - target: part:s-aloisii-gonzag-confessoris/introit
       melody: 0.941
-      words: 0.99
+      words: 1.0
     melody: 0.941
-    words: 0.99
+    words: 1.0
     name: Minuisti eum
 - file: vol-3/in_miseratio.csv.ly
   target: part:s-joannis-cantii-confessoris/introit
@@ -9400,9 +9457,9 @@
     candidates:
     - target: part:s-joannis-cantii-confessoris/introit
       melody: 0.984
-      words: 0.993
+      words: 1.0
     melody: 0.984
-    words: 0.993
+    words: 1.0
     name: Miseratio
 - file: vol-3/in_multae_tribulationes.csv.ly
   target: part:ss-viti-modesti-atque-crescenti-martyrum/introit
@@ -9414,9 +9471,9 @@
     candidates:
     - target: part:ss-viti-modesti-atque-crescenti-martyrum/introit
       melody: 0.963
-      words: 0.992
+      words: 1.0
     melody: 0.963
-    words: 0.992
+    words: 1.0
     name: Multae tribulationes
 - file: vol-3/in_narraverunt.csv.ly
   target: part:s-justini-martyris/introit
@@ -9428,9 +9485,9 @@
     candidates:
     - target: part:s-justini-martyris/introit
       melody: 0.972
-      words: 0.992
+      words: 1.0
     melody: 0.972
-    words: 0.992
+    words: 1.0
     name: Narraverunt
 - file: vol-3/in_ne_timeas.csv.ly
   target: part:in-vigilia-s-joannis-baptist/introit
@@ -9442,9 +9499,9 @@
     candidates:
     - target: part:in-vigilia-s-joannis-baptist/introit
       melody: 0.974
-      words: 0.994
+      words: 1.0
     melody: 0.974
-    words: 0.994
+    words: 1.0
     name: Ne timeas
 - file: vol-3/in_nos_autem__alleluia.csv.ly
   target: part:in-inventione-s-crucis/introit
@@ -9470,9 +9527,9 @@
     candidates:
     - target: part:ss-apostolorum-petri-et-pauli/introit
       melody: 0.951
-      words: 0.992
+      words: 1.0
     melody: 0.951
-    words: 0.992
+    words: 1.0
     name: Nunc scio vere
 - file: vol-3/in_probasti.csv.ly
   target: part:in-assumptione-beat-mari-virginis/introit
@@ -9484,18 +9541,18 @@
     candidates:
     - target: part:in-assumptione-beat-mari-virginis/introit
       melody: 0.892
-      words: 0.493
+      words: 0.529
     - target: part:s-gabrielis-a-virgine-perdolente-confessoris/introit
       melody: 0.811
-      words: 0.584
+      words: 0.615
     - target: part:in-vigilia-s-joannis-baptist/introit
       melody: 0.802
-      words: 0.512
+      words: 0.548
     - target: part:s-joannis-damasceni-confessoris/introit
       melody: 0.595
-      words: 0.522
+      words: 0.557
     melody: 0.892
-    words: 0.493
+    words: 0.529
 - file: vol-3/in_redemisti_nos.csv.ly
   target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/introit
   status: matched
@@ -9506,9 +9563,9 @@
     candidates:
     - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/introit
       melody: 0.954
-      words: 0.992
+      words: 1.0
     melody: 0.954
-    words: 0.992
+    words: 1.0
     name: Redemisti nos Domine
 - file: vol-3/in_scio_cui_credidi.csv.ly
   target: part:in-conversione-s-pauli-apostoli/introit
@@ -9520,9 +9577,9 @@
     candidates:
     - target: part:in-conversione-s-pauli-apostoli/introit
       melody: 0.946
-      words: 0.991
+      words: 1.0
     melody: 0.946
-    words: 0.991
+    words: 1.0
     name: Scio cui credidi
 - file: vol-3/in_sermo_meus.csv.ly
   target: part:s-antonii-mari-zaccaria-confessoris/introit
@@ -9534,9 +9591,9 @@
     candidates:
     - target: part:s-antonii-mari-zaccaria-confessoris/introit
       melody: 0.945
-      words: 0.992
+      words: 1.0
     melody: 0.945
-    words: 0.992
+    words: 1.0
     name: Sermo meus
 - file: vol-3/in_signum_magnum.csv.ly
   target: part:in-assumptione-beat-mari-virginis/introit
@@ -9548,9 +9605,9 @@
     candidates:
     - target: part:in-assumptione-beat-mari-virginis/introit
       melody: 0.963
-      words: 0.987
+      words: 0.996
     melody: 0.963
-    words: 0.987
+    words: 0.996
     name: Signum magnum
 - file: vol-3/in_spiritus_domini_super_me.csv.ly
   target: part:s-alfonsi-mari-de-ligorio-episcopi-confessoris-et-ecclesi-doctor/introit
@@ -9562,9 +9619,9 @@
     candidates:
     - target: part:s-alfonsi-mari-de-ligorio-episcopi-confessoris-et-ecclesi-doctor/introit
       melody: 0.951
-      words: 0.992
+      words: 1.0
     melody: 0.951
-    words: 0.992
+    words: 1.0
     name: Spiritus Domini super me
 - file: vol-3/in_stabant.csv.ly
   target: part:septem-dolorum-b-mariae-virginis-in-quadragesima/introit
@@ -9590,9 +9647,9 @@
     candidates:
     - target: part:s-margarit-mari-alaquoque-virginis/introit
       melody: 0.963
-      words: 0.991
+      words: 1.0
     melody: 0.963
-    words: 0.991
+    words: 1.0
     name: Sub umbra
 - file: vol-3/in_suscepimus.csv.ly
   target: part:in-purificatione-beat-mari-virginis/introit
@@ -9604,9 +9661,9 @@
     candidates:
     - target: part:in-purificatione-beat-mari-virginis/introit
       melody: 0.955
-      words: 0.993
+      words: 1.0
     melody: 0.955
-    words: 0.993
+    words: 1.0
     name: Suscepimus
 - file: vol-3/in_tenuisti_manum.csv.ly
   target: part:s-joannis-damasceni-confessoris/introit
@@ -9618,23 +9675,24 @@
     candidates:
     - target: part:s-joannis-damasceni-confessoris/introit
       melody: 0.832
-      words: 0.907
+      words: 0.928
     melody: 0.832
-    words: 0.907
+    words: 0.928
     name: Tenuisti manum
 - file: vol-3/in_timete_dominum.csv.ly
   target: part:ss-cyriaci-largi-et-smaragdi-martyrum/introit
-  status: melody-differs
+  status: matched
   evidence:
     by: page
     incipit: Timéte Dóminum omnes sancti ejus quóniam nihil deest
     page: 306
     candidates:
     - target: part:ss-cyriaci-largi-et-smaragdi-martyrum/introit
-      melody: 0.454
-      words: 0.483
-    melody: 0.454
-    words: 0.483
+      melody: 0.954
+      words: 1.0
+    melody: 0.954
+    words: 1.0
+    name: Timete Dominum
 - file: vol-3/in_veni_de_libano.csv.ly
   target: part:s-theresiae-a-jesu-infante-virginis/introit
   status: matched
@@ -9645,9 +9703,9 @@
     candidates:
     - target: part:s-theresiae-a-jesu-infante-virginis/introit
       melody: 0.954
-      words: 0.982
+      words: 1.0
     melody: 0.954
-    words: 0.982
+    words: 1.0
     name: Veni de Libano
 - file: vol-3/in_venite_audite.csv.ly
   target: part:in-vigilia-immaculatae-conceptionis-b-m-v/introit
@@ -9673,9 +9731,9 @@
     candidates:
     - target: part:s-josephi-calasanctii-confessoris/introit
       melody: 0.93
-      words: 0.989
+      words: 1.0
     melody: 0.93
-    words: 0.989
+    words: 1.0
     name: Venite filii
 - file: vol-3/in_vidi_civitatem.csv.ly
   target: part:in-apparitione-b-mariae-virginis-immaculatae/introit
@@ -9687,9 +9745,9 @@
     candidates:
     - target: part:in-apparitione-b-mariae-virginis-immaculatae/introit
       melody: 0.967
-      words: 0.979
+      words: 0.996
     melody: 0.967
-    words: 0.979
+    words: 0.996
     name: Vidi civitatem
 - file: vol-3/of_adducam_eos.csv.ly
   target: part:ss-septem-fundat-ord-servorum-b-m-v/offertory
@@ -9737,7 +9795,7 @@
   target: null
   status: broken
   evidence:
-    error: 'line 78:16: error: not a note name: aa'
+    error: 'line 80:16: error: not a note name: aa'
 - file: vol-3/of_confessio.csv.ly
   target: part:s-laurentii-martyris/offertory
   status: matched
@@ -9798,7 +9856,7 @@
   target: null
   status: broken
   evidence:
-    error: 'line 84:12: error: not a note name: besm'
+    error: 'line 86:12: error: not a note name: besm'
 - file: vol-3/of_doctrinam.csv.ly
   target: part:s-irenaei-episcopi-et-martyris/offertory
   status: matched
@@ -9940,10 +9998,19 @@
     words: 1.0
     name: Laetamini in Domino
 - file: vol-3/of_lauda_jerusalem.csv.ly
-  target: null
-  status: broken
+  target: part:in-solemnitate-s-joseph/offertory
+  status: matched
   evidence:
-    error: 'line 102:1: error: not a note name: y'
+    by: page
+    incipit: Lau da Jerúsalem Dóminum quóniam confortávit seras portá
+    page: 165
+    candidates:
+    - target: part:in-solemnitate-s-joseph/offertory
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Lauda Jerusalem
 - file: vol-3/of_majorem_caritatem.csv.ly
   target: part:s-josaphat-episcopi-et-martyris/offertory
   status: matched
@@ -10024,9 +10091,9 @@
     candidates:
     - target: part:s-margarit-mari-alaquoque-virginis/offertory
       melody: 1.0
-      words: 0.987
+      words: 0.988
     melody: 1.0
-    words: 0.987
+    words: 0.988
     name: Quid bonum
 - file: vol-3/of_recordare_virgo.csv.ly
   target: part:septem-dolorum-b-mariae-virginis-in-quadragesima/offertory
@@ -10052,18 +10119,18 @@
     candidates:
     - target: part:b-mariae-virginis-reginae/offertory
       melody: 1.0
-      words: 0.98
+      words: 1.0
     - target: part:ss-joannis-et-pauli-martyrum/offertory
       melody: 0.575
-      words: 0.327
+      words: 0.32
     - target: part:noh3-p415/offertory
       melody: 0.575
-      words: 0.286
+      words: 0.27
     - target: part:s-hieronymi-emiliani-confessoris/offertory
       melody: 0.566
-      words: 0.224
+      words: 0.22
     melody: 1.0
-    words: 0.98
+    words: 1.0
     name: Regali ex progenie
 - file: vol-3/of_venite_filii.csv.ly
   target: part:s-joannis-bosco-confessoris/offertory
@@ -10081,17 +10148,26 @@
       words: 1.0
     - target: part:noh3-p415/offertory
       melody: 0.937
-      words: 0.556
+      words: 0.488
     - target: part:s-laurentii-martyris/offertory
       melody: 0.747
-      words: 0.333
+      words: 0.317
     melody: 0.975
     words: 1.0
 - file: vol-3/re_obtulerunt.csv.ly
-  target: null
-  status: broken
+  target: part:in-purificatione-beat-mari-virginis/other:4
+  status: matched
   evidence:
-    error: 'line 106:4: error: not a note name: t'
+    by: page
+    incipit: Obtulérunt pro eo Dómino par túrtu rum aut
+    page: 66
+    candidates:
+    - target: part:in-purificatione-beat-mari-virginis/other:4
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Obtulerunt
 - file: vol-3/tr_bonum_est_confiteri.csv.ly
   target: part:s-gabrielis-archangeli/tract
   status: proposed
@@ -10102,23 +10178,32 @@
     candidates:
     - target: part:s-gabrielis-archangeli/tract
       melody: 0.872
-      words: 0.249
+      words: 0.243
     - target: part:s-pauli-a-cruce-confessoris/tract
       melody: 0.796
       words: 0.277
     - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/tract
       melody: 0.773
-      words: 0.289
+      words: 0.282
     - target: part:in-conversione-s-pauli-apostoli/tract
       melody: 0.754
-      words: 0.306
+      words: 0.299
     melody: 0.872
-    words: 0.249
+    words: 0.243
 - file: vol-3/tr_christo_igitur.csv.ly
-  target: null
-  status: broken
+  target: part:s-pauli-a-cruce-confessoris/tract
+  status: matched
   evidence:
-    error: 'line 139:4: error: not a note name: h'
+    by: page
+    incipit: Christo ígitur passo in carne et vos eádem
+    page: 157
+    candidates:
+    - target: part:s-pauli-a-cruce-confessoris/tract
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Christo igitur
 - file: vol-3/tr_contristatus_sum.csv.ly
   target: part:s-joannis-leonardi-confessoris/tract
   status: proposed
@@ -10175,10 +10260,19 @@
     words: 1.0
     name: Laudate... omnes Angeli
 - file: vol-3/tr_non_judicavi.csv.ly
-  target: null
-  status: broken
+  target: part:s-justini-martyris/tract
+  status: matched
   evidence:
-    error: 'line 116:1: error: not a note name: besb'
+    by: page
+    incipit: Non judicávi me scire á liquid in ter
+    page: 148
+    candidates:
+    - target: part:s-justini-martyris/tract
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Non judicavi
 - file: vol-3/tr_nunc_ergo.csv.ly
   target: part:immaculati-cordis-b-mariae-virginis/tract
   status: matched

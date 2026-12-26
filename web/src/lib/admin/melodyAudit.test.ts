@@ -9,7 +9,7 @@ const auditItem = {
 
 describe("melody audit counts", () => {
   it("matches the checked-in current evidence snapshot", () => {
-    expect(MELODY_AUDIT_COUNTS).toMatchObject({ checked: 769, agreement: 78 });
+    expect(MELODY_AUDIT_COUNTS).toMatchObject({ checked: 783, agreement: 78 });
   });
 
   it("counts only evidence matching the current render and reference GABC", () => {
