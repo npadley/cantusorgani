@@ -74,7 +74,7 @@ chantMusic = {
  c''4 ( a'4) bes'4 ( c''4) c''4 c''4 c''4 c''4 c''4 c''4 c''4 \divisioMinima \forceBreak
 
  c''4 c''4 ( ees''4) d''4 d''4 ( \once \tweak #'font-size #-4 c'' ) c''4 ( d''4) \divisioMaxima
- c''4 ( a'4) bes'4 ( c''4) c''4 c''4 c''4 c''4 c''4 ( d''\prall ees''4) c''4 ( bes'4) bes'4 ( bes'4 bes'4) g'4 ( f'4) \finalis
+ c''4 ( a'4) bes'4 ( c''4) c''4 c''4 c''4 c''4 c''4 ( d''\prall ees''4) c''4 bes'4 bes'4 ( bes'4 bes'4) g'4 ( f'4) \finalis
 
 }
 

@@ -43,7 +43,7 @@ et læ -- té -- _ mur
 in e -- _ a. _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Déx -- te -- ra Dó -- _ _ _ _ _ _ _ _ _ mi -- ni 
-fe -- cit vir -- tú -- _ _ _ _ _ _ _ _ tem, 
+fe -- cit vir -- tú -- _ _ _ _ _ _ _ _ _ tem, 
 déx -- te -- ra Dó -- _ _ _ mi -- ni _ _ _ _ _ 
 \set stanza = " * " 
 ex -- al -- _ tá -- vit _ me. _ _ _ }

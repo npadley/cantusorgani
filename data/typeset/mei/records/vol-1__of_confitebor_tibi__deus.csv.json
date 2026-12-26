@@ -1,0 +1,67 @@
+{
+  "artifact_sha256": "bef6ba029f3e062f9d11d80e201a10ccc8de19a245cc89a509fa75307ffa8f86",
+  "auto_review": {
+    "criteria_failed": [],
+    "oracle_version": "a4b-1+a4a-1",
+    "precheck_version": "precheck/8",
+    "profile_version": 3,
+    "timestamp": "2026-12-25T20:50:03Z"
+  },
+  "diagnostics": [],
+  "inputs": {
+    "converter_version": "mei-convert/1+21943acb558565ea",
+    "extractor_version": "listen_full/1+b7848d5150b692be",
+    "font_digest": "fc77576ae1c6346bcc0b9199ccd3df47e8bc3ad6c620ba4b486077b8ea6bb765",
+    "include_sha256": "fa3e1f2f59bcb25bddea4b959a6b87e2af98e74cdd21b2bcca00103d240454df",
+    "lilypond_version": "2.26.0",
+    "profile_id": "accompaniment-v1",
+    "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
+    "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
+    "source_sha256": "83762ee4fd1a46e104abfd1adfd89ba56242951cdcec6722b440ebd250a3cbd6",
+    "verovio_version": "6.3.0-425dd7b"
+  },
+  "render_hash": "d88da71f8e62b8fb38be984af90825ae",
+  "review": {
+    "accepted_differences": [],
+    "artifact_sha256": "bef6ba029f3e062f9d11d80e201a10ccc8de19a245cc89a509fa75307ffa8f86",
+    "decision": "approve",
+    "inputs_digest": "523390b0a7b48ef39116fea160bb2f8bef6ca0ff7dc4079aa31360d9d9bfde2b",
+    "matrix_results": {
+      "a4-l-auto": "pass",
+      "a4-p-orig": "pass",
+      "a5-l-orig": "pass",
+      "a5-p-auto": "pass",
+      "custom-160x230-auto": "pass",
+      "ipad11-l-large-auto": "pass",
+      "ipad11-p-auto": "pass",
+      "ipadmini-p-auto": "pass",
+      "letter-l-orig": "pass",
+      "letter-p-auto": "pass",
+      "letter-p-large-auto": "pass",
+      "letter-p-orig": "pass",
+      "letter-p-small-cap2": "pass"
+    },
+    "reviewer": "auto (D22)",
+    "timestamp": "2026-12-25T20:50:03Z"
+  },
+  "source_path": "data/typeset/src/vol-1/of_confitebor_tibi__deus.csv.ly",
+  "state": "approved",
+  "target": "part:sanctissimi-nominis-jesu/offertory",
+  "validation": {
+    "eligible": true,
+    "hashes": {
+      "ir": "16eb93f3e4a0590c60e4e1a821062ab2b04002cea55be93966776b899cee27d1",
+      "mei": "bef6ba029f3e062f9d11d80e201a10ccc8de19a245cc89a509fa75307ffa8f86",
+      "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
+    },
+    "schema_diagnostics": [],
+    "schema_ok": true,
+    "semantic_differences": [],
+    "tool_versions": {
+      "comparer": "a4b-1",
+      "lxml": "6.2.1.0",
+      "normalizer": "a4a-1",
+      "schema_validator": "lxml-relaxng 6.2.1"
+    }
+  }
+}

@@ -40,7 +40,7 @@ Ter -- ra _
 et _ qui -- é -- _ vit, _ 
 dum _ _ re -- súr -- ge -- ret _ _ 
 in ju -- dí -- _ ci -- o De -- _ _ us, 
-al -- _ _ _ _ le -- _ _ _ _ _ _ _ _ _ lú -- ia. _ _ }
+al -- _ _ _ _ _ le -- _ _ _ _ _ _ _ _ _ _ _ lú -- ia. _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

@@ -39,13 +39,13 @@ Quis sic -- ut Dó -- _ _ _ mi -- nus
 \set stanza = " * " 
 De -- us _ no -- ster 
 qui in al -- tis há -- bi -- tat: 
-hu -- mí -- li -- _ a ré -- spí -- cit in cœ -- lo et in ter -- ra? _ _ _ _ _ _ _ _ 
+hu -- mí -- li -- _ a ré -- spi -- cit in cœ -- lo et in ter -- ra? _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Sús -- ci -- tans _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Sús -- ci -- tans _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 a _ ter -- ra ín -- o -- pem, 
 et de stér -- co -- re _ _ _ 
 é -- ri -- gens 
-\set stanza = " * " páu -- pe -- rem. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " páu -- pe -- rem. _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   c'4 ees'4 ( ees'4) f'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( ees'4) f'4 ( ees'4 d'4 c'4.) f'4 ( d'4) ees'4 ( f'4) ees'4 ees'4 \divisioMaior

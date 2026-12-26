@@ -42,8 +42,8 @@ et ve -- _ _ _ _ ni, _ _ _ _ _
 ut sal -- vos fá -- ci -- as _ nos. _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Qui re -- gis Is -- ra -- el, in -- tén -- _ _ _ _ _ _ _ _ _ de: 
-qui de -- dú -- cis vel -- ut o -- vem Jo -- _ _ _ _ _ _ _ _ seph: 
-qui se -- des _ su -- per Ché -- ru -- bim, _ _ ap -- pá -- _ re _ _ _ 
+qui de -- dú -- cis vel -- ut o -- vem Jo -- _ _ _ _ _ _ _ _ _ seph: 
+qui se -- des _ su -- per Ché -- ru -- bim, _ _ _ ap -- pá -- _ re _ _ _ 
 co -- ram Eph -- ra -- im, _ _ _ _ _ _ _ _ _ _ 
 Bén -- ja -- min, _ 
 \set stanza = " * " et Ma -- nás -- se. _ _ _ }

@@ -38,7 +38,7 @@ chantText = \lyricmode {
 Quis da -- bit 
 \set stanza = " * " ex Si -- on sa -- lu -- tá -- re Is -- ra -- el? _ _ 
 cum a -- vér -- te -- rit Dó -- mi -- nus ca -- pti -- vi -- tá -- tem ple -- bis su -- æ, 
-ex -- sul -- tá -- bit Ja -- cob, _ _ _ 
+ex -- sul -- tá -- bit Ja -- cob, _ _ 
 et læ -- tá -- bi -- tur Is -- ra -- el. _ _ _ _ _ }
 
 chantMusic = {

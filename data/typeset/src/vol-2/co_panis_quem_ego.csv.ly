@@ -38,7 +38,7 @@ chantText = \lyricmode {
 Pa -- _ nis, 
 \set stanza = " * " quem e -- _ _ _ go dé -- de -- ro, 
 ca -- ro me -- _ _ a est 
-pro sǽ -- _ _ _ _ cu -- li vi -- _ _ _ _ _ ta. }
+pro sǽ -- _ _ _ _ cu -- li vi -- _ _ _ _ ta. }
 
 chantMusic = {
 \tieDown    e'4 ( a'4) b'4 ( c''4 b'4) b'4 \divisioMinima

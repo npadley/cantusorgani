@@ -38,14 +38,14 @@ chantText = \lyricmode {
 Te -- cum prin -- cí -- pi -- _ um 
 \set stanza = " * " in _ di -- _ _ _ e 
 vir -- tú -- _ _ tis _ tu -- _ æ: _ _ _ _ _ 
-in splen -- dó -- ri -- bus _ san -- ctó -- _ _ _ rum, _ 
+in splen -- dó -- ri -- bus _ san -- ctó -- _ _ rum, _ _ 
 ex ú -- te -- ro _ _ 
 an -- te lu -- cí -- _ _ _ _ _ fe -- rum _ _ _ _ _ 
 gé -- _ nu -- i _ te. _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Di -- xit Dó -- mi -- nus Dó -- mi -- no me -- _ _ _ _ _ _ _ _ _ _ o: 
-Se -- _ de a dex -- tris me -- _ _ _ _ _ _ _ _ _ is: 
-do -- nec po -- nam _ i -- ni -- mí -- _ cos _ tu -- _ os _ _ _ 
+Di -- xit Dó -- mi -- nus Dó -- mi -- no me -- _ _ _ _ _ _ _ _ _ _ _ _ o: 
+Se -- de a dex -- tris me -- _ _ _ _ _ _ _ _ _ _ is: 
+do -- nec po -- nam _ i -- ni -- mí -- _ cos _ _ tu -- _ os _ _ _ 
 sca -- bél -- _ _ _ _ lum _ _ _ _ _ 
 pe -- _ dum 
 \set stanza = " * " tu -- ó -- _ rum. _ _ _ _ }
@@ -60,7 +60,7 @@ bes'4 ( g'4 f'4 g'4) bes'4 ( bes'4) c''4 ( g'4) g'4 \divisioMaior
 g'4 ( ees'4) f'4 ( g'4) bes'4 ( bes'4 g'4 f'4) g'4 ( a'\prall bes'4) c''4 ( bes'4 bes'4) g'4 ( a'4 g'4) \divisioMaxima
  g'4 f'4 bes'4 ( bes'4) bes'4 ( d''4 c''4) c''4 ( bes'4) ~ bes'4 ( g'4) \divisioMinima \forceBreak
 
- g'4 bes'4 ( g'4 ( a'\prall bes'4) c''4 ( g'4) c''4 ( d''4) bes'4 ( g'4) bes'4. a'4 ( bes'4 g'4 f'4 g'4) \divisioMaior
+ g'4 bes'4 ( g'4) ( a'\prall bes'4) c''4 ( g'4) c''4 ( d''4) bes'4 ( g'4) bes'4. a'4 ( bes'4 g'4 f'4 g'4) \divisioMaior
  g'4 bes'4 ( g'4 bes'4) bes'4 ( bes'4 bes'4) bes'4 ( g'4 a'\prall bes'4 c''4. ) \forceBreak
 bes'4 ( c''4 d''4 bes'4 bes'4) c''4 ( c''4 bes'4) \divisioMaxima
  bes'4 ( bes'4 \once \tweak #'font-size #-4 c'' ) bes'4 bes'4 bes'4 ( a'4) bes'4 ( c''4) d''4 ( bes'4 a'4) bes'4 ( bes'4 a'4) \divisioMinima
@@ -77,7 +77,7 @@ c''4 ( d''4 c''4 d''4) \divisioMinima
  bes'4 ( d''4) ees''4 ( c''4 a'4) bes'4 ( g'4 f'4) g'4 ( a'4 g'4 f'4) g'4 \divisioMinima
  c''4 ( d''\prall ees''4 d''4) ees''4 ( d''4 c''4 d''4) d''4 ( c''4) \divisioMaxima \forceBreak
 
- c''4 ( d''\prall ees''4 d''4 c''4 ( d''\prall ees''4 d''4 c''4) c''4 \divisioMinima
+ c''4 ( d''\prall ees''4 d''4 c''4) ( d''\prall ees''4 d''4 c''4) c''4 \divisioMinima
  c''4 c''4 c''4 ( d''4) d''4 ( bes'4) d''4 ( c''4 bes'4) ~ bes'4 ( g'4) bes'4 ( bes'4 g'4) bes'4. ~ bes'4 ( bes'4) ~ bes'4 ( g'4) \divisioMinima \forceBreak
 
  bes'4 ( c''4) d''4 ( c''4 bes'4) d''4 ( c''4 bes'4) c''4 ( g'4) g'4 \divisioMaxima

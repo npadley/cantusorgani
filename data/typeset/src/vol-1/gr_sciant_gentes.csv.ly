@@ -37,16 +37,16 @@ global = {
 chantText = \lyricmode {
 Sci -- ant _ _ _ gen -- _ tes _ _ _ 
 \set stanza = " * " 
-quó -- ni -- am no -- _ men ti -- bi 
-De -- _ us: _ _ 
-tu so -- _ _ lus _ Al -- tís -- si -- mus _ _ _ _ _ _ _ _ _ 
-su -- per o -- _ mnem _ _ ter -- _ _ ram. _ _ _ _ _ _ 
+quó -- ni -- am no -- _ _ men ti -- bi 
+De -- _ _ us: _ 
+tu so -- _ _ lus _ Al -- tís -- si -- mus _ _ _ _ _ _ _ 
+su -- per o -- _ mnem _ _ ter -- _ _ ram. _ _ _ _ 
 \set stanza = "℣. " 
-De -- us me -- _ _ _ us, 
-po -- ne il -- los ut ro -- _ _ _ _ _ _ _ _ _ _ tam, _ _ 
-et sic -- ut stí -- _ _ _ _ _ _ pu -- lam _ _ 
+De -- us me -- _ _ us, 
+po -- ne il -- los ut ro -- _ _ _ _ _ _ _ _ _ tam, _ 
+et sic -- ut stí -- _ _ _ _ _ _ _ pu -- lam _ _ 
 an -- _ _ te fá -- _ _ _ _ _ ci -- em 
-\set stanza = " * " ven -- _ ti. _ _ _ }
+\set stanza = " * " ven -- _ _ ti. _ _ _ }
 
 chantMusic = {
 \tieDown   c'4 ( ees'4 c'4) c'4 ees'4 ( ees'4 c'4) ees'4 ( ees'4 ees'4) g'4 ( f'4 ees'4) f'4 ( ees'4) ees'4 ( ees'4) c'4 ees'4 ( ees'4 c'4) d'4. ees'4 ( f'4 c'4) ~ c'4 ( bes4) \divisioMaior

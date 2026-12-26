@@ -38,14 +38,14 @@ chantText = \lyricmode {
 Al -- le -- lú -- _ _ ia, 
 \set stanza = " * " 
 al -- le -- lú -- _ _ ia. 
-_ _ _ _ _ _ _ _ _ _ _ _ _ 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Be -- á -- tus _ _ vir san -- _ ctus Mar -- tí -- nus, 
 ur -- bis Tu -- ró -- nis, re -- qui -- é -- vit: 
 quem su -- sce -- pé -- runt An -- _ ge -- li at -- que Ar -- chán -- _ ge -- li, 
 Thro -- ni, Do -- mi -- na -- ti -- ó -- nes 
 \set stanza = " * " et Vir -- tú -- tes. 
-_ _ _ _ _ _ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -63,7 +63,7 @@ chantMusic = {
  d'4 e'4 fis'4 fis'4 ( e'4) fis'4 ( g'4 fis'4) d'4 ( e'4 d'4) d'4 \divisioMaior
  d'4 e'4 fis'4 g'4 a'4 b'4 ( cis''4 b'4) a'4 ( fis'4 g'4) a'4 \divisioMinima
  a'4 ( b'4 cis''\prall d''4 cis''4 b'4 a'4) b'4 ( cis''4 b'4) a'4 a'4 \divisioMaior
- d'4 ( fis'4 g'4 a'4 b'4 a'4) b'4 ( cis''\prall d''4 cis''4 b'4 a'4.) d''4. 4 d''4 ( cis''4 b'4 a'4) cis''4 ( b'4 a'4) \divisioMinima
+ d'4 ( fis'4 g'4 a'4 b'4 a'4) b'4 ( cis''\prall d''4 cis''4 b'4 a'4.) d''4.  d''4 ( cis''4 b'4 a'4) cis''4 ( b'4 a'4) \divisioMinima
  d''4.  d''4 ( cis''4 b'4 a'4) cis''4 ( b'4 a'4.) fis'4 ( a'4 g'4 fis'4 e'4) fis'4 ( e'4 d'4) \divisioMinima
  d'4 ( e'4 fis'4 g'4 a'4) ~ a'4 ( g'4 e'4) fis'4 ( e'4) ~ e'4 ( d'4) \finalis
 

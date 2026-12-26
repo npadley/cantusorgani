@@ -39,7 +39,7 @@ E -- ru -- bé -- scant,
 \set stanza = " * " et con -- tur -- bén -- _ tur 
 o -- mnes in -- i -- mí -- ci me -- _ i 
 a -- ver -- tán -- tur re -- trór -- _ sum, 
-et e -- ru -- bé -- scant val -- de ve -- ló -- _ _ _ _ ci -- ter. }
+et e -- ru -- bé -- scant val -- de ve -- ló -- _ _ _ _ _ ci -- ter. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

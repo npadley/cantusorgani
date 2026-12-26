@@ -41,7 +41,7 @@ su -- _ per Ché -- ru -- bim, _ _ _
 éx -- ci -- ta pó -- ten -- ti -- am tu -- am, _ _ 
 et _ _ _ _ _ ve -- ni. _ _ _ _ _ 
 \set stanza = "℣. " 
-Qui re -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ gis Is -- ra -- el, in -- tén -- de: 
+Qui re -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ gis Is -- ra -- el, in -- tén -- de: 
 qui de -- dú -- _ _ _ _ cis 
 vel -- ut o -- vem 
 \set stanza = " * " Jo -- seph. _ _ _ _ _ _ _ _ _ _ _ _ _ }

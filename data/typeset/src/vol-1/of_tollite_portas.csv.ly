@@ -40,7 +40,7 @@ Tol -- _ li -- te
 et e -- le -- vá -- _ _ mi -- ni, 
 por -- _ _ tæ æ -- ter -- ná -- _ les, 
 et in -- tro -- í -- _ bit _ 
-Rex _ gló -- ri -- æ. _ _ _ _ _ _ _ _ _ _ }
+Rex _ gló -- ri -- æ. _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

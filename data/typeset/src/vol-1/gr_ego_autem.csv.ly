@@ -45,7 +45,7 @@ in si -- nu me -- o con -- ver -- té -- tur. _ _ _ _
 \set stanza = "℣. " 
 Jú -- di -- ca Dó -- mi -- ne no -- cén -- tes me, _ _ _ _ _ 
 ex -- pú -- _ _ gna im -- pu -- gnán -- _ _ _ tes me: 
-ap -- pre -- hén -- _ de ar -- _ ma et scu -- _ _ tum, _ _ _ _ _ 
+ap -- pre -- hén -- _ de ar -- _ ma et scu -- _ _ tum, _ _ _ _ _ _ _ 
 et ex -- sur -- _ _ _ _ _ ge _ _ _ _ 
 in ad -- _ ju -- tó -- _ ri -- um _ _ _ 
 \set stanza = " * " mi -- _ _ _ hi. _ _ _ _ }

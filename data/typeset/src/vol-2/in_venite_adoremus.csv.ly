@@ -72,7 +72,7 @@ bes'4 ( g'4) bes'4 ( bes'4 bes'4) bes'4 ( c''4 bes'4 g'4) \divisioMinima
  bes'4 bes'4 bes'4 ( a'4) bes'4 ( c''4) c''4 bes'4 ( c''4) bes'4 \divisioMaxima
  bes'4 ( g'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima \forceBreak
 
- bes'4 a'4 bes'4 ( c''4) c''4 bes'4 ( c''4) bes'4 \divisioMaxima
+ bes'4 ( a'4) bes'4 ( c''4) bes'4 bes'4 ( c''4) bes'4 \divisioMaxima
  bes'4 ( g'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 c''4 bes'4 ( g'4) bes'4 a'4 ( f'4) g'4 ( a'4 g'4) \finalis
 
 }

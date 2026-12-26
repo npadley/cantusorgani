@@ -41,13 +41,13 @@ in te spe -- _ rant, _ Dó -- mi -- ne _ _ _ _ _
 et tu _ das il -- _ lis _ 
 e -- _ scam _ _ 
 in tém -- _ po -- _ _ re _ _ _ _ 
-op -- por -- tú -- no. _ _ _ _ _ _ _ _ _ _ _ 
+op -- por -- tú -- no. _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-A -- pe -- _ _ _ _ _ _ _ _ _ _ _ _ ris tu 
-ma -- _ _ _ num tu -- am: _ _ _ 
+A -- pe -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ris tu 
+ma -- _ _ _ num tu -- am: _ _ _ _ 
 et im -- ples _ _ _ _ _ _ _ o -- mne á -- ni -- mal 
 \set stanza = " * " 
-be -- ne -- di -- cti -- ó -- ne. _ _ _ _ _ _ _ _ _ _ _ }
+be -- ne -- di -- cti -- ó -- ne. _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

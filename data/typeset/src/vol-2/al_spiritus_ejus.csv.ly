@@ -38,9 +38,9 @@ chantText = \lyricmode {
 Al -- le -- _ _ lú -- _ ia. 
 \set stanza = " * " _ _ 
 \set stanza = "℣. " 
-Spí -- ri -- _ _ tus e -- _ jus _ _ _ 
+Spí -- ri -- _ _ tus e -- _ jus _ _ 
 or -- ná -- _ _ vit 
-\set stanza = " * " cœ -- _ los. _ _ _ }
+\set stanza = " * " cœ -- _ los. _ _ }
 
 chantMusic = {
 \tieDown   f'4 ( \once \tweak #'font-size #-4 g' ) g'4 a'4 ( c''4 g'4) a'4 ( g'4 f'4) f'4 ( a'4) c''4 ( c''4 d''4) c''4 ( c''4 b'4 g'4 a'4) \divisioMinima

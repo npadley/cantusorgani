@@ -38,17 +38,17 @@ chantText = \lyricmode {
 Si am -- bu -- lá -- _ _ _ ve -- _ ro 
 \set stanza = " * " 
 in mé -- _ di -- o tri -- bu -- la -- _ ti -- ó -- nis, 
-vi -- vi -- fi -- cá -- _ _ _ _ _ _ _ bis me, _ _ _ _ Dó -- mi -- ne: 
+vi -- vi -- fi -- cá -- _ _ _ _ _ _ _ _ bis me, _ _ _ _ Dó -- mi -- ne: 
 et su -- per i -- _ ram, in -- i -- mi -- có -- _ rum me -- ó -- _ _ _ rum 
 ex -- tén -- _ _ _ _ _ _ des 
-ma -- _ _ _ num tu -- am, _ 
+ma -- _ _ _ _ num tu -- am, _ 
 et sal -- vum me fe -- _ cit 
 déx -- te -- ra _ _ tu -- _ _ _ _ _ _ _ _ a. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
  \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
-\tieDown   f'4 ( g'4 f'4) f'4 g'4 g'4 ( c''4) a'4 ( b'4.) a'4 ( c''4) ~ c''4 ( c''4) d''4 ( c''4) ~ c''4 ( b'4 a'4 g'4) a'4 ( a'4 g'4) \divisioMaior
+\tieDown   g'4 ( a'4 g'4) f'4 g'4 g'4 ( c''4) a'4 ( b'4.) a'4 ( c''4) ~ c''4 ( c''4) d''4 ( c''4) ~ c''4 ( b'4 a'4 g'4) a'4 ( a'4 g'4) \divisioMaior
  g'4 \forceBreak
  a'4 ( g'4 a'4) c''4 ( c''4 d''4) a'4 ( g'4) g'4 \divisioMinima
  g'4 ( a'\prall b'4 a'4) a'4 ( g'4) g'4 ( f'4) ~ f'4 ( e'4 d'4) g'4 g'4 ( a'\prall b'4 a'4 b'4) a'4 ( g'4) \divisioMaxima \forceBreak

@@ -37,7 +37,7 @@ global = {
 chantText = \lyricmode {
 Ad te _ _ _ Dó -- mi -- _ ne 
 \set stanza = " * " 
-le -- _ vá -- vi á -- _ _ ni -- mam me -- am: 
+le -- _ vá -- vi á -- _ _ _ ni -- mam me -- am: 
 De -- us me -- us, in te con -- fí -- do, 
 non e -- ru -- bé -- scam: 
 ne -- que ir -- rí -- de -- ant me in -- i -- mí -- ci me -- _ i: 

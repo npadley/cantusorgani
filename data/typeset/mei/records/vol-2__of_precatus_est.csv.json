@@ -1,0 +1,98 @@
+{
+  "artifact_sha256": "096b6095b1d49fe1509f2922b519dcd5e4dd12a0ce1d0409f6fb5f62e513e269",
+  "auto_review": {
+    "criteria_failed": [],
+    "oracle_version": "a4b-1+a4a-1",
+    "precheck_version": "precheck/8",
+    "profile_version": 3,
+    "timestamp": "2026-12-26T00:37:36Z"
+  },
+  "diagnostics": [
+    {
+      "code": "VOICE_ENDS_UNEQUAL",
+      "details": [
+        [
+          "down:#2",
+          "403/4"
+        ],
+        [
+          "down:#3",
+          "403/4"
+        ],
+        [
+          "up:#1",
+          "101/1"
+        ],
+        [
+          "up:chant",
+          "403/4"
+        ]
+      ],
+      "event_ids": [
+        "0e0400",
+        "1e0173",
+        "2e0167",
+        "3e0162"
+      ],
+      "message": "layers of data/typeset/src/vol-2/of_precatus_est.csv.ly end at different onsets",
+      "severity": "warning",
+      "source_location": null
+    }
+  ],
+  "inputs": {
+    "converter_version": "mei-convert/1+21943acb558565ea",
+    "extractor_version": "listen_full/1+b7848d5150b692be",
+    "font_digest": "fc77576ae1c6346bcc0b9199ccd3df47e8bc3ad6c620ba4b486077b8ea6bb765",
+    "include_sha256": "fa3e1f2f59bcb25bddea4b959a6b87e2af98e74cdd21b2bcca00103d240454df",
+    "lilypond_version": "2.26.0",
+    "profile_id": "accompaniment-v1",
+    "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
+    "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
+    "source_sha256": "454fbe4f0c96066a50c67e7c5850f6f05c51fe91153279fb1fa524eb2fe87d34",
+    "verovio_version": "6.3.0-425dd7b"
+  },
+  "render_hash": "77bdf19759e25d368a3e7fec27773f62",
+  "review": {
+    "accepted_differences": [],
+    "artifact_sha256": "096b6095b1d49fe1509f2922b519dcd5e4dd12a0ce1d0409f6fb5f62e513e269",
+    "decision": "approve",
+    "inputs_digest": "490562df3e48650f87ce64e05b5f4475b1b1cec6136a79a57870fbc9ceab23f9",
+    "matrix_results": {
+      "a4-l-auto": "pass",
+      "a4-p-orig": "pass",
+      "a5-l-orig": "pass",
+      "a5-p-auto": "pass",
+      "custom-160x230-auto": "pass",
+      "ipad11-l-large-auto": "pass",
+      "ipad11-p-auto": "pass",
+      "ipadmini-p-auto": "pass",
+      "letter-l-orig": "pass",
+      "letter-p-auto": "pass",
+      "letter-p-large-auto": "pass",
+      "letter-p-orig": "pass",
+      "letter-p-small-cap2": "pass"
+    },
+    "reviewer": "auto (D22)",
+    "timestamp": "2026-12-26T00:37:36Z"
+  },
+  "source_path": "data/typeset/src/vol-2/of_precatus_est.csv.ly",
+  "state": "approved",
+  "target": "part:dominica-xii-post-pentecosten/offertory",
+  "validation": {
+    "eligible": true,
+    "hashes": {
+      "ir": "cae3fe116398fbb2c19d04be056adfe0e9e4c50f748e31d1981c882ee348510e",
+      "mei": "096b6095b1d49fe1509f2922b519dcd5e4dd12a0ce1d0409f6fb5f62e513e269",
+      "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
+    },
+    "schema_diagnostics": [],
+    "schema_ok": true,
+    "semantic_differences": [],
+    "tool_versions": {
+      "comparer": "a4b-1",
+      "lxml": "6.2.1.0",
+      "normalizer": "a4a-1",
+      "schema_validator": "lxml-relaxng 6.2.1"
+    }
+  }
+}

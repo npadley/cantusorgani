@@ -45,7 +45,7 @@ ap -- _ pá -- re co -- ram Eph -- ra -- im, _ _ _ _ _
 Bén -- ja -- min, _ _ _ _ _ 
 et _ Ma -- nás -- se. _ _ _ _ _ 
 \set stanza = "℣. " 
-Ex -- ci -- ta, Dó -- _ _ _ _ _ _ _ _ mi -- ne, po -- tén -- ti -- am tu -- am, 
+Ex -- ci -- ta, Dó -- _ _ _ _ _ _ _ _ _ mi -- ne, po -- tén -- ti -- am tu -- am, 
 et ve -- ni, _ _ _ _ _ _ _ _ 
 ut _ sal -- vos _ 
 \set stanza = " * " fá -- _ ci -- as nos. _ _ _ _ _ _ _ _ _ _ _ }

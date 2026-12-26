@@ -39,11 +39,11 @@ An -- ge -- _ _ lus
 \set stanza = " * " Dó -- _ _ mi -- ni 
 de -- scén -- _ _ _ _ _ _ _ _ dit 
 de cœ -- _ _ _ lo, _ _ 
-et di -- _ _ _ xit mu -- li -- é -- _ _ _ ri -- bus: 
-Quem quǽ -- _ _ _ ri -- tis, 
+et di -- _ _ _ xit mu -- li -- é -- _ _ _ _ ri -- bus: 
+Quem quǽ -- _ _ _ _ ri -- tis, 
 sur -- ré -- _ _ _ _ xit, 
 sic -- ut di -- _ _ xit, 
-al -- le -- _ _ _ _ lú -- ia. }
+al -- le -- _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

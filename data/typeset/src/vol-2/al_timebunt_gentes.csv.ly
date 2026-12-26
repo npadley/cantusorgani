@@ -45,7 +45,7 @@ Ti -- _ mé -- bunt _ gen -- tes
 no -- _ _ men tu -- _ _ um, Dó -- mi -- ne: 
 et o -- _ mnes _ re -- _ _ _ _ ges ter -- ræ _ _ _ 
 gló -- _ _ _ _ _ _ _ _ ri -- am 
-\set stanza = " * " tu -- _ _ _ am. 
+\set stanza = " * " tu -- _ _ _ _ am. 
 _ _ _ _ 
 _ _ _ _ _ _ _ _ _ _ _ }
 

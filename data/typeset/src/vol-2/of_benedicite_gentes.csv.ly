@@ -36,13 +36,13 @@ global = {
 
 chantText = \lyricmode {
 Be -- ne -- dí -- ci -- te gen -- _ tes 
-\set stanza = " * " Dó -- _ mi -- num De -- _ _ um no -- _ strum, 
+\set stanza = " * " Dó -- _ mi -- num De -- _ um no -- _ strum, 
 et ob -- au -- dí -- te vo -- _ cem lau -- dis e -- jus: 
-qui pó -- su -- it _ á -- _ ni -- mam me -- am ad _ vi -- tam, _ 
+qui pó -- su -- it _ _ á -- _ ni -- mam me -- am ad _ vi -- tam, _ 
 et non de -- dit _ com -- mo -- vé -- ri _ pe -- des _ me -- os: 
 be -- ne -- dí -- ctus Dó -- _ mi -- nus, 
 qui non _ a -- mó -- vit de -- pre -- ca -- ti -- ó -- nem me -- _ am, 
-et _ mi -- se -- ri -- cór -- _ di -- am su -- _ am a me, _ _ 
+et _ mi -- se -- ri -- cór -- _ di -- am su -- _ _ am a me, _ _ 
 al -- le -- _ _ _ _ _ lú -- ia. }
 
 chantMusic = {

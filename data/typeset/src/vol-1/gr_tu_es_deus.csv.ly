@@ -39,12 +39,12 @@ Tu _ _ es
 \set stanza = " * " De -- us, _ _ _ 
 qui fa -- _ _ cis mi -- ra -- bí -- _ li -- _ a _ so -- lus: _ _ _ 
 no -- tam _ fe -- cís -- _ sti in gén -- _ _ ti -- bus _ _ 
-vir -- _ tú -- tem _ _ _ _ _ tu -- am. _ _ _ _ _ _ _ _ _ _ _ _ 
+vir -- _ tú -- tem _ _ _ _ _ _ tu -- am. _ _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Li -- be -- rá -- sti in brá -- chi -- o tu -- o _ _ _ _ _ _ _ 
-pó -- _ _ _ _ _ _ _ _ _ pu -- _ lum _ _ _ 
+pó -- _ _ _ _ _ _ _ _ _ _ pu -- _ lum _ _ _ 
 tu -- _ _ _ _ _ _ _ _ um, 
-fí -- li -- os Is -- ra -- el _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+fí -- li -- os Is -- ra -- el _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = " * " 
 et Jo -- seph. _ _ _ _ _ _ _ }
 

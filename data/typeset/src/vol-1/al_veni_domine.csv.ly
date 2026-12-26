@@ -42,7 +42,7 @@ Ve -- ni, Dó -- mi -- ne, _
 et no -- li tar -- _ dá -- _ _ re: 
 re -- lá -- _ _ xa _ _ 
 fa -- cí -- _ _ _ _ _ _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ _ _ no -- _ ra 
+_ _ _ _ _ _ _ _ _ _ _ _ _ no -- _ ra 
 \set stanza = " * " 
 ple -- bis tu -- æ. _ _ _ _ _ _ _ _ _ _ _ _ _ _ }
 

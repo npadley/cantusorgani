@@ -42,11 +42,11 @@ De -- us me -- us,
 et Dó -- mi -- nus me -- _ us, _ _ _ _ _ 
 in cau -- sam me -- _ _ _ am. _ _ _ _ 
 \set stanza = "℣. " 
-Ef -- fún -- de frá -- me -- am, _ _ _ _ _ _ 
+Ef -- fún -- de frá -- me -- am, _ _ _ _ _ _ _ 
 et con -- clú -- _ _ _ _ _ _ _ de _ _ _ _ _ _ _ 
-ad -- vér -- sus e -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ os _ _ _ _ _ _ 
+ad -- vér -- sus e -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ os _ _ _ _ _ _ 
 qui me _ _ _ _ _ _ _ 
-\set stanza = " * " per -- se -- quún -- tur. _ _ _ _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " per -- se -- quún -- tur. _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

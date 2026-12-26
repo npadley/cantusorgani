@@ -43,7 +43,7 @@ a sǽ -- _ cu -- _ lo. _ _ _ _ _ _ _ _ _ _
 \set stanza = "℣. " 
 Su -- scí -- pi -- ant _ mon -- _ tes _ _ 
 pa -- _ _ _ _ _ _ _ _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ cem _ _ 
+_ _ _ _ _ _ _ _ _ _ cem _ _ 
 pó -- _ _ pu -- lo _ tu -- _ _ _ o, 
 et col -- _ _ _ _ _ _ les _ _ _ _ 
 \set stanza = " * " 

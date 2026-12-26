@@ -40,7 +40,7 @@ De -- us, _
 ad te de lu -- _ ce _ _ ví -- gi -- lo: 
 et in nó -- mi -- ne tu -- _ _ o 
 le -- vá -- _ _ bo ma -- _ nus me -- as, 
-al -- le -- _ _ _ _ _ lú -- ia. }
+al -- le -- _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

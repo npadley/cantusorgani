@@ -39,7 +39,7 @@ Al -- le -- lú -- ia, _
 \set stanza = " * " al -- le -- lú -- ia. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 E -- mít -- te _ _ _ Spí -- ri -- _ tum tu -- um, 
-et cre -- a -- bún -- _ _ _ _ _ _ _ _ _ tur 
+et cre -- a -- bún -- _ _ _ _ _ _ _ _ _ _ tur 
 et re -- no -- vá -- bis fá -- ci -- _ em 
 \set stanza = " * " ter -- _ ræ. _ _ _ _ _ _ }
 

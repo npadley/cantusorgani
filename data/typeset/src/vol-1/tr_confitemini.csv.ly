@@ -41,21 +41,21 @@ quó -- _ ni -- am bo -- nus: _ _ _ _ _
 quó -- ni -- am in sǽ -- _ cu -- lum _ _ 
 mi -- se -- ri -- cór -- di -- a _ e -- jus. _ 
 \set stanza = "℣. " 
-Quis lo -- qué -- _ _ _ _ _ _ _ _ _ tur po -- tén -- ti -- as Dó -- _ _ mi -- ni: _ _ _ _ 
+Quis lo -- qué -- _ _ _ _ _ _ _ _ _ _ _ _ _ tur po -- tén -- ti -- as Dó -- _ _ mi -- ni: _ _ _ _ 
 au -- di -- tas fá -- _ ci -- et _ _ 
 o -- _ mnes lau -- des _ e -- jus? _ 
 \set stanza = "℣. " 
 Be -- á -- ti _ _ _ _ _ _ 
 qui cu -- stó -- di -- _ unt 
 ju -- dí -- _ _ _ _ ci -- um, _ _ _ _ 
-et fá -- ci -- unt ju -- stí -- _ _ ti -- am _ 
+et fá -- ci -- unt ju -- stí -- _ ti -- am _ _ 
 in o -- mni tém -- _ po -- re. _ 
 \set stanza = "℣. " 
 Me -- mén -- to _ _ _ _ _ _ _ _ _ _ no -- stri, Dó -- mi -- _ ne, 
 in be -- ne -- plá -- ci -- to pó -- pu -- li tu -- _ _ i: _ _ _ _ 
 ví -- si -- ta _ nos _ _ 
 in sa -- _ _ lu -- tá -- ri 
-\set stanza = " * " tu -- _ _ o. _ _ _ _ _ _ }
+\set stanza = " * " tu -- _ _ o. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

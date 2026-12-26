@@ -38,7 +38,7 @@ chantText = \lyricmode {
 Sur -- ré -- xit 
 \set stanza = " * " Dó -- _ mi -- nus, 
 et ap -- pá -- _ ru -- it Pe -- tro, 
-al -- _ _ le -- _ _ _ _ lú -- ia. }
+al -- _ _ le -- _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
 \tieDown   fis'4 a'4 ( fis'4 a'4) a'4 ( b'4 cis''4)  cis''4 ( e''4 cis''4) d''4 ( e''4) b'4 a'4 ( b'4 a'4 fis'4) \divisioMaior

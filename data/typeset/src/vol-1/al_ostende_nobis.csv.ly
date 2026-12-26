@@ -43,7 +43,7 @@ Os -- tén -- _ de no -- bis Dó -- _ mi -- ne
 mi -- se -- ri -- cór -- di -- am tu -- _ _ _ _ am: 
 et sa -- lu -- tá -- re tu _ _ _ _ _ _ _ _ _ _ _ um 
 \set stanza = " * " 
-da _ no -- _ bis. _ _ _ _ _ _ _ _ _ _ _ _ }
+da _ no -- _ bis. _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown  ees'4 ( f'4 g'4) g'4 ( f'4) g'4 ( \quil a' bes'4 a'4) g'4 ( bes'4) ~ bes'4 ( bes'4) bes'4 ( c''4 bes'4 g'4) ~ g'4 ( f'4) \divisioMaior

@@ -40,7 +40,7 @@ Pu -- er
 et fí -- li -- us da -- tus est no -- bis: 
 cu -- jus im -- pé -- ri -- um su -- per hú -- _ me -- rum e -- _ _ jus: 
 et vo -- cá -- bi -- tur no -- men e -- _ jus, 
-mag -- ni con -- sí -- li -- _ i An -- _ ge -- lus. 
+mag -- ni con -- sí -- li -- _ i An -- ge -- lus. 
 \set stanza = "Ps. " 
 Can -- tá -- te Dó -- mi -- no cán -- ti -- cum no -- vum: 
 \set stanza = " * " 
@@ -61,7 +61,7 @@ chantMusic = {
  b'4 ( a'4) cis''4 ( b'4) a'4 ( gis'4) a'4 ( a'4 a'4) a'4 ( fis'4.) a'4 ( gis'4) a'4 ( gis'4 fis'4) gis'4 ( fis'4) \divisioMaxima
  a'4 ( gis'4) a'4 a'4 ( cis''4 b'4) a'4 a'4 ( a'4 a'4) a'4 a'4 ( a'4 a'4 ) \forceBreak
 a'4 ( b'4 gis'4) a'4 ( gis'4 fis'4) gis'4 ( fis'4) \divisioMaior
- a'4 ( cis''4) b'4 e'4 ( \once \tweak #'font-size #-4 a' ) a'4 a'4 ( a'4) ~ a'4 ( fis'4) fis'4 fis'4 ( a'4 fis'4 ( gis'\prall a'4) e'4 ( fis'4 e'4) e'4 \finalis
+ a'4 ( cis''4) b'4 e'4 ( \once \tweak #'font-size #-4 a' ) a'4 a'4 ( a'4) ~ a'4 ( fis'4) fis'4 fis'4 ( a'4 fis'4) ( gis'\prall a'4) e'4 ( fis'4 e'4) e'4 \finalis
  e'4 ( a'4 gis'4 ) \forceBreak
 a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 ( d''4) cis''4 cis''4 cis''4 ( b'4) b'4 ( cis''4) \divisioMaxima
  b'4 ( gis'4) a'4 ( b'4) b'4 b'4 b'4 ( cis''\prall d''4) b'4 a'4 \forceBreak

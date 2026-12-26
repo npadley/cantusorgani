@@ -42,7 +42,7 @@ al -- tá -- re _ _ Dó -- mi -- no,
 et ím -- mo -- lans ví -- cti -- mas: 
 fe -- cit sa -- cri -- fí -- _ ci -- um ve -- sper -- tí -- num 
 in o -- dó -- rem _ su -- a -- vi -- tá -- _ _ tis Dó -- mi -- no _ De -- o, 
-in con -- spé -- _ _ _ ctu _ _ _ _ 
+in con -- spé -- _ _ _ _ ctu _ _ _ _ 
 fi -- li -- ó -- rum Is -- ra -- el. _ _ _ _ }
 
 chantMusic = {

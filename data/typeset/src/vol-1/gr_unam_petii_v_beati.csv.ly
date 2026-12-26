@@ -44,7 +44,7 @@ ut in -- há -- bi -- tem in do -- mo Dó -- _ _ mi -- ni
 Be -- á -- _ _ ti qui há -- bi -- tant in do -- mo tu -- a, Dó -- mi -- ne: _ _ _ 
 in sǽ -- cu -- la sæ -- cu -- ló -- _ _ _ _ _ rum _ _ _ 
 \set stanza = " * " 
-lau -- dá -- bunt te. _ _ _ _ _ _ _ _ _ }
+lau -- dá -- bunt te. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

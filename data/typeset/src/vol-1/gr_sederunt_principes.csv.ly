@@ -41,9 +41,9 @@ et ad -- vér -- sum me _ _ lo -- que -- bán -- _ tur:
 et in -- í -- qui per -- se -- cú -- ti sunt me. _ _ _ _ 
 \set stanza = "℣. " 
 Ad -- ju -- va me, Dó -- mi -- ne _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
-De -- us _ _ me -- _ us: _ _ _ 
+_ _ De -- us _ _ me -- _ us: _ _ _ 
 sal -- vum me fac prop -- ter mi -- se -- ri -- cór -- di -- am 
-\set stanza = " * " tu -- _ am. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " tu -- _ am. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

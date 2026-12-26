@@ -37,15 +37,15 @@ global = {
 chantText = \lyricmode {
 Spe -- ci -- ó -- sus 
 \set stanza = " * " for -- _ _ _ _ _ ma _ _ _ _ _ _ præ fí -- _ li -- is _ hó -- _ mi -- num: _ _ _ 
-dif -- fú -- _ sa _ _ _ est grá -- ti -- a _ _ _ _ _ 
-in lá -- _ bi -- _ is _ tu -- _ _ _ _ _ _ _ is. _ _ _ 
+dif -- fú -- _ sa _ _ _ _ est grá -- ti -- a _ _ _ _ _ 
+_ in lá -- _ bi -- _ is _ _ tu -- _ _ _ _ _ _ _ is. _ _ _ 
 \set stanza = "℣. " 
 E -- ruc -- tá -- vit cor me -- _ _ _ _ _ _ _ um _ _ 
 ver -- _ _ _ bum bo -- num: _ _ 
-di -- co e -- _ _ go 
-ó -- _ pe -- ra me -- _ _ a re -- gi: _ _ _ 
-lin -- gua me -- a cá -- la -- _ _ _ mus scri -- bæ _ _ _ _ _ 
-ve -- ló -- _ ci -- _ ter 
+_ _ di -- co e -- _ _ go 
+ó -- _ pe -- ra me -- _ _ _ _ a re -- gi: _ _ _ 
+lin -- gua me -- a cá -- la -- _ _ _ _ mus scri -- bæ _ _ _ _ _ 
+_ _ ve -- ló -- _ ci -- _ ter 
 \set stanza = " * " scri -- bén -- _ _ _ _ _ _ _ tis. _ _ _ }
 
 chantMusic = {

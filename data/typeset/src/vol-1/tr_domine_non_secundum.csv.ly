@@ -35,7 +35,7 @@ global = {
 }
 
 chantText = \lyricmode {
-Do -- mi -- ne, _ _ _ _ _ 
+Dó -- mi -- ne, _ _ _ _ _ 
 \set stanza = " * " 
 non se -- cún -- dum pec -- cá -- ta no -- stra, _ _ _ 
 quæ fé -- ci -- mus _ nos: _ _ 
@@ -47,12 +47,12 @@ ne me -- mí -- ne -- _ ris
 in -- i -- qui -- tá -- tum no -- strá -- rum an -- ti -- quá -- _ _ rum: _ _ _ 
 ci -- to an -- tí -- ci -- pent nos mi -- se -- ri -- cór -- di -- æ tu -- _ æ, _ _ 
 qui -- a páu -- _ pe -- res fa -- cti su -- mus _ ni -- mis. _ 
-\set stanza = "℣. " 
-<alt>Hic genuflectitur.</alt> Ad -- ju -- va nos, De -- us sa -- lu -- tá -- ris no -- _ ster: 
+\set stanza = "Hic genufl. ℣. " 
+Ad -- ju -- va nos, De -- us sa -- lu -- tá -- ris no -- _ ster: 
 et pro -- pter gló -- ri -- am nó -- mi -- nis tu -- i, Dó -- mi -- ne, lí -- be -- _ _ ra nos: _ _ _ 
 et pro -- pí -- ti -- us e -- sto pec -- cá -- tis no -- _ stris, _ _ 
 pro -- _ pter no -- men 
-\set stanza = " * " tu -- _ _ um. _ _ _ _ _ _ }
+\set stanza = " * " tu -- _ _ um. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

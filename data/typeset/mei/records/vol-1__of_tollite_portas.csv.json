@@ -5,7 +5,7 @@
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-12-25T00:09:21Z"
+    "timestamp": "2026-12-25T20:51:24Z"
   },
   "diagnostics": [],
   "inputs": {
@@ -17,15 +17,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "8b4ec7b6d4e066b2e6304569e4633019ac3c69b38146a6c32d2a539a5e9cead8",
+    "source_sha256": "8e359133828f5a3d9953a32b5367fedc9889487a321226324ef4262b74d30d9f",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": "570261f1f96d6c91665f781182e34c30",
+  "render_hash": "82fe37119125b0c720a6689339c47805",
   "review": {
     "accepted_differences": [],
     "artifact_sha256": "99497618caffac65a9bf5fc9ad7d68340763f986df0c0ea61f1d8391ce7b117c",
     "decision": "approve",
-    "inputs_digest": "edf9bc451d7fce89000aadc082e94cc65b7b0067c0106679a5d5f80971389004",
+    "inputs_digest": "e7729479a6da06dcfeee82dff8cc780df54cf26bd6c4944aacb9ac18f6a7b341",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -42,7 +42,7 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-12-25T00:09:21Z"
+    "timestamp": "2026-12-25T20:51:24Z"
   },
   "source_path": "data/typeset/src/vol-1/of_tollite_portas.csv.ly",
   "state": "approved",
@@ -50,7 +50,7 @@
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "be6ca7e85fc6c59950949709f6e63ef3f2ced05927384154b13d68f2da733ea4",
+      "ir": "364ce700e53a25362f102b7f3a1f5c73839631ee6e5117d9e300c7a26c1f704c",
       "mei": "99497618caffac65a9bf5fc9ad7d68340763f986df0c0ea61f1d8391ce7b117c",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },

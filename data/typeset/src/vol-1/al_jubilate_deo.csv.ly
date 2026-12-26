@@ -35,14 +35,14 @@ global = {
 }
 
 chantText = \lyricmode {
-Al -- le -- lú -- ia, _ _ 
-\set stanza = " * " al -- le -- lú -- ia. _ _ _ _ _ 
+Al -- le -- lú -- ia, _ 
+\set stanza = " * " al -- le -- lú -- ia. _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Ju -- bi -- lá -- te De -- o _ _ 
-o -- _ _ mnis ter -- _ _ ra: 
-ser -- ví -- _ te _ Dó -- _ _ _ _ mi -- no 
+Ju -- bi -- lá -- te De -- o _ 
+o -- _ mnis ter -- _ _ ra: 
+ser -- ví -- _ te _ Dó -- _ _ _ mi -- no 
 \set stanza = " * " 
-in læ -- tí -- ti -- a. _ _ _ _ _ _ _ _ }
+in læ -- tí -- ti -- a. _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   e'4 ( e'4 f'4) d'4 ( g'4) g'4 ( b'4 a'4 b'\prall c''4) b'4 ( c''4 a'4) b'4 ( g'4) ~ g'4 ( e'4) \divisioMinima

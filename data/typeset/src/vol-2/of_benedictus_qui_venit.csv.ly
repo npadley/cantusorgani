@@ -39,10 +39,10 @@ Be -- _ ne -- dí -- _ ctus
 \set stanza = " * " qui ve -- _ _ nit 
 in nó -- mi -- ne _ Dó -- _ mi -- ni: _ _ 
 be -- ne -- dí -- xi -- mus _ vo -- bis 
-de do -- mo Dó -- _ mi -- _ ni: 
-De -- _ _ us _ Dó -- _ _ mi -- _ _ _ nus, _ 
+de do -- mo Dó -- _ _ mi -- _ ni: 
+De -- _ _ _ us _ Dó -- _ _ mi -- _ _ _ nus, _ 
 et il -- lú -- xit no -- _ bis, _ 
-al -- le -- lú -- _ ia, _ _ al -- le -- _ _ lú -- ia. _ _ }
+al -- le -- lú -- _ ia, _ _ _ al -- le -- _ _ lú -- ia. _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

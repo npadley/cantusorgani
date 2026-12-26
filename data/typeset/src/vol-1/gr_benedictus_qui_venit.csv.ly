@@ -39,14 +39,14 @@ Be -- ne -- dí -- ctus
 \set stanza = " * " qui ve -- nit _ 
 in nó -- _ mi -- ne _ Dó -- mi -- ni: _ 
 De -- us Dó -- _ mi -- nus, _ _ 
-et il -- lú -- xit no -- bis. _ _ _ _ _ _ _ _ _ 
+et il -- lú -- xit no -- bis. _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-A Dó -- mi -- no _ _ _ _ _ 
+A Dó -- mi -- no _ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ 
 fa -- _ ctum _ _ est: 
-et est _ mi -- rá -- _ _ _ _ _ _ _ _ _ bi -- le 
+et est _ mi -- rá -- _ _ _ _ _ _ _ _ _ _ bi -- le 
 \set stanza = " * " 
-in ó -- cu -- lis no -- _ stris. _ _ _ _ _ _ _ _ }
+in ó -- cu -- lis no -- _ stris. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -54,12 +54,12 @@ chantMusic = {
 \tieDown  ees'4 g'4 ( bes'4) bes'4 g'4 \divisioMinima
  bes'4 ( a'4) bes'4 ( c''4 bes'4 a'4 g'4) g'4 ( bes'4 f'4 ees'4) f'4 ( g'4 g'4 f'4) \divisioMaior \forceBreak
 
- ees'4  f'4 ( g'4 f'4) g'4 ( aes'4) g'4 bes'4 ( g'4 ~ g'4 ( f'4 \divisioMinima
-) g'4 ( a'\prall bes'4 a'4) bes'4 ( c''4 bes'4 a'4 g'4) g'4 ( c''4 a'4) bes'4 ( a'4 g'4) \divisioMaxima \forceBreak
+ ees'4  f'4 ( g'4 f'4) g'4 ( aes'4) g'4 bes'4 ( g'4) ~ g'4 ( f'4) \divisioMinima
+ g'4 ( a'\prall bes'4 a'4) bes'4 ( c''4 bes'4 a'4 g'4) g'4 ( c''4 a'4) bes'4 ( a'4 g'4) \divisioMaxima \forceBreak
 
  bes'4 ( a'4 g'4) bes'4 bes'4 ( a'4) bes'4 ( c''4 d''4) bes'4 ( a'4 g'4) g'4 ( bes'4 f'4 ees'4) f'4 ( g'4) ~ g'4 ( f'4) \divisioMaior
  g'4 bes'4 bes'4 a'4 ( \once \tweak #'font-size #-4 bes' ) g'4 \forceBreak
-  g'4 ( f'4) g'4 ( aes'4 f'4 ees'4 ( f'\prall g'4 f'4 g'4) \divisioMinima
+  g'4 ( f'4) g'4 ( aes'4 f'4 ees'4) ( f'\prall g'4 f'4 g'4) \divisioMinima
  bes'4 ( c''4 bes'4 g'4) aes'4 ( bes'4 g'4.) aes'4 ( bes'4 g'4 f'4) aes'4 ( g'4 f'4) \divisioMinima
  ees'4 ( f'\prall g'4 f'4) g'4 ( bes'4 g'4 g'4) ees'4 ( f'4 ees'4) \finalis \forceBreak
 

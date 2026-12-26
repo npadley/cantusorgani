@@ -41,7 +41,7 @@ Al -- le -- lú -- _ ia, _ _ _
 Dó -- mi -- _ ne, _ _ _ 
 in vir -- tú -- _ _ _ te tu -- _ _ a 
 læ -- tá -- _ _ _ _ _ _ bi -- tur _ rex: 
-et _ _ _ _ _ _ _ _ _ _ _ su -- per sa -- lu -- tá -- _ re tu -- _ _ um 
+et _ _ _ _ _ _ _ _ _ _ _ _ _ su -- per sa -- lu -- tá -- _ re tu -- _ _ um 
 ex -- sul -- tá -- _ bit _ _ _ 
 \set stanza = " * " ve -- _ _ he -- mén -- _ _ _ ter. _ _ _ }
 

@@ -42,9 +42,9 @@ ne quan -- do di -- cant gen -- _ tes: _ _ _ _
 U -- _ bi est De -- us e -- ó -- rum? _ _ _ _ _ 
 \set stanza = "℣. " 
 Ad -- ju -- va nos, De -- us sa -- lu -- tá -- ris no -- ster: _ _ _ _ _ _ _ _ _ _ _ _ 
-et prop -- ter ho -- nó -- _ _ _ _ _ rem _ _ _ 
+_ et prop -- ter ho -- nó -- _ _ _ _ _ rem _ _ _ 
 nó -- mi -- nis tu -- i Dó -- mi -- ne, 
-\set stanza = " * " lí -- be -- ra _ nos. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " lí -- be -- ra _ nos. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

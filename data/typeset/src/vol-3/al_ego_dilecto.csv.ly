@@ -39,10 +39,11 @@ Al -- le -- lú -- _ _ ia,
 \set stanza = " * " 
 al -- le -- lú -- _ _ ia. 
 _ _ _ _ _ _ _ 
+_ _ 
 \set stanza = "℣. " 
-E -- go di -- lé -- cto me -- o, _ _ _ _ 
+E -- go di -- lé -- cto me -- o, _ _ _ _ _ 
 et ad me con -- vér -- si -- o 
-\set stanza = " * " e -- jus. 
+\set stanza = " * " e -- jus. _ _ 
 _ _ _ _ _ _ _ }
 
 chantMusic = {

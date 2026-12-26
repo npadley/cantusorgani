@@ -35,7 +35,7 @@ global = {
 }
 
 chantText = \lyricmode {
-4 Hi ti -- bi pas -- sú -- ro sol -- vé -- bant mú -- ni -- a lau -- dis: 
+"4 Hi" ti -- bi pas -- sú -- ro sol -- vé -- bant mú -- ni -- a lau -- dis: 
 Nos ti -- bi reg -- nán -- ti pán -- gi -- mus ec -- ce me -- los. }
 
 chantMusic = {

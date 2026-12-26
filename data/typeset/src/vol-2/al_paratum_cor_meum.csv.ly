@@ -43,7 +43,7 @@ _ _ _ _ _ _ _ _ _ _ _
 Pa -- rá -- tum cor me -- um, De -- us, 
 pa -- rá -- tum cor _ me -- _ um: 
 can -- tá -- _ _ bo, _ _ et psal -- lam ti -- bi 
-gló -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ri -- _ a 
+gló -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ri -- _ a 
 \set stanza = " * " 
 me -- _ _ a. _ _ _ _ _ _ _ _ _ _ _ _ _ }
 

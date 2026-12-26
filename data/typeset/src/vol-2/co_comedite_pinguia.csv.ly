@@ -40,7 +40,7 @@ Co -- mé -- di -- te
 et mít -- ti -- te par -- tes e -- is qui non præ -- pa -- ra -- vé -- runt si -- bi: 
 san -- ctus e -- nim di -- es Dó -- mi -- ni est, 
 no -- lí -- te con -- tri -- stá -- ri: 
-gáu -- di -- um ét -- e -- nim Dó -- mi -- ni est for -- ti -- tú -- _ do no -- stra. }
+gáu -- di -- um ét -- e -- nim Dó -- mi -- ni est for -- ti -- tú -- _ _ do no -- stra. }
 
 chantMusic = {
 \tieDown   e'4 g'4 ( b'4 a'4) a'4 a'4  b'4 ( a'4 b'4) a'4 ( g'4) g'4 \divisioMinima

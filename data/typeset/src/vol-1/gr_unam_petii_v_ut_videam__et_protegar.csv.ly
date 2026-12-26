@@ -44,7 +44,7 @@ Ut ví -- de -- am _ _ _ _ _ _ _ _ _ _ _ _ _
 vo -- lup -- tá -- tem _ Dó -- mi -- ni: _ _ _ 
 et pró -- _ _ _ _ _ te -- gar _ _ _ 
 a tem -- plo san -- cto 
-\set stanza = " * " e -- _ jus. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " e -- _ jus. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

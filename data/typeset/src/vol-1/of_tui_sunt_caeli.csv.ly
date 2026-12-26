@@ -40,7 +40,7 @@ Tu -- i sunt
 et tu -- a est _ _ ter -- _ ra: 
 or -- bem ter -- _ rá -- _ rum, 
 et ple -- ni -- tú -- di -- nem e -- _ _ _ _ _ jus tu fun -- dá -- sti: 
-ju -- stí -- _ _ _ ti -- a et _ ju -- dí -- _ _ ci -- um 
+ju -- stí -- _ _ _ ti -- a et ju -- dí -- _ _ ci -- um 
 præ -- pa -- rá -- ti -- o _ se -- _ _ _ dis _ _ _ tu -- æ. }
 
 chantMusic = {
@@ -57,7 +57,7 @@ g'4 ( g'4 g'4) \divisioMaior
  g'4 ( b'4 d''4) a'4 ( b'4) fis'4 ( a'4 g'4 g'4) g'4 ( fis'4) \divisioMaxima
  b'4 ( a'4) b'4 ( a'4) b'4 ( a'4 fis'4) g'4 ( a'\prall b'4 a'4 b'4) g'4 ( a'\prall b'4 a'4 b'4) g'4 fis'4 ( fis'4 g'4) \divisioMinima \forceBreak
 
- g'4 ( e'4 ( fis'\prall g'4) g'4 g'4 ( g'4 g'4) b'4 ( a'4 g'4 e'4.) a'4 ( g'4 fis'4 e'4) e'4 ( fis'\prall g'4 e'4) e'4 \divisioMaior
+ g'4 ( e'4) ( fis'\prall g'4) g'4 g'4 ( g'4 g'4) b'4 ( a'4 g'4 e'4.) a'4 ( g'4 fis'4 e'4) e'4 ( fis'\prall g'4 e'4) e'4 \divisioMaior
  e'4 fis'4 ( g'4) a'4 ( b'4) a'4 \forceBreak
  a'4 ( b'4 a'4 g'4.) fis'4 ( g'4 fis'4 e'4) \divisioMinima
  g'4.  g'4 ( g'4) ~ g'4 ( e'4) a'4 ( g'4 fis'4) a'4 ( g'4) b'4 ( a'4) ~ a'4 ( g'4) a'4 ( b'4 a'4) fis'4 ( a'4 g'4 g'4) g'4 ( fis'4) \finalis
