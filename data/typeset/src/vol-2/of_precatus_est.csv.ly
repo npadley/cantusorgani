@@ -44,7 +44,7 @@ in con -- spé -- ctu Dó -- _ mi -- ni De -- i su -- i,
 et di -- _ _ _ xit: 
 Qua -- _ re, Dó -- mi -- ne, i -- rá -- _ _ _ _ _ sce -- ris 
 in pó -- _ pu -- lo tu -- o? 
-Par -- _ _ ce i -- ræ á -- ni -- mæ tu -- _ æ: _ 
+Par -- _ _ _ ce i -- ræ á -- ni -- mæ tu -- _ æ: _ 
 me -- mén -- to A -- bra -- ham, I -- sa -- ac et _ _ _ Ja -- cob, _ _ _ 
 qui -- bus ju -- rá -- sti da -- re ter -- ram _ flu -- én -- tem lac et _ _ _ _ mel. 
 Et pla -- cá -- tus fa -- ctus est Dó -- mi -- nus 

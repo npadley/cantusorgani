@@ -51,7 +51,7 @@ in -- tén -- de mi -- hi, et ex -- áu -- di me.
 Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
 \set stanza = " * " 
 Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 
-et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
+et in sǽ -- cu -- la sæ -- cu -- ló -- _ rum. A -- men. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

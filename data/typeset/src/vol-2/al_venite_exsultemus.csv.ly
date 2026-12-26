@@ -40,11 +40,11 @@ Al -- le -- lú -- ia, _
 al -- le -- lú -- ia. 
 _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Ve -- ní -- _ te, 
+_ Ve -- ní -- _ te, 
 ex -- sul -- té -- _ mus, _ _ Dó -- mi -- no: _ 
 ju -- bi -- lé -- mus De -- _ _ _ _ o 
 sa -- lu -- tá -- ri 
-\set stanza = " * " no -- _ _ stro. _ _ _ 
+\set stanza = " * " no -- _ _ stro. _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ _ }
 

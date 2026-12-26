@@ -39,14 +39,14 @@ Cu -- stó -- di me, _ _ _
 \set stanza = " * " Dó -- _ mi -- _ ne, _ _ _ _ _ _ _ _ _ 
 ut pu -- píl -- lam _ ó -- cu -- li: _ _ _ 
 sub um -- bra _ _ _ a -- lá -- _ _ _ rum tu -- á -- _ _ rum _ _ _ _ _ _ 
-pró -- _ te -- _ _ _ _ ge _ _ _ _ me. _ _ _ _ _ 
+pró -- _ te -- _ _ _ _ ge _ _ _ me. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 De vul -- tu tu -- o _ _ _ _ _ _ _ _ 
 ju -- dí -- _ ci -- _ um me -- _ _ _ _ um pród -- e -- at: 
-ó -- cu -- li tu -- _ _ _ _ _ _ i _ _ _ 
+ó -- cu -- li tu -- _ _ _ _ _ _ _ _ i _ _ _ 
 ví -- _ _ _ _ _ _ de -- ant 
 \set stanza = " * " 
-æ -- qui -- tá -- _ tem. _ _ _ }
+æ -- qui -- tá -- _ _ tem. _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

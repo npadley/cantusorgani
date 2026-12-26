@@ -39,8 +39,8 @@ In di -- _ _ _ e
 \set stanza = " * " so -- lem -- ni -- tá -- tis ve -- _ stræ, 
 di -- cit Dó -- _ _ _ _ _ mi -- nus, 
 in -- dú -- _ _ _ cam _ _ _ vos _ 
-in ter -- _ _ _ _ ram _ 
-flu -- én -- _ _ _ _ tem lac _ _ et mel, 
+in ter -- _ _ _ _ _ ram _ 
+flu -- én -- _ _ _ _ tem lac _ _ _ et mel, 
 al -- le -- _ _ _ _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {

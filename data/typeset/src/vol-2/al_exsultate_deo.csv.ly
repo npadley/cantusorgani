@@ -40,7 +40,7 @@ Al -- le -- lú -- ia,
 \set stanza = "℣. " 
 Ex -- sul -- tá -- te De -- _ o 
 ad -- ju -- tó -- ri no -- _ stro, _ _ 
-ju -- bi -- lá -- te _ De -- _ o Ja -- cob: _ 
+ju -- bi -- lá -- te _ De -- _ _ o Ja -- cob: _ 
 sú -- mi -- te psal -- _ _ _ mum ju -- cún -- dum _ _ 
 \set stanza = " * " 
 cum cí -- tha -- ra. _ _ _ _ _ _ _ _ _ _ _ _ _ }

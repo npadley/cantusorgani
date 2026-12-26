@@ -39,15 +39,15 @@ Al -- le -- _ lú -- _ _ ia,
 \set stanza = " * " 
 al -- le -- _ lú -- _ _ ia. 
 _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ 
+_ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Chri -- _ _ stus pas -- _ sus est 
 pro no -- _ bis, _ _ _ 
-vo -- bis re -- lín -- quens ex -- ém -- _ _ _ _ plum, 
+vo -- bis re -- lín -- quens ex -- ém -- _ _ _ _ _ plum, 
 ut se -- quá -- _ _ _ mi -- ni ve -- stí -- _ gi -- a 
 \set stanza = " * " e -- _ jus. 
 _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

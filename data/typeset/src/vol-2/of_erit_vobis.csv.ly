@@ -43,7 +43,7 @@ so -- lé -- _ mnem _ _ Dó -- mi -- no
 in pro -- gé -- ni -- es ve -- stras: 
 le -- gí -- ti -- mum _ _ sem -- pi -- tér -- _ num di -- _ em, 
 al -- le -- lú -- ia, al -- le -- _ _ lú -- ia, _ 
-al -- le -- _ _ _ _ _ _ _ _ _ _ _ _ lú -- ia. }
+al -- le -- _ _ _ _ _ _ _ _ _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

@@ -41,11 +41,11 @@ al -- le -- _ _ _ lú -- ia.
 _ _ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-In _ éx -- i -- tu Is -- _ ra -- _ el 
+_ _ In _ éx -- i -- tu Is -- _ ra -- _ el 
 ex Æ -- gý -- pto, _ _ 
 do -- _ mus Ja -- _ cob 
 de pó -- _ _ _ _ pu -- lo 
-\set stanza = " * " bár -- ba -- ro. _ _ _ _ _ _ _ _ 
+\set stanza = " * " bár -- ba -- ro. _ _ _ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ }
 
 chantMusic = {

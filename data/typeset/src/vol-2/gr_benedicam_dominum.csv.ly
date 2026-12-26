@@ -43,9 +43,9 @@ in o -- re _ _ _ _ me -- _ _ _ o. _ _ _ _ _ _
 \set stanza = "℣. " 
 In Dó -- mi -- no _ _ _ _ _ _ _ _ _ 
 lau -- dá -- bi -- tur á -- _ ni -- _ ma me -- _ _ a: _ _ _ _ 
-áu -- di -- _ ant man -- su -- é -- _ _ _ _ _ _ _ _ _ _ ti, _ _ _ _ _ _ _ _ _ _ 
+áu -- di -- _ ant man -- su -- é -- _ _ _ _ _ _ _ _ _ _ _ _ ti, _ _ _ _ _ _ _ _ _ _ 
 \set stanza = " * " 
-et læ -- tén -- tur. _ _ _ _ _ _ _ _ _ _ }
+et læ -- tén -- tur. _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

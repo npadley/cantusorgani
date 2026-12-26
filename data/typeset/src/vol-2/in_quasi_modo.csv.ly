@@ -42,7 +42,7 @@ al -- le -- lú -- ia, al -- le -- lú -- ia, _ _ al -- le -- lú -- ia.
 \set stanza = "Ps. " 
 Ex -- sul -- tá -- te De -- o ad -- ju -- tó -- ri no -- stro: 
 \set stanza = " * " 
-ju -- bi -- lá -- te De -- o Ja -- cob. 
+ju -- bi -- lá -- te De -- o _ Ja -- cob. 
 Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
 \set stanza = " * " 
 Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 

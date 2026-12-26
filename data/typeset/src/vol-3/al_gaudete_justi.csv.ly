@@ -40,8 +40,8 @@ Al -- _ le -- lú -- _ ia, _
 al -- _ le -- lú -- _ ia. _ 
 _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Gau -- _ dé -- _ _ te ju -- sti in Dó -- mi -- no: _ 
-re -- _ _ _ ctos de -- _ _ _ _ _ _ _ _ _ cet 
+Gau -- _ dé -- _ _ te ju -- sti in Dó -- mi -- no: _ _ 
+re -- _ _ _ ctos de -- _ _ _ _ _ _ _ _ _ _ _ cet 
 \set stanza = " * " 
 col -- lau -- dá -- ti -- o. _ 
 _ _ _ _ _ _ _ }

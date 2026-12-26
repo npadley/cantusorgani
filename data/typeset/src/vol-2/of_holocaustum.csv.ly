@@ -42,7 +42,7 @@ In cá -- pi -- te li -- _ bri scri -- ptum est de me ut fá -- ce -- rem vo -- 
 De -- us me -- us, vó -- lu -- i _ 
 et le -- _ gem tu -- am _ _ 
 in mé -- _ _ di -- o. _ _ 
-Cor -- dis me -- i. 
+Cor -- _ dis me -- i. 
 Al -- le -- _ _ lú -- ia. }
 
 chantMusic = {

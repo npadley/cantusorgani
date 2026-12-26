@@ -39,13 +39,13 @@ Al -- le -- lú -- _ _ ia.
 \set stanza = " * " 
 _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Be -- á -- tam me di -- cent _ 
+_ Be -- á -- tam me di -- cent _ 
 om -- nes ge -- ne -- ra -- ti -- ó -- _ _ _ nes, 
 qui -- _ _ a _ _ an -- cíl -- lam hú -- mi -- lem 
 res -- pé -- _ _ _ _ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ xit 
 \set stanza = " * " 
-De -- _ _ us. _ _ _ _ _ _ _ _ _ _ _ _ _ }
+De -- _ _ us. _ _ _ _ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

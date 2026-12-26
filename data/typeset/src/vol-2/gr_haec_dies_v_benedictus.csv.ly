@@ -42,8 +42,8 @@ ex -- sul -- té -- _ _ _ _ mus, _ _ _ _ _
 et læ -- té -- _ mur 
 in e -- _ a. _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Be -- ne -- dí -- ctus qui ve -- _ _ _ _ _ _ _ _ _ nit 
-in nó -- mi -- ne Dó -- _ _ _ _ _ _ _ mi -- ni: 
+Be -- ne -- dí -- ctus qui ve -- _ _ _ _ _ _ _ _ _ _ nit 
+in nó -- mi -- ne Dó -- _ _ _ _ _ _ _ _ mi -- ni: 
 De -- us Dó -- _ _ _ mi -- nus, _ _ _ _ _ 
 et il -- lú -- _ xit 
 \set stanza = " * " no -- _ bis. _ _ _ }

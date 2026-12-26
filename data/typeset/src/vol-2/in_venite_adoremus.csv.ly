@@ -46,7 +46,7 @@ Ve -- ní -- te, ex -- sul -- té -- mus Dó -- mi -- no:
 ju -- bi -- lé -- mus De -- o sa -- lu -- tá -- ri no -- stro. 
 Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
 \set stanza = " * " 
-Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 
+Sic -- ut e -- rat in prin -- cí -- pi -- o, et _ nunc, et sem -- per, 
 et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {

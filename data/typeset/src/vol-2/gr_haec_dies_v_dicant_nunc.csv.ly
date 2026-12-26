@@ -43,7 +43,7 @@ et læ -- té -- _ mur
 in e -- _ a. _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Di -- cant nunc, qui red -- émp -- ti sunt a Dó -- _ mi -- _ no: _ _ _ _ _ 
-quos red -- é -- mit de ma -- nu in -- i -- mí -- _ _ _ _ _ _ _ _ ci, 
+quos red -- é -- mit de ma -- nu in -- i -- mí -- _ _ _ _ _ _ _ _ _ ci, 
 et de re -- gi -- ó -- _ _ _ ni -- bus _ _ _ _ _ 
 con -- gre -- gá -- _ vit 
 \set stanza = " * " e -- _ os. _ _ _ }

@@ -41,31 +41,31 @@ ex -- áu -- di o -- ra -- ti -- ó -- nem me -- _ _ _ am, _ _ _ _
 et cla -- mor _ me -- _ _ us _ _ 
 ad _ te _ _ vé -- _ _ ni -- at. _ _ _ 
 \set stanza = "℣. " 
-Ne a -- vér -- _ _ _ _ _ _ _ _ tas 
+Ne a -- vér -- _ _ _ _ _ _ _ _ _ _ _ _ tas 
 fá -- ci -- em tu -- _ am a me: _ _ _ 
 in qua -- cúm -- que di -- e trí -- _ bu -- lor, 
 in -- clí -- na _ ad me _ _ _ 
 au -- rem tu -- _ _ am. _ _ _ 
 \set stanza = "℣. " 
 In qua -- cúm -- que di -- _ e in -- vo -- cá -- ve -- ro te, _ _ _ _ 
-ve -- ló -- _ _ ci -- ter ex -- áu -- di me. _ _ _ _ _ _ _ _ _ 
+ve -- ló -- _ _ _ ci -- ter ex -- áu -- di me. _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Qui -- a de -- fe -- cé -- _ _ _ _ _ _ runt sic -- ut fu -- _ mus _ _ 
 di -- es me -- _ _ _ _ _ _ i: _ 
 et os -- sa me -- a _ _ 
-sic -- ut in fri -- xó -- ri -- o con -- frí -- _ _ xa sunt. _ _ _ _ _ 
+sic -- ut in fri -- xó -- ri -- o con -- frí -- _ _ xa sunt. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Per -- cús -- sus _ sum _ _ 
 sic -- ut fœ -- _ num, _ _ 
 et á -- ru -- it cor me -- um: _ _ _ 
 qui -- a o -- blí -- _ tus sum _ _ 
-man -- _ du -- cá -- re pa -- nem _ me -- um. _ _ _ _ _ 
+man -- _ du -- cá -- re pa -- nem _ me -- um. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Tu ex -- súr -- gens, Dó -- mi -- _ ne, _ _ 
 mi -- se -- ré -- _ be -- ris _ _ Si -- on: _ _ _ _ _ _ _ _ 
 qui -- a ve -- nit tem -- _ pus _ _ 
 mi -- _ se -- rén -- di 
-\set stanza = " * " e -- _ _ jus. _ _ _ _ _ _ }
+\set stanza = " * " e -- _ _ jus. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

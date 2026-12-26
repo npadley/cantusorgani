@@ -42,12 +42,12 @@ et á -- ni -- mas _ páu -- pe -- rum _ tu -- ó -- rum _ _ _ _ _ _ _ _
 ne o -- bli -- vi -- scá -- _ _ _ ris 
 in _ fi -- nem. _ _ _ _ 
 \set stanza = "℣. " 
-Ex -- súr -- ge Dó -- mi -- ne, _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Ex -- súr -- ge Dó -- mi -- ne, _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 et jú -- _ _ _ di -- ca _ _ 
-cau -- _ _ _ _ _ _ _ sam tu -- _ _ _ _ _ _ _ am: 
+cau -- _ _ _ _ _ _ _ sam tu -- _ _ _ _ _ _ _ _ _ am: 
 me -- mor e -- _ _ sto op -- pró -- bri -- _ i _ _ _ _ _ _ 
 ser -- vo -- rum 
-\set stanza = " * " tu -- ó -- _ rum. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " tu -- ó -- _ rum. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
