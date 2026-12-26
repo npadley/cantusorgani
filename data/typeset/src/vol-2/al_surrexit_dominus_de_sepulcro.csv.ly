@@ -37,14 +37,15 @@ global = {
 chantText = \lyricmode {
 Al -- le -- lú -- _ ia, 
 \set stanza = " * " al -- le -- lú -- _ ia. _ _ _ 
-_ _ _ _ _ ℣. 
-Sur -- ré -- xit _ _ _ _ _ _ _ _ _ Dó -- mi -- nus 
-de se -- _ _ _ púl -- _ _ cro, 
-qui pro no -- _ _ bis _ 
-pe -- _ _ _ pén -- _ _ dit 
+_ _ _ _ _ _
+\set stanza = "℣. " 
+Sur -- ré -- xit _ _ _ _ _ _ _ _ _ _ Dó -- mi -- nus 
+de se -- _ _ púl -- _ _ cro, 
+qui pro no -- _ _ _ _ bis 
+pe -- _ _ pén -- _ _ dit 
 \set stanza = " * " 
 in li -- gno. _ _ _ 
-_ _ _ _ _ }
+_ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   e'4 fis'4 gis'4 ( fis'4)  cis''4 ( d''4) cis''4 \divisioMinima
@@ -52,14 +53,14 @@ chantMusic = {
  b'4 ( cis''4 b'4 a'4) cis''4. a'4 ( b'4 a'4 gis'4) b'4 ( a'4 gis'4 fis'4) \divisioMaior \forceBreak
 
  e'4 ( gis'4 b'4) ~ b'4 ( gis'4 a'4.) fis'4 ( gis'4 fis'4 e'4) \divisioMinima
- e'4 a'4 ( a'4) gis'4 ( b'4 cis''4 a'4 gis'4 e'4 gis'\prall a'4 fis'4 \finalis
-) fis'4 ( cis''4) cis''4 cis''4 e''4 ( cis''4 b'4) cis''4 ( b'4 gis'4) a'4 ( b'4) \divisioMinima \forceBreak
+ e'4 a'4 ( a'4) gis'4 ( b'4 cis''4 a'4 gis'4 e'4 gis'\prall a'4 fis'4) \finalis
+ fis'4 ( cis''4) cis''4 cis''4 e''4 ( cis''4 b'4) cis''4 ( b'4 gis'4) a'4 ( b'4) \divisioMinima \forceBreak
 
   gis'4 ( b'4 d''4 cis''4 b'4) cis''4 ( a'4 fis'4) gis'4 \divisioMinima
  b'4 ( cis''4 a'4 gis'4) b'4 ( cis''4 a'4 a'4) a'4 ( fis'4 a'4 gis'4 fis'4) a'4 ( b'4 cis''4) b'4 ( a'4 b'\prall cis''4 b'4 a'4 b'4) cis''4 ( b'4) b'4 \divisioMaior \forceBreak
 
  a'4 a'4 ( cis''4) ~ cis''4 ( b'4) cis''4 ( b'4 a'4) b'4 ( a'4 gis'4) fis'4 ( a'4 gis'4 a'4.) gis'4 ( a'4 cis''4 b'4 gis'4) a'4 ( fis'4) fis'4 \divisioMaxima
- e'4 fis'4 fis'4 ( a'4) ~ a'4 ( fis'4) a'4 gis'4 fis'4. ~ fis'4 ( gis'4 a'4 b'4 ) \forceBreak
+ e'4 fis'4 fis'4 ( a'4) ~ a'4 ( fis'4) a'4 gis'4 fis'4. fis'4 ( gis'4 a'4 b'4 ) \forceBreak
 b'4 ( cis''4) ~ cis''4 ( b'4) \divisioMaior
  a'4 ( cis''4) ~ cis''4 ( b'4) cis''4 ( b'4 a'4) b'4 ( a'4 gis'4) fis'4 ( a'4 gis'4 a'4.) gis'4 ( a'4 cis''4 b'4 gis'4) a'4 ( fis'4) fis'4 \divisioMaxima
  e'4 ( fis'4) g'4 ( fis'4)  cis''4 ( d''4) cis''4 \divisioMinima \forceBreak

@@ -36,22 +36,21 @@ global = {
 
 chantText = \lyricmode {
 Al -- le -- lú -- _ ia, 
-\set stanza = " * " al -- le -- lú -- _ ia. _ _ _ 
-_ _ _ _ _ ℣. 
-Vir -- _ _ _ go De -- i Gé -- _ _ _ ni -- trix, _ _ _ _ _ _ _ 
-quem to -- _ _ tus _ non ca -- _ _ _ pit or -- bis, 
-in tu -- a se clau -- _ _ _ _ sit ví -- _ _ _ sce -- ra 
-\set stanza = " * " fa -- ctus ho -- _ mo. _ _ _ 
+\set stanza = " * " al -- le -- lú -- _ ia. _ _ _ _ _ _ 
+_ _ _ _ _
+\set stanza = "℣. " 
+Vir -- _ go De -- i Gé -- _ _ ni -- trix, _ _ _ _ _ _ 
+quem to -- _ _ tus non ca -- _ _ pit or -- bis, 
+in tu -- a se clau -- _ _ _ _ sit ví -- _ _ sce -- ra 
+\set stanza = " * " fa -- ctus ho -- _ mo. _ _ _ _ _ _ 
 _ _ _ _ _ }
 
 chantMusic = {
- % The word slots count a tied slur group as its own group.
- \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   c'4 d'4  e'4 ( d'4) a'4 ( bes'4) a'4 \divisioMinima
  c'4 d'4  e'4 ( d'4) a'4 ( bes'4) a'4 \divisioMinima
  g'4 ( a'4 g'4 f'4) a'4. f'4 ( g'4 f'4 e'4) g'4 ( f'4 e'4 d'4) \divisioMaior
  c'4 ( e'4) g'4 ( g'4 e'4 f'4.) d'4 ( e'4 d'4 c'4) \divisioMinima
- c'4 f'4 ( f'4) e'4 ( g'4 a'4 f'4 e'4 c'4 e'\prall f'4 d'4) \finalis
+ c'4 f'4 ( f'4) e'4 ( g'4 a'4 f'4 e'4 c'4) e'\prall ( f'4 d'4) \finalis
  d'4 ( f'4) ~ f'4 ( e'4 g'4) ~ g'4 ( f'4 e'4) f'4 ( \once \tweak #'font-size #-4 d' ) d'4 \divisioMinima
  d'4 ( e'4) c'4 ( d'4)  d'4 ( a'4.) c''4 ( c''4 a'4) bes'4 ( g'4) ~ g'4 ( f'4) g'4 ( a'4) a'4. d'4 ( a'4) c''4 ( c''4 a'4) bes'4 ( g'4) ~ g'4 ( f'4) g'4 ( a'4 a'4) d'4 ( e'4 f'4 a'4 g'4 e'4) f'4 ( d'4) \divisioMaior
  d'4 ( \once \tweak #'font-size #-4 c' ) c'4 ( d'4) f'4 ( f'4 e'4 d'4) e'4 ( f'4 g'4) g'4 ( a'4) ~ a'4 ( g'4) \divisioMinima
@@ -60,7 +59,7 @@ chantMusic = {
  c'4 d'4  e'4 ( d'4) a'4 ( bes'4) a'4 \divisioMinima
  g'4 ( a'4 g'4 f'4) a'4. f'4 ( g'4 f'4 e'4) g'4 ( f'4 e'4 d'4) \divisioMaior
  c'4 ( e'4) g'4 ( g'4 e'4 f'4.) d'4 ( e'4 d'4 c'4) \divisioMinima
- c'4 f'4 ( f'4) e'4 ( g'4 a'4 f'4 e'4 c'4 e'\prall f'4 d'4) \finalis
+ c'4 f'4 ( f'4) e'4 ( g'4 a'4 f'4 e'4 c'4) e'\prall ( f'4 d'4) \finalis
 
 }
 

@@ -64,7 +64,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Di es sanctificátus illúxit no
+    incipit: Allelúia allelúia Di es sanctificátus illúxit no bis
     page: 62
     candidates:
     - target: part:noh1-p60/alleluia
@@ -120,7 +120,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia ℣ Exaltábo te Deus meus
+    incipit: Alle lú ia Exaltábo te Deus meus Rex
     page: 94
     candidates:
     - target: part:sanctissimi-nominis-jesu/alleluia:paschal
@@ -204,7 +204,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Laudem
+    incipit: Alle lú ia alle lú ia Laudem Dómini
     page: 91
     candidates:
     - target: part:sanctissimi-nominis-jesu/alleluia
@@ -218,7 +218,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Multi
+    incipit: Alle lú ia alle lú ia Multi fá
     page: 86
     candidates:
     - target: part:noh1-p86/alleluia
@@ -302,7 +302,7 @@
   status: proposed
   evidence:
     by: page
-    incipit: Al lelúia ℣ Vi ta nostra est abscón
+    incipit: Allelúia Vita nostra est abscón dita cum Chri
     page: 110
     candidates:
     - target: part:noh1-p104/alleluia:paschal
@@ -1381,7 +1381,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Adjútor meus et liberátor meus esto Dó mi
+    incipit: Adjútor meus et liberátor meus esto Dó mine
     page: 210
     candidates:
     - target: part:feria-ii-infra-hebd-ii-quadragesim/gradual
@@ -1455,9 +1455,9 @@
     page: 282
     candidates:
     - target: part:feria-ii-infra-hebd-passionis/gradual
-      melody: 0.992
+      melody: 1.0
       words: 1.0
-    melody: 0.992
+    melody: 1.0
     words: 1.0
     name: Deus exaudi
 - file: vol-1/gr_deus_vitam_meam.csv.ly
@@ -1665,9 +1665,9 @@
     page: 241
     candidates:
     - target: part:feria-iv-infra-hebd-iii-quadragesim/gradual
-      melody: 0.989
+      melody: 1.0
       words: 1.0
-    melody: 0.989
+    melody: 1.0
     words: 1.0
     name: Miserere mihi
 - file: vol-1/gr_misit_dominus.csv.ly
@@ -2042,9 +2042,9 @@
     page: 61
     candidates:
     - target: part:noh1-p60/gradual
-      melody: 0.986
+      melody: 0.995
       words: 1.0
-    melody: 0.986
+    melody: 0.995
     words: 1.0
     name: Viderunt omnes
 - file: vol-1/hy_benedictus_es.csv.ly
@@ -2163,9 +2163,9 @@
     page: 164
     candidates:
     - target: part:feria-vi-post-cineres/introit
-      melody: 0.935
+      melody: 0.956
       words: 1.0
-    melody: 0.935
+    melody: 0.956
     words: 1.0
     name: Audivit Dominus
 - file: vol-1/in_circumdederunt_me.csv.ly
@@ -3753,7 +3753,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Caro
+    incipit: Alle lú ia alle lú ia Caro mea
     page: 118
     candidates:
     - target: part:noh2-p114/alleluia
@@ -3809,7 +3809,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ De profún dis
+    incipit: Allelú ia allelú ia De profún dis clamá
     page: 258
     candidates:
     - target: part:dominica-xxiii-post-pentecosten/alleluia
@@ -3837,7 +3837,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ De us qui
+    incipit: Allelú ia allelú ia De us qui se
     page: 150
     candidates:
     - target: part:dominica-iv-post-pentecosten/alleluia
@@ -3879,7 +3879,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Dómine
+    incipit: Alle lú ia alle lú ia Dómine De
     page: 130
     candidates:
     - target: part:dominica-ii-post-pentecosten/alleluia
@@ -4008,7 +4008,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia alle lúia ℣ Eripe me de
+    incipit: Alle lúia alle lúia Eripe me de inimícis
     page: 174
     candidates:
     - target: part:dominica-ix-post-pentecosten/alleluia
@@ -4092,7 +4092,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ In te Dómine sperá vi
+    incipit: Allelúia allelúia In te Dómine sperá vi non
     page: 159
     candidates:
     - target: part:dominica-vi-post-pentecosten/alleluia
@@ -4106,7 +4106,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Al lelú ia ℣ Laudáte pú eri Dóminum
+    incipit: Al lelú ia Laudáte pú eri Dóminum laudá
     page: 35
     candidates:
     - target: part:sabbato-in-albis/alleluia:2
@@ -4165,7 +4165,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ O quam bonus
+    incipit: Allelú ia allelú ia O quam bonus et
     page: 96
     candidates:
     - target: part:feria-vi-quattuor-temporum-pentecostes/alleluia:1
@@ -4235,7 +4235,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia ℣ Post dies o cto
+    incipit: Alle lú ia Post dies o cto jánuis
     page: 39
     candidates:
     - target: part:noh2-p37/alleluia:2
@@ -4277,7 +4277,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Redemptió nem misit Dó minus
+    incipit: Allelúia allelúia Redemptió nem misit Dó minus in
     page: 47
     candidates:
     - target: part:dominica-iii-post-pascha/alleluia:1
@@ -4291,7 +4291,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia allelúia ℣ Re gnávit Dóminus super omnes
+    incipit: Allelúia allelúia Re gnávit Dóminus super omnes gentes
     page: 72
     candidates:
     - target: part:dominica-post-ascensionem/alleluia:1
@@ -4325,7 +4325,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelúia ℣ Spíritus est qui vivíficat caro autem
+    incipit: Allelúia Spíritus est qui vivíficat caro autem non
     page: 100
     candidates:
     - target: part:sabbato-quattuor-temporum-pentecostes/alleluia:1
@@ -4381,7 +4381,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Surréxit Dóminus de
+    incipit: Allelú ia allelú ia Surréxit Dóminus de se
     page: 15
     candidates:
     - target: part:die-iii-infra-octavam-pasch/alleluia
@@ -4473,7 +4473,7 @@
   status: proposed
   evidence:
     by: kind
-    incipit: Allelú ia ℣ Vení te ad me o
+    incipit: Allelú ia Vení te ad me o mnes
     page: 139
     candidates:
     - target: part:dominica-viii-post-pentecosten/alleluia
@@ -6912,7 +6912,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Beátus quem elegí
+    incipit: Allelú ia allelú ia Beátus quem elegí sti
     page: 217
     candidates:
     - target: part:s-aloisii-gonzag-confessoris/alleluia
@@ -7102,7 +7102,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia ℣ Erit au tem sanguis vo
+    incipit: Allelúia Erit autem sanguis vobis in si gnum
     page: 252
     candidates:
     - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/alleluia:paschal
@@ -7130,7 +7130,7 @@
   status: proposed
   evidence:
     by: kind
-    incipit: Alle lúia ℣ Ha bet in vestimén to
+    incipit: Alle lúia Ha bet in vestimén to et
     page: 421
     candidates:
     - target: part:s-barnab-apostoli/alleluia
@@ -7179,7 +7179,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Al lelúia al lelúia ℣ In multitúdine presbyteró
+    incipit: Al lelúia al lelúia In multitúdine presbyteró rum
     page: 231
     candidates:
     - target: part:s-irenaei-episcopi-et-martyris/alleluia
@@ -7236,21 +7236,21 @@
   status: matched
   evidence:
     by: name
-    incipit: Allelúia ℣ Nunc cum e o re gnas
+    incipit: Allelúia Nunc cum eo re gnas in æter
     page: 451
     candidates:
     - target: part:in-cathedra-s-petri-romae/alleluia:shared
       melody: 1.0
-      words: 0.5
+      words: 0.485
     - target: part:ss-fabiani-et-sebastiani-martyrum/alleluia
       melody: 1.0
-      words: 0.667
+      words: 0.606
     - target: part:s-basilii-magni-confessoris-et-ecclesi-doctoris/alleluia
       melody: 1.0
-      words: 0.533
+      words: 0.545
     - target: part:ss-apostolorum-petri-et-pauli/alleluia
       melody: 1.0
-      words: 0.5
+      words: 0.485
     melody: 1.0
     words: 1.0
     name: Nunc cum eo
@@ -7273,7 +7273,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Pauper et inops
+    incipit: Allelú ia allelú ia Pauper et inops laudá
     page: 54
     candidates:
     - target: part:s-joannis-bosco-confessoris/alleluia
@@ -7396,7 +7396,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lú ia alle lú ia ℣ Repléti
+    incipit: Alle lú ia alle lú ia Repléti fru
     page: 260
     candidates:
     - target: part:s-antonii-mari-zaccaria-confessoris/alleluia
@@ -7466,13 +7466,13 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Sapiéntiam ipsó rum
+    incipit: Allelú ia allelú ia Sapiéntiam ipsó rum nar
     page: 91
     candidates:
     - target: part:ss-septem-fundat-ord-servorum-b-m-v/alleluia
-      melody: 0.989
+      melody: 1.0
       words: 1.0
-    melody: 0.989
+    melody: 1.0
     words: 1.0
     name: Sapientiam ipsorum
 - file: vol-3/al_si_filii.csv.ly
@@ -7592,7 +7592,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Allelú ia allelú ia ℣ Vir go Dei
+    incipit: Allelú ia allelú ia Vir go Dei Gé
     page: 390
     candidates:
     - target: part:maternitatis-beat-mari-virginis/alleluia

@@ -38,14 +38,15 @@ chantText = \lyricmode {
 Al -- le -- _ _ _ _ lú -- ia, _ 
 \set stanza = " * " 
 al -- le -- _ _ _ _ lú -- ia. _ 
-_ _ _ _ _ _ _ ℣. 
+_ _ _ _ _ _ _ _ _ _
+\set stanza = "℣. " 
 E -- ri -- pe _ _ _ _ me de in -- i -- mí -- cis me -- is, 
 De -- _ _ us me -- _ _ us: _ 
 et ab in -- sur -- gén -- _ _ _ _ _ 
-_ _ _ _ _ _ _ ti -- bus in me _ 
+_ _ _ _ _ ti -- bus in me _ 
 \set stanza = " * " 
 lí -- be -- _ _ _ _ ra me. _ 
-_ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   g'4 ( \once \tweak #'font-size #-4 a' ) a'4 c''4 ( a'4 b'4) c''4 ( b'4 g'4 a'4.) c''4 ( a'4) b'4 ( a'4) g'4 ( \once \tweak #'font-size #-4 a' ) a'4 c''4 ( b'4 a'4) \divisioMaior
@@ -53,7 +54,7 @@ chantMusic = {
  c''4 ( a'4 b'4) c''4 ( b'4 g'4 a'4.) c''4 ( a'4) b'4 ( a'4) g'4 ( \once \tweak #'font-size #-4 a' ) a'4 c''4 ( b'4 a'4) \divisioMaior
  a'4 d''4 ( c''4 b'4 a'4.) b'4 c''4 ( b'4 a'4) ~ a'4 ( g'4) \divisioMinima \forceBreak
 
- a'4 d''4 ( c''4 b'4 a'4.) g'4 c''4 ( c''4) ~ c''4 ( b'4 a'4) b'4 ( b'4 a'4) \finalis
+ a'4 d''4 ( c''4 b'4 a'4.) g'4 c''4 ( c''4) c''4 ( b'4 a'4) b'4 ( b'4 a'4) \finalis
  g'4 ( a'4) a'4 a'4 ( b'4) c''4 ( a'4) b'4 ( g'4.) a'4 ( b'4 c''4 b'4 a'4) g'4 ( \once \tweak #'font-size #-4 a' ) a'4 \divisioMinima \forceBreak
 
  a'4 ( b'4) g'4 a'4 a'4 a'4 ( \once \tweak #'font-size #-4 d'' ) d''4 ( d''4 c''4 a'4 g'4) a'4 \divisioMaior
