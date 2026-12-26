@@ -646,7 +646,7 @@
    "file": "vol-3/al_potens_in_terra.csv.ly",
    "status": "proposed",
    "target": "part:s-joachim-confessoris-patris-b-mari-virginis/alleluia",
-   "hash": "172bb5da81595cf043c384533f25c9cd",
+   "hash": "bbc279a52400b9fdddc13ed97ba1e8d3",
    "incipit": "Allelúia allelúia Po tens in ter ra e",
    "page": 325,
    "candidates": [
@@ -661,10 +661,10 @@
    "file": "vol-3/al_qui_ad_justitiam.csv.ly",
    "status": "melody-differs",
    "target": "part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/alleluia",
-   "hash": "5654f54843be6b30e4b1f403649a86ce",
+   "hash": "cd7ed7779c896996fa0771005ef7889a",
    "melody": 0.289,
    "words": 0.45,
-   "incipit": "Alle lúia Qui ad justí tiam erúdiunt mul",
+   "incipit": "Alle lú ia Qui ad justí tiam erúdiunt",
    "page": 179,
    "candidates": [
     {
@@ -678,10 +678,10 @@
    "file": "vol-3/al_quia_factus_es.csv.ly",
    "status": "melody-differs",
    "target": "part:s-joannis-a-capistrano-confessoris/alleluia:paschal",
-   "hash": "0df9531d811396b97feff40d5800e77e",
+   "hash": "27c451c5d873db9b28f62f9b75219865",
    "melody": 0.345,
    "words": 0.362,
-   "incipit": "Allelú ia Quia factus es suscéptor meus et",
+   "incipit": "Allelúia Quia factus es suscéptor meus et refúgium",
    "page": 126,
    "candidates": [
     {
@@ -783,10 +783,10 @@
    "file": "vol-3/an_responsum_accepit.csv.ly",
    "status": "proposed",
    "target": "part:in-purificatione-beat-mari-virginis/other:4",
-   "hash": "8782c41c77f846108a756999f8678dbf",
+   "hash": "4d1a1d48881d775b721483888051678a",
    "melody": 0.387,
    "words": 0.188,
-   "incipit": "Respónsum accépit Símeon a Spiritu Sancto non visúrum",
+   "incipit": "Respónsum accépit Símeon a Spíritu Sancto non visúrum",
    "page": 65,
    "candidates": [
     {
@@ -915,44 +915,6 @@
    ]
   },
   {
-   "file": "vol-3/of_calix_benedictionis.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 80:16: error: not a note name: aa",
-   "excerpt": {
-    "first": 77,
-    "line": 80,
-    "lines": [
-     "b2*4/2 c'2*3/2 a2*5/2 ~ a2 ~ a2 g2 \\divisioMaxima",
-     "a2 ~ a2*9/4 f2*5/2 g2 ~ \\divisioMinima",
-     "g2 ~ g2*3/2 f2 aa2 f2*4/2 ~ f2*3/2 ~ \\divisioMaior",
-     "f4 a2*4/2 ~ a2 ~ a2*3/2 f2*3/2 ~ f2 ~ f2*4/2 ~ \\divisioMinima",
-     "f2*5/2 ~ f2*3/2 g2*5/2 ~ g2*4/2 f2*3/2 e2 f2 e4 \\finalis",
-     "}",
-     ""
-    ]
-   }
-  },
-  {
-   "file": "vol-3/of_dextera_domini_alleluia.csv.ly",
-   "status": "broken",
-   "target": null,
-   "error": "line 86:12: error: not a note name: besm",
-   "excerpt": {
-    "first": 83,
-    "line": 86,
-    "lines": [
-     "r2*23/4 g2*4/2 ~ g2 ~ g2*5/2 ees2 \\divisioMaior",
-     "f2 g2*3/2 ~ g4 ~ g2 ~ g2*3/2 ~ g2 ~ g2*3/4 ~ g2*3/2 ~ g4 \\divisioMaxima",
-     "ees2 d2 c2 besm2*3/2 c2*3/2 g2 ~ \\divisioMinima",
-     "g2 ~ g2 f2 ees2*3/2 d2*3/2 ~ d2*4/2 ~ d2 \\divisioMaxima",
-     "bes,2*3/2 c4 ~ c2*3/2 bes,4 ~ \\divisioMinima",
-     "bes,4 c2*3/2 d2*3/2 ~ d2 ~ d2 \\divisioMaior",
-     "r2 d2 ees2*3/2 d4 c2*3/4 ~ c2*3/2 ~ c2*4/2 bes,2 ~ bes,2 ~ bes,2*4/2 g,2*3/2 \\finalis"
-    ]
-   }
-  },
-  {
    "file": "vol-3/of_venite_filii.csv.ly",
    "status": "proposed",
    "target": "part:s-joannis-bosco-confessoris/offertory",
@@ -988,7 +950,7 @@
    "file": "vol-3/tr_bonum_est_confiteri.csv.ly",
    "status": "proposed",
    "target": "part:s-gabrielis-archangeli/tract",
-   "hash": "fc7f1c1a3781790acfdceabed170eeba",
+   "hash": "c506824deefe8d37bb938fcc1931ffbd",
    "melody": 0.872,
    "words": 0.243,
    "incipit": "Bonum est confitéri Dómino et psál lere nómini",
@@ -1020,7 +982,7 @@
    "file": "vol-3/tr_contristatus_sum.csv.ly",
    "status": "proposed",
    "target": "part:s-joannis-leonardi-confessoris/tract",
-   "hash": "44f8739415408f24234ea68b6df4420a",
+   "hash": "dac60e5ae0a4f55ca7dfce03a577a2cc",
    "incipit": "Contristátus sum in exercitatióne me a et conturbátus",
    "page": 382,
    "candidates": [

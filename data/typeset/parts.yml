@@ -7342,7 +7342,7 @@
   status: melody-differs
   evidence:
     by: page
-    incipit: Alle lúia Qui ad justí tiam erúdiunt mul
+    incipit: Alle lú ia Qui ad justí tiam erúdiunt
     page: 179
     candidates:
     - target: part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/alleluia
@@ -7369,7 +7369,7 @@
   status: melody-differs
   evidence:
     by: page
-    incipit: Allelú ia Quia factus es suscéptor meus et
+    incipit: Allelúia Quia factus es suscéptor meus et refúgium
     page: 126
     candidates:
     - target: part:s-joannis-a-capistrano-confessoris/alleluia:paschal
@@ -7639,12 +7639,12 @@
     candidates:
     - target: part:in-purificatione-beat-mari-virginis/other:1
       melody: 0.828
-      words: 0.505
+      words: 0.515
     - target: part:s-ignatii-episcopi-et-martyris/communion
       melody: 0.31
-      words: 0.248
+      words: 0.252
     melody: 0.828
-    words: 0.505
+    words: 0.515
     name: Lumen ad revelationem
 - file: vol-3/an_lumen_ad_revelationem.2.csv.ly
   target: part:s-ignatii-episcopi-et-martyris/communion
@@ -7715,7 +7715,7 @@
   status: proposed
   evidence:
     by: page
-    incipit: Respónsum accépit Símeon a Spiritu Sancto non visúrum
+    incipit: Respónsum accépit Símeon a Spíritu Sancto non visúrum
     page: 65
     candidates:
     - target: part:in-purificatione-beat-mari-virginis/other:4
@@ -7745,7 +7745,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Beátam me di cent o mnes generatiónes quia
+    incipit: Beátam me dicent o mnes generatiónes quia fecit
     page: 323
     candidates:
     - target: part:in-assumptione-beat-mari-virginis/communion
@@ -8606,9 +8606,9 @@
     candidates:
     - target: part:s-bonifatii-episc-et-mart/gradual
       melody: 1.0
-      words: 1.0
+      words: 0.995
     melody: 1.0
-    words: 1.0
+    words: 0.995
     name: Communicantes
 - file: vol-3/gr_confitebuntur_caeli.csv.ly
   target: part:ss-primi-et-feliciani-martyrum/gradual
@@ -8633,9 +8633,9 @@
     page: 365
     candidates:
     - target: part:s-theresiae-a-jesu-infante-virginis/gradual
-      melody: 0.97
+      melody: 0.994
       words: 0.992
-    melody: 0.97
+    melody: 0.994
     words: 0.992
     name: Confiteor tibi
 - file: vol-3/gr_constitues_eos_6.csv.ly
@@ -8685,13 +8685,13 @@
   status: matched
   evidence:
     by: page
-    incipit: Domine spes me a a juventúte mea in
+    incipit: Dómine spes me a a juventúte mea in
     page: 216
     candidates:
     - target: part:s-aloisii-gonzag-confessoris/gradual
-      melody: 0.988
+      melody: 0.994
       words: 1.0
-    melody: 0.988
+    melody: 0.994
     words: 1.0
     name: Domine spes mea
 - file: vol-3/gr_electi_mei.csv.ly
@@ -8745,9 +8745,9 @@
     page: 38
     candidates:
     - target: part:s-marii-et-soc-mart/gradual
-      melody: 0.989
+      melody: 1.0
       words: 1.0
-    melody: 0.989
+    melody: 1.0
     words: 1.0
     name: Justorum anime
 - file: vol-3/gr_mihi_autem.csv.ly
@@ -8801,9 +8801,9 @@
     page: 230
     candidates:
     - target: part:s-irenaei-episcopi-et-martyris/gradual
-      melody: 0.988
+      melody: 1.0
       words: 1.0
-    melody: 0.988
+    melody: 1.0
     words: 1.0
     name: Propter fratres meos
 - file: vol-3/gr_quemadmodum.csv.ly
@@ -8815,9 +8815,9 @@
     page: 191
     candidates:
     - target: part:s-francisci-caracciolo-confessoris/gradual
-      melody: 0.988
+      melody: 0.994
       words: 1.0
-    melody: 0.988
+    melody: 0.994
     words: 1.0
     name: Quemadmodum
 - file: vol-3/gr_testis_mihi.csv.ly
@@ -9792,10 +9792,19 @@
     words: 1.0
     name: Benedicite Dominum omnes Angeli
 - file: vol-3/of_calix_benedictionis.csv.ly
-  target: null
-  status: broken
+  target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/offertory
+  status: matched
   evidence:
-    error: 'line 80:16: error: not a note name: aa'
+    by: page
+    incipit: Ca lix benedictió nis cui benedícimus non ne
+    page: 253
+    candidates:
+    - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/offertory
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Calix benedictionis
 - file: vol-3/of_confessio.csv.ly
   target: part:s-laurentii-martyris/offertory
   status: matched
@@ -9853,10 +9862,19 @@
     words: 1.0
     name: Desiderium pauperum
 - file: vol-3/of_dextera_domini_alleluia.csv.ly
-  target: null
-  status: broken
+  target: part:in-inventione-s-crucis/offertory
+  status: matched
   evidence:
-    error: 'line 86:12: error: not a note name: besm'
+    by: page
+    incipit: Déxtera Dómini fe cit vir tú tem déxtera
+    page: 173
+    candidates:
+    - target: part:in-inventione-s-crucis/offertory
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Dextera Domini
 - file: vol-3/of_doctrinam.csv.ly
   target: part:s-irenaei-episcopi-et-martyris/offertory
   status: matched
