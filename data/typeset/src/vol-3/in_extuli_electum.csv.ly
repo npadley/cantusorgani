@@ -45,7 +45,7 @@ con -- fír -- met _ e -- um.
 Grá -- ti -- as Dó -- mi -- ni in æ -- tér -- num can -- tá -- bo: 
 \set stanza = " * " 
 per o -- mnes ge -- ne -- ra -- ti -- ó -- nes an -- nun -- ti -- á -- bo fi -- de -- li -- tá -- tem tu -- am o -- re me -- o. 
-Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. _ 
+Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
 \set stanza = " * " 
 Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 
 et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
@@ -66,7 +66,7 @@ chantMusic = {
  a'4 ( f'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima
  bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 ( bes'4 a'4) g'4 ( f'4) g'4 a'4 f'4 ( g'4) \finalis
   f'4 g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima
- bes'4 bes'4 c''4 bes'4 bes'4 a'4 ( \once \tweak #'font-size #-4 g' ) bes'4 ( bes'4) bes'4 \divisioMaxima
+ bes'4 bes'4 c''4 bes'4 bes'4 a'4 ( \once \tweak #'font-size #-4 g' ) bes'4 ( bes'4 bes'4) \divisioMaxima
  a'4 ( f'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima
  bes'4 c''4 bes'4 a'4 ( \once \tweak #'font-size #-4 g' ) bes'4 ( bes'4 bes'4) \divisioMaxima
  a'4 ( f'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 ( bes'4 a'4) g'4 ( f'4) g'4 a'4 f'4 ( g'4) \finalis

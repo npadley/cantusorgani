@@ -43,7 +43,7 @@ cru -- ci -- fí -- _ _ xus _ _ est, _
 et e -- go mun -- do. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Non ju -- di -- cá -- vi me sci -- re á -- li -- quid in -- ter vos, _ _ _ _ _ _ 
-ni -- _ _ si Je -- sum _ _ _ Chri -- stum, 
+ni -- _ _ _ si Je -- sum _ _ Chri -- stum, 
 \set stanza = " * " 
 et hunc cru -- _ ci -- fí -- xum. _ _ _ _ }
 
