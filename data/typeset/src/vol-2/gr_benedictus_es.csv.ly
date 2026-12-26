@@ -43,7 +43,7 @@ et se -- des su -- per Ché -- ru -- bim. _ _
 Be -- ne -- dí -- _ _ _ _ _ _ _ _ ctus es Dó -- _ _ _ mi -- _ ne, 
 in fir -- ma -- mén -- _ to cœ -- _ _ _ li, 
 et lau -- dá -- bi -- lis 
-\set stanza = " * " in sǽ -- _ _ cu -- la. _ _ }
+\set stanza = " * " in sǽ -- cu -- la. _ _ _ _ }
 
 chantMusic = {
 \tieDown   c'4 ees'4 ( ees'4) ees'4 ( g'4 f'4 g'4) g'4 f'4 ( f'4 ees'4) \divisioMinima

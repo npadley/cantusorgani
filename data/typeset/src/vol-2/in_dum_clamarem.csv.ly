@@ -51,7 +51,7 @@ in -- tén -- de mi -- hi, et ex -- áu -- di me.
 Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
 \set stanza = " * " 
 Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 
-et in sǽ -- cu -- la sæ -- cu -- ló -- _ rum. A -- men. }
+et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -82,7 +82,7 @@ e'4 e'4 ( g'4 f'4 f'4) f'4 ( e'4) \finalis
  b'4 ( g'4) a'4 ( c''4) c''4 c''4 c''4 c''4 c''4 c''4 c''4 \divisioMinima \forceBreak
 
  c''4 d''4 c''4 b'4 ( \once \tweak #'font-size #-4 a' ) c''4 ( c''4 c''4) \divisioMaxima
- b'4 ( g'4) a'4 ( c''4) c''4 c''4 c''4 c''4 c''4 ( c''4 b'4) a'4 g'4 a'4 b'4 g'4 ( a'4) \finalis
+ b'4 ( g'4) a'4 ( c''4) c''4 c''4 c''4 c''4 c''4 ( c''4 b'4) a'4 ( g'4) a'4 b'4 g'4 ( a'4) \finalis
 
 }
 

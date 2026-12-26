@@ -42,7 +42,7 @@ al -- le -- lú -- ia, al -- le -- lú -- ia, _ _ al -- le -- lú -- ia.
 \set stanza = "Ps. " 
 Ex -- sul -- tá -- te De -- o ad -- ju -- tó -- ri no -- stro: 
 \set stanza = " * " 
-ju -- bi -- lá -- te De -- o _ Ja -- cob. 
+ju -- bi -- lá -- te De -- o Ja -- cob. 
 Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
 \set stanza = " * " 
 Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 
@@ -64,7 +64,7 @@ a'4 ( \once \tweak #'font-size #-4 b' ) g'4 g'4 ( a'4 g'4) e'4 e'4 ( d'4 e'4) \d
  e'4 g'4 ( g'4) g'4 ( b'4 \tiny a' g' 4) g'4 \finalis
  g'4 ( a'4) a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 a'4  c''4 b'4 a'4 g'4 \divisioMaxima \forceBreak
 
- g'4 g'4 g'4 a'4 g'4 e'4 g'4 a'4 g'4 \finalis
+ g'4 g'4 g'4 a'4 g'4 ( e'4) g'4 a'4 g'4 \finalis
   g'4 ( a'4) a'4 ( g'4) a'4 ( b'4) b'4 b'4 b'4 b'4 b'4 b'4 \divisioMinima \forceBreak
 
  b'4 a'4  c''4 b'4 b'4 a'4 g'4 \divisioMaxima

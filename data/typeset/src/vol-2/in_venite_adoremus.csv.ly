@@ -46,7 +46,7 @@ Ve -- ní -- te, ex -- sul -- té -- mus Dó -- mi -- no:
 ju -- bi -- lé -- mus De -- o sa -- lu -- tá -- ri no -- stro. 
 Gló -- ri -- a Pa -- tri, et Fí -- li -- o, et Spi -- rí -- tu -- i San -- cto. 
 \set stanza = " * " 
-Sic -- ut e -- rat in prin -- cí -- pi -- o, et _ nunc, et sem -- per, 
+Sic -- ut e -- rat in prin -- cí -- pi -- o, et nunc, et sem -- per, 
 et in sǽ -- cu -- la sæ -- cu -- ló -- rum. A -- men. }
 
 chantMusic = {
@@ -72,7 +72,7 @@ bes'4 ( g'4) bes'4 ( bes'4 bes'4) bes'4 ( c''4 bes'4 g'4) \divisioMinima
  bes'4 bes'4 bes'4 ( a'4) bes'4 ( c''4) c''4 bes'4 ( c''4) bes'4 \divisioMaxima
  bes'4 ( g'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 \divisioMinima \forceBreak
 
- bes'4 a'4 bes'4 ( c''4) c''4 bes'4 ( c''4) bes'4 \divisioMaxima
+ bes'4 ( a'4) bes'4 ( c''4) bes'4 bes'4 ( c''4) bes'4 \divisioMaxima
  bes'4 ( g'4) g'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 c''4 bes'4 ( g'4) bes'4 a'4 ( f'4) g'4 ( a'4 g'4) \finalis
 
 }
