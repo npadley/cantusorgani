@@ -5,7 +5,8 @@
 # forks do not deploy. A push to main deploys production by direct upload.
 #
 # Python, site, build and export checks run in parallel; the browser tests then
-# run in four shards against the one build. Only their success gates deploy;
+# run in four shards against the one build, beside the check that every old
+# address still works. Only their success gates deploy;
 # LilyPond tests and, off main, the scan tests also feed the aggregate check.
 # The build job hands the build the shards tested to deploy as an artifact.
 #
@@ -413,6 +414,23 @@ jobs:
           path: web/test-results/
           retention-days: 7
 
+  # Every address in the inventory (pages, linked anchors, redirects) still
+  # leads somewhere. Standard library only, so there is nothing to install.
+  addresses:
+    name: Old addresses
+    needs: [build]
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: site-dist-test
+          path: web/dist
+      - name: Old addresses still work
+        run: python3 -m tools.check_legacy_addresses --inventory data/identities/legacy-addresses.json --dist web/dist
+
   export:
     name: Export editor tests (${{ matrix.shard }}/4)
     needs: [typeset-render, typeset-upload]
@@ -463,18 +481,18 @@ jobs:
           retention-days: 7
 
   deploy:
-    needs: [python, site, build, browser, export]
+    needs: [python, site, build, browser, addresses, export]
     # A status function is needed here. Without one GitHub adds an implicit
     # success(), which is false when any job further up the chain was skipped,
     # and typeset-upload is skipped whenever nothing new was rendered. So name
-    # the results that gate the deploy; this is no looser than before: all four
+    # the results that gate the deploy; this is no looser than before: all
     # must have succeeded.
     if: >-
       !cancelled() && !failure() &&
       github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
       needs.python.result == 'success' && needs.site.result == 'success' &&
       needs.build.result == 'success' && needs.browser.result == 'success' &&
-      needs.export.result == 'success'
+      needs.addresses.result == 'success' && needs.export.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -555,7 +573,7 @@ jobs:
 
   # One stable required check; upload and deploy retain their skip conditions.
   check:
-    needs: [typeset-render, typeset-upload, python, site, build, browser, export, lilypond-tests, scan-tests, deploy]
+    needs: [typeset-render, typeset-upload, python, site, build, browser, addresses, export, lilypond-tests, scan-tests, deploy]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -568,7 +586,7 @@ jobs:
           echo "$NEEDS" | jq -e --arg event "$EVENT" --arg deploy "$DEPLOY_EXPECTED" '
             .["typeset-render"].result == "success" and
             (.["typeset-upload"].result == "success" or .["typeset-upload"].result == "skipped") and
-            ([.python, .site, .build, .browser, .export, .["lilypond-tests"]] | all(.result == "success")) and
+            ([.python, .site, .build, .browser, .addresses, .export, .["lilypond-tests"]] | all(.result == "success")) and
             .["scan-tests"].result == (if $event == "push" then "skipped" else "success" end) and
             .deploy.result == (if $deploy == "true" then "success" else "skipped" end)
           '
