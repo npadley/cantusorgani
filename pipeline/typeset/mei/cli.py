@@ -7,6 +7,7 @@ import hashlib
 import json
 import tempfile
 from collections import Counter
+from collections.abc import Callable
 from fractions import Fraction
 from pathlib import Path
 from typing import Any
@@ -562,6 +563,58 @@ def stale_command(
         out.write_text(text + "\n", encoding="utf-8")
     print(text if as_json else report_table(entries, checked))
     return 1 if fail_on_stale and entries else 0
+
+
+# --- typeset-mei-fill-targets ----------------------------------------------------------------
+
+
+def _current_render_hash(source_path: str) -> str:
+    from pipeline.typeset.lilypond import ROOT
+    from pipeline.typeset.render import source_hash
+
+    return source_hash((ROOT / source_path).read_text(encoding="utf-8"))
+
+
+def fill_targets_command(
+    records_dir: Path,
+    write: bool = False,
+    current_inputs: Any = None,
+    matched: Path | None = None,
+    current_hash: Callable[[str], str] = _current_render_hash,
+) -> int:
+    """Name the target and render hash of approved records in RECORDS_DIR whose source got its part later.
+
+    Reports only, unless ``write``. Changes those two fields and nothing else: the approval, its digests
+    and the artifact stay as they are. Refuses, and leaves untouched, a record whose approval no longer
+    matches its source, that already names something else, or that shares its source with another approved
+    record. Exit 1 when any record was refused; the others are still filled. Never publishes."""
+    from pipeline.typeset.mei.manifest import (
+        current_inputs_from_files,
+        load_matched_parts,
+        record_from_dict,
+        record_to_dict,
+    )
+    from pipeline.typeset.mei.targets import target_fills
+
+    files = sorted(records_dir.glob("*.json"))
+    records = [record_from_dict(json.loads(path.read_text(encoding="utf-8"))) for path in files]
+    parts = load_matched_parts(matched or Path(__file__).resolve().parents[3] / "data" / "typeset" / "manifest.json")
+    fills = target_fills(records, parts, current_inputs or current_inputs_from_files, current_hash)
+    if not fills:
+        print("nothing to fill: every approved record with a part names it")
+        return 0
+    for fill in fills:
+        record = records[fill.index]
+        if fill.problem is not None:
+            print(f"refused {record.source_path}: {fill.problem}")
+            continue
+        if write:
+            filled = dataclasses.replace(record, target=fill.target, render_hash=fill.render_hash)
+            _write_json(files[fill.index], record_to_dict(filled))
+        print(f"{'filled' if write else 'would fill'} {record.source_path}: {fill.target}")
+    refused = sum(1 for fill in fills if fill.problem is not None)
+    print(f"{len(fills) - refused} {'filled' if write else 'to fill (pass --write)'}, {refused} refused")
+    return 1 if refused else 0
 
 
 # --- typeset-mei-revoke ----------------------------------------------------------------------
