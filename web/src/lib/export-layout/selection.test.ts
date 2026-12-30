@@ -29,6 +29,7 @@ describe("snapshotSelection", () => {
     const parts = snapshotSelection(input(seg), both);
     expect(parts.map((p) => p.label)).toEqual(["Intr (1 of 2)", "Intr (2 of 2)"]);
     expect(parts.map((p) => (p.kind === "mei" ? p.breaksKey : "?"))).toEqual([undefined, `t/ok@${other}`]);
+    expect(parts.map((p) => p.heading?.label ?? null)).toEqual(["Intr", null]);
     expect(snapshotSelection(input(seg), () => null).map((p) => [p.kind, p.label]))
       .toEqual([["fixed", "Intr (1 of 2)"], ["fixed", "Intr (2 of 2)"]]);
   });
