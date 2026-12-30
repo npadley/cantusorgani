@@ -74,7 +74,7 @@ e'4 ~ e'2 ~ e'2 d'2*3/2 ~ d'2 r2*3/2 \divisioMinima
 r2 d'2*3/2 c'2*4/2 b2*3/2 \divisioMaior
 r2*3/2 e'4 ~ e'2*3/2 d'2 ~ d'2 a2*3/2 ~ \divisioMinima
 a4 b2*4/2 c'2 ~ c'2*3/2 b2 \divisioMaxima
-d'2*3/2 ~ d'2*5/2 b2 ~ b2*9/4 ~ b2 c2 d'2*3/2 ~ \divisioMinima
+d'2*3/2 ~ d'2*5/2 b2 ~ b2*9/4 ~ b2 c'2 d'2*3/2 ~ \divisioMinima
 d'4 r2*6/2 b2 ~ b2 d'2 ~ d'2 ~ d'2 a2*3/2 ~ a2 \divisioMaior
 c'2*4/2 d'2 c'2*3/2 b2*3/2 e'2 d'2*3/2 ~ \divisioMinima
 d'2 ~ d'2 ~ d'2 ~ d'2 b2*3/2 ~ b4 \finalis
@@ -101,7 +101,7 @@ e2 ~ e2 fis2 d2 e2*3/2 ~ e4 \finalis
 r2*3/2 c'2 ~ c'2*3/2 b2 g2*3/2 \divisioMinima
 r2 b,2*3/2 a,2*4/2 b,2*3/2 \divisioMaior
 c2*4/2 d2*3/2 ~ d2 ~ d2 ~ d2*3/2 ~ \divisioMinima
-d4 b,2*4/2 ~ b,2 a2*3/2 e2 \divisioMaxima
+d4 b,2*4/2 ~ b,2 a,2*3/2 e2 \divisioMaxima
 d2*3/2 b,2*5/2 e2 ~ e2*9/4 ~ e2 a,2 b,2*3/2 ~ \divisioMinima
 b,2 ~ b,2*5/2 e2 ~ e2 d2 ~ d2 ~ d2 ~ d2*3/2 ~ d2 \divisioMaior
 c2*4/2 b,2 a,2*3/2 d2*3/2 c2 b,2*3/2 \divisioMinima

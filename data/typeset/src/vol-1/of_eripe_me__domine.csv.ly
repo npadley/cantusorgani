@@ -67,7 +67,7 @@ g2 c'2 bes2 ~ bes2 aes2 bes2 c'2*4/2 bes2*3/2 ~ \divisioMaxima
 bes4 c'2 d'2*3/4 f'2 ~ f'2 ees'2*6/2 ~ ees'2 f'4 ~ \divisioMinima
 f'2*3/2 ~ f'4 ees'2 g'2*3/2 f'2 ~ f'2*3/2 ~ f'2*3/2 ~ f'4 ~ \divisioMaxima
 f'2*3/2 ~ f'2 ~ f'2*3/4 ees'2*4/2 d'2*3/4 f'2 ~ f'2*3/2 ~ f'4 ~ \divisioMinima
-f'2 ~ f'2*3/2 ees2*3/2 f'4 \finalis
+f'2 ~ f'2*3/2 ees'2*3/2 f'4 \finalis
 }
 
 tenorMusic = {

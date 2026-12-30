@@ -82,7 +82,7 @@ chantMusic = {
 altoMusic = {
 c'2*3/2 ~ c'2*3/2 ~ c'2*4/2 ~ c'2*4/2 d'2*3/2 c'2*4/2 ~ \divisioMaior
 c'4 d'2 ~ d'2 ~ d'2 c'4 ~ \divisioMinima
-c'4 b4 b'2 c'4 ~ \divisioMaior
+c'4 b4 b2 c'4 ~ \divisioMaior
 c'2*3/2 ~ c'2 a2 ~ a2 ~ a4 ~ \divisioMinima
 a4 c'2*3/2 ~ c'2*3/2 ~ c'4 a2*4/2 \divisioMaxima
 r4 c'2 ~ c'2*5/2 ~ c'2*5/2 a2*4/2 \divisioMaior

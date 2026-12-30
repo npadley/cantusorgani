@@ -78,7 +78,7 @@ r4 r2 a2*4/2 ~ a2*3/2 ~ a2*3/2 ~ a2*3/2 ~ a2*3/2 \divisioMinima
 b2*3/2 ~ b2*3/4 d'2*11/4 e'2*4/2 b2 ~ \divisioMaior
 b4 cis'2*5/2 ~ cis'2*9/4 d'2*4/2 \divisioMaior
 b2*3/2 r2*9/4 cis'2 e'2 \divisioMinima
-b2*3/2 r2 d2*5/4 b2 ~ b4 \finalis
+b2*3/2 r2 d'2*5/4 b2 ~ b4 \finalis
 }
 
 tenorMusic = {

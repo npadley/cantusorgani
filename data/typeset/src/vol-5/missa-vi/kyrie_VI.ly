@@ -68,7 +68,7 @@ d'2 cis'2*3/2 b2 ~ b2 ~ b2 \finalis
 cis'4 ~ cis'2 d'2~ d'4 b2 \divisioMinima
 d'2 e'2*4/2 ~ e'4 b2 ~ b2 \finalis
 cis'2*3/2 ~ cis'2*3/4 ~ cis'2*4/2 b2*4/2 \divisioMinima
-d'2 cis '2*5/2 b2 ~ b2 \finalis
+d'2 cis' '2*5/2 b2 ~ b2 \finalis
 e'2*4/2 ~ e'2*3/4 d'2*4/2 ~ \divisioMinima
 d'2 e'2*4/2 ~ e'4 b2 ~ b2 \finalis
 a2*3/2 ~ a2*5/4 ~ a2*4/2 \divisioMinima

@@ -103,7 +103,7 @@ a2 f2*3/2 g2 e2*3/2 ~ e2 d2 ~ d2 a,2 ~ a,2 ~ a,2*5/2 c2*3/2 d2*6/2 ~ d2 \finalis
 r4 e'2 ~ e'2 d'2 ~ d'2 c'2 bes2 a2 \divisioMaxima
 r2 g2*3/2 f2 c2*3/2 d2 ~ d2*3/2 ~ d4 r4 e'2*3/2 ~ e'2*3/2 d'2*5/2 ~ d'2 c'2 bes2 a2 \divisioMaxima
 r2 g2 f2*4/2 d2*3/2 ~ \divisioMinima
-d4 c2*3/2 bes2 a,2 \divisioMaxima
+d4 c2*3/2 bes,2 a,2 \divisioMaxima
 bes,2 ~ bes,2 f2*4/2 c2*3/2 d2 ~ d2*3/2 ~ d4 \finalis
 }
 

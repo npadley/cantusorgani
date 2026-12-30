@@ -64,7 +64,7 @@ altoMusic = {
 d'2 ~ d'2 ~ d'2*3/2 ~ d'2*4/2 ~ d'2*5/2 \divisioMinima
 b2 d'2*4/2 ~ d'2*3/2 ~ d'2*4/2 ~ d'2*3/2 ~ d'4 ~ d'2 ~ d'2 b2 ~ b4 \divisioMaxima
 r2 d'2*4/2 e'2*3/2 ~ e'2*3/2 d'2*5/2 ~ d'2 ~ d'2*3/2 ~ d'2*3/2 ~ d'2 b2 ~ b2*3/2 d'2*4/2 ~ d'2 ~ d'4 \divisioMaxima
-d2 d'2 ~ d'2*3/2 ~ d'2 b2*3/2 ~ b2*4/2 e'2 ~ e'2*3/2 ~ e'2 ~ \divisioMaior
+d'2 d'2 ~ d'2*3/2 ~ d'2 b2*3/2 ~ b2*4/2 e'2 ~ e'2*3/2 ~ e'2 ~ \divisioMaior
 e'4 ~ e'2 ~ e'2*3/2 d'2 ~ d'4 b2 ~ b2*3/2 ~ b4 \divisioMaior
 d'2*4/2 ~ d'2*3/2 ~ d'2 ~ d'2 ~ d'2*5/4 ~ d'2*3/2 ~ d'2*3/2 b2*4/2 d'4 \finalis
 }

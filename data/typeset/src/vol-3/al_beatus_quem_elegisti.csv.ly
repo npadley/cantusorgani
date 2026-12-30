@@ -100,7 +100,7 @@ g2*3/2 ~ g2*3/2 a4 \finalis
 }
 
 bassMusic = {
-d'2 b2*6/2 cis2 b4 ~ b2 b,2*3/2 cis2*3/2 d2*3/2 \divisioMinima
+d'2 b2*6/2 cis2 b4 b,2 b,2*3/2 cis2*3/2 d2*3/2 \divisioMinima
 fis2*4/2 g2*5/4 a2*4/2 b4 ~ \divisioMaior
 b2*3/2 a2*4/2 g2*4/2 \divisioMinima
 fis2*3/2 e2*4/2 ~ e2*3/2 ~ \divisioMinima

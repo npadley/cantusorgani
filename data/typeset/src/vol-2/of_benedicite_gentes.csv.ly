@@ -75,7 +75,7 @@ f'2 ~ f'2 g'2*4/2 d'4 ~ d'2 f'2 d'2 ~ d'2 ~ d'2*4/2 ~ d'2 ~ \divisioMaior
 d'2*3/2 ~ d'2 c'2*3/2 d'2*4/2 f'2*3/2 ~ f'2 d'2 ~ d'2*4/2 c'2 \divisioMaior
 g'4 ~ g'2 f'2*3/2 ~ f'2 ~ f'2 d'2*3/2 ~ \divisioMinima
 d'4 ~ d'2*4/2 ~ d'2*3/2 g'2 f'2*3/2 ~ f'4 ees'2*3/2 ~ ees'4 d'2*4/2 ~ d'2*3/2 ~ \divisioMaior
-d'4 c'2 d'2 ~ d'4 f'2*4/2 ~ f'2 ~ f'2 ees4 d'2*3/2 \divisioMinima
+d'4 c'2 d'2 ~ d'4 f'2*4/2 ~ f'2 ~ f'2 ees'4 d'2*3/2 \divisioMinima
 c'2 d'2*3/2 ~ d'2 c'2 ~ c'2*3/2 d'2 \divisioMaxima
 f'2 ~ f'2*3/2 ~ f'2*3/2 ~ f'4 ees'2*4/2 d'2*3/2 \divisioMaior
 c'2 d'4 ~ d'2*3/2 ~ d'2*3/2 ~ d'2*3/2 ~ d'2 ~ \divisioMinima

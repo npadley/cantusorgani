@@ -132,7 +132,7 @@ bassMusic = {
 ees4 ~ ees2*3/2 bes,4 ~ \divisioMinima
 bes,2*5/2 ~ bes,2*3/2 c2*4/2 ~ c2 f2*3/4 ~ f2*4/2 aes2*3/2 g2*3/2 ~ \divisioMaxima
 g2 f2*7/2 ~ f2*3/2 ees2*3/2 d2*3/2 c4 ~ c2*3/2 ~ c2 \divisioMinima
-aes2 g,2 ~ g,2*4/2 ~ g,2 ~ g,4 ~ \divisioMaxima
+aes,2 g,2 ~ g,2*4/2 ~ g,2 ~ g,4 ~ \divisioMaxima
 g,2 aes,2*3/2 ~ aes,2*4/2 g,2*3/2 ~ g,4 ~ \divisioMaior
 g,4 aes,2*3/2 bes,2*3/2 ~ bes,2*3/2 c2*4/2 ~ c2 \divisioMinima
 bes,2 aes,2 g,2*4/2 bes,2 ~ bes,4 \divisioMaxima

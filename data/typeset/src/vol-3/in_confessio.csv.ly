@@ -110,7 +110,7 @@ d2 ~ d2*3/2 ~ d2 ~ d2*3/2 ~ d2*3/2 ~ d2 g4 r2*10/2 \divisioMinima
 d'2 ~ d'2*3/2 c'2 bes2*3/2 \divisioMaxima
 d2 ~ d2 g2*4/2 ees2*3/2 ~ \divisioMinima
 ees4 c2 d2 ~ d2*3/2 \divisioMaxima
-f2*4/2 g2*4/2 ~ g2*3/2 ~ g2*3/2 g'2 g,4 \finalis
+f2*4/2 g2*4/2 ~ g2*3/2 ~ g2*3/2 g,2 g,4 \finalis
 }
 
 voiceLines = {

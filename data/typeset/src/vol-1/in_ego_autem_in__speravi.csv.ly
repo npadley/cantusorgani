@@ -104,7 +104,7 @@ f2 ~ f2 ~ f2 e2*3/2 a2*4/2 g2*3/2 f2*3/2 \finalis
 d'2*7/2 ~ d'2 ~ \divisioMinima
 d'2 ~ d'2 c'2*3/2 d'2 c'2 \divisioMaxima
 e2 ~ e2 f2*4/2 g2*3/2 a2 g2*3/2 f4 d'2*3/2 ~ d'2*4/2 c'2*3/2 \divisioMinima
-d2 c'2*4/2 bes2 c'2 \divisioMaxima
+d'2 c'2*4/2 bes2 c'2 \divisioMaxima
 a2*4/2 g2*4/2 f2*3/2 ~ \divisioMinima
 f4 g2*3/2 e2 ~ e2 ~ \divisioMaxima
 e2*4/2 f2*4/2 g2*3/2 a2 g2*3/2 f4 \finalis
@@ -114,7 +114,7 @@ bassMusic = {
 d4 ~ d2 ~ d2 ~ \divisioMinima
 d2 c2*5/2 bes,2*3/2 ~ bes,2*3/2 ~ bes,2 ~ bes,4 a,2*3/2 ~ a,2 ~ \divisioMaior
 a,4 ~ a,2 ~ a,2 \divisioMinima
-e2*4/2 ~ e4 d2 c,2*3/2 \divisioMinima
+e2*4/2 ~ e4 d2 c2*3/2 \divisioMinima
 c4 bes,2 ~ bes,2*5/2 a,2 ~ a,2*3/2 ~ a,2*3/2 ~ a,4 \divisioMaxima
 d4 ~ d2 ~ d2 c2 bes,2*3/2 a,4 ~ \divisioMinima
 a,2 g,2 a,2 ~ a,2*3/2 ~ a,2*4/2 d2*3/2 ~ d2*3/2 \finalis

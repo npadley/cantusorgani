@@ -122,7 +122,7 @@ a,2 g,2*3/2 ~ g,2 ~ g,2*3/2 ~ g,2 ~ g,2*3/2 \finalis
 bes,2 ~ bes,2 c2*3/2 d2*4/2 f2*4/2 g2 ~ g2 ~ g2*5/2 ~ g2 ~ \divisioMaior
 g4 d2*3/2 ~ d2 ~ d2 ~ d2 ~ d2*3/2 ~ d2*3/2 ~ d2*3/2 \divisioMaxima
 r2*3/2 g2*4/2 f2*4/2 ~ f2*3/4 c2 d2*3/2 ~ \divisioMaior
-d2 ~ d2*7/4 ees'2*4/2 c2*3/2 d2 ~ d2*4/2 ~ d4 ~ \divisioMinima
+d2 ~ d2*7/4 ees2*4/2 c2*3/2 d2 ~ d2*4/2 ~ d4 ~ \divisioMinima
 d2 c2 g,2*4/2 ~ g,2*3/2 \finalis
 }
 

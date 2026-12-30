@@ -109,7 +109,7 @@ g2 bes2 ~ bes2*4/2 ~ bes2*3/2 a2 bes2 ~ bes4 a4 \finalis
 bassMusic = {
 r2*3/2 g2*4/2 ~ g2 bes4 \divisioMinima
 r2*3/2 a2 g2*4/2 d2*3/2 ~ d2 ~ d2*4/2 f2 ~ f2 ~ f4 \divisioMaxima
-bes,2*4/2 bes2*3/2 c2*3/2 ees2*5/2 d2 \divisioMaior
+bes,2*4/2 bes,2*3/2 c2*3/2 ees2*5/2 d2 \divisioMaior
 c2*3/2 bes,2 c2 ~ c4 d2*3/2 ~ d2*3/2 ~ d2 g2*4/2 ~ g4 \divisioMaxima
 ees2*3/2 d2 c2*4/2 ees2*5/2 f2 \divisioMaior
 d2*3/2 ~ d2 ~ d2 ~ d2 c2*3/2 bes,2*3/2 ~ bes,2 f2 \finalis

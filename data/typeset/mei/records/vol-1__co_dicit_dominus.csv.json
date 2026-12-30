@@ -1,11 +1,11 @@
 {
-  "artifact_sha256": "586d7055eedfebc7a8c01dd5048df0aa25e5c212d0d0bd5b5c303decd252bdc5",
+  "artifact_sha256": "3338843c54bf4c16276a1f472196bf8a47036e4180fe8244d2f89056c0ceb4d2",
   "auto_review": {
     "criteria_failed": [],
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-12-25T00:00:24Z"
+    "timestamp": "2026-12-30T22:23:04Z"
   },
   "diagnostics": [],
   "inputs": {
@@ -17,15 +17,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "c6f489fe227734f428144b97d8dd46219e3ba518f6b2d6502cfac306cc97f3d4",
+    "source_sha256": "9e08683d1a39414a72f5b0e8607655807ba77b0a2533a02ca12881b3197eb198",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": "4e2392cef70f4cddcabd52ab5ce3f09f",
+  "render_hash": "9ef26f88a0ab48010c2e86671d12ef30",
   "review": {
     "accepted_differences": [],
-    "artifact_sha256": "586d7055eedfebc7a8c01dd5048df0aa25e5c212d0d0bd5b5c303decd252bdc5",
+    "artifact_sha256": "3338843c54bf4c16276a1f472196bf8a47036e4180fe8244d2f89056c0ceb4d2",
     "decision": "approve",
-    "inputs_digest": "de4286bf81c0359e0e8d57cf1bc870d4e59e2334fddd397c1b2e7b7d2979ac62",
+    "inputs_digest": "bdcb42aae52199e557093bacfed0e0a537af756ccd70930c7f862959b5fa394c",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -42,7 +42,7 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-12-25T00:00:24Z"
+    "timestamp": "2026-12-30T22:23:04Z"
   },
   "source_path": "data/typeset/src/vol-1/co_dicit_dominus.csv.ly",
   "state": "approved",
@@ -50,8 +50,8 @@
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "f978909d2468ef2f967b9fc19e62b8acd6168981749618dfc1060621af4a3c98",
-      "mei": "586d7055eedfebc7a8c01dd5048df0aa25e5c212d0d0bd5b5c303decd252bdc5",
+      "ir": "bf7344c243228de16b57616e0b3f665b5db0c5078160d69a5cd9c7e5eca70afc",
+      "mei": "3338843c54bf4c16276a1f472196bf8a47036e4180fe8244d2f89056c0ceb4d2",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },
     "schema_diagnostics": [],
