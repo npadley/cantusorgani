@@ -2,6 +2,69 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0515",
+      "target": "typeset:vol-5/pro-defunctis/agnus_pro_defunctis.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:missa-pro-defunctis-i/other:agnus",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
+      "id": "c-0514",
+      "target": "typeset:vol-5/pro-defunctis/sanctus_pro_defunctis.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:missa-pro-defunctis-i/other:sanctus",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
+      "id": "c-0513",
+      "target": "typeset:vol-5/pro-defunctis/kyrie_pro_defunctis.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:missa-pro-defunctis-i/other:kyrie",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
+      "id": "c-0512",
+      "target": "typeset:vol-3/tr_contristatus_sum.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:s-joannis-leonardi-confessoris/tract",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
+      "id": "c-0511",
+      "target": "typeset:vol-3/of_venite_filii.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:s-pii-x-papae-et-confessoris/offertory",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
+      "id": "c-0510",
+      "target": "typeset:vol-1/an_cum_angelis.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p302/other:2",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
+      "id": "c-0509",
+      "target": "typeset:vol-1/tr_domine_deus.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:sanctissimi-nominis-jesu/tract",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
       "id": "c-0508",
       "target": "sections:ss-cyriaci-largi-et-smaragdi-martyrum",
       "field": "sections",
@@ -230,6 +293,12 @@
           "chant": 766
         },
         {
+          "kind": "other",
+          "key": "kyrie",
+          "ref": "noh5/0210/002",
+          "chant": "none"
+        },
+        {
           "kind": "gradual",
           "label": "Grad. II",
           "title": "Requiem",
@@ -257,13 +326,25 @@
           "chant": 1199
         },
         {
+          "kind": "other",
+          "key": "sanctus",
+          "ref": "noh5/0222/000",
+          "chant": "none"
+        },
+        {
+          "kind": "other",
+          "key": "agnus",
+          "ref": "noh5/0222/004",
+          "chant": "none"
+        },
+        {
           "kind": "communion",
           "title": "Lux aeterna",
           "ref": "noh5/0223/002",
           "chant": 241
         }
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-30",
       "by": "editor"
     },
     {
