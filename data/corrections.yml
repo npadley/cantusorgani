@@ -8250,3 +8250,27 @@
   source: editor
   date: '2026-12-30'
   note: the Requiem Mass's Agnus Dei, NOH V, pp. 176-177
+- id: c-0516
+  target: piece:cantus-ad-libitum-kyrie-iii
+  field: system_range
+  was:
+  - noh5/0173/002
+  - noh5/0173/005
+  value:
+  - noh5/0173/002
+  - noh5/0174/002
+  source: editor
+  date: '2026-12-30'
+  note: the last three Kyries are printed at the top of NOH V, p. 128
+- id: c-0517
+  target: piece:cantus-ad-libitum-kyrie-xi
+  field: system_range
+  was:
+  - noh5/0184/000
+  - noh5/0184/005
+  value:
+  - noh5/0184/000
+  - noh5/0185/001
+  source: editor
+  date: '2026-12-30'
+  note: the last Kyrie ends at the top of NOH V, p. 139

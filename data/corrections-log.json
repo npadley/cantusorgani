@@ -2,6 +2,36 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0517",
+      "target": "piece:cantus-ad-libitum-kyrie-xi",
+      "field": "system_range",
+      "was": [
+        "noh5/0184/000",
+        "noh5/0184/005"
+      ],
+      "value": [
+        "noh5/0184/000",
+        "noh5/0185/001"
+      ],
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
+      "id": "c-0516",
+      "target": "piece:cantus-ad-libitum-kyrie-iii",
+      "field": "system_range",
+      "was": [
+        "noh5/0173/002",
+        "noh5/0173/005"
+      ],
+      "value": [
+        "noh5/0173/002",
+        "noh5/0174/002"
+      ],
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
       "id": "c-0515",
       "target": "typeset:vol-5/pro-defunctis/agnus_pro_defunctis.ly",
       "field": "match",
