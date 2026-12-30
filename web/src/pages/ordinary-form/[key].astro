@@ -84,7 +84,7 @@ const sources = [...new Map(parts.flatMap(part => part.lender ? [[part.lender.pi
     <h2 class="ui">Ordinary</h2>
     <div class="ordinary-choice ui no-print" data-pagefind-ignore data-of-mass-choice>
       <label for="of-mass" data-of-mass-label>Mass setting</label>
-      <select id="of-mass" data-of-mass>
+      <select id="of-mass" data-of-mass autocomplete="off">
         {masses.map(mass => <option value={mass.label} selected={mass.label === suggestion} lang="la">Missa {mass.label}{mass.incipit ? ` — ${mass.incipit}` : ""}{mass.label === suggestion ? " (suggested)" : ""}</option>)}
       </select>
       <p class="small muted">The Kyriale heading suggests a setting. Every Mass is available.</p>

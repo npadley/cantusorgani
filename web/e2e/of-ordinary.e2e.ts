@@ -1,4 +1,5 @@
-import { expect, test } from "@playwright/test";
+import { readFile } from "node:fs/promises";
+import { expect, test, type Page } from "@playwright/test";
 import { PDFDocument } from "pdf-lib";
 import { pageTexts } from "../scripts/verify-export-pdf";
 
@@ -89,4 +90,81 @@ test("Quick export contains the selected Mass after the Proper", async ({ page }
     expect(index, label).toBeGreaterThanOrEqual(offset);
     offset = index + label.length;
   }
+});
+
+test.describe("on a slow connection", () => {
+  /** Holds the scripts that match until release() is called; held() counts the ones that have asked. */
+  async function holdScripts(page: Page, scripts: RegExp): Promise<{ release: () => void; held: () => number }> {
+    let release = (): void => undefined;
+    let held = 0;
+    const open = new Promise<void>(resolve => { release = resolve; });
+    await page.route(scripts, async route => {
+      held += 1;
+      await open;
+      await route.continue();
+    });
+    return { release, held: () => held };
+  }
+  const ALL_SCRIPTS = /\/_astro\/[^/]+\.js$/;
+  const CALENDAR_CODE = /\/_astro\/(liturgy|ordinaryForm|ordinaryFormSettings)\.[^/]+\.js$/;
+  const massBoxes = (page: Page, mass: string) =>
+    page.locator(`input[name="export-part"][data-ordinary-option="${mass}"]`);
+  // Lent's suggestion on an Easter page, so the date changes the Mass when its code arrives.
+  const DATED = "/ordinary-form/easter/?cycle=A&date=2026-03-01";
+
+  test("keeps a Mass chosen before the page's code has loaded", async ({ page }) => {
+    const { release, held } = await holdScripts(page, ALL_SCRIPTS);
+    await page.goto("/ordinary-form/easter/?cycle=A&season=easter", { waitUntil: "commit" });
+    const select = page.getByLabel("Mass setting", { exact: true });
+    await select.selectOption("IX");
+    expect(held()).toBeGreaterThan(0);
+    release();
+    await page.waitForLoadState("networkidle");
+    await expect(select).toHaveValue("IX");
+    await expect(page.locator('section.ordinary[data-ordinary-option="IX"]')).toBeVisible();
+    await expect(page).toHaveURL(/mass=IX/);
+    await expect(massBoxes(page, "IX").and(page.locator(":checked:not(:disabled)"))).toHaveCount(await massBoxes(page, "IX").count());
+  });
+
+  for (const address of ["/ordinary-form/easter/?cycle=A&season=easter", DATED]) {
+    test(`leaves an unticked Mass part out of the page and the PDF: ${address}`, async ({ page }) => {
+      const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aRZkAAAAASUVORK5CYII=", "base64");
+      await page.context().route(/\.(png|webp)(\?.*)?$/, route => route.fulfill({
+        contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: png,
+      }));
+      await page.context().route(/\/typeset\/.*\.pdf(\?.*)?$/, route => route.abort());
+      const { release, held } = await holdScripts(page, CALENDAR_CODE);
+      await page.goto(address);
+      if (address === DATED) await expect.poll(held).toBeGreaterThan(0);
+      const inline = page.locator("section.ordinary:not([hidden]) [data-inline-part]");
+      const count = await inline.count();
+      expect(await inline.and(page.locator(":checked")).count()).toBe(count);
+      const id = await inline.first().getAttribute("data-inline-part");
+      await inline.first().uncheck();
+      release();
+      await page.waitForLoadState("networkidle");
+      await expect(page.locator("section.ordinary:not([hidden])")).toHaveAttribute("data-ordinary-option", "I");
+      await expect(inline.first()).not.toBeChecked();
+      await expect(inline.and(page.locator(":checked"))).toHaveCount(count - 1);
+
+      const left = await page.locator(`input[name="export-part"][value="${id}"]`).getAttribute("data-label");
+      const kept = await massBoxes(page, "I").and(page.locator(":checked")).first().getAttribute("data-label");
+      const [download] = await Promise.all([page.waitForEvent("download"), page.locator("#export-btn").click()]);
+      const text = (await pageTexts(new Uint8Array(await readFile(await download.path())))).flat().join(" ").replace(/\s+/g, " ");
+      expect(text).toContain(kept!);
+      expect(text).not.toContain(left!);
+    });
+  }
+
+  test("still follows the date's suggestion when the reader has changed nothing", async ({ page }) => {
+    const { release, held } = await holdScripts(page, CALENDAR_CODE);
+    await page.goto(DATED);
+    await expect.poll(held).toBeGreaterThan(0);
+    release();
+    await expect(page.getByLabel("Mass setting", { exact: true })).toHaveValue("XVII");
+    await expect(massBoxes(page, "XVII").and(page.locator(":checked:not(:disabled)"))).toHaveCount(await massBoxes(page, "XVII").count());
+    await expect(massBoxes(page, "I").and(page.locator(":not(:disabled)"))).toHaveCount(0);
+    await expect(page.locator("#of-mass-export option", { hasText: "(suggested)" })).toHaveAttribute("value", "XVII");
+    await expect(page).not.toHaveURL(/mass=/);
+  });
 });

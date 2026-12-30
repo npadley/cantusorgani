@@ -301,7 +301,9 @@ ss-martyrum-machab-orum-2:
   borrowed_ref: noh4/0085/000, chant: none}
 s-joachim-confessoris-patris-b-mari-virginis:
 - {kind: alleluia, label: I., title: O Joachim sancte, ref: noh3/0357/002, chant: none}
-- {kind: gradual, title: Dispersit, ref: noh3/0358/003, chant: 1212}
+- {kind: alleluia, variant: paschal, label: II., title: Potens in terra, ref: noh3/0358/003, chant: 503}
+- {kind: gradual, title: Dispersit, borrowed_volume: noh3, borrowed_page: 310, borrowed_from: vigilia-s-laurentii-martyris,
+  borrowed_ref: noh3/0343/004, chant: 1212}
 - {kind: introit, borrowed_volume: noh3, borrowed_page: 309, borrowed_from: vigilia-s-laurentii-martyris, borrowed_ref: noh3/0342/001,
   chant: 544}
 - {kind: tract, borrowed_volume: noh4, borrowed_page: 7, borrowed_from: commune-unius-martyris-pontificis, borrowed_ref: noh4/0038/003,
@@ -427,6 +429,7 @@ s-augustini-episcopi-et-confessoris-et-ecclesi-doctoris:
 - {kind: communion, borrowed_volume: noh4, borrowed_page: 65, borrowed_from: commune-confessoris-pontificis, borrowed_ref: noh4/0096/002,
   chant: none}
 in-vigilia-omnium-sanctorum:
+- {kind: introit, label: Intr. VII, title: Judicant sancti, ref: noh3/0460/002, chant: 1213}
 - {kind: gradual, borrowed_volume: noh3, borrowed_page: 212, borrowed_from: ss-viti-modesti-atque-crescenti-martyrum,
   borrowed_ref: noh3/0245/001, chant: none}
 - {kind: offertory, borrowed_volume: noh4, borrowed_page: 53, borrowed_from: commune-plurimorum-martyrum-alia-missa,
@@ -622,6 +625,7 @@ s-joannis-chrysostomi-episcopi-confessoris-ecclesi-doctoris:
 - {kind: communion, borrowed_volume: noh4, borrowed_page: 65, borrowed_from: commune-confessoris-pontificis, borrowed_ref: noh4/0096/002,
   chant: none}
 in-octava-s-laurentii-martyris:
+- {kind: introit, label: Intr. VII, title: Probasti, ref: noh3/0359/003, chant: 15893}
 - {kind: gradual, borrowed_volume: noh4, borrowed_page: 12, borrowed_from: commune-unius-martyris-pontificis-alia-missa,
   borrowed_ref: noh4/0043/003, chant: none}
 - {kind: alleluia, borrowed_volume: noh3, borrowed_page: 316, borrowed_from: s-laurentii-martyris, borrowed_ref: noh3/0349/003,
@@ -716,6 +720,7 @@ in-purificatione-beat-mari-virginis:
 - {kind: other, n: 1, label: 2. februarii. _, title: Lumen ad revelationem, ref: noh3/0094/004, chant: 1846}
 - {kind: other, n: 2, label: Ant., title: Exsurge Domine adjuva, ref: noh3/0096/000, chant: 30}
 - {kind: other, n: 3, label: Ant., ref: noh3/0097/000, chant: 1311}
+- {kind: other, key: responsum-accepit, label: Alia Ant., title: Responsum accepit, ref: noh3/0098/003, chant: none}
 - {kind: other, n: 4, label: Resp., title: Obtulerunt, ref: noh3/0099/005, chant: 513}
 - {kind: introit, label: Intr., title: Suscepimus, ref: noh3/0101/002, chant: 1254}
 - {kind: gradual, label: Grad., title: Suscepimus Deus, ref: noh3/0102/004, chant: 50}
@@ -767,7 +772,10 @@ s-justini-martyris:
 - {kind: communion, label: Comm. I, title: Reposita est, ref: noh3/0183/004, chant: 400}
 s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris:
 - {kind: alleluia, title: Qui docti fuerint fulgebunt, ref: noh3/0211/000, chant: 1189}
-- {kind: alleluia, variant: paschal, title: Qui ad justitiam, ref: noh3/0216/000, chant: 231}
+- {kind: alleluia, variant: paschal, label: VII., title: Qui ad justitiam, ref: noh3/0212/002, chant: 231}
+- {kind: tract, label: Tract. II, title: Bonum est confiteri, ref: noh3/0213/002, chant: 1063}
+- {kind: offertory, label: Offert. III, title: Mihi autem adhaerere, ref: noh3/0215/000, chant: 102}
+- {kind: communion, label: Comm. I, title: Vos estis lux, ref: noh3/0216/001, chant: 559}
 - {kind: gradual, borrowed_volume: noh4, borrowed_page: 62, borrowed_from: commune-confessoris-pontificis, borrowed_ref: noh4/0093/000,
   chant: 235}
 - {kind: introit, title: In medio, borrowed_volume: noh4, borrowed_page: 71, borrowed_from: commune-doctorum, borrowed_ref: noh4/0102/000,
@@ -837,11 +845,13 @@ ss-septem-fratrum-martyrum-ac-rufin-et-secund-virginum-et-martyr:
   chant: 957}
 - {kind: alleluia, title: Haec est vera, borrowed_volume: noh3, borrowed_page: 176, borrowed_from: ss-nerei-achillei-et-domitill-virginis-atque-pancratii-martyrum,
   borrowed_ref: noh3/0209/005, chant: none}
+# The book prints the Introit here and sends the Alleluia to p. 25; Cognovi (IV, p. 121)
+# is only for votive Masses.
 s-ann-matris-b-m-v:
-- {kind: alleluia, title: Diffusa est, ref: noh3/0314/000, chant: 1076}
+- {kind: introit, label: Intr. I, title: Gaudeamus, ref: noh3/0314/000, chant: 950}
 - {kind: communion, label: Comm. VI, title: Diffusa, ref: noh3/0316/000, chant: 900}
-- {kind: introit, borrowed_volume: noh4, borrowed_page: 121, borrowed_from: commune-non-virginum-pro-nec-virgine-nec-martyre,
-  borrowed_ref: noh4/0152/003, chant: 950}
+- {kind: alleluia, title: Diffusa est, borrowed_volume: noh3, borrowed_page: 25, borrowed_from: s-luci-virginis-et-martyris,
+  borrowed_ref: noh3/0058/002, chant: 1076}
 - {kind: gradual, borrowed_volume: noh4, borrowed_page: 91, borrowed_from: commune-virginum-pro-virgine-et-martyre,
   borrowed_ref: noh4/0122/001, chant: 394}
 - {kind: tract, borrowed_volume: noh4, borrowed_page: 93, borrowed_from: commune-virginum-pro-virgine-et-martyre,
@@ -990,3 +1000,11 @@ in-vigilia-immaculatae-conceptionis-b-m-v:
 - {kind: gradual, label: Grad. I, title: Sapientia aedificavit, ref: noh3/0047/004, chant: none}
 - {kind: offertory, label: Offert. III, title: Ego dilecto meo, ref: noh3/0049/000, chant: none}
 - {kind: communion, label: Comm. VIII, title: Quae est ista, ref: noh3/0049/003, chant: none}
+s-irenaei-episcopi-et-martyris:
+- {kind: introit, label: Intr. VIII, title: Lex veritatis, ref: noh3/0262/000, chant: 1093}
+- {kind: gradual, title: Propter fratres meos, ref: noh3/0263/002, chant: 672}
+- {kind: alleluia, title: In multitudine, ref: noh3/0264/003, chant: 1015}
+- {kind: tract, label: Tract., title: Apud Dominum gressus, ref: noh3/0265/004, chant: 110}
+- {kind: alleluia, variant: paschal, label: IV., title: Custodi innocentiam, ref: noh3/0267/000, chant: 262}
+- {kind: offertory, label: Offert. IV, title: Doctrinam, ref: noh3/0267/005, chant: 1300}
+- {kind: communion, title: Videte quoniam, ref: noh3/0268/003, chant: 703}

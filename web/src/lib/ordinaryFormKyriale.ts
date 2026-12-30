@@ -36,18 +36,22 @@ export async function mountOfKyriale(root: HTMLElement): Promise<void> {
   const bar = layout.querySelector<HTMLElement>(".export");
   if (!select || !bar) return;
   const params = new URLSearchParams(location.search);
-  const { ofDay } = await import("./ordinaryForm");
-  const { parseIso, weekday } = await import("./liturgy");
-  const { readOfSettings } = await import("./ordinaryFormSettings");
-  const date = parseIso(params.get("date") ?? "");
-  const season = date ? ofDay(date, readOfSettings(params)).season : root.dataset["ofSeason"] as OfSeason;
-  const suggestion = ofKyrialeSuggestion(season, root.dataset["ofRank"] ?? "weekday",
-    date ? weekday(date) : Number(root.dataset["ofWeekday"]), root.dataset["ofMarian"] === "true");
-  for (const option of select.options) {
-    option.textContent = (option.textContent ?? "").replace(" (suggested)", "") + (option.value === suggestion ? " (suggested)" : "");
+  const isMarian = root.dataset["ofMarian"] === "true";
+  const rank = root.dataset["ofRank"] ?? "weekday";
+  const offered = (label: string | null): label is string => [...select.options].some(option => option.value === label);
+  function markSuggested(suggestion: string): void {
+    document.querySelectorAll<HTMLSelectElement>("[data-of-mass]").forEach(choice => {
+      for (const option of choice.options) {
+        option.textContent = (option.textContent ?? "").replace(" (suggested)", "") + (option.value === suggestion ? " (suggested)" : "");
+      }
+    });
   }
+  const suggestion = ofKyrialeSuggestion(root.dataset["ofSeason"] as OfSeason, rank, Number(root.dataset["ofWeekday"]), isMarian);
   const requested = params.get("mass");
-  select.value = [...select.options].some(option => option.value === requested) ? requested! : suggestion;
+  // A Mass picked before this script ran is the reader's choice, and wins over the address.
+  const built = [...select.options].find(option => option.defaultSelected)?.value;
+  const picked = built !== undefined && select.value !== built;
+  if (!picked) select.value = offered(requested) ? requested : suggestion;
   function choose(label: string, replace: boolean): void {
     layout.querySelectorAll<HTMLElement>("[data-ordinary-option]").forEach(node => {
       const active = node.dataset["ordinaryOption"] === label;
@@ -91,5 +95,22 @@ export async function mountOfKyriale(root: HTMLElement): Promise<void> {
     // After the parts, so the part rows keep their place in the rail.
     list.append(copy);
   }
-  choose(select.value, false);
+  markSuggested(suggestion);
+  choose(select.value, picked);
+
+  // The date can change the suggestion, but its calendar code is large: the page is ready to use before it arrives.
+  const dated = params.get("date");
+  if (!dated) return;
+  const initial = select.value;
+  const [{ ofDay }, { parseIso, weekday }, { readOfSettings }] = await Promise.all([
+    import("./ordinaryForm"), import("./liturgy"), import("./ordinaryFormSettings"),
+  ]);
+  const date = parseIso(dated);
+  if (!date) return;
+  const datedSuggestion = ofKyrialeSuggestion(ofDay(date, readOfSettings(params)).season, rank, weekday(date), isMarian);
+  markSuggested(datedSuggestion);
+  // Keep a Mass the reader chose (it is in the address by now), and any Mass part they have unticked.
+  const untouched = !offered(new URLSearchParams(location.search).get("mass"))
+    && [...bar.querySelectorAll<HTMLInputElement>('input[name="export-part"][data-ordinary-option]:not(:disabled)')].every(box => box.checked);
+  if (untouched && datedSuggestion !== initial) choose(datedSuggestion, false);
 }
