@@ -53,7 +53,7 @@ const printedAs = (t: { label: string; printed?: string | null; title?: string |
 const partName = (seg: Segment): string => {
   const head = Math.max(-1, ...[...startsAt.keys()].filter((i) => i <= seg.start));
   const name = (startsAt.get(head) ?? []).at(-1)?.label ?? piece.title;
-  return seg.place ? `${name}, ${seg.place}` : name;
+  return seg.place ? `${name} (${seg.place})` : name;
 };
 ---
 

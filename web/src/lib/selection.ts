@@ -170,7 +170,7 @@ export function quickRequest(sel: Selection, paper: Paper): {
         const pdf = run[paper];
         if (runs.length > 1 && run.label && at !== start) headings.push({ index: at, label: run.label });
         if (pdf && run.sourceKey && run.representation === "typeset") {
-          typeset.push({ index: at, count: run.count, pdf, label: run.place ? `${label}, ${run.place}` : run.label ?? label });
+          typeset.push({ index: at, count: run.count, pdf, label: run.place ? `${label} (${run.place})` : run.label ?? label });
         }
         at += run.count;
       }

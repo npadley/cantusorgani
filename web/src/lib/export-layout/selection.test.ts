@@ -27,10 +27,10 @@ describe("snapshotSelection", () => {
     const both: ConversionLookup = (_target, hash) => ({ ...conversion, sourceRevision: hash });
     const seg = segment({ stems: ["a", "b", "c"], runs: [run({ place: "1 of 2" }), run({ place: "2 of 2", hash: other, count: 2 })] });
     const parts = snapshotSelection(input(seg), both);
-    expect(parts.map((p) => p.label)).toEqual(["Intr, 1 of 2", "Intr, 2 of 2"]);
+    expect(parts.map((p) => p.label)).toEqual(["Intr (1 of 2)", "Intr (2 of 2)"]);
     expect(parts.map((p) => (p.kind === "mei" ? p.breaksKey : "?"))).toEqual([undefined, `t/ok@${other}`]);
     expect(snapshotSelection(input(seg), () => null).map((p) => [p.kind, p.label]))
-      .toEqual([["fixed", "Intr, 1 of 2"], ["fixed", "Intr, 2 of 2"]]);
+      .toEqual([["fixed", "Intr (1 of 2)"], ["fixed", "Intr (2 of 2)"]]);
   });
 
   it("should keep mei, scan and fixed parts in order", () => {

@@ -164,7 +164,7 @@ describe("a part that several transcriptions share", () => {
 
   it("should name each in the quick export, and add no heading for the second", () => {
     const quick = quickRequest(sel, "letter");
-    expect(quick.typeset.map((t) => [t.index, t.count, t.label])).toEqual([[0, 1, "Alleluia, 1 of 2"], [1, 2, "Alleluia, 2 of 2"]]);
+    expect(quick.typeset.map((t) => [t.index, t.count, t.label])).toEqual([[0, 1, "Alleluia (1 of 2)"], [1, 2, "Alleluia (2 of 2)"]]);
     expect(quick.headings).toEqual([]);
   });
 

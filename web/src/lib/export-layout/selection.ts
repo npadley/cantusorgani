@@ -28,7 +28,7 @@ export function snapshotSelection(input: SelectionInput, lookup: ConversionLooku
     const heading: PartHeading = { label: seg.label, rubric: seg.rubric, rubricTranslation: seg.rubricTranslation, credit: seg.credit };
     const base = (runIndex: number, count: number, sourceRevision: string) =>
       ({ id: `${seg.segmentId}:${runIndex}`, label: seg.label, heading, sourceSystemCount: count, sourceRevision, chants: [] });
-    const named = (run: { readonly place?: string }) => (run.place ? { label: `${seg.label}, ${run.place}` } : {});
+    const named = (run: { readonly place?: string }) => (run.place ? { label: `${seg.label} (${run.place})` } : {});
     const scan = (runIndex: number, stems: readonly string[], count: number, available: boolean): ScanExportPart =>
       ({ ...base(runIndex, count, stems[0] ?? ""), kind: "scan", stems, customizableAvailable: available });
 
