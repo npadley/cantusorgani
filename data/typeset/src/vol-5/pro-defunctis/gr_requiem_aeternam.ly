@@ -18,7 +18,7 @@ chantText = \lyricmode {
  _ _
  na e -- rit ju -- _ _ _ _ _ _ _ _ stus: ab au -- di -- ti -- ó -- ne ma -- _ _ _ la _ _ _ \set stanza = "*"
  non _
- ti -- mé -- _ bit. _ _ _ 
+ ti -- mé -- _ bit. _ _ 
 }
 
 chantMusic = {
@@ -46,7 +46,7 @@ a'4( fis'4) a'4( b'4) b'4( a'4) b'4( cis''4 b'4 a'4)
 \divisioMinima \forceBreak
 cis''4( a'4) cis''4( d''4 b'4 gis'4) a'4( fis'4 e'4) fis'4( \quil gis'4 a'4 b'4.) a'4( b'4 cis''4) 
 \divisioMinima
-b'4( cis''4 b'4 cis''4 a'4 fis'4)( \quil gis'4 a'4 fis'4) 
+b'4( cis''4 b'4 cis''4 a'4 fis'4) ( \quil gis'4 a'4 fis'4) 
 \finalis \forceBreak
 fis'4 
 a'4 a'4( b'4) b'4 b'4 
@@ -58,7 +58,7 @@ a'4( cis''4 d''4 b'4 gis'4) a'4( fis'4 e'4.) fis'4( gis'4 fis'4 e'4 fis'4)
 \divisioMinima
 b'4( \quil cis''4 d''4 cis''4) d''4( cis''4 b'4 cis''4) cis''4( b'4) 
 \divisioMaxima
-b'4( \quil cis''4 d''4 cis''4 b'4)( \quil cis''4 d''4 cis''4 b'4) \forceBreak
+b'4( \quil cis''4 d''4 cis''4 b'4) ( \quil cis''4 d''4 cis''4 b'4) \forceBreak
 b'4( cis''4) 
 cis''4( a'4) cis''4( b'4 a'4)~ a'4( fis'4) a'4( a'4 fis'4) a'4. a'4( a'4) a'4( fis'4) 
 \divisioMinima
@@ -74,7 +74,7 @@ fis'4( a'4)~ a'4( fis'4) a'4( a'4 gis'4 fis'4) a'4( e'4)~ e'4( d'4)
 d'4( e'4 fis'4) a'4( gis'4 fis'4 gis'4) 
 e'4( fis'4) a'4( fis'4) a'4( b'4) b'4( cis''4 a'4 gis'4) a'4( b'4) 
 \divisioMinima \forceBreak
-e'4( fis'4 a'4)~ a'4( cis''4 b'4 a'4 gis'4)( fis'4 \quil gis'4 a'4 fis'4) 
+e'4( fis'4 a'4)~ a'4( cis''4 b'4 a'4 gis'4) ( fis'4 \quil gis'4 a'4 fis'4) 
 \finalis
 }
 

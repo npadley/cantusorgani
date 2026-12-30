@@ -25,7 +25,7 @@ Ký -- ri -- e e -- _ lé -- i -- son.
 Ký -- ri -- e e -- _ lé -- i -- son. 
 Ký -- ri -- e _ _ _ 
 \set stanza = " * " _ _ _ _ 
-\set stanza = " ** "  e -- lé -- i -- son. }
+_ _ \set stanza = " ** " e -- lé -- i -- son. }
 
 chantMusic = {
 \tieDown   d'4 d'4 ( c'4) d'4 ( f'4 e'4 c'4)  e'4 ( d'4) f'4 ( f'4 d'4) c'4 d'4 d'4 \finalis

@@ -40,7 +40,7 @@ Con -- fí -- te -- or u -- num ba -- ptís -- ma in re -- mis -- si -- ó -- ne
 Et ex -- spe -- cto re -- sur -- re -- cti -- o -- nem mor -- tu -- o -- rum. 
 Et vi -- tam ven -- tú -- ri sǽ -- cu -- li. 
 \set stanza = " ** "  
-A -- men. _ _ }
+A -- men. }
 
 chantMusic = {
 \tieDown   a'4 ( g'4) fis'4 g'4 ( a'4) a'4 ( g'4) fis'4 ( e'4)  e'4 ( b'4 c''4) b'4 \finalis
@@ -109,7 +109,7 @@ chantMusic = {
  e'4 fis'4 ( g'4) a'4 ( g'4) fis'4 g'4 e'4 fis'4 g'4 a'4 ( g'4) fis'4 ( e'4) e'4 ( b'4) b'4 a'4 ( b'4 a'4 g'4) fis'4 ( g'4 fis'4 e'4) \finalis
  \forceBreak
  fis'4 ( g'4) a'4 ( g'4) fis'4 g'4 a'4 fis'4 g'4 fis'4 e'4 \divisioMinima
- e'4 ( b'4) b'4 ( a'4) ~ a'4 ( g'4)( \quil a' b'4 a'4) ~ a'4 ( g'4 fis'4) \finalis
+ e'4 ( b'4) b'4 ( a'4) ~ a'4 ( g'4) ( \quil a' b'4 a'4) ~ a'4 ( g'4 fis'4) \finalis
 
 }
 

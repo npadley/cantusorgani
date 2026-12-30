@@ -19,9 +19,9 @@ Ký -- ri -- e _
 \set stanza = " * " _ _ _ e -- lé -- i -- son. 
 Ký -- ri -- e _ _ e -- lé -- i -- son. 
 Ký -- ri -- e _ _ _ _ e -- lé -- i -- son. 
-Chri -- ste _ _ e -- _ lé -- i -- son. 
+Chri -- ste _ _ _ e -- _ lé -- i -- son. 
 Chri -- ste _ _ _ e -- lé -- i -- son. 
-Chri -- ste _ _ e -- _ lé -- i -- son. 
+Chri -- ste _ _ _ e -- _ lé -- i -- son. 
 Ký -- _ ri -- e _ _ _ _ _ _ _ _ _ _ _ _ e -- lé -- i -- son. 
 Ký -- ri -- e _ _ e -- lé -- i -- son. 
 Ký -- _ ri -- e _ _ 
@@ -45,7 +45,7 @@ chantMusic = {
  e'4 ( d'4) e'4 ( d'4 b4) d'4 ( e'4 e'4) \forceBreak
  d'4 ( g'4.) fis'4 ( a'4 g'4 fis'4) \divisioMinima
  e'4 ( fis'4 d'4 b4) d'4 ( d'4) e'4 e'4 \finalis
- b'4 ( cis''4 b'4) b'4 ( a'4 e''4 e''4) ~ e''4 ( b'4.) cis''4 ( d''4 b'4) cis''4 ( a'4 b'4) \divisioMinima
+ b'4 ( cis''4 b'4) b'4 ( a'4 e''4 e''4) e''4 ( b'4.) cis''4 ( d''4 b'4) cis''4 ( a'4 b'4) \divisioMinima
  \forceBreak
  a'4 ( d''4 cis''4 a'4) b'4 ( b'4 a'4 g'4 fis'4 e'4 e'4) d'4 e'4 e'4 \finalis
   e'4 ( d'4) g'4 ( a'4 b'4 c''4) b'4 b'4. a'4 ( b'4 g'4 e'4) d'4 ( e'4 e'4) \divisioMinima

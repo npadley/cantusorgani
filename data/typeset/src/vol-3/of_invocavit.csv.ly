@@ -56,7 +56,7 @@ chantMusic = {
 
 altoMusic = {
 r2 d'2*3/2 ~ d'4 ~ \divisioMinima
-d'4 ~ d'4 ~ d'2*5/2 c'2*5/2 ~ c'2 ~ \divisioMaior
+d'4 ~ d'2 ~ d'2*4/2 c'2*5/2 ~ c'2 ~ \divisioMaior
 c'2 ~ c'2 ~ c'2 ~ c'2*5/2 ~ c'2 e'2*5/4 d'2*4/2 ~ d'2 \divisioMinima
 c'2*3/2 ~ c'2 f'2*3/2 d'2*4/2 \divisioMaxima
 r4 c'2 ~ c'2*3/2 ~ c'2*4/2 d'2 ~ d'2*3/2 c'4 ~ \divisioMaior
@@ -66,8 +66,8 @@ e'2 d'2 e'2*3/4 d'2*3/2 g'2 f'2 c'2*4/2 ~ c'4 \finalis
 
 tenorMusic = {
 r2*6/2 \divisioMinima
-f4 e4 f2*5/2 ~ f2*5/2 e2 \divisioMaior
-f2 e2 ~ e2 ~ e2*5/2 ~ e2 g2*5/4 ~ g2*4/2 d2 \divisioMinima
+f4 e2 f2*4/2 ~ f2*5/2 e2 \divisioMaior
+f2 e2 ~ e2 ~ e2*5/2 g2 ~ g2*5/4 ~ g2*4/2 d2 \divisioMinima
 e2*3/2 f2 ~ f2*3/2 g2*4/2 \divisioMaxima
 r4 e2 ~ e2*3/2 ~ e2*4/2 g2 d2*3/2 e4 \divisioMaior
 d2*4/2 e2*7/4 ~ e2 ~ e2*4/2 ~ e4 \divisioMinima
@@ -76,7 +76,7 @@ g2 ~ g2 ~ g2*3/4 ~ g2*3/2 ~ g2 a2 c'2*4/2 a4 \finalis
 
 bassMusic = {
 r2*6/2 \divisioMinima
-d4 ~ d4 ~ d2*5/2 a,2*5/2 ~ a,2 ~ \divisioMaior
+d4 ~ d2 ~ d2*4/2 a,2*5/2 ~ a,2 ~ \divisioMaior
 a,2 c2 b,2 a,2*5/2 ~ a,2 ~ a,2*5/4 b,2*4/2 ~ b,2 \divisioMinima
 c2*3/2 d2 ~ d2*3/2 bes,2*4/2 \divisioMaxima
 r4 c2 b,2*3/2 a,2*4/2 b,2 ~ b,2*3/2 c4 ~ \divisioMaior
