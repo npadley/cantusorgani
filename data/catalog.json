@@ -22586,6 +22586,36 @@
       "movements": [],
       "sections": [
         {
+          "kind": "introit",
+          "variant": "",
+          "label": "Intr. IV",
+          "title": "Exaudivit",
+          "gregobase_id": 939,
+          "system": 0,
+          "ref": "noh2/0093/000",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "offertory",
+          "variant": "",
+          "label": "Offert. VI",
+          "title": "Confitebor Domino",
+          "gregobase_id": 584,
+          "system": 9,
+          "ref": "noh2/0095/000",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "communion",
+          "variant": "",
+          "label": "Comm. I",
+          "title": "Petite",
+          "gregobase_id": 364,
+          "system": 16,
+          "ref": "noh2/0096/001",
+          "placed": "reviewed"
+        },
+        {
           "kind": "gradual",
           "variant": "",
           "gregobase_id": null,
@@ -25424,6 +25454,36 @@
       "movements": [],
       "sections": [
         {
+          "kind": "introit",
+          "variant": "",
+          "label": "Intr. V",
+          "title": "Domine in tua misericordia",
+          "gregobase_id": 146,
+          "system": 0,
+          "ref": "noh2/0142/004",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "gradual",
+          "variant": "",
+          "label": "Grad. V",
+          "title": "Ego dixi",
+          "gregobase_id": 399,
+          "system": 8,
+          "ref": "noh2/0144/000",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "",
+          "label": "II.",
+          "title": "Verba mea",
+          "gregobase_id": 103,
+          "system": 18,
+          "ref": "noh2/0146/000",
+          "placed": "reviewed"
+        },
+        {
           "kind": "offertory",
           "variant": "",
           "gregobase_id": null,
@@ -26726,6 +26786,16 @@
           "placed": "reviewed"
         },
         {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "VIII.",
+          "title": "Venite ad me",
+          "gregobase_id": 1237,
+          "system": 36,
+          "ref": "noh2/0171/001",
+          "placed": "reviewed"
+        },
+        {
           "kind": "offertory",
           "n": 1,
           "variant": "",
@@ -26753,6 +26823,16 @@
           "gregobase_id": 1356,
           "system": 58,
           "ref": "noh2/0175/001",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "communion",
+          "variant": "paschal",
+          "label": "Comm. VI",
+          "title": "Si quis sitit",
+          "gregobase_id": 154,
+          "system": 60,
+          "ref": "noh2/0175/003",
           "placed": "reviewed"
         }
       ],
@@ -31653,6 +31733,16 @@
           "borrowed_page": 252,
           "borrowed_from": "dominica-iv-in-quadragesim",
           "borrowed_ref": "noh1/0279/000"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "",
+          "label": "I.",
+          "title": "Timebunt gentes",
+          "gregobase_id": 1097,
+          "system": 8,
+          "ref": "noh2/0262/003",
+          "placed": "reviewed"
         },
         {
           "kind": "offertory",
@@ -37578,6 +37668,17 @@
           "gregobase_id": 1311,
           "system": 14,
           "ref": "noh3/0097/000",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "other",
+          "variant": "",
+          "key": "responsum-accepit",
+          "label": "Alia Ant.",
+          "title": "Responsum accepit",
+          "gregobase_id": null,
+          "system": 23,
+          "ref": "noh3/0098/003",
           "placed": "reviewed"
         },
         {
@@ -43622,10 +43723,41 @@
         {
           "kind": "alleluia",
           "variant": "paschal",
+          "label": "VII.",
           "title": "Qui ad justitiam",
           "gregobase_id": 231,
-          "system": 29,
-          "ref": "noh3/0216/000",
+          "system": 8,
+          "ref": "noh3/0212/002",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "tract",
+          "variant": "",
+          "label": "Tract. II",
+          "title": "Bonum est confiteri",
+          "gregobase_id": 1063,
+          "system": 14,
+          "ref": "noh3/0213/002",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "offertory",
+          "variant": "",
+          "label": "Offert. III",
+          "title": "Mihi autem adhaerere",
+          "gregobase_id": 102,
+          "system": 23,
+          "ref": "noh3/0215/000",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "communion",
+          "variant": "",
+          "label": "Comm. I",
+          "title": "Vos estis lux",
+          "gregobase_id": 559,
+          "system": 30,
+          "ref": "noh3/0216/001",
           "placed": "reviewed"
         },
         {
@@ -46855,65 +46987,69 @@
         {
           "kind": "introit",
           "variant": "",
+          "label": "Intr. VIII",
+          "title": "Lex veritatis",
+          "gregobase_id": 1093,
           "system": 0,
           "ref": "noh3/0262/000",
-          "gregobase_id": 1093,
-          "placed": "label",
-          "score": 1.0,
-          "label": "Intr. VIII",
-          "title": "Lex veritatis"
+          "placed": "reviewed"
         },
         {
           "kind": "gradual",
           "variant": "",
+          "title": "Propter fratres meos",
+          "gregobase_id": 672,
           "system": 8,
           "ref": "noh3/0263/002",
-          "gregobase_id": 672,
-          "placed": "text",
-          "score": 0.863,
-          "title": "Propter fratres meos"
+          "placed": "reviewed"
         },
         {
           "kind": "alleluia",
           "variant": "",
+          "title": "In multitudine",
+          "gregobase_id": 1015,
           "system": 15,
           "ref": "noh3/0264/003",
-          "gregobase_id": 1015,
-          "placed": "text",
-          "score": 0.8,
-          "title": "In multitudine"
+          "placed": "reviewed"
         },
         {
           "kind": "tract",
           "variant": "",
+          "label": "Tract.",
+          "title": "Apud Dominum gressus",
+          "gregobase_id": 110,
           "system": 22,
           "ref": "noh3/0265/004",
-          "gregobase_id": 110,
-          "placed": "label",
-          "score": 1.0,
-          "label": "Tract.",
-          "title": "Apud Dominum gressus"
+          "placed": "reviewed"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "IV.",
+          "title": "Custodi innocentiam",
+          "gregobase_id": 262,
+          "system": 30,
+          "ref": "noh3/0267/000",
+          "placed": "reviewed"
         },
         {
           "kind": "offertory",
           "variant": "",
+          "label": "Offert. IV",
+          "title": "Doctrinam",
+          "gregobase_id": 1300,
           "system": 35,
           "ref": "noh3/0267/005",
-          "gregobase_id": 1300,
-          "placed": "label",
-          "score": 1.0,
-          "label": "Offert. IV",
-          "title": "Doctrinam"
+          "placed": "reviewed"
         },
         {
           "kind": "communion",
           "variant": "",
+          "title": "Videte quoniam",
+          "gregobase_id": 703,
           "system": 39,
           "ref": "noh3/0268/003",
-          "gregobase_id": 703,
-          "placed": "text",
-          "score": 0.68,
-          "title": "Videte quoniam"
+          "placed": "reviewed"
         }
       ],
       "jgabc_url": "https://bbloomf.github.io/jgabc/propers.html#saint=Jul3",
@@ -50107,10 +50243,11 @@
       "movements": [],
       "sections": [
         {
-          "kind": "alleluia",
+          "kind": "introit",
           "variant": "",
-          "title": "Diffusa est",
-          "gregobase_id": 1076,
+          "label": "Intr. I",
+          "title": "Gaudeamus",
+          "gregobase_id": 950,
           "system": 0,
           "ref": "noh3/0314/000",
           "placed": "reviewed"
@@ -50126,13 +50263,14 @@
           "placed": "reviewed"
         },
         {
-          "kind": "introit",
+          "kind": "alleluia",
           "variant": "",
-          "gregobase_id": 950,
-          "borrowed_volume": "noh4",
-          "borrowed_page": 121,
-          "borrowed_from": "commune-non-virginum-pro-nec-virgine-nec-martyre",
-          "borrowed_ref": "noh4/0152/003"
+          "title": "Diffusa est",
+          "gregobase_id": 1076,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 25,
+          "borrowed_from": "s-luci-virginis-et-martyris",
+          "borrowed_ref": "noh3/0058/002"
         },
         {
           "kind": "gradual",
@@ -52725,13 +52863,24 @@
           "placed": "reviewed"
         },
         {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "II.",
+          "title": "Potens in terra",
+          "gregobase_id": 503,
+          "system": 6,
+          "ref": "noh3/0358/003",
+          "placed": "reviewed"
+        },
+        {
           "kind": "gradual",
           "variant": "",
           "title": "Dispersit",
           "gregobase_id": 1212,
-          "system": 6,
-          "ref": "noh3/0358/003",
-          "placed": "reviewed"
+          "borrowed_volume": "noh3",
+          "borrowed_page": 310,
+          "borrowed_from": "vigilia-s-laurentii-martyris",
+          "borrowed_ref": "noh3/0343/004"
         },
         {
           "kind": "introit",
@@ -52848,6 +52997,16 @@
       ],
       "movements": [],
       "sections": [
+        {
+          "kind": "introit",
+          "variant": "",
+          "label": "Intr. VII",
+          "title": "Probasti",
+          "gregobase_id": 15893,
+          "system": 0,
+          "ref": "noh3/0359/003",
+          "placed": "reviewed"
+        },
         {
           "kind": "gradual",
           "variant": "",
@@ -58290,6 +58449,16 @@
           "placed": "reviewed"
         },
         {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "I.",
+          "title": "Habet in vestimento",
+          "gregobase_id": 270,
+          "system": 37,
+          "ref": "noh3/0456/001",
+          "placed": "reviewed"
+        },
+        {
           "kind": "offertory",
           "variant": "",
           "label": "Offert. IV",
@@ -58586,6 +58755,16 @@
       ],
       "movements": [],
       "sections": [
+        {
+          "kind": "introit",
+          "variant": "",
+          "label": "Intr. VII",
+          "title": "Judicant sancti",
+          "gregobase_id": 1213,
+          "system": 0,
+          "ref": "noh3/0460/002",
+          "placed": "reviewed"
+        },
         {
           "kind": "gradual",
           "variant": "",

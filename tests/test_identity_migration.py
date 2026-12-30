@@ -169,8 +169,8 @@ def test_every_of_slot_preserves_its_exact_lender_or_missing_state():
             assert item['locator']['system_refs'][0] == lender['ref']
             assert item['setting_ids'] == [row['setting_id']]
             assert item['id'] in settings[row['setting_id']]['source_item_ids']
-    assert missing == 71
-    assert result['migration.json']['of_lender_counts'] == {'resolved': 945, 'missing': 71}
+    assert missing == 62
+    assert result['migration.json']['of_lender_counts'] == {'resolved': 954, 'missing': 62}
     assert not any(evidence['path'] == 'data/ordinary-form-propers.json'
                    for relation in snapshot['relations'] if relation['kind'] == 'borrows'
                    for evidence in relation['evidence'])
@@ -188,6 +188,11 @@ def test_bootstrap_matches_active_allocations_without_cleanup_tombstones(tmp_pat
         if entry['state'] == 'retired':
             assert entry['changes'][-1]['new']['state'] == 'retired'
             assert entry['changes'][-1]['reason']
+        else:
+            # A reviewed rebind: a part that moved in its list keeps its ID.
+            for change in entry['changes']:
+                assert change['reason']
+                assert set(change['old']) == set(change['new']) == {'locator', 'row_ordinal', 'legacy_keys'}
     target = tmp_path / 'data'
     def ignore(path, names):
         if Path(path).name == 'identities':
@@ -200,11 +205,12 @@ def test_bootstrap_matches_active_allocations_without_cleanup_tombstones(tmp_pat
     fresh = json.loads((target / 'identities/ledger.json').read_text())
     assert all(entry['state'] == 'active' for entry in fresh['entries'])
     # Later allocations have random IDs. Compare the complete active records by
-    # birth seed, including links, without rewriting any permanent IDs.
+    # birth seed, including links, without rewriting any permanent IDs. Rebind
+    # history has no counterpart in a fresh ledger; the bound result must match.
     def active_records(ledger):
         keys = {e['id']: (e['kind'], e['birth_seed']) for e in ledger['entries']}
         return {keys[e['id']]: {
-            **e, 'id': keys[e['id']],
+            **e, 'id': keys[e['id']], 'changes': [],
             'links': [{**link, 'id': keys[link['id']]} for link in e['links']],
         } for e in ledger['entries'] if e['state'] == 'active'}
 

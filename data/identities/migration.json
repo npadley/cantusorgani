@@ -1,31 +1,31 @@
 {
   "adapter_version": "identities/1",
   "alias_counts": {
-    "addresses": 12727,
+    "addresses": 12745,
     "legacy_ids": 577,
     "legacy_slugs": 577,
     "of_lenders": 1016,
     "redirects": 2,
-    "targets": 7624
+    "targets": 7651
   },
   "entity_counts": {
-    "relations": 727,
+    "relations": 728,
     "representations": {
       "lilypond": 859,
       "mei": 795,
-      "scan": 2020
+      "scan": 2037
     },
-    "settings": 1645,
-    "source_items": 2729,
-    "works": 1645
+    "settings": 1662,
+    "source_items": 2747,
+    "works": 1662
   },
   "input_sha256": {
-    "data/catalog.json": "6d94d6115a6b13be0a0038e2a1e500a7c5462685028cb15b12ea7544e78aae0f",
-    "data/corrections.yml": "530c88aafdb7faad7da54d3fddf6c7b57845980bade655de274d6b9e3a3792b3",
+    "data/catalog.json": "6a914f31bf808b2093e53091e13e0d5f02f53c9610fdd18788b56234fad9327b",
+    "data/corrections.yml": "bf095c488066fc4be0e071d7754010e7530810f45a982687441dea73d68807b4",
     "data/good-friday.json": "12bc7c317bb22c81a9e12e6230332f0c24de61555ff047236bb5cfbf3e6e6a9c",
     "data/hymn-pairings.yml": "0ba6636862adf3253a0b4bff5502759a87bf7b4ecd01a6a94232f0bcfa9d59d2",
     "data/identities/aliases.yml": "4af67d5a5ad088d8f43393c732574e27c1fe274a666f367ed04c494f852ae3c2",
-    "data/identities/ledger.json": "33fa0c5987febd879e1b46aff7fe4cf7b5539c5e505860029e30eb4af8e98875",
+    "data/identities/ledger.json": "70809646439501336b2f86f9b918a547ff15a6f9ab012af3f5592e4eea568d34",
     "data/identities/legacy-addresses.json": "c8da871b7a6c2875fb102c8930a0615aa5aa6a72da861e4f2708d24344a6afc6",
     "data/identities/sources.json": "07647ab7adee9c6392bee1a19028220bb8fa04979d38c5439b9754bab7872c8a",
     "data/index-noh1.yml": "d26ab7b677136b36a0706451ae15e67f81dff463e81f72c157eb754dbab675d4",
@@ -35,14 +35,14 @@
     "data/index-noh5.yml": "30e88b34fe73f569d3b6feee2bee1421c9205081de56d493e407a8960b53b21a",
     "data/index-noh7.yml": "fea8ced7b6ac0800113313bb1f854d159aa6ba65d6fc15bd83b9d9c33eaaf25d",
     "data/index-noh8.yml": "10e6c5937ee5600622be635c174cf6df5c7cc772f7cab6d5dbc02292a354c696",
-    "data/ordinary-form/occasions.yml": "eb5067a271b41b2bbeaed176eade6a45b59df2390a43fbf4e5bb40dfa6590cd6",
+    "data/ordinary-form/occasions.yml": "6696331f8733801e01f8e91fa69f5ebec8f9b6719c498e4be1eb08fe1f3df842",
     "data/ordinary-form/overrides.yml": "df42cdf1ea3508a998e0ba3dc73d483145d0faa48354716e390f2327e67e021d",
     "data/ordinary-form/review-manifest.yml": "27e44de9950470f27790ff7a587c3272775a2114d4d89c5f7e15833e4dbfe51c",
     "data/rubrics-1962.yml": "6218e460702fde2753b15de2ba646383b6502ec9c4d7c3dfa6782e939c21af4b",
     "data/schema/identities.json": "4d4de6c10720fd792f478f2fe798e33387632dbdb97b29a6ad23f0786bd8c5e3",
     "data/sections/noh1.yml": "9535a624e6d617befc4057804347b338b64572f0e1d0aac8a3eaca5194930373",
-    "data/sections/noh2.yml": "a112967b2c4c8a408ecf6cc8648c01944cfe814286f6227caef990ee442c7747",
-    "data/sections/noh3.yml": "503ff97f35488903a614cd55faea8f0bc03571b3abc23dc3e7c4d545b101af1e",
+    "data/sections/noh2.yml": "ed6d4c2b17e1b44f3f58528a88779a57a641c636f670537eb43697aaf9ad1ff6",
+    "data/sections/noh3.yml": "dc2e46859dbfa4a073ca9513a969ffd282afe47d73a4073e9edd523548fbb21c",
     "data/sections/noh4.yml": "164a938196b128a8eff7a0a67723f57fb51c03aabdad2df323ff124d379d76d3",
     "data/sections/noh5.yml": "086c8413a3d97a8d433329ee16334b891e286b272ff0c691aad94441ddeb71cb",
     "data/sections/noh8.yml": "f69eefd6b47ccaf9de46e95c3a188f406425e4f67813a54c56edec360d624621",
@@ -1718,8 +1718,8 @@
     "web/public/_redirects": "1c6d45a36654e8d81945375a9992a9ee63ef9684cf9c9dc8d16f8d4128b3b910"
   },
   "of_lender_counts": {
-    "missing": 71,
-    "resolved": 945
+    "missing": 62,
+    "resolved": 954
   },
   "reference_counts": {
     "chants.json": 2,
@@ -1731,10 +1731,10 @@
     "ordinary-form-coverage.json": 13,
     "review-queue.json": 1202,
     "reviewed.json": 357,
-    "typeset/manifest.json": 802,
+    "typeset/manifest.json": 821,
     "typeset/mei/manifest.json": 776,
-    "typeset/parts.yml": 1812,
-    "typeset/review.json": 176,
+    "typeset/parts.yml": 1771,
+    "typeset/review.json": 95,
     "vespers/vespers-lineup.json": 2121
   },
   "schema_version": 1,
@@ -2042,60 +2042,12 @@
     {
       "evidence": [
         {
-          "legacy_target": "of:easter-6-friday-after-ascension/introitus",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/181/parts/0"
-        }
-      ],
-      "legacy_target": "of:easter-6-friday-after-ascension/introitus",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:easter-6-friday-after-ascension/offertorium",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/181/parts/2"
-        }
-      ],
-      "legacy_target": "of:easter-6-friday-after-ascension/offertorium",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
           "legacy_target": "of:easter-6-monday/alleluia",
           "path": "data/ordinary-form-propers.json",
           "selector": "/occasions/176/parts/2"
         }
       ],
       "legacy_target": "of:easter-6-monday/alleluia",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:easter-6-saturday-after-ascension/introitus",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/182/parts/0"
-        }
-      ],
-      "legacy_target": "of:easter-6-saturday-after-ascension/introitus",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:easter-6-saturday-after-ascension/offertorium",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/182/parts/2"
-        }
-      ],
-      "legacy_target": "of:easter-6-saturday-after-ascension/offertorium",
       "reason": "existing missing lender; external chant only",
       "state": "external"
     },
@@ -2378,18 +2330,6 @@
     {
       "evidence": [
         {
-          "legacy_target": "of:ot-17/communio:year-c",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/48/parts/7"
-        }
-      ],
-      "legacy_target": "of:ot-17/communio:year-c",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
           "legacy_target": "of:ot-17/offertorium",
           "path": "data/ordinary-form-propers.json",
           "selector": "/occasions/48/parts/4"
@@ -2420,18 +2360,6 @@
         }
       ],
       "legacy_target": "of:ot-21/communio",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:ot-24/alleluia",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/71/parts/2"
-        }
-      ],
-      "legacy_target": "of:ot-24/alleluia",
       "reason": "existing missing lender; external chant only",
       "state": "external"
     },
@@ -2498,48 +2426,12 @@
     {
       "evidence": [
         {
-          "legacy_target": "of:ot-7/alleluia",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/49/parts/2"
-        }
-      ],
-      "legacy_target": "of:ot-7/alleluia",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
           "legacy_target": "of:ot-7/communio",
           "path": "data/ordinary-form-propers.json",
           "selector": "/occasions/49/parts/4"
         }
       ],
       "legacy_target": "of:ot-7/communio",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:ot-7/graduale",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/49/parts/1"
-        }
-      ],
-      "legacy_target": "of:ot-7/graduale",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:ot-7/introitus",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/49/parts/0"
-        }
-      ],
-      "legacy_target": "of:ot-7/introitus",
       "reason": "existing missing lender; external chant only",
       "state": "external"
     },
