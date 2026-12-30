@@ -41,11 +41,5 @@
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
     "wrangler": "^4.177.0"
-  },
-  "pnpm": {
-    "overrides": {
-      "@emnapi/core": "1.11.3",
-      "@emnapi/runtime": "1.11.3"
-    }
   }
 }
