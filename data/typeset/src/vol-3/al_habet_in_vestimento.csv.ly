@@ -76,7 +76,7 @@ a2*3/2 bes2 c'2*6/2 d'2*6/2 ~ d'2*3/2 a2*4/2 ~ a4 \divisioMaxima
 d'2 c'2 d'2*3/2 ~ d'2 ~ \divisioMinima
 d'4 ~ d'2*5/2 c'2*5/2 ~ c'2 \divisioMinima
 e'2*9/2 ~ e'4 ~ \divisioMinima
-e'4 a2*3/2 g'2*5/2 ~ g'4 r4 g'2*5/2 e'2*4/2 ~ e'4 ~ \divisioMaior
+e'4 a'2*3/2 g'2*5/2 ~ g'4 r4 g'2*5/2 e'2*4/2 ~ e'4 ~ \divisioMaior
 e'2 ~ e'2*4/2 g'2*5/2 e'2*3/2 ~ e'4 \divisioMinima
 d'4 a2*3/2 c'2*11/4 ~ c'2*3/2 a2*5/2 ~ a2*3/2 ~ a4 ~ \divisioMaior
 a4 c'2*4/2 ~ c'2*9/4 ~ c'2*5/2 a2*3/2 ~ \divisioMinima

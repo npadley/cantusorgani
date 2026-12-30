@@ -120,7 +120,7 @@ g2 ~ g2 d'2 c'2 ~ c'2 bes4 \finalis
 }
 
 bassMusic = {
-r4 ees4 bes2*4/2 ~ bes2*5/4 a2 g2 ~ g2*3/2 ~ g2 ~ g4 \divisioMaior
+r4 ees'4 bes2*4/2 ~ bes2*5/4 a2 g2 ~ g2*3/2 ~ g2 ~ g4 \divisioMaior
 g,2 ~ g,2 f,2*4/2 d2*3/2 ~ d2 ~ d2 c2 bes,2*3/2 f2*3/2 ~ f2 ~ f4 \divisioMaxima
 r4 d2 ~ d2*3/2 ~ d2 c2*4/2 d2*4/2 g2*4/2 d2*3/2 ~ d2*7/4 c2*3/2 ~ c2 g2 ~ g4 \finalis
 r2*17/2 \divisioMaior

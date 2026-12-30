@@ -109,7 +109,7 @@ b2 a2 g2*4/2 ~ g2*3/2 e2*3/4 \divisioMinima
 a2 g2*7/4 e2 fis2 \divisioMinima
 d2*3/2 ~ d2*7/4 e2 g2 ~ g2 ~ g2 fis4 \finalis
 r2*3/2 b2*3/2 a2 ~ a4 ~ \divisioMinima
-a4 c'2*4/2 d2*4/2 c'2*3/2 ~ c'2*3/2 d'2 ~ \divisioMaior
+a4 c'2*4/2 d'2*4/2 c'2*3/2 ~ c'2*3/2 d'2 ~ \divisioMaior
 d'2 c'2*5/2 b2*3/2 ~ b2 a2*4/2 b4 ~ b2*3/2 a2 \divisioMaxima
 g2*3/2 ~ g2*3/2 fis4 \divisioMinima
 a2*4/2 b2 c'2 ~ c'2*4/2 d'2*3/2 ~ d'4 c'4 \divisioMaior

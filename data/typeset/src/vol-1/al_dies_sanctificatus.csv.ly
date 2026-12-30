@@ -68,14 +68,14 @@ g'4 ( \once \tweak #'font-size #-4 a' ) g'4 g'4 g'4 ( a'4) g'4 \divisioMinima
 altoMusic = {
 d'2 ~ d'2 ~ d'2*3/2 ~ d'2 ~ d'4 \divisioMinima
 c'2 d'2 f'2 ~ f'2*3/2 d'4 \divisioMinima
-g'2*3/4 f'2*3/2 ~ f'2*4/2 d'2*3/4 ~ d'2*3/2 ees'2 ees2*3/2 d'2 \finalis
+g'2*3/4 f'2*3/2 ~ f'2*4/2 d'2*3/4 ~ d'2*3/2 ees'2 ees'2*3/2 d'2 \finalis
 r2 g'2*3/2 ~ g'2*5/4 ~ g'2*4/2 ~ g'2*7/4 ~ g'2*3/2 f'2*4/2 d'2 ~ d'4 ~ \divisioMinima
-d'4 ees2*4/2 d'2*6/2 ~ d'2*11/4 ees2 f'2*3/2 d'2 ~ d'4 \divisioMaxima
+d'4 ees'2*4/2 d'2*6/2 ~ d'2*11/4 ees'2 f'2*3/2 d'2 ~ d'4 \divisioMaxima
 bes2*3/2 a2*3/2 g2 \divisioMinima
 c'2 bes2*4/2 d'2*3/2 ees'2*3/2 f'2*3/2 ~ \divisioMinima
 f'2*4/2 ~ f'2 ~ f'2 ~ f'4 d'2*3/2 ~ d'4 ~ \divisioMaxima
-d'2*3/2 ~ d'2*3/2 ees2*4/2 f'2*3/4 ~ f'2 d'2*3/2 ~ \divisioMinima
-d'4 ees2*5/2 d'2 ~ d'2*4/2 ~ d'2*11/4 ees2 f'2*3/2 ~ f'2 ~ f'4 \divisioMaior
+d'2*3/2 ~ d'2*3/2 ees'2*4/2 f'2*3/4 ~ f'2 d'2*3/2 ~ \divisioMinima
+d'4 ees'2*5/2 d'2 ~ d'2*4/2 ~ d'2*11/4 ees'2 f'2*3/2 ~ f'2 ~ f'4 \divisioMaior
 d'2 f'2 ~ f'2 ~ f'2*3/2 ~ f'2*4/2 ~ f'2*5/4 d'2*3/2 ~ d'4 \finalis
 }
 
@@ -98,9 +98,9 @@ r2 a2 g2*3/2 ~ g2 ~ g4 \divisioMinima
 a2 g2 d2 ~ d2*3/2 g4 \divisioMinima
 ees2*3/4 d2*3/2 ~ d2*4/2 g2*3/4 ~ g2*3/2 c2 ~ c2*3/2 g2 \finalis
 r2 bes2*3/2 a2*5/4 g2*4/2 f2*7/4 ees2*3/2 d2*4/2 g2 ~ g4 \divisioMinima
-r4 c2*4/2 g,2 a2*4/2 bes,2*11/4 c2 d2*3/2 ~ d2 ~ d4 \divisioMaxima
+r4 c2*4/2 g,2 a,2*4/2 bes,2*11/4 c2 d2*3/2 ~ d2 ~ d4 \divisioMaxima
 g,2*3/2 ~ g,2*3/2 ~ g,2 \divisioMinima
-a2 ~ a2*4/2 g,2*3/2 c2*3/2 d2*3/2 ~ \divisioMinima
+a,2 ~ a,2*4/2 g,2*3/2 c2*3/2 d2*3/2 ~ \divisioMinima
 d2*4/2 ~ d2 ~ d2 g4 ~ g2*3/2 ~ g4 \divisioMaxima
 bes,2*3/2 ~ bes,2*3/2 c2*4/2 d2*3/4 ~ d2 g2*3/2 ~ \divisioMinima
 g4 c2*5/2 bes,2 ~ bes,2*4/2 ~ bes,2*11/4 c2 d2*3/2 ~ d2 ~ d4 \divisioMaior

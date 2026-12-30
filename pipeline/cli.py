@@ -245,6 +245,11 @@ def build_parser() -> argparse.ArgumentParser:
     mei_revoke.add_argument("record", type=Path, help="the ConversionRecord JSON to revoke, rewritten in place")
     mei_revoke.add_argument("--reason", required=True, help="why the approval is withdrawn")
 
+    mei_fill = subs.add_parser("typeset-mei-fill-targets",
+                               help="name the part of approved MEI records whose source got its part later")
+    mei_fill.add_argument("--records", type=Path, default=Path("data/typeset/mei/records"))
+    mei_fill.add_argument("--write", action="store_true", help="rewrite the records (default: only report)")
+
     mei_validate = subs.add_parser("typeset-mei-validate",
                                    help="check a converted MEI directory against its IR (no LilyPond)")
     mei_validate.add_argument("directory", type=Path)
@@ -510,6 +515,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "typeset-mei-revoke":
         from pipeline.typeset.mei.cli import revoke_command
         return revoke_command(args.record, args.reason)
+    if args.command == "typeset-mei-fill-targets":
+        from pipeline.typeset.mei.cli import fill_targets_command
+        return fill_targets_command(args.records, args.write)
     if args.command == "typeset-mei-validate":
         from pipeline.typeset.mei.cli import validate_command
         return validate_command(args.directory)

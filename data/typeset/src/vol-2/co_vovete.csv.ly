@@ -62,8 +62,8 @@ g'4 g'4 ( a'4 g'4) g'4 \divisioMaxima
 altoMusic = {
 d'2*3/2 ~ d'2 ~ \divisioMinima
 d'2*3/2 f'2*4/2 g'4 \divisioMinima
-f'4 ees2*4/2 d'2 g'2*3/2 f'2*3/2 ~ \divisioMaior
-f'2*4/2 ees2 d'2 ~ d'2*3/2 ~ d'2*3/2 ees'2 f'2 \divisioMinima
+f'4 ees'2*4/2 d'2 g'2*3/2 f'2*3/2 ~ \divisioMaior
+f'2*4/2 ees'2 d'2 ~ d'2*3/2 ~ d'2*3/2 ees'2 f'2 \divisioMinima
 r4 d'2*3/2 ~ d'2 c'4 ~ c'2*3/2 bes4 \divisioMaxima
 r4 f'2 ~ f'2*3/2 ~ f'4 \divisioMinima
 d'2 g'2*3/2 ~ g'4 f'2 ees'2 d'2*3/2 \divisioMinima

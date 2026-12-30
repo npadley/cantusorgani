@@ -66,7 +66,7 @@ bassMusic = {
 d2*4/2 ees2 f2*3/2 ~ f4 ~ \divisioMinima
 f2*3/2 g2 ~ g2*3/2 d2*4/2 ees2 f4 \divisioMaxima
 bes,2*4/2 ~ bes,2*4/2 ~ bes,2*3/2 ~ bes,2*5/2 c2 \divisioMaior
-c,2 c2*3/2 d2*3/2 ~ d2*3/2 ees2*3/2 f2*6/2 ~ f2 \finalis
+c2 c2*3/2 d2*3/2 ~ d2*3/2 ees2*3/2 f2*6/2 ~ f2 \finalis
 }
 
 voiceLines = {

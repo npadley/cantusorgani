@@ -67,13 +67,13 @@ g'4 ( a'4) b'4 ( d''4 b'4) ~ b'4 ( a'4) \divisioMinima
 
 altoMusic = {
 r2*3/2 e'2 g'4 ~ g'4 e'4 d'2 e'2 ~ e'2 ~ e'2*3/2 ~ e'2*7/4 d'2*4/2 ~ d'2*3/2 ~ \divisioMinima
-d'2*3/2 ~ d'2*3/4 ~ d'2*7/4 ~ d'2 b2*3/2 cis2 b2 \finalis
+d'2*3/2 ~ d'2*3/4 ~ d'2*7/4 ~ d'2 b2*3/2 cis'2 b2 \finalis
 r2*4/2 d'4 ~ d'2 g'2*6/2 ~ \divisioMinima
 g'4 e'2 d'2*11/4 ~ d'2*7/2 ~ d'2 b2*6/2 ~ b2 ~ \divisioMaxima
 b2 ~ b2 ~ b2*7/4 a2 b2 d'2 ~ d'2*3/2 fis'2*3/2 g'4 ~ \divisioMaior
 g'4 r4 e'4 ~ e'2*3/4 ~ e'2*3/2 ~ e'2 d'2*3/2 ~ d'2*4/2 ~ d'2 ~ \divisioMaior
 d'4 b2*3/2 e'2*3/2 ~ e'2*3/2 ~ e'2*13/4 d'2*4/2 ~ d'2*3/2 ~ \divisioMinima
-d'2*3/2 ~ d'2*3/4 ~ d'2*7/4 ~ d'2 b2*3/2 cis2 b2 \finalis
+d'2*3/2 ~ d'2*3/4 ~ d'2*7/4 ~ d'2 b2*3/2 cis'2 b2 \finalis
 }
 
 tenorMusic = {
@@ -82,7 +82,7 @@ g2*3/2 a2*3/4 b2*7/4 a2 g2*3/2 ~ g2 ~ g2 \finalis
 r2 b2*3/2 ~ b2 ~ b2*6/2 ~ \divisioMinima
 b4 g2 ~ g2*11/4 b2*7/2 a2 ~ a2*6/2 g2 ~ \divisioMaxima
 g2 ~ g2 ~ g2*7/4 fis2 e2 g2 b2*3/2 ~ b2*3/2 ~ b4 \divisioMaior
-cis2*3/2 b2*3/4 a2*3/2 g2 ~ g2*3/2 d2 e2 b2 \divisioMaior
+cis'2*3/2 b2*3/4 a2*3/2 g2 ~ g2*3/2 d2 e2 b2 \divisioMaior
 a4 ~ a2*3/2 g2*3/2 ~ g2*3/2 ~ g2*13/4 ~ g2*4/2 fis2*3/2 \divisioMinima
 g2*3/2 a2*3/4 b2*7/4 a2 g2*3/2 ~ g2 ~ g2 \finalis
 }

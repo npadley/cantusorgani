@@ -348,7 +348,7 @@ cis2 e2*4/2 d2 fis2 e4 \divisioMaior
 fis2 a2 ~ a2 gis4 \finalis
 e2 fis2*3/2 e2*3/2 ~ e4 ~ \divisioMaior
 e2 ~ e2 ~ e2 ~ e2 ~ \divisioMaior
-e2 d2 b,2 b4 \finalis
+e2 d2 b,2 b,4 \finalis
 cis2 e2*3/2 d2*3/2 cis4 ~ \divisioMaior
 cis2 ea,2*3/2 fis2*3/2 gis4 \divisioMaior
 fis2 cis2 fis2 e4 \finalis
@@ -488,7 +488,7 @@ r2 gis2 fis2 d2 \divisioMaior
 b,2 cis2 d2 b,2 ~ \divisioMaior
 b,2 ~ b,2 ~ b,4 a,2 cis4 ~ \finalis
 cis2 d2 cis2 b,2*3/2 \divisioMaior
-b2 a,2*3/2 ~ a,2 ~ a,2 ~ \divisioMaior
+b,2 a,2*3/2 ~ a,2 ~ a,2 ~ \divisioMaior
 a,2*4/2 ~ a,2 e2 \divisioMaior
 d2 cis2 b,2 cis2 ~ \divisioMaior
 cis2 b,2 ~ b,4 ~ b,2 e4 ~ \finalis

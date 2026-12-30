@@ -106,7 +106,7 @@ bes2*3/2 ~ bes4 c'2*4/2 bes2 ~ bes4 ~ bes2 c'2 bes4 ~ bes2 ~ bes2 ~ bes2 c'2 bes
 
 bassMusic = {
 r2*4/2 c4 d2 ees4 aes,2*4/2 g,4 \divisioMinima
-bes,2 bes2*3/2 aes,2 g,2*3/2 f,2*3/2 bes,2*4/2 c4 ~ \divisioMaxima
+bes,2 bes,2*3/2 aes,2 g,2*3/2 f,2*3/2 bes,2*4/2 c4 ~ \divisioMaxima
 c2 ~ c2 d2*3/2 ees2*4/2 ~ ees2 f2*3/4 ~ f2*3/2 ~ f2*3/2 \divisioMaior
 ees2 d2*3/2 c2 bes,2*3/2 aes,2*3/2 g,2*4/2 c2*3/2 ~ \divisioMaior
 c2*3/2 bes,2*3/2 ~ bes,2*3/2 aes,2*5/2 g,4 f,2 ees,2*3/2 \divisioMinima

@@ -75,7 +75,7 @@ r2*6/2 e4 ~ \divisioMinima
 e2*4/2 c2*3/2 b,2*3/2 ~ \divisioMinima
 b,2 ~ b,2 a,2*5/2 b,4 c2 ~ c2*4/2 g2 \divisioMaxima
 r4 g2*3/2 f2 e4 d2*4/2 c2*5/2 b,2 \divisioMinima
-b2 b,2*3/4 a,2 b,2*3/2 ~ b,4 \divisioMaior
+b,2 b,2*3/4 a,2 b,2*3/2 ~ b,4 \divisioMaior
 r4 e2*3/2 f2*3/2 e2*3/2 ~ e4 g2*3/2 ~ g4 \finalis
 }
 

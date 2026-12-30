@@ -57,7 +57,7 @@ c''4 ( d''4 c''4 c''4) a'4 ( b'4 a'4) \divisioMaior
 altoMusic = {
 b2 c'2*4/2 b4 ~ \divisioMaior
 b4 d'2*3/2 ~ d'2*3/2 e'2 ~ \divisioMinima
-e'2 g2*3/2 e'2*3/2 ~ e'2*4/2 d'2*3/2 \divisioMaior
+e'2 g'2*3/2 e'2*3/2 ~ e'2*4/2 d'2*3/2 \divisioMaior
 e'2 ~ e'2 ~ e'2*4/2 d'2 ~ d'2*4/2 ~ d'2*3/2 ~ \divisioMaxima
 d'2*5/2 ~ d'2*3/2 ~ d'2 b2 ~ b2*6/2 a2 \divisioMaior
 c'2*4/2 b2 ~ b2 ~ b2*5/2 a2 \finalis
