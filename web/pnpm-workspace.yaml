@@ -1,0 +1,7 @@
+# Keep these here, not under "pnpm" in package.json: pnpm 11 and later ignore
+# that field, and Dependabot runs a newer pnpm than CI, so its updates dropped
+# the overrides and broke every frozen install.
+overrides:
+  # astro check crashes when @emnapi/core and @emnapi/runtime do not match.
+  "@emnapi/core": 1.11.3
+  "@emnapi/runtime": 1.11.3
