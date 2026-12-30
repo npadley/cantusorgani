@@ -18,7 +18,7 @@ import { imageBoxes } from "../scripts/verify-export-pdf";
 const OUT = resolve(process.cwd(), "..", "build", "b11");
 const MEI = readFileSync("src/lib/export-layout/__fixtures__/kyrie-ix.mei", "utf8");
 const MEI_URL = "/__fixtures__/kyrie-ix.mei";
-const PAGES = { scan: "/piece/cantus-ad-libitum-kyrie-iii/", fixed: "/kyriale/i/", mixed: "/kyriale/ix/" } as const;
+const PAGES = { scan: "/piece/varia-ave-maria/", fixed: "/kyriale/i/", mixed: "/kyriale/ix/" } as const;
 const SIZES = {
   "ipad-11": { label: "11-inch iPad", width: 157.8, height: 227.1, margin: 4 },
   "ipad-mini": { label: "iPad mini", width: 115.9, height: 176.6, margin: 4 },

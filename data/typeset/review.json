@@ -29,28 +29,6 @@
    ]
   },
   {
-   "file": "vol-1/an_cum_angelis.csv.ly",
-   "status": "proposed",
-   "target": "part:noh1-p302/other:3",
-   "hash": "a362cbd3626c158adad7ddd8c5d02d2c",
-   "melody": 0.364,
-   "words": 0.443,
-   "incipit": "Cum Angelis et púeris fidéles inveniámur triumphatóri mortis",
-   "page": 303,
-   "candidates": [
-    {
-     "target": "part:noh1-p302/other:3",
-     "melody": 0.364,
-     "words": 0.443
-    },
-    {
-     "target": "part:noh1-p302/other:2",
-     "melody": null,
-     "words": null
-    }
-   ]
-  },
-  {
    "file": "vol-1/an_omnes_collaudant_b.csv.ly",
    "status": "proposed",
    "target": "part:noh1-p302/other:5",
@@ -154,53 +132,6 @@
    ]
   },
   {
-   "file": "vol-1/tr_domine_deus.csv.ly",
-   "status": "proposed",
-   "target": "part:sanctissimi-nominis-jesu/tract",
-   "hash": "8021dd54fdecff52d326385f3e21661c",
-   "incipit": "Dómine Deus virtú tum convérte nos et osténde",
-   "page": 92,
-   "candidates": [
-    {
-     "target": "part:sanctissimi-nominis-jesu/tract",
-     "melody": null,
-     "words": null
-    }
-   ]
-  },
-  {
-   "file": "vol-2/of_emitte_spiritum.csv.ly",
-   "status": "proposed",
-   "target": "part:dominica-xii-post-pentecosten/offertory",
-   "hash": "d2823582d9b00ff7418fdbb423baf040",
-   "melody": 0.714,
-   "words": 0.398,
-   "incipit": "Emítte Spíritum tu um et creabún tur et",
-   "page": 75,
-   "candidates": [
-    {
-     "target": "part:dominica-xii-post-pentecosten/offertory",
-     "melody": 0.714,
-     "words": 0.398
-    },
-    {
-     "target": "part:dominica-xvii-post-pentecosten/offertory",
-     "melody": 0.597,
-     "words": 0.253
-    },
-    {
-     "target": "part:die-vi-infra-octavam-pasch-2/offertory",
-     "melody": 0.546,
-     "words": 0.434
-    },
-    {
-     "target": "part:sabbato-in-albis/offertory",
-     "melody": 0.521,
-     "words": 0.289
-    }
-   ]
-  },
-  {
    "file": "vol-2/se_lauda_sion.csv.ly",
    "status": "broken",
    "target": null,
@@ -271,18 +202,11 @@
   {
    "file": "vol-3/al_laetamini.csv.ly",
    "status": "proposed",
-   "target": "part:s-bonifatii-episc-et-mart/alleluia",
+   "target": "part:s-bonifatii-episc-et-mart/alleluia:paschal",
    "hash": "274a55fb7cba937630e9283c56d4cfa2",
-   "melody": 0.432,
-   "words": 0.395,
    "incipit": "Alle lúia alle lúia Lætámini cum Jerúsalem et",
    "page": 199,
    "candidates": [
-    {
-     "target": "part:s-bonifatii-episc-et-mart/alleluia",
-     "melody": 0.432,
-     "words": 0.395
-    },
     {
      "target": "part:s-bonifatii-episc-et-mart/alleluia:paschal",
      "melody": null,
@@ -407,53 +331,6 @@
      "target": "part:in-purificatione-beat-mari-virginis/other:1",
      "melody": 0.5,
      "words": 0.281
-    }
-   ]
-  },
-  {
-   "file": "vol-3/of_venite_filii.csv.ly",
-   "status": "proposed",
-   "target": "part:s-joannis-bosco-confessoris/offertory",
-   "hash": "6802dfce9f8b8fde6c5ca1174e38dc36",
-   "melody": 0.975,
-   "words": 1.0,
-   "incipit": "Veníte fí lii audí te me ti mó",
-   "page": 465,
-   "candidates": [
-    {
-     "target": "part:s-joannis-bosco-confessoris/offertory",
-     "melody": 0.975,
-     "words": 1.0
-    },
-    {
-     "target": "part:s-pii-x-papae-et-confessoris/offertory",
-     "melody": 0.975,
-     "words": 1.0
-    },
-    {
-     "target": "part:noh3-p415/offertory",
-     "melody": 0.937,
-     "words": 0.488
-    },
-    {
-     "target": "part:s-laurentii-martyris/offertory",
-     "melody": 0.747,
-     "words": 0.317
-    }
-   ]
-  },
-  {
-   "file": "vol-3/tr_contristatus_sum.csv.ly",
-   "status": "proposed",
-   "target": "part:s-joannis-leonardi-confessoris/tract",
-   "hash": "a5c0c3086e3a1d9f046ac425fd40f33c",
-   "incipit": "Contristátus sum in exercitatióne me a et conturbátus",
-   "page": 382,
-   "candidates": [
-    {
-     "target": "part:s-joannis-leonardi-confessoris/tract",
-     "melody": null,
-     "words": null
     }
    ]
   },
@@ -619,37 +496,6 @@
    ]
   },
   {
-   "file": "vol-5/pro-defunctis/agnus_pro_defunctis.ly",
-   "status": "proposed",
-   "target": "movement:ordinarium-missae-ix/agnus",
-   "hash": "fd58441a874160f48773dbbb6bea3a4e",
-   "melody": 0.923,
-   "words": 0.293,
-   "incipit": "Agnus Dei qui tollis peccáta mundi dona eis",
-   "candidates": [
-    {
-     "target": "movement:ordinarium-missae-ix/agnus",
-     "melody": 0.923,
-     "words": 0.293
-    },
-    {
-     "target": "movement:ordinarium-missae-xviii/agnus",
-     "melody": 0.923,
-     "words": 0.293
-    },
-    {
-     "target": "movement:ordinarium-missae-xiii/agnus",
-     "melody": 0.795,
-     "words": 0.293
-    },
-    {
-     "target": "movement:ordinarium-missae-viii/agnus",
-     "melody": 0.769,
-     "words": 0.293
-    }
-   ]
-  },
-  {
    "file": "vol-5/pro-defunctis/an_ego_sum_resurrectio.ly",
    "status": "proposed",
    "target": null,
@@ -671,38 +517,6 @@
    "incipit": "Ego som Benedíctus Dóminus Deus Israël quia visitávit"
   },
   {
-   "file": "vol-5/pro-defunctis/kyrie_pro_defunctis.ly",
-   "status": "proposed",
-   "target": "movement:ordinarium-missae-ii/kyrie",
-   "hash": "16de1cdac3a94bd991ec76be90b3f569",
-   "melody": 0.788,
-   "words": 1.0,
-   "incipit": "Kýrie eléison Kýrie eléison Kýrie eléison Christe eléison",
-   "page": 164,
-   "candidates": [
-    {
-     "target": "movement:ordinarium-missae-ii/kyrie",
-     "melody": 0.788,
-     "words": 1.0
-    },
-    {
-     "target": "movement:ordinarium-missae-viii/kyrie",
-     "melody": 0.735,
-     "words": 1.0
-    },
-    {
-     "target": "piece:cantus-ad-libitum-kyrie-i",
-     "melody": 0.726,
-     "words": 1.0
-    },
-    {
-     "target": "movement:ordinarium-missae-iii/kyrie",
-     "melody": 0.717,
-     "words": 1.0
-    }
-   ]
-  },
-  {
    "file": "vol-5/pro-defunctis/re_libera_me_domine_de_morte.ly",
    "status": "proposed",
    "target": null,
@@ -715,37 +529,6 @@
    "target": null,
    "hash": "f9fa50609c9149ac354cfe03b785e8a2",
    "incipit": "Subveníte Sancti Dei occúr rite Angeli Dómini Suscipiéntes"
-  },
-  {
-   "file": "vol-5/pro-defunctis/sanctus_pro_defunctis.ly",
-   "status": "proposed",
-   "target": "movement:ordinarium-missae-xviii/sanctus",
-   "hash": "1217dbbee36f77ea8824084b67bcea4d",
-   "melody": 1.0,
-   "words": 1.0,
-   "incipit": "Sanctus Sanctus Sanctus Dóminus Deus Sábaoth Pleni sunt",
-   "candidates": [
-    {
-     "target": "movement:ordinarium-missae-xviii/sanctus",
-     "melody": 1.0,
-     "words": 1.0
-    },
-    {
-     "target": "movement:ordinarium-missae-viii/sanctus",
-     "melody": 0.919,
-     "words": 1.0
-    },
-    {
-     "target": "movement:ordinarium-missae-i/sanctus",
-     "melody": 0.865,
-     "words": 1.0
-    },
-    {
-     "target": "movement:ordinarium-missae-vi/sanctus",
-     "melody": 0.811,
-     "words": 1.0
-    }
-   ]
   },
   {
    "file": "vol-5/tonus-solemnis.ly",

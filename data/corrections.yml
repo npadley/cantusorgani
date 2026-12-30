@@ -8024,6 +8024,10 @@
     title: Requiem
     ref: noh5/0209/000
     chant: 766
+  - kind: other
+    key: kyrie
+    ref: noh5/0210/002
+    chant: none
   - kind: gradual
     label: Grad. II
     title: Requiem
@@ -8043,14 +8047,22 @@
     title: Domine Jesu Christe
     ref: noh5/0220/000
     chant: 1199
+  - kind: other
+    key: sanctus
+    ref: noh5/0222/000
+    chant: none
+  - kind: other
+    key: agnus
+    ref: noh5/0222/004
+    chant: none
   - kind: communion
     title: Lux aeterna
     ref: noh5/0223/002
     chant: 241
   source: editor
-  date: '2026-12-24'
-  note: 'margin label as printed on the scan: Grad. I -> Grad. II (noh5/0211/001); Offert. I -> Offert.
-    II (noh5/0220/000)'
+  date: '2026-12-30'
+  note: 'the Kyrie begins on the third system of NOH V, p. 164 (noh5/0210/002), the Sanctus and Agnus
+    Dei on p. 176; margin labels as printed on the scan: Grad. II (noh5/0211/001), Offert. II (noh5/0220/000)'
 - id: c-0507
   target: sections:s-basilidus
   field: sections
@@ -8182,3 +8194,83 @@
   date: '2026-12-25'
   note: 'as printed, noh3 pp. 306-309: Intr. Timete Dominum, All. Fulgebunt justi, Comm. Signa eos; Grad.
     Timete Dominum by reference'
+- id: c-0509
+  target: typeset:vol-1/tr_domine_deus.csv.ly
+  field: match
+  was: null
+  value: part:sanctissimi-nominis-jesu/tract
+  source: editor
+  date: '2026-12-30'
+  note: as printed, NOH I, pp. 92-94
+- id: c-0510
+  target: typeset:vol-1/an_cum_angelis.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p302/other:2
+  source: editor
+  date: '2026-12-30'
+  note: printed as Ant. 2, NOH I, p. 303
+- id: c-0511
+  target: typeset:vol-3/of_venite_filii.csv.ly
+  field: match
+  was: null
+  value: part:s-pii-x-papae-et-confessoris/offertory
+  source: editor
+  date: '2026-12-30'
+  note: NOH III supplement, pp. 10-11
+- id: c-0512
+  target: typeset:vol-3/tr_contristatus_sum.csv.ly
+  field: match
+  was: null
+  value: part:s-joannis-leonardi-confessoris/tract
+  source: editor
+  date: '2026-12-30'
+  note: as printed, NOH III, pp. 382-383
+- id: c-0513
+  target: typeset:vol-5/pro-defunctis/kyrie_pro_defunctis.ly
+  field: match
+  was: null
+  value: part:missa-pro-defunctis-i/other:kyrie
+  source: editor
+  date: '2026-12-30'
+  note: the Requiem Mass's Kyrie, NOH V, pp. 164-165
+- id: c-0514
+  target: typeset:vol-5/pro-defunctis/sanctus_pro_defunctis.ly
+  field: match
+  was: null
+  value: part:missa-pro-defunctis-i/other:sanctus
+  source: editor
+  date: '2026-12-30'
+  note: the Requiem Mass's Sanctus, NOH V, p. 176
+- id: c-0515
+  target: typeset:vol-5/pro-defunctis/agnus_pro_defunctis.ly
+  field: match
+  was: null
+  value: part:missa-pro-defunctis-i/other:agnus
+  source: editor
+  date: '2026-12-30'
+  note: the Requiem Mass's Agnus Dei, NOH V, pp. 176-177
+- id: c-0516
+  target: piece:cantus-ad-libitum-kyrie-iii
+  field: system_range
+  was:
+  - noh5/0173/002
+  - noh5/0173/005
+  value:
+  - noh5/0173/002
+  - noh5/0174/002
+  source: editor
+  date: '2026-12-30'
+  note: the last three Kyries are printed at the top of NOH V, p. 128
+- id: c-0517
+  target: piece:cantus-ad-libitum-kyrie-xi
+  field: system_range
+  was:
+  - noh5/0184/000
+  - noh5/0184/005
+  value:
+  - noh5/0184/000
+  - noh5/0185/001
+  source: editor
+  date: '2026-12-30'
+  note: the last Kyrie ends at the top of NOH V, p. 139

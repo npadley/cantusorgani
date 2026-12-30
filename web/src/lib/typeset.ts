@@ -75,6 +75,20 @@ export function renderFor(target: string, manifest: Manifest = MANIFEST, reviewe
   return render(part, manifest.prefix, reviewed);
 }
 
+/** Pieces that print several settings under one heading. A transcription of the
+ * first alone would hide the scans of the settings after it. */
+const SEVERAL_SETTINGS: ReadonlySet<string> = new Set([
+  "cantus-ad-libitum-gloria-i-iii", "cantus-ad-libitum-sanctus-i-iii", "cantus-ad-libitum-agnus-dei-i-ii",
+]);
+
+/** The whole-piece target of a piece that is one movement and nothing else (an
+ * ad libitum Kyrie): its page heads the movement, its transcription names the piece. */
+function wholePiece(piece: Piece): string | null {
+  const heads = jumpTargets(piece);
+  return heads.length === 1 && heads[0]!.kind === "movement" && heads[0]!.index === 0
+    && !SEVERAL_SETTINGS.has(piece.slug) ? `piece:${piece.slug}` : null;
+}
+
 /** Where each heading's music begins, with what a transcription would be matched to. */
 function starts(piece: Piece): { index: number; target: string | null }[] {
   const movements = new Map(movementStarts(piece).map((m) => [m.index, m.movement]));
@@ -97,13 +111,15 @@ export function segments(piece: Piece, find: (target: string) => Render | null =
     const whole = find(`piece:${piece.slug}`);
     return [{ start: 0, end: n, target: whole ? `piece:${piece.slug}` : null, render: whole }];
   }
+  const whole = wholePiece(piece);
   const out: Segment[] = [];
   if (heads[0]!.index > 0) out.push({ start: 0, end: heads[0]!.index, target: null, render: null });
   heads.forEach((h, i) => {
     const end = heads[i + 1]?.index ?? n;
     if (end <= h.index) return;                  // two headings on one system: the later one speaks
     const found = h.target ? find(h.target) : null;
-    out.push({ start: h.index, end, target: h.target, render: found });
+    const instead = !found && whole ? find(whole) : null;
+    out.push({ start: h.index, end, target: instead ? whole : h.target, render: found ?? instead });
   });
   return out;
 }

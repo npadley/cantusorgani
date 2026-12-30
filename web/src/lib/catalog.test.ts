@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  formerAnchor,
+  jumpTargets,
   MOVEMENT_ORDER,
   SCHEMA_VERSION,
   allPieces,
@@ -380,5 +382,13 @@ describe("Proper parts", () => {
     const links = borrowedLinks(pieces[1]!, pieces);
     expect(links[0]).toMatchObject({ label: "Gradual", href: "/piece/lender/#gradual", lenderTitle: "Commune" });
     expect(links[1]!.href).toBeNull();
+  });
+});
+
+describe("formerAnchor", () => {
+  it("should name the anchor a renamed part had, on its own piece only", () => {
+    const vigil = allPieces().find((p) => p.slug === "sabbato-in-vigilia-pentecostes")!;
+    expect(jumpTargets(vigil).map((t) => formerAnchor(vigil.slug, t.anchor)).filter(Boolean)).toEqual(["alleluia-paschal"]);
+    expect(formerAnchor("dominica-pentecostes", "offertory")).toBeNull();
   });
 });

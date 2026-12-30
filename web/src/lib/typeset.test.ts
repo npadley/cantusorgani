@@ -114,3 +114,33 @@ it("shows every Credo's whole-piece transcription despite its detected movement 
     expect(exportRuns(credo, 0, credo.systems.length)[0]?.letter).toContain("/letter.pdf");
   }
 });
+
+it("shows each single ad libitum Kyrie and Gloria IV, whose transcriptions name the whole piece", () => {
+  const single = allPieces().filter((p) => /^cantus-ad-libitum-kyrie-|^alii-cantus-ad-libitum-gloria-/.test(p.slug));
+  expect(single).toHaveLength(12);
+  for (const piece of single) {
+    const found = segments(piece);
+    expect(found, piece.title).toHaveLength(1);
+    expect(found[0]).toMatchObject({ start: 0, end: piece.systems.length, target: `piece:${piece.slug}` });
+    expect(found[0]!.render?.file, piece.title).toMatch(/vol-5\/ad-libitum\//);
+    expect(exportRuns(piece, 0, piece.systems.length)[0]?.target).toBe(`piece:${piece.slug}`);
+  }
+});
+
+it("keeps the scans of a piece whose heading covers several settings", () => {
+  for (const slug of ["cantus-ad-libitum-gloria-i-iii", "cantus-ad-libitum-sanctus-i-iii", "cantus-ad-libitum-agnus-dei-i-ii"]) {
+    expect(hasTypeset(allPieces().find((p) => p.slug === slug)!), slug).toBe(false);
+  }
+});
+
+it("does not lend a whole-piece transcription to a movement that starts after other music", () => {
+  const absolution = allPieces().find((p) => p.slug === "missa-pro-defunctis-ii")!;
+  expect(segments(absolution, (t) => (t.startsWith("piece:") ? drawn("libera.ly") : null)).some((s) => s.render)).toBe(false);
+});
+
+it("starts the Requiem Mass's Kyrie at its first system, not inside the Introit", () => {
+  const found = segments(allPieces().find((p) => p.slug === "missa-pro-defunctis-i")!);
+  const kyrie = found.find((s) => s.target === "part:missa-pro-defunctis-i/other:kyrie")!;
+  expect(kyrie.end - kyrie.start).toBe(5);
+  expect(kyrie.render?.file).toBe("vol-5/pro-defunctis/kyrie_pro_defunctis.ly");
+});

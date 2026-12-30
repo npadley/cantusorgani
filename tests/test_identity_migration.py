@@ -169,8 +169,8 @@ def test_every_of_slot_preserves_its_exact_lender_or_missing_state():
             assert item['locator']['system_refs'][0] == lender['ref']
             assert item['setting_ids'] == [row['setting_id']]
             assert item['id'] in settings[row['setting_id']]['source_item_ids']
-    assert missing == 62
-    assert result['migration.json']['of_lender_counts'] == {'resolved': 954, 'missing': 62}
+    assert missing == 61
+    assert result['migration.json']['of_lender_counts'] == {'resolved': 955, 'missing': 61}
     assert not any(evidence['path'] == 'data/ordinary-form-propers.json'
                    for relation in snapshot['relations'] if relation['kind'] == 'borrows'
                    for evidence in relation['evidence'])
@@ -207,10 +207,19 @@ def test_bootstrap_matches_active_allocations_without_cleanup_tombstones(tmp_pat
     # Later allocations have random IDs. Compare the complete active records by
     # birth seed, including links, without rewriting any permanent IDs. Rebind
     # history has no counterpart in a fresh ledger; the bound result must match.
+    # A part rebound to another key (an Alleluia that is printed as an Offertory)
+    # keeps the seed it was born with; a fresh ledger seeds it from its new key.
+    renamed = {old: new for e in current['entries'] if e['state'] == 'active' for change in e['changes']
+               for old, new in zip(change['old']['legacy_keys'], change['new']['legacy_keys'], strict=True) if old != new}
+
+    def seed(entry):
+        prefix, scan, key = entry['birth_seed'].rpartition('scan:')
+        return prefix + scan + renamed.get(key, key)
+
     def active_records(ledger):
-        keys = {e['id']: (e['kind'], e['birth_seed']) for e in ledger['entries']}
+        keys = {e['id']: (e['kind'], seed(e)) for e in ledger['entries']}
         return {keys[e['id']]: {
-            **e, 'id': keys[e['id']], 'changes': [],
+            **e, 'id': keys[e['id']], 'birth_seed': seed(e), 'changes': [],
             'links': [{**link, 'id': keys[link['id']]} for link in e['links']],
         } for e in ledger['entries'] if e['state'] == 'active'}
 

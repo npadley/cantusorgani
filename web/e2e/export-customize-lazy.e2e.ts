@@ -145,7 +145,7 @@ test.describe("Customize export is lazy", () => {
   });
 
   test("every page with an export bar offers the button (D23), and the home page, which has none, does not", async ({ page }) => {
-    for (const path of ["/kyriale/i/", "/kyriale/ix/", "/piece/cantus-ad-libitum-kyrie-iii/"]) {
+    for (const path of ["/kyriale/i/", "/kyriale/ix/", "/piece/varia-ave-maria/"]) {
       await page.goto(path, { waitUntil: "networkidle" });
       await expect(page.locator("#export-btn"), path).toBeVisible();
       await expect(page.locator("#export-customize"), path).toBeVisible();

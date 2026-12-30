@@ -6396,27 +6396,19 @@
     words: 1.0
     name: Domine in auxilium
 - file: vol-2/of_emitte_spiritum.csv.ly
-  target: part:dominica-xii-post-pentecosten/offertory
-  status: proposed
+  target: part:sabbato-in-vigilia-pentecostes/offertory
+  status: matched
   evidence:
-    by: kind
+    by: page
     incipit: Emítte Spíritum tu um et creabún tur et
     page: 75
     candidates:
-    - target: part:dominica-xii-post-pentecosten/offertory
-      melody: 0.714
-      words: 0.398
-    - target: part:dominica-xvii-post-pentecosten/offertory
-      melody: 0.597
-      words: 0.253
-    - target: part:die-vi-infra-octavam-pasch-2/offertory
-      melody: 0.546
-      words: 0.434
-    - target: part:sabbato-in-albis/offertory
-      melody: 0.521
-      words: 0.289
-    melody: 0.714
-    words: 0.398
+    - target: part:sabbato-in-vigilia-pentecostes/offertory
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Emitte Spiritum
 - file: vol-2/of_erit_vobis.csv.ly
   target: part:die-vi-infra-octavam-pasch-2/offertory
   status: matched
@@ -7116,21 +7108,18 @@
     words: 1.0
     name: In multitudine
 - file: vol-3/al_laetamini.csv.ly
-  target: part:s-bonifatii-episc-et-mart/alleluia
+  target: part:s-bonifatii-episc-et-mart/alleluia:paschal
   status: proposed
   evidence:
     by: page
     incipit: Alle lúia alle lúia Lætámini cum Jerúsalem et
     page: 199
     candidates:
-    - target: part:s-bonifatii-episc-et-mart/alleluia
-      melody: 0.432
-      words: 0.395
     - target: part:s-bonifatii-episc-et-mart/alleluia:paschal
       melody: null
       words: null
-    melody: 0.432
-    words: 0.395
+    melody: null
+    words: null
 - file: vol-3/al_missus_est_angelus.csv.ly
   target: part:s-raph-lis-archangeli/alleluia:paschal
   status: proposed

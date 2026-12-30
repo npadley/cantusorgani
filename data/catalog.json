@@ -23321,11 +23321,13 @@
           "borrowed_ref": "noh1/0226/003"
         },
         {
-          "kind": "alleluia",
-          "variant": "paschal",
-          "gregobase_id": null,
-          "system": 4,
-          "ref": "noh2/0107/004",
+          "kind": "offertory",
+          "variant": "",
+          "label": "Offert. VIII",
+          "title": "Emitte Spiritum",
+          "gregobase_id": 1176,
+          "system": 0,
+          "ref": "noh2/0107/000",
           "placed": "reviewed"
         },
         {
@@ -44725,8 +44727,8 @@
           "kind": "alleluia",
           "variant": "paschal",
           "gregobase_id": null,
-          "system": 34,
-          "ref": "noh3/0233/000",
+          "system": 30,
+          "ref": "noh3/0232/002",
           "placed": "reviewed"
         },
         {
@@ -88120,23 +88122,29 @@
       "mass": null,
       "printed_pages": [
         127,
-        127
+        128
       ],
       "pdf_pages": [
         173,
-        173
+        174
       ],
       "systems": [
         "noh5/0173/002",
         "noh5/0173/003",
         "noh5/0173/004",
-        "noh5/0173/005"
+        "noh5/0173/005",
+        "noh5/0174/000",
+        "noh5/0174/001",
+        "noh5/0174/002"
       ],
       "system_assets": [
         "systems/noh5/0173/002-21def9e8a60f",
         "systems/noh5/0173/003-6fd8d00e49ab",
         "systems/noh5/0173/004-79394e4a97fa",
-        "systems/noh5/0173/005-39d5faad5ff6"
+        "systems/noh5/0173/005-39d5faad5ff6",
+        "systems/noh5/0174/000-716ec5732a93",
+        "systems/noh5/0174/001-d351bb82b7bb",
+        "systems/noh5/0174/002-6b81d57116fb"
       ],
       "system_aspect": [
         [
@@ -88154,6 +88162,18 @@
         [
           1837,
           411
+        ],
+        [
+          1845,
+          388
+        ],
+        [
+          2133,
+          393
+        ],
+        [
+          1402,
+          396
         ]
       ],
       "movements": [
@@ -88207,9 +88227,6 @@
         175
       ],
       "systems": [
-        "noh5/0174/000",
-        "noh5/0174/001",
-        "noh5/0174/002",
         "noh5/0174/003",
         "noh5/0174/004",
         "noh5/0174/005",
@@ -88221,9 +88238,6 @@
         "noh5/0175/005"
       ],
       "system_assets": [
-        "systems/noh5/0174/000-716ec5732a93",
-        "systems/noh5/0174/001-d351bb82b7bb",
-        "systems/noh5/0174/002-6b81d57116fb",
         "systems/noh5/0174/003-5367ef9ffb4c",
         "systems/noh5/0174/004-59d2b3e9af41",
         "systems/noh5/0174/005-78c5e2d6e76e",
@@ -88235,18 +88249,6 @@
         "systems/noh5/0175/005-3ea4bff99186"
       ],
       "system_aspect": [
-        [
-          1845,
-          388
-        ],
-        [
-          2133,
-          393
-        ],
-        [
-          1402,
-          396
-        ],
         [
           2036,
           405
@@ -88289,8 +88291,8 @@
           "movement": "kyrie",
           "score": 1.0,
           "pdf_page": 174,
-          "system": 0,
-          "ref": "noh5/0174/000",
+          "system": 3,
+          "ref": "noh5/0174/003",
           "mode_marker": null,
           "placed": "first"
         }
@@ -88952,11 +88954,11 @@
       "mass": null,
       "printed_pages": [
         138,
-        138
+        139
       ],
       "pdf_pages": [
         184,
-        184
+        185
       ],
       "systems": [
         "noh5/0184/000",
@@ -88964,7 +88966,9 @@
         "noh5/0184/002",
         "noh5/0184/003",
         "noh5/0184/004",
-        "noh5/0184/005"
+        "noh5/0184/005",
+        "noh5/0185/000",
+        "noh5/0185/001"
       ],
       "system_assets": [
         "systems/noh5/0184/000-91e6a7bd8d8a",
@@ -88972,7 +88976,9 @@
         "systems/noh5/0184/002-73dfa1434539",
         "systems/noh5/0184/003-c8c01e36e234",
         "systems/noh5/0184/004-936625bc293a",
-        "systems/noh5/0184/005-5b60b30eeed7"
+        "systems/noh5/0184/005-5b60b30eeed7",
+        "systems/noh5/0185/000-152b45a9b51d",
+        "systems/noh5/0185/001-33fb422461c4"
       ],
       "system_aspect": [
         [
@@ -88998,6 +89004,14 @@
         [
           1841,
           387
+        ],
+        [
+          1830,
+          427
+        ],
+        [
+          925,
+          397
         ]
       ],
       "movements": [
@@ -89051,8 +89065,6 @@
         193
       ],
       "systems": [
-        "noh5/0185/000",
-        "noh5/0185/001",
         "noh5/0185/002",
         "noh5/0185/003",
         "noh5/0185/004",
@@ -89104,8 +89116,6 @@
         "noh5/0193/003"
       ],
       "system_assets": [
-        "systems/noh5/0185/000-152b45a9b51d",
-        "systems/noh5/0185/001-33fb422461c4",
         "systems/noh5/0185/002-021b6ae47228",
         "systems/noh5/0185/003-eea9781dab4c",
         "systems/noh5/0185/004-5211b7b7565f",
@@ -89157,14 +89167,6 @@
         "systems/noh5/0193/003-c73b6a8853dc"
       ],
       "system_aspect": [
-        [
-          1830,
-          427
-        ],
-        [
-          925,
-          397
-        ],
         [
           1817,
           400
@@ -89367,8 +89369,8 @@
           "movement": "gloria",
           "score": 1.0,
           "pdf_page": 185,
-          "system": 0,
-          "ref": "noh5/0185/000",
+          "system": 2,
+          "ref": "noh5/0185/002",
           "mode_marker": null,
           "placed": "first"
         }
@@ -90793,6 +90795,15 @@
           "placed": "reviewed"
         },
         {
+          "kind": "other",
+          "variant": "",
+          "key": "kyrie",
+          "gregobase_id": null,
+          "system": 7,
+          "ref": "noh5/0210/002",
+          "placed": "reviewed"
+        },
+        {
           "kind": "gradual",
           "variant": "",
           "label": "Grad. II",
@@ -90829,6 +90840,24 @@
           "gregobase_id": 1199,
           "system": 63,
           "ref": "noh5/0220/000",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "other",
+          "variant": "",
+          "key": "sanctus",
+          "gregobase_id": null,
+          "system": 75,
+          "ref": "noh5/0222/000",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "other",
+          "variant": "",
+          "key": "agnus",
+          "gregobase_id": null,
+          "system": 79,
+          "ref": "noh5/0222/004",
           "placed": "reviewed"
         },
         {

@@ -332,10 +332,12 @@ def test_requiem_parts_introit_gradual_tract_sequence_offertory_communion():
     """NOH5 pp. 163-177, checked against the scan 2026-09-27. The Introit is
     repeated after its verse (p. 164) and the Gradual opens with the same
     words: neither may take the Gradual's place. The Tract, Absolve Domine,
-    opens p. 167 (checked 2026-10-03)."""
+    opens p. 167 (checked 2026-10-03). The Kyrie begins on the third system
+    of p. 164, straight after the Introit (checked 2026-12-30)."""
     requiem = next(p for p in PIECES if p["slug"] == "missa-pro-defunctis-i")
-    shown = {x["kind"]: x["ref"] for x in _printed(requiem) if x["placed"] != "order"}
-    assert shown == {"introit": "noh5/0209/000", "gradual": "noh5/0211/001",
+    shown = {x.get("key") or x["kind"]: x["ref"] for x in _printed(requiem) if x["placed"] != "order"}
+    assert shown == {"introit": "noh5/0209/000", "kyrie": "noh5/0210/002", "sanctus": "noh5/0222/000",
+                     "agnus": "noh5/0222/004", "gradual": "noh5/0211/001",
                      "tract": "noh5/0213/000", "sequence": "noh5/0215/000", "offertory": "noh5/0220/000",
                      "communion": "noh5/0223/002"}
 
