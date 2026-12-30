@@ -94,7 +94,7 @@ export function targetLabel(target: string, piece: Piece | undefined): string {
 
 /** Where a target's music is in its piece: systems [start, end). */
 export function targetSpan(piece: Piece, target: string): readonly [number, number] | null {
-  const seg = segments(piece, () => null).find((s) => s.target === target);
+  const seg = segments(piece, () => []).find((s) => s.target === target);
   if (seg) return [seg.start, seg.end];
   // A part placed by order alone has no heading on the page: from its start
   // to the next part's.

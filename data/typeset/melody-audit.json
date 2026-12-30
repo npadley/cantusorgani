@@ -1,7 +1,7 @@
 {
   "algorithm": "melody-audit-1",
-  "algorithm_hash": "83dec6fe8378f73647f0acfe4ccaf8bf33a7e9def632d864353bba9856a31a6f",
-  "source_commit": "0fb21eee6f2ccf341eccaef0519a05fcdb7ec9ea",
+  "algorithm_hash": "ef4faa2d212c46d9b7accb8a47c16b751b6614e390182f964ad2824786203318",
+  "source_commit": "d409607bb7ed2c2d1d75a6d6d7d53d4624397705",
   "lilypond": "2.26.0",
   "items": [
     {
@@ -243,6 +243,13 @@
       "chant_id": 901,
       "gabc_hash": "edaeef1aeeed0be98990f436bdd6df118f3beaf30cb1be42f0463f54f3392afb",
       "status": "melody-agrees"
+    },
+    {
+      "file": "vol-1/an_cum_angelis.csv.ly",
+      "target": "part:noh1-p302/other:2",
+      "hash": "a362cbd3626c158adad7ddd8c5d02d2c",
+      "chant_id": null,
+      "status": "no-reference"
     },
     {
       "file": "vol-1/an_exaudi_nos_domine.csv.ly",
@@ -2624,6 +2631,13 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-1/tr_domine_deus.csv.ly",
+      "target": "part:sanctissimi-nominis-jesu/tract",
+      "hash": "8021dd54fdecff52d326385f3e21661c",
+      "chant_id": null,
+      "status": "no-reference"
+    },
+    {
       "file": "vol-1/tr_domine_exaudi.csv.ly",
       "target": "part:feria-iv-hebdomad-sanct/tract",
       "hash": "b6337ee83e15b9c8ac2e071bdc85ea46",
@@ -3271,6 +3285,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-2/al_timebunt_gentes.csv.ly",
+      "target": "part:dominica-xviii-post-pentecosten/alleluia",
+      "hash": "20947786821e158bda1225696fcfa9d0",
+      "source_hash": "1048120634f15530e6618c91966bd95c59f3a1d010121348a4d4a01613daa602",
+      "event_key": "d9ddbeedb716ac8166037bbac9f6986a2e13ec988e4c6fc59f745787c4b776a4",
+      "chant_id": 1097,
+      "gabc_hash": "1482fbdeab0b17841a103fc0452bc29724c2cbd99ec9ebdcf1ab8907f959ef2a",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
       "file": "vol-2/al_tollite_jugum.csv.ly",
       "target": "part:noh2-p133/alleluia",
       "hash": "7af2891e627ccac509e09b2dd1e2beb4",
@@ -3293,6 +3318,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-2/al_venite_ad_me.csv.ly",
+      "target": "part:noh2-p133/alleluia:paschal",
+      "hash": "a81b2923ef42ee8ba2261c625a17845d",
+      "source_hash": "a10185221030f1150dd65298676357268257aae0dd7687e4fb6cb447901f6f73",
+      "event_key": "46ff113dfcf26cdb3e8a71b52d867c89b8f3c661b3e3fa9833ef060296da74e3",
+      "chant_id": 1237,
+      "gabc_hash": "ef1b9a62bf4ad8a56665b1c0047897f6b2cbdbaf78d146ae839568a1b11c5696",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
       "file": "vol-2/al_venite_exsultemus.csv.ly",
       "target": "part:dominica-xiv-post-pentecosten/alleluia",
       "hash": "580a72fd880cdde69fbbc10a1740a92b",
@@ -3300,6 +3336,17 @@
       "event_key": "2fa8f238dec93ffd7c3ae2e7db7fd77703139bb5a416958b8dbe851c94e9c772",
       "chant_id": 1246,
       "gabc_hash": "4e0199c2b1ce7af422d01a2ba6ad11a8df550a4faf0407dc65d7eb53597d5993",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-2/al_verba_mea.csv.ly",
+      "target": "part:noh2-p110/alleluia",
+      "hash": "f57b512e1044bab67b0bee883bbfb530",
+      "source_hash": "b9f0aaae13045b6766f6832b2f33ce8f1f3a78c2500a91e972af330498886d2e",
+      "event_key": "77e2591748cf246bc63bde75ba08b75620013c86fba80c67c68a5ac1bc89f081",
+      "chant_id": 103,
+      "gabc_hash": "8c9e3a46972b500ed441b2ae86ace1696dbaeae3df648a0cf6ba3f02f432e9a8",
       "status": "differences",
       "difference_kind": "repeated-attacks"
     },
@@ -3655,6 +3702,16 @@
       "status": "review-normalization"
     },
     {
+      "file": "vol-2/co_petite_cum_alleluia.csv.ly",
+      "target": "part:noh2-p61/communion",
+      "hash": "dbc508465c85773f2fc04f1858ab3175",
+      "source_hash": "2219a06ce8a4c3f48fa2eafeadc5f30de79ec1199ee5a07004ce5f26f1eff6cd",
+      "event_key": "c4f4be8ffefbf60a37c1baf26ff16b1c23e1d909e31c42e271d62b1b94d4e9d3",
+      "chant_id": 364,
+      "gabc_hash": "ae9382c3e728d8f76182583aaefe5d91273fab5221c0fbd67043984e32a0b9b3",
+      "status": "melody-agrees"
+    },
+    {
       "file": "vol-2/co_populus_acquisitionis.csv.ly",
       "target": "part:die-v-infra-octavam-pasch/communion",
       "hash": "e7b1a79a93029dda60327ae6b9fae12f",
@@ -3716,6 +3773,16 @@
       "gabc_hash": "f4508baa2336296fe3091e14424c09f98e9e9ddff7862393f4f8cd7aede2239b",
       "status": "differences",
       "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-2/co_si_quis_sitit.csv.ly",
+      "target": "part:noh2-p133/communion:paschal",
+      "hash": "064be5c028a4fc742ea937ee6a43c286",
+      "source_hash": "fa4f756d631c25741231cdadfc6459c593a3a75423ed553bcb0cc75e25a71876",
+      "event_key": "6dd414e58a12e8dae623af69a98f251ba5d26f51f8ed7933fbd059c6875f1130",
+      "chant_id": 154,
+      "gabc_hash": "6e6159c59784004910b0274cd2c18b5101dc109e3ebb81779699e321e35c201d",
+      "status": "review-normalization"
     },
     {
       "file": "vol-2/co_spiritus_qui.csv.ly",
@@ -3926,6 +3993,17 @@
       "event_key": "5a60a97c05c3b4f2a9bb22785305148aa79c722b61078e105ac5214f06018fb4",
       "chant_id": 614,
       "gabc_hash": "deb6785a3c90bf27cc7506e25d4b84b443b0992d9efff81562d640c97a5a23ce",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-2/gr_ego_dixi.csv.ly",
+      "target": "part:noh2-p110/gradual",
+      "hash": "2801c7fa0576fa128ad643a318572812",
+      "source_hash": "b0a3dddfe6980ca08b1e91d580a9e51a85ae90d97686c6fd50310e8f59a6e57a",
+      "event_key": "843826796e5dd7a01c52088a13569ff6c41ede4fbe453d8fed6ada5b33c6c184",
+      "chant_id": 399,
+      "gabc_hash": "3e8fba9b9360b1e1ad7c4d2812edfcfba929c92322900c5df2abfa4e28e13f43",
       "status": "differences",
       "difference_kind": "repeated-attacks"
     },
@@ -4201,6 +4279,17 @@
       "difference_kind": "pitch-or-order"
     },
     {
+      "file": "vol-2/in_domine_in_tua_misericordia.csv.ly",
+      "target": "part:noh2-p110/introit",
+      "hash": "2d234395149caf525191111e179a4249",
+      "source_hash": "47e92790e6327a4ae78a1e040b2a218fa62b2a6b30db86960401f05039d32f89",
+      "event_key": "8ddd7153b9fda0519f333a328602b33071b01b3b0dccd7f1c0ee948922c0474c",
+      "chant_id": 146,
+      "gabc_hash": "944f5502255d9273939474fc3cab7d29765644a485789a25201672cd4c558d68",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
       "file": "vol-2/in_dominus_fortitudio.csv.ly",
       "target": "part:dominica-vi-post-pentecosten/introit",
       "hash": "b65a97fc76c153279f9f9ea5dc278583",
@@ -4285,6 +4374,17 @@
       "event_key": "8e6f039bd9f89313be5f4fafafab81c12cf7ab07a6968dd26d718e29b5f77ef2",
       "chant_id": 990,
       "gabc_hash": "703b15450bb0dfd05e477ea4242e602ea59b94c2cccf593a866d0c52845144d9",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
+      "file": "vol-2/in_exaudivit.csv.ly",
+      "target": "part:noh2-p61/introit",
+      "hash": "35b6ef9b45eb0c97b89a09925aa42512",
+      "source_hash": "0120d05197b7dadb14d732baa0fa246fa258d04d503fc233622c0652f9a30517",
+      "event_key": "62617d0bdcd5c831aa99fb1230083521e5173fceddd0544e40328b7346aa542b",
+      "chant_id": 939,
+      "gabc_hash": "c489897b66ac4bdcf464e7c99fe93937ec01c79a9f49eb2633f574ace0e20c49",
       "status": "differences",
       "difference_kind": "pitch-or-order"
     },
@@ -4630,6 +4730,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-2/of_confitebor_domino.csv.ly",
+      "target": "part:noh2-p61/offertory",
+      "hash": "48fde66322f658b3443c9998b316f3e4",
+      "source_hash": "c8ac597fe72af7764323c8050b70ab98488fa254ab91b60172653e14a0522774",
+      "event_key": "7e3bee8f7166e5f7c4e9a8833ff5ad389d112a8ff2d447f775860a3a722c74c1",
+      "chant_id": 584,
+      "gabc_hash": "3994ded3188a870deab4ae0652566ed66eb3484e195fed603d3e8bd5ffd1b1bd",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
       "file": "vol-2/of_de_profundis.csv.ly",
       "target": "part:dominica-xxiii-post-pentecosten/offertory",
       "hash": "7a37251fac490b4be2dc78b48e76b919",
@@ -4679,6 +4790,17 @@
       "event_key": "708affba1bf518e80bec1ca7d69366d6f61cee0aaa3e4d613035b11f369f6414",
       "chant_id": 993,
       "gabc_hash": "ed508f31411701652c1b1c6114259a39a71384fc4d5bdd6afeda1160f238f4b9",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-2/of_emitte_spiritum.csv.ly",
+      "target": "part:sabbato-in-vigilia-pentecostes/offertory",
+      "hash": "d2823582d9b00ff7418fdbb423baf040",
+      "source_hash": "d86ff151170cbcd96e8dc3b4abb49a4de74698bb8f434a99e64f2dac072ca2f0",
+      "event_key": "86bd917753b542c8c0fa97f4b0569ce2ca5f10e1703b5febd4491ede03e53660",
+      "chant_id": 1176,
+      "gabc_hash": "b0c3379b71851f43e4a5d357e57320b6f9800fb65783888d50e67fdba2bf929f",
       "status": "differences",
       "difference_kind": "repeated-attacks"
     },
@@ -5043,6 +5165,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-3/al_custodi_innocentiam.csv.ly",
+      "target": "part:s-irenaei-episcopi-et-martyris/alleluia:paschal",
+      "hash": "adfb7ada6496f52415345829d9b106dc",
+      "source_hash": "c5e7587e3b2dcfb8a6ab964847ea0c8b0ffeb307f41bc93ba1435d41f3a990f0",
+      "event_key": "62f8dd107aa8cc05e6bfd2377128a6b606e25c4ae6e5c30debac6dcf89c48832",
+      "chant_id": 262,
+      "gabc_hash": "a46870a698cd3294caffa35c7f4e30a1ac26699b44f7bb6f0846fc5db8663ad3",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
       "file": "vol-3/al_de_excelso.csv.ly",
       "target": "part:s-philippi-neri-confessoris/alleluia",
       "hash": "01e852dd7c18d1943c1718b25bc4f575",
@@ -5153,6 +5286,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-3/al_habet_in_vestimento.csv.ly",
+      "target": "part:noh3-p415/alleluia:paschal",
+      "hash": "edb5830e6e20e9dd2e506cd98296bab8",
+      "source_hash": "d5c7cfbfe803398e7b8413f06c72980514f74226b6d8fdbc547bd57e97ecb47a",
+      "event_key": "e1f5363dbd2ea226ed59dee18bfce82685b87eccd8d7842d9ee42a589186b949",
+      "chant_id": 270,
+      "gabc_hash": "efc6ce4492fdc6433e9b23f7ead05c09eadee65bb60d785d6718522d5353656c",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
       "file": "vol-3/al_haec_est_vera.csv.ly",
       "target": "part:ss-nerei-achillei-et-domitill-virginis-atque-pancratii-martyrum/alleluia:shared",
       "hash": "b07e1e69790f1d3a8a339b8e3c8b176b",
@@ -5230,6 +5374,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-3/al_potens_in_terra.csv.ly",
+      "target": "part:s-joachim-confessoris-patris-b-mari-virginis/alleluia:paschal",
+      "hash": "bbc279a52400b9fdddc13ed97ba1e8d3",
+      "source_hash": "f44287f7fbaaf63ddb54eddd2b393359ac11b0e084122664bc3cac7be7a12a04",
+      "event_key": "823bc7309269d5c5c4ee39a87bbb3c51083eae98f7415c2342e92c85cc9e8b72",
+      "chant_id": 503,
+      "gabc_hash": "132a44c04d0cc96a01fd2217a1ba4f56358e176ebe8953232b3c6643a96296f1",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
       "file": "vol-3/al_potestas_ejus.csv.ly",
       "target": "part:noh3-p415/alleluia",
       "hash": "227bf81fa25ecd831964ade9a87bd88c",
@@ -5248,6 +5403,17 @@
       "event_key": "be39db18a56879cb73647daddfd0e55133210630c696a9f39ee92450d29c7f8d",
       "chant_id": 476,
       "gabc_hash": "5d3573a73922ffa066345dff004d7dd7bcdb547c61cb2c44b880b40c43a21437",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-3/al_qui_ad_justitiam.csv.ly",
+      "target": "part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/alleluia:paschal",
+      "hash": "cd7ed7779c896996fa0771005ef7889a",
+      "source_hash": "7119eb3482ada9d16cd51d096707ff5f325e355ddea91966e1e0b7a8cc41a5f4",
+      "event_key": "adcec6cac59703ef9c4f36300d0fbb2b62c0626d234bd6e9780c8ebb723b95a1",
+      "chant_id": 231,
+      "gabc_hash": "7df3339efb6ea4505d3050e8700c322c72963bb37d6c28a8b2ad6bd43be375d5",
       "status": "differences",
       "difference_kind": "repeated-attacks"
     },
@@ -5470,6 +5636,13 @@
       "gabc_hash": "e36b1fc3e4c031c8d8e24fa32d71e04014c480ddf01d33a328a91bea2ee3537f",
       "status": "differences",
       "difference_kind": "pitch-or-order"
+    },
+    {
+      "file": "vol-3/an_responsum_accepit.csv.ly",
+      "target": "part:in-purificatione-beat-mari-virginis/other:responsum-accepit",
+      "hash": "4d1a1d48881d775b721483888051678a",
+      "chant_id": null,
+      "status": "no-reference"
     },
     {
       "file": "vol-3/co_beata_viscera.csv.ly",
@@ -6059,6 +6232,16 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-3/co_vos_estis_lux.csv.ly",
+      "target": "part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/communion",
+      "hash": "3d7c2917306e809832aa9d98a8d49cb4",
+      "source_hash": "4e3a4bb392abc308273f0c6b4dc30f767ca7252a7132442f6f43846a9588d4f3",
+      "event_key": "9fcc259326b90fd730202bf79e2565ed82b7e6b4ed0186f20294d015b122aae9",
+      "chant_id": 559,
+      "gabc_hash": "2ec6ef1b9c3d049873188a3d285e18676bf7de870e6034c11cf417d40086a176",
+      "status": "review-normalization"
+    },
+    {
       "file": "vol-3/co_vos_qui_secuti__dicit.csv.ly",
       "target": "part:s-bartholom-i-apostoli/communion",
       "hash": "364b605a9e8d62870edda1d74df5aef0",
@@ -6504,6 +6687,17 @@
       "difference_kind": "pitch-or-order"
     },
     {
+      "file": "vol-3/in_gaudeamus__annae.csv.ly",
+      "target": "part:s-ann-matris-b-m-v/introit",
+      "hash": "1bf0c19ece406754ccf972743ffa5eda",
+      "source_hash": "250a206e34ceaebbd9c5c853e232717e27798e0828a9b0efe5c38977a6a73164",
+      "event_key": "20ccf0c0014df31a73a2e8566872683a47c575e10dd78eb40f0652b93cf7f04f",
+      "chant_id": 950,
+      "gabc_hash": "cc5bb4a84e222e5b742674cae93df599bcd4a4c895cd5e8d0aea7fc6340b2488",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
       "file": "vol-3/in_gaudeamus__josaphat.csv.ly",
       "target": "part:s-josaphat-episcopi-et-martyris/introit",
       "hash": "9b5e13db6a99eb06097a60586a84258d",
@@ -6577,6 +6771,17 @@
       "event_key": "3a9039a4521d75ae75c7f18509d8a73d404d5c9e9b0fad64b3f86bbe6c42019a",
       "chant_id": 41,
       "gabc_hash": "5f056d1089c0bb921f4c833af80ec5b59fe4790810a02197827fa6ab0d0a00da",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
+      "file": "vol-3/in_judicant_sancti.csv.ly",
+      "target": "part:in-vigilia-omnium-sanctorum/introit",
+      "hash": "7a9a1cde71e8eb79210220028a34c2ac",
+      "source_hash": "fd6aa64369635963a24f5ca55cdd8e897e2b5e93a9dd5e74666b04166c89d53a",
+      "event_key": "ea4f56079b6932ef0168d47dfd4a171753981a91f2bd27cd40d840ffe634e9f8",
+      "chant_id": 1213,
+      "gabc_hash": "717b72fee880e75280a624836eec4f7d056bf997d4e0130c4c8c81e8c56bcfb1",
       "status": "differences",
       "difference_kind": "pitch-or-order"
     },
@@ -6760,6 +6965,17 @@
       "event_key": "f8735b2374462fde45e6674acc6fb1117774003147a55508cf9b32312e46233b",
       "chant_id": 478,
       "gabc_hash": "50564a8a4bd0dc71da00569e8313f332e51da038eed92f4db3226ff90e2e84bf",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
+      "file": "vol-3/in_probasti.csv.ly",
+      "target": "part:in-octava-s-laurentii-martyris/introit",
+      "hash": "92f6ff68eea2a38d41f4e000fd1b2e93",
+      "source_hash": "a9d782931d17d964a5902e7e2bada841ef547d3e94dd9f5d68a82983de7506a1",
+      "event_key": "9cf54bdcf0881239625e716902854634033bc4d3705ae0237752fc74f9acf065",
+      "chant_id": 15893,
+      "gabc_hash": "01eaf8c7dbc884909660cbddbf79cc7da30d88f7ff07f643a9a75cd8836a6a18",
       "status": "differences",
       "difference_kind": "pitch-or-order"
     },
@@ -7202,6 +7418,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-3/of_venite_filii.csv.ly",
+      "target": "part:s-pii-x-papae-et-confessoris/offertory",
+      "hash": "6802dfce9f8b8fde6c5ca1174e38dc36",
+      "source_hash": "b9c2a2b44b4a14d23bdc49a2e3d25a6ab18dee754fa1e65af8a9dff862c027bd",
+      "event_key": "516bf62d438a2856cad3566266f759483af9e2a4fffdf0e3ff6eb2ab7293731b",
+      "chant_id": 805,
+      "gabc_hash": "62bf36361a96b9b906af03c365f0b94a2a16b19fce7d27465706abeee2e0cb4e",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
       "file": "vol-3/re_obtulerunt.csv.ly",
       "target": "part:in-purificatione-beat-mari-virginis/other:4",
       "hash": "ccb893964609a7ed4e3bd8c37c31c344",
@@ -7210,6 +7437,17 @@
       "chant_id": 513,
       "gabc_hash": "8af514d58d7e1a98f91899a57dc0cd6abf2ad7da20b2bb499e1d4c1566accf87",
       "status": "review-normalization"
+    },
+    {
+      "file": "vol-3/tr_bonum_est_confiteri.csv.ly",
+      "target": "part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/tract",
+      "hash": "c506824deefe8d37bb938fcc1931ffbd",
+      "source_hash": "62596ac41e25c56e8030837be5f520ef83ee78bab66f83ea02ae4d8bd97d9340",
+      "event_key": "02e1295517100675714ec547040d16cd53e4148df19f7b5e9fbba2cdfe388820",
+      "chant_id": 1063,
+      "gabc_hash": "58324ecfa8003224177de90db133e2c9a71087037a98f6e3a51ecb9e6dd812d0",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
     },
     {
       "file": "vol-3/tr_christo_igitur.csv.ly",
@@ -7221,6 +7459,13 @@
       "gabc_hash": "06565d7c6b84f893a8c0ac69c79225056eaa608a183810401f21c30ccefc8db3",
       "status": "differences",
       "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-3/tr_contristatus_sum.csv.ly",
+      "target": "part:s-joannis-leonardi-confessoris/tract",
+      "hash": "dac60e5ae0a4f55ca7dfce03a577a2cc",
+      "chant_id": null,
+      "status": "no-reference"
     },
     {
       "file": "vol-3/tr_cor_meum.csv.ly",
@@ -8304,6 +8549,13 @@
       "status": "melody-agrees"
     },
     {
+      "file": "vol-5/pro-defunctis/agnus_pro_defunctis.ly",
+      "target": "part:missa-pro-defunctis-i/other:agnus",
+      "hash": "fd58441a874160f48773dbbb6bea3a4e",
+      "chant_id": null,
+      "status": "no-reference"
+    },
+    {
       "file": "vol-5/pro-defunctis/co_lux_aeterna.ly",
       "target": "part:missa-pro-defunctis-i/communion",
       "hash": "2cf8d712b9361f738712871c499a37c4",
@@ -8336,6 +8588,13 @@
       "difference_kind": "pitch-or-order"
     },
     {
+      "file": "vol-5/pro-defunctis/kyrie_pro_defunctis.ly",
+      "target": "part:missa-pro-defunctis-i/other:kyrie",
+      "hash": "16de1cdac3a94bd991ec76be90b3f569",
+      "chant_id": null,
+      "status": "no-reference"
+    },
+    {
       "file": "vol-5/pro-defunctis/of_domine_jesu_christe.ly",
       "target": "part:missa-pro-defunctis-i/offertory",
       "hash": "d37ae4a04580f1d66ff855289dbf23e6",
@@ -8345,6 +8604,13 @@
       "gabc_hash": "629c298acb2ed79f8001759d8044835a4dd9f3988da417e8941c918150e05778",
       "status": "differences",
       "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-5/pro-defunctis/sanctus_pro_defunctis.ly",
+      "target": "part:missa-pro-defunctis-i/other:sanctus",
+      "hash": "1217dbbee36f77ea8824084b67bcea4d",
+      "chant_id": null,
+      "status": "no-reference"
     },
     {
       "file": "vol-5/pro-defunctis/se_dies_irae.ly",

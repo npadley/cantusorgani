@@ -120,6 +120,8 @@ export interface MeiExportPart extends ExportPartBase {
   readonly target: string;                  // e.g. "movement:ordinarium-missae-ix/kyrie"
   readonly renderHash: string;              // 32-hex, verbatim from data/typeset/manifest.json
   readonly conversion: ApprovedConversion;
+  /** Where this browser keeps the part's breaks, when not under its target: another transcription shares it. */
+  readonly breaksKey?: string;
 }
 export interface ScanExportPart extends ExportPartBase {
   readonly kind: 'scan';
@@ -186,6 +188,8 @@ export interface SelectionInput {
       readonly hash: string | null;
       readonly letter: string | null;
       readonly a4: string | null;
+      /** "2 of 3", when several transcriptions share the segment. */
+      readonly place?: string;
       /** The reader currently sees scans for this run (ExportBar's showsScans(key)). */
       readonly showsScans: boolean;
     }[];
@@ -447,7 +451,7 @@ export interface ExportController {
 export interface Preferences {
   readonly version: 2;
   readonly settings: LayoutSettings;
-  readonly overrides: Readonly<Record<string, readonly BreakOverride[]>>;  // keyed by target
+  readonly overrides: Readonly<Record<string, readonly BreakOverride[]>>;  // keyed by target (MeiExportPart.breaksKey where several share one)
 }
 export interface PreferenceReadResult { readonly preferences: Preferences; readonly notices: readonly SettingsNotice[] }
 export const PREFERENCES_KEY = 'export-layout-v2';

@@ -28,6 +28,7 @@ export function snapshotSelection(input: SelectionInput, lookup: ConversionLooku
     const heading: PartHeading = { label: seg.label, rubric: seg.rubric, rubricTranslation: seg.rubricTranslation, credit: seg.credit };
     const base = (runIndex: number, count: number, sourceRevision: string) =>
       ({ id: `${seg.segmentId}:${runIndex}`, label: seg.label, heading, sourceSystemCount: count, sourceRevision, chants: [] });
+    const named = (run: { readonly place?: string }) => (run.place ? { label: `${seg.label}, ${run.place}` } : {});
     const scan = (runIndex: number, stems: readonly string[], count: number, available: boolean): ScanExportPart =>
       ({ ...base(runIndex, count, stems[0] ?? ""), kind: "scan", stems, customizableAvailable: available });
 
@@ -50,12 +51,14 @@ export function snapshotSelection(input: SelectionInput, lookup: ConversionLooku
       if (eligible && !run.showsScans) {
         if (conversion) {
           flush();
-          push({ ...base(i, run.count, hash), kind: "mei", target, renderHash: hash, conversion });
+          push({ ...base(i, run.count, hash), ...named(run), kind: "mei", target, renderHash: hash, conversion,
+                 // The first keeps the plain target, so breaks saved before another joined it still apply.
+                 ...(run.place && !run.place.startsWith("1 of ") ? { breaksKey: `${target}@${hash}` } : {}) });
           return;
         }
         if (run.letter !== null && run.a4 !== null) {
           flush();
-          push({ ...base(i, run.count, hash), kind: "fixed", target, renderHash: hash, letterPdf: run.letter, a4Pdf: run.a4 });
+          push({ ...base(i, run.count, hash), ...named(run), kind: "fixed", target, renderHash: hash, letterPdf: run.letter, a4Pdf: run.a4 });
           return;
         }
       }

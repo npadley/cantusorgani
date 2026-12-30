@@ -157,3 +157,18 @@ describe('selection', () => {
     }
   });
 });
+
+describe("a part that several transcriptions share", () => {
+  const shared = [{ ...mei, count: 1, place: "1 of 2" }, { ...fixed, label: null, count: 2, place: "2 of 2" }];
+  const sel = selectionFromBoxes([box("one", { label: "Alleluia", runs: JSON.stringify(shared) })], "Title", () => false);
+
+  it("should name each in the quick export, and add no heading for the second", () => {
+    const quick = quickRequest(sel, "letter");
+    expect(quick.typeset.map((t) => [t.index, t.count, t.label])).toEqual([[0, 1, "Alleluia, 1 of 2"], [1, 2, "Alleluia, 2 of 2"]]);
+    expect(quick.headings).toEqual([]);
+  });
+
+  it("should carry the numbers through to Customize export", () => {
+    expect(toSelectionInput(sel).segments[0]!.runs.map((r) => r.place)).toEqual(["1 of 2", "2 of 2"]);
+  });
+});

@@ -3,6 +3,7 @@ import { formerAnchor, jumpTargets, pagesLabel, systemUrlStem, volumeLabel, sect
 import { annotationFor, chantEntry, modeName } from "../lib/chants";
 import type { JumpTarget, Piece } from "../lib/catalog";
 import { segmentKey, segments } from "../lib/typeset";
+import type { Segment } from "../lib/typeset";
 import ReportLinks from "./ReportLinks.astro";
 import { textForHeading } from "../lib/chantText";
 import ChantText from "./ChantText.astro";
@@ -48,7 +49,12 @@ for (const seg of hiddenCandidate ? [] : parts) {
 // already says (a hymn is named by its opening words).
 const printedAs = (t: { label: string; printed?: string | null; title?: string | null }): string =>
   [t.printed, t.title].filter((x): x is string => Boolean(x) && x !== t.label).join(" · ");
-const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.label ?? piece.title;
+// A part's second transcription has no heading of its own: it takes the one above it.
+const partName = (seg: Segment): string => {
+  const head = Math.max(-1, ...[...startsAt.keys()].filter((i) => i <= seg.start));
+  const name = (startsAt.get(head) ?? []).at(-1)?.label ?? piece.title;
+  return seg.place ? `${name}, ${seg.place}` : name;
+};
 ---
 
 {piece.systems.length === 0 ? (
@@ -131,19 +137,19 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
       })}
       <div class={seg.render ? "segment typeset-segment" : "segment"} data-typeset={seg.render ? "" : undefined}
            data-typeset-key={seg.render ? segmentKey(piece, seg.start) : undefined}>
-        {seg.render && <a class="ui small no-print" data-pagefind-ignore href={`/corrections/?target=${encodeURIComponent(`typeset:${seg.render.file}`)}&seen=${seg.render.hash}`}>Report a music error</a>}
+        {seg.render && <a class="ui small no-print" data-pagefind-ignore href={`/corrections/?target=${encodeURIComponent(`typeset:${seg.render.file}`)}&seen=${seg.render.hash}`}>Report a music error{seg.place && <span class="sr-only"> in the {partName(seg)}</span>}</a>}
         {seg.render && (
           <div class="typeset">
             <picture>
               <source media="(min-width: 40rem)" srcset={seg.render.wide} type="image/svg+xml" />
-              <img class="typeset-music" src={seg.render.narrow} alt={`${partName(seg.start)}: the music, typeset`}
+              <img class="typeset-music" src={seg.render.narrow} alt={`${partName(seg)}: the music, typeset`}
                    loading={eagerImages.has(seg.start) ? "eager" : "lazy"}
                    fetchpriority={eagerImages.get(seg.start) === 1 ? "high" : "auto"} decoding="async" data-first-system={seg.start + 1} />
             </picture>
             <p class="typeset-note ui small muted no-print" data-pagefind-ignore>
               <span class="typeset-state">{seg.render.proofread ? "Typeset, proofread" : "Typeset, not yet proofread"}</span>
               · <a href="/about/#typeset">from the volunteers' transcription</a>
-              · <button type="button" class="link show-scan">Show the scan<span class="sr-only"> of the {partName(seg.start)}</span></button>
+              · <button type="button" class="link show-scan">Show the scan<span class="sr-only"> of the {partName(seg)}</span></button>
             </p>
           </div>
         )}

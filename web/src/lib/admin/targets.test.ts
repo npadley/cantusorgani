@@ -33,6 +33,14 @@ describe("describeTarget", () => {
 });
 
 describe("checkValue", () => {
+  it("should leave where a transcription starts in a shared part to the command line", () => {
+    const typeset = { "vol-1/al_x.ly": { label: "Alleluia", match: "part:dominica-i-adventus/introit", broken: null, hash: "a".repeat(32) } };
+    const info = describeTarget({ ...T, typeset }, "typeset:vol-1/al_x.ly")!;
+    for (const field of ["start", "end"]) {
+      expect(checkValue({ ...T, typeset }, info, field, "noh1/0137/003")).toMatchObject({ ok: false, error: expect.stringMatching(/noh correct/) });
+    }
+  });
+
   it("should keep a part's start between its neighbours and read an empty chant as none", () => {
     const gradual = describeTarget(T, "part:dominica-i-adventus/gradual:1")!;
     expect(checkValue(T, gradual, "start_system", "2")).toEqual({ ok: true, value: "2" });

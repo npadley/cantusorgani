@@ -116,6 +116,21 @@ describe('export controller', () => {
     expect(Object.keys(t.st().overrides)).toEqual(['p1']);
   });
 
+  it('remembers the breaks of two transcriptions that share a target apart', () => {
+    const storage = memStorage();
+    const parts = [mei('p1', 'a'), { ...mei('p2', 'a', 'r2'), breaksKey: 'a@r2' }];
+    const t = setup(storage, parts);
+    t.c.setBreak('p1', { boundaryId: 'b1', sourceRevision: 'r1', kind: 'system' });
+    t.c.setBreak('p2', { boundaryId: 'b1', sourceRevision: 'r2', kind: 'page' });
+    t.c.suspend();
+    t.c.resume([parts[0]!]);
+    const again = setup(storage, parts);
+    expect(again.st().overrides).toEqual({
+      p1: [{ boundaryId: 'b1', sourceRevision: 'r1', kind: 'system' }],
+      p2: [{ boundaryId: 'b1', sourceRevision: 'r2', kind: 'page' }] });
+    expect(again.st().notices).toEqual([]);
+  });
+
   it("keeps a removed part's saved breaks in storage and restores them when the part is ticked again", () => {
     const storage = memStorage();
     const t = setup(storage, [mei('p1', 'a'), mei('p2', 'b')]);
