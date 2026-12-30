@@ -104,7 +104,7 @@ d'2*4/2 ~ d'2*6/2 a'2 ~ \divisioMinima
 a'2*3/2 g'2*5/2 f'2*6/2 ~ f'2 d'4 r4 d'2*3/2 ~ d'2*3/2 ~ d'2*3/2 ~ \divisioMinima
 d'2 ~ d'2*3/2 ~ d'2 ~ d'2*3/2 ~ \divisioMaxima
 d'2*4/2 ~ d'2*4/2 a'2*3/2 \divisioMinima
-a4 g'2 ees'2 f'2*3/2 ~ \divisioMaxima
+a'4 g'2 ees'2 f'2*3/2 ~ \divisioMaxima
 f'2*4/2 d'2*4/2 ees'2*3/2 ~ ees'2*3/2 d'2 ~ d'4 \finalis
 }
 

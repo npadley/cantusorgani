@@ -58,7 +58,7 @@ d''4 ( c''4 d''4) bes'4 bes'4 ( bes'4 a'4 g'4) bes'4 ( bes'4) c''4 ( bes'4) bes'
 altoMusic = {
 d'4 ~ d'2*4/2 ~ d'2*4/2 ees'2 f'2 ~ f'2 ~ f'4 d'2 ~ d'2*4/2 ~ d'2 ees'2*3/2 d'2 \divisioMaxima
 ees'2 f'2*3/2 ~ f'2 ~ \divisioMinima
-f'2*4/2 ees4 ees'2*5/2 d'2 ~ d'2*4/2 ~ d'2*4/2 ~ d'2 ~ \divisioMaxima
+f'2*4/2 ees'4 ees'2*5/2 d'2 ~ d'2*4/2 ~ d'2*4/2 ~ d'2 ~ \divisioMaxima
 d'2 f'2 ~ f'2*4/2 ~ f'2*4/2 ees'2 g'2 f'4 ~ \divisioMaior
 f'2 ees'2*5/2 d'2*3/2 c'2 ~ c'2*3/2 ~ c'2*3/2 bes4 \finalis
 }

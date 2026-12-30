@@ -129,7 +129,7 @@ c2*5/4 ~ c2 a,2*3/4 ~ a,2*5/2 ~ a,2*11/4 ~ a,2*3/2 ~ \divisioMinima
 a,2 ~ a,2*3/4 ~ a,2*4/2 d2 ~ d2*5/2 ~ d2 \divisioMaxima
 e4 d2*7/2 e4 ~ e2*3/2 ~ e2 ~ e2*3/2 \divisioMaior
 d4 c2 ~ c2*5/2 b,2*3/2 a,2*7/2 ~ a,2*3/2 ~ a,2 g,4 \divisioMinima
-b,4 a,2 ~ a,2 ~ a,2*3/2 b,2*4/2 c,2*3/2 \finalis
+b,4 a,2 ~ a,2 ~ a,2*3/2 b,2*4/2 c2*3/2 \finalis
 r2*4/2 g2*3/2 e2*7/4 ~ e2*4/2 ~ e2*4/2 ~ e4 ~ \divisioMinima
 e2 d2*7/4 c2*9/4 ~ c2*5/2 e2 ~ e2*5/4 ~ e2 d2 c2*3/2 d2 ~ d4 ~ \divisioMaior
 d4 ~ d2 a,4 ~ a,2*3/4 ~ a,2 ~ a,2*3/2 ~ a,2*3/4 b,2*3/2 c2*3/2 ~ c2*3/2 ~ c2*4/2 ~ c4 \divisioMaxima

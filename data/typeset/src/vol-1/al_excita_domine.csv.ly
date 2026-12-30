@@ -79,7 +79,7 @@ c'2*3/2 ~ c'2*4/2 b2*3/2 ~ b2 g2*3/2 fis2*3/2 e2 fis4 ~ \divisioMaior
 fis4 ~ fis2*5/2 g2 a2 ~ a2*4/2 g4 ~ \divisioMaxima
 g2*4/2 ~ g2*4/2 fis2*3/4 g2*4/2 c'2 b2 ~ b2*3/2 ~ \divisioMinima
 b2*4/2 ~ b2 ~ b2*7/4 ~ b2*4/2 a2 \divisioMaxima
-e2*4/2 d2*3/2 c2 ~ c2*3/2 b2 g2*4/2 ~ g2*3/2 ~ g2*3/2 ~ g2*3/2 fis2*7/4 d2*5/2 e2 b2*3/2 \finalis
+e2*4/2 d2*3/2 c2 c'2*3/2 b2 g2*4/2 ~ g2*3/2 ~ g2*3/2 ~ g2*3/2 fis2*7/4 d2*5/2 e2 b2*3/2 \finalis
 }
 
 bassMusic = {

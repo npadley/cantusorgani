@@ -87,7 +87,7 @@ b2*4/2 cis'2*3/2 a4 ~ a2*5/2 b2*5/2 a4 ~ a2*3/2 ~ a2*3/2 ~ a2*6/2 ~ a2*5/4 g2*3/
 a2*6/2 ~ a2*9/4 b2 a2 \divisioMinima
 b2*11/4 a2*4/2 ~ a2*4/2 ~ a2*4/2 ~ a2 d'2 ~ \divisioMaior
 d'2 a2*4/2 ~ a2*4/2 ~ a2*7/4 ~ a2*3/2 ~ a2*3/2 \divisioMaior
-fis2*3/2 ~ fis2*6/2 ~ fis2*7/2 ~ fis2*3/2 d2*11/4 ~ d2*9/4 b,2 b2*3/4 cis2 d2*3/2 ~ d2*4/2 ~ d2 ~ d4 \finalis
+fis2*3/2 ~ fis2*6/2 ~ fis2*7/2 ~ fis2*3/2 d2*11/4 ~ d2*9/4 b,2 b,2*3/4 cis2 d2*3/2 ~ d2*4/2 ~ d2 ~ d4 \finalis
 }
 
 bassMusic = {

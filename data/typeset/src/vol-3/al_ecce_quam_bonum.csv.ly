@@ -104,7 +104,7 @@ g2*4/2 a2*7/2 ~ a2 g2*5/2 ~ g4 ~ \divisioMaior
 g2*3/2 e2*4/2 g2*5/2 ~ g2 ~ g4 ~ \divisioMinima
 g4 d4 ~ d2*3/2 ~ d2*4/2 ~ d2*4/2 ~ d2 g,2*3/2 ~ g,4 \divisioMaior
 a,2*3/2 c2*7/4 ~ c2*4/2 ~ c2*3/2 \divisioMinima
-b,2*4/2 a,2*7/4 g2 g,4 \finalis
+b,2*4/2 a,2*7/4 g,2 g,4 \finalis
 }
 
 voiceLines = {

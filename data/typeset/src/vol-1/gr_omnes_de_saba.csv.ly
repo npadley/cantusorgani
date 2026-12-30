@@ -73,7 +73,7 @@ bes'4 ( c''4 g'4 ees'4) \divisioMaior
 }
 
 altoMusic = {
-ees'2*4/2 f'2*6/2 f4 ~ f4 ees'2 d'4 \divisioMinima
+ees'2*4/2 f'2*6/2 f'4 ~ f'4 ees'2 d'4 \divisioMinima
 r4 d'2*3/2 ~ d'2*3/4 ~ d'2*5/2 f'2*4/2 ~ f'2 ~ f'2*3/2 ~ f'4 d'2*3/2 ~ d'4 ~ \divisioMaxima
 d'2*4/2 ~ d'2 ~ d'2 ees'2 ~ ees'2 f'2 d'2*5/2 ~ \divisioMaior
 d'4 f'2 d'2 r4 \divisioMinima
@@ -91,7 +91,7 @@ bes2*4/2 ~ bes2*6/2 ~ bes2*4/2 ~ bes4 ~ \divisioMinima
 bes2*4/2 ~ bes2*3/4 ~ bes2*5/2 ~ bes2*4/2 c'2 d'2*3/2 c'4 ~ c'2*3/2 bes4 \divisioMaxima
 a2*4/2 ~ a2 bes2 ~ bes2 ~ bes2 ~ bes2 ~ bes2*5/2 ~ \divisioMaior
 bes4 c'2 ~ c'2 bes4 ~ \divisioMinima
-bes2 ~ bes2*5/2 ~ bes2 g'2*5/2 g2*4/2 ees2*3/4 ~ ees2 ~ ees2 ~ ees2*3/2 \finalis
+bes2 ~ bes2*5/2 ~ bes2 g2*5/2 g2*4/2 ees2*3/4 ~ ees2 ~ ees2 ~ ees2*3/2 \finalis
 r2 ees'4 ~ ees'2*3/2 ~ ees'2*4/2 d'2*3/2 ees'4 \divisioMinima
 d'4 ~ d'2*3/2 ~ d'2*3/2 c'2*9/4 bes2*4/2 ~ \divisioMaior
 bes2*4/2 ~ bes2*11/4 ~ bes2*4/2 ~ bes2*6/2 ~ bes2 ~ bes2 c'2 d'4 \divisioMaior
@@ -111,7 +111,7 @@ g4 ~ g2*3/2 ~ g2*3/2 ~ g2*9/4 ~ g2*4/2 \divisioMaior
 f2*4/2 ees2*11/4 c2*4/2 d2*6/2 g2 ~ g2 ~ g2 ~ g4 ~ \divisioMaior
 g2 c2*3/2 bes,2*3/2 g,2*7/4 aes,2 ~ aes,2*6/2 bes,2*3/2 ees2 \divisioMaxima
 r2 f2*7/2 ees2*4/2 d2 c2*3/2 ~ c2 g2*4/2 \divisioMaior
-c4 ~ c2*4/2 ~ c2*3/2 bes,2*3/2 ~ bes,2*5/2 ~ bes,2*3/2 c2 ~ c2 ~ c2*3/4 bes,2*3/2 c2*3/4 a2 g,2*3/4 ~ g,2 ~ g,2*3/2 aes,2 ~ aes,2 ees2 ~ ees4 \finalis
+c4 ~ c2*4/2 ~ c2*3/2 bes,2*3/2 ~ bes,2*5/2 ~ bes,2*3/2 c2 ~ c2 ~ c2*3/4 bes,2*3/2 c2*3/4 a,2 g,2*3/4 ~ g,2 ~ g,2*3/2 aes,2 ~ aes,2 ees2 ~ ees4 \finalis
 }
 
 voiceLines = {

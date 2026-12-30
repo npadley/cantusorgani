@@ -70,7 +70,7 @@ a4 ~ a2*5/2 ~ a2 c'2*5/2 ~ \divisioMaior
 c'4 ~ c'2 ~ c'4 a2 ~ a2*3/2 ~ a2*3/2 ~ a2 \divisioMaxima
 r2*3/2 c'2 ~ c'2*3/4 ~ c'2*5/2 ~ c'2 ~ c'2 d'2*3/2 e'2*3/4 b2*3/2 \divisioMinima
 e'2*3/2 d'2*4/2 c'2*4/2 ~ \divisioMaior
-c'2*9/4 d'2*3/2 c'2*3/2 a2*3/2 ~ a2*3/4 ~ a2*3/2 ~ a2*3/4 a'2*3/2 a2*3/2 \finalis
+c'2*9/4 d'2*3/2 c'2*3/2 a2*3/2 ~ a2*3/4 ~ a2*3/2 ~ a2*3/4 a2*3/2 a2*3/2 \finalis
 }
 
 tenorMusic = {

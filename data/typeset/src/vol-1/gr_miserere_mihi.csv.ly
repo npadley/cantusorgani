@@ -113,7 +113,7 @@ b,4 ~ b,2*5/2 a,2 ~ a,4 ~ a,2*5/2 d2 \divisioMaxima
 r2*4/2 e2*5/2 ~ e2*4/2 d4 ~ d2*3/2 c2 \divisioMinima
 b,2*9/4 ~ b,2*3/4 a,2*7/4 ~ a,2*4/2 d2 ~ d4 r2*5/2 b2 a2 ~ a2*3/2 g2*4/2 fis2*3/2 e2*3/2 \divisioMinima
 d2 c2 b,2 c2*9/4 a,2*3/2 d2 \divisioMaior
-c2*3/2 a2 c2*4/2 b,2*5/2 d2 ~ d4 \divisioMaior
+c2*3/2 a,2 c2*4/2 b,2*5/2 d2 ~ d4 \divisioMaior
 c2*6/2 e2 d2 ~ d4 \divisioMinima
 c2*3/2 a,2*4/2 b,2*4/2 e2 d2*3/2 c2 b,2*3/2 ~ b,2 \divisioMaxima
 e4 ~ e2 fis2 d2*3/2 ~ d2*3/2 ~ d2*4/2 fis2*3/2 \divisioMaior

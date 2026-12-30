@@ -80,7 +80,7 @@ a'4 ( a'4) a'4 ( fis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 fis'4) \divisioMinim
 }
 
 altoMusic = {
-a'2 a2 ~ a2 b4 ~ b2 a2 b2 ~ b4 r2*4/2 \divisioMaior
+a2 a2 ~ a2 b4 ~ b2 a2 b2 ~ b4 r2*4/2 \divisioMaior
 d'2 ~ d'2 ~ d'2*3/2 e'2*3/2 cis'2 d'2 cis'2*3/2 \divisioMinima
 e'2*3/2 d'2*4/2 cis'2*3/2 ~ \divisioMaxima
 cis'2 d'4 ~ d'2 ~ d'2 e'2 \divisioMinima
@@ -118,7 +118,7 @@ fis2*3/2 e2 a2*4/2 ~ a2*3/4 g2*3/2 fis4 \finalis
 }
 
 bassMusic = {
-d2 ~ d2 ~ d2*3/2 b,2*4/2 ~ b,2 b2 cis2*3/2 \divisioMaior
+d2 ~ d2 ~ d2*3/2 b,2*4/2 ~ b,2 b,2 cis2*3/2 \divisioMaior
 d2 cis2 b,2*3/2 cis2*3/2 fis2 ~ fis2 ~ fis2*3/2 \divisioMinima
 cis2*3/2 b,2*4/2 a,2*3/2 ~ \divisioMaxima
 a,2 b,4 ~ b,2 ~ b,2 cis2 \divisioMinima

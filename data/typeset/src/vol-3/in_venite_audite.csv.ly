@@ -106,7 +106,7 @@ a,2*4/2 b,2 g,2*3/2 ~ g,4 \finalis
 r2*6/2 g4 ~ g2*4/2 ~ g2 \divisioMaxima
 b,2*3/2 ~ b,2*3/2 ~ b,2*3/2 ~ b,2*3/2 ~ \divisioMinima
 b,2 a,2*6/2 g,2 c2 b,2 a,2 g,2*3/2 b,2*3/2 \divisioMinima
-d2 c,2*3/2 b,2 \divisioMaxima
+d2 c2*3/2 b,2 \divisioMaxima
 c2*3/2 b,2*4/2 e2*3/2 ~ \divisioMinima
 e4 c2 b,2 \divisioMaxima
 c2*3/2 b,2*6/2 a,2*3/2 g,2 \finalis

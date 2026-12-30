@@ -74,7 +74,7 @@ d2*3/2 ~ d2*7/4 ~ d2*3/2 a2 g2*7/4 f2*9/4 e2*5/2 d4 \divisioMaior
 c2*4/2 ~ c2*3/2 d2*5/2 a,2*5/2 ~ a,2 ~ a,4 ~ \divisioMaior
 a,4 b,2*5/2 a,2 ~ a,2*4/2 ~ a,2 d2*3/2 \divisioMaxima
 r4 c2 ~ c2*3/2 ~ c2*3/2 b,2 a,2*5/2 ~ a,2*4/2 d2*3/2 \divisioMaior
-f2*3/2 e2*3/4 d2*3/2 c2*3/2 d2*3/2 ~ d2*3/2 ~ d2*9/4 ~ d2*3/2 a2*3/2 a,2*3/2 ~ a,4 \finalis
+f2*3/2 e2*3/4 d2*3/2 c2*3/2 d2*3/2 ~ d2*3/2 ~ d2*9/4 ~ d2*3/2 a,2*3/2 a,2*3/2 ~ a,4 \finalis
 }
 
 voiceLines = {
