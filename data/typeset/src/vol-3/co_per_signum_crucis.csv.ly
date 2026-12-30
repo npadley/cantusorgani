@@ -38,7 +38,7 @@ chantText = \lyricmode {
 Per si -- gnum Cru -- cis 
 \set stanza = " * " de in -- i -- mí -- cis _ no -- stris 
 lí -- be -- ra _ _ _ _ nos, 
-De -- us no -- _ _ _ _ _ ster. 
+De -- us no -- _ _ _ _ _ _ ster. 
 \set stanza = "T.P. " 
 Al -- le -- lú -- _ _ ia. }
 

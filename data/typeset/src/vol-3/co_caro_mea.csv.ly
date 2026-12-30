@@ -37,12 +37,12 @@ global = {
 chantText = \lyricmode {
 Ca -- ro me -- a 
 \set stanza = " * " ve -- _ re est ci -- bus, 
-et san -- guis me -- _ us ve -- re est po -- tus. 
+et san -- guis me -- us ve -- re est po -- tus. 
 Qui man -- dú -- cat me -- am car -- nem et bi -- bit me -- um sán -- gui -- _ nem, _ 
 in me ma -- net et e -- go in il -- lo. }
 
 chantMusic = {
-\tieDown   d'4 d'4 ( e'\prall f'4) c'4 e'4 d'4 d'4 \divisioMinima
+\tieDown   d'4 d'4 ( e'\prall f'4) c'4 ( e'4 d'4) d'4 \divisioMinima
  d'4 f'4 ( g'4) g'4 ( a'4) a'4 g'4 ( a'4 e'4) e'4 \divisioMaior
  e'4 e'4 ( g'4 a'4 b'4) a'4 a'4 ( c''4) ~ c''4 ( a'4) a'4 ( g'4) g'4 f'4 ( g'4 a'4) g'4 ( a'4 f'4) e'4 ( g'4 f'4 f'4) f'4 ( e'4) \divisioMaxima
  e'4 e'4 g'4 a'4 b'4 ( a'4) a'4 ( b'\prall c''4) a'4 ( b'4 a'4 g'4 a'4) a'4 ( g'4) \divisioMinima

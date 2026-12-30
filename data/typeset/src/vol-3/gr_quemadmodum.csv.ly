@@ -37,22 +37,22 @@ global = {
 chantText = \lyricmode {
 Quem -- ád -- mo -- dum 
 \set stanza = " * " de -- sí -- de -- rat cer -- _ _ _ vus 
-ad fon -- _ tes a -- quá -- _ _ _ _ _ _ _ rum: 
+ad fon -- _ tes a -- quá -- _ _ _ _ _ _ _ _ rum: 
 i -- _ ta de -- sí -- de -- rat á -- ni -- ma me -- _ a 
 ad te, De -- _ us. _ _ _ 
 \set stanza = "℣. " 
 Si -- tí -- vit _ _ _ _ _ _ _ _ _ _ _ 
 á -- ni -- ma me -- _ a _ _ 
-ad De -- _ _ _ um for -- _ _ _ _ _ _ _ tem, 
+ad De -- _ _ _ um for -- _ _ _ _ _ _ _ _ tem, 
 \set stanza = " * " 
-vi -- vum. _ _ _ _ }
+vi -- vum. _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
  \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
 \tieDown   c'4 ees'4 ( ees'4 f'4) ees'4 ees'4 \divisioMinima
  ees'4 f'4 ( g'4 f'4 g'4) f'4 ( ees'4) ees'4 ( ees'4 g'4 f'4) ees'4 ( ees'4) ees'4 ( c'4 bes4) c'4 ( ees'4 ees'4) g'4 ( f'4 g'4 ees'4) ees'4 \divisioMaior
- g'4 bes'4 ( g'4) bes'4 ( bes'4 bes'4) bes'4 bes'4 c''4 ( bes'4.) a'4 ( bes'4 a'4 g'4.) c''4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( g'4 f'4) g'4 ( f'4) g'4 bes'4 ( bes'4) c''4 ( bes'4 a'4) a'4 \divisioMaxima
+ g'4 bes'4 ( g'4) bes'4 ( bes'4 bes'4) bes'4 bes'4 c''4 ( bes'4.) a'4 ( bes'4 a'4 g'4.) c''4 ( bes'4) ~ bes'4 ( bes'4) ~ bes'4 ( g'4 f'4) g'4 ( f'4) g'4 bes'4 ( bes'4) c''4 ( bes'4 a'4) bes'4 \divisioMaxima
  g'4 bes'4 ( bes'4 c''4) bes'4 bes'4 bes'4 bes'4 bes'4 ( c''4 g'4) g'4 g'4 g'4 ( f'4 g'4)  g'4. ees'4 ( f'4 g'4 aes'4) g'4 ( f'4 g'4) \divisioMaior
  bes'4 ( bes'4 \once \tweak #'font-size #-4 g' ) bes'4 ( bes'4) g'4 ( f'4) ~ f'4 ( ees'4 f'4) ees'4 ( f'\prall g'4 f'4 g'4) bes'4 ( bes'4 g'4 ees'4 f'\prall g'4 f'4) g'4 ( bes'4 g'4 g'4) ees'4 ( f'4 ees'4) \finalis
   bes'4 c''4 ( bes'4) bes'4 ( bes'4 a'4 g'4.) c''4 ( a'4) bes'4 ( c''4 a'4.) bes'4 ( c''4 bes'4.) ~ bes'4 ( c''4 bes'4 a'4 f'4 g'4) ~ g'4 ( g'4) \divisioMinima

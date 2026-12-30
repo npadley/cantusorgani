@@ -37,7 +37,7 @@ global = {
 chantText = \lyricmode {
 Re -- gá -- _ _ li 
 \set stanza = " * " ex pro -- gé -- ni -- _ e Ma -- rí -- a ex -- ór -- _ _ _ ta re -- fúl -- get; 
-cu -- jus pré -- _ ci -- bus nos ad -- ju -- _ vá -- ri, _ _ _ 
+cu -- jus pré -- _ ci -- bus nos ad -- ju -- _ vá -- ri, _ _ _ _ 
 men -- te et spí -- ri -- tu de -- vo -- tís -- si -- me _ _ pó -- sci -- mus. 
 \set stanza = "T.P. " 
 Al -- _ le -- _ _ _ _ _ _ lú -- ia. }

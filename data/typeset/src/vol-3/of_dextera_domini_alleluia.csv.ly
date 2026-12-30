@@ -35,13 +35,13 @@ global = {
 }
 
 chantText = \lyricmode {
-Dex -- te -- ra _ _ Dó -- mi -- ni 
+Déx -- te -- ra _ _ Dó -- mi -- ni 
 \set stanza = " * " 
 fe -- _ cit vir -- _ _ tú -- _ tem, 
 déx -- te -- ra _ Dó -- _ mi -- ni ex -- al -- tá -- _ _ _ _ vit me: 
 non mó -- ri -- ar, sed _ vi -- vam, 
 et nar -- rá -- bo ó -- pe -- ra _ _ Dó -- mi -- ni, _ _ 
-al -- le -- _ _ _ _ _ lú -- ia. }
+al -- le -- _ _ _ _ _ _ lú -- ia. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -82,7 +82,7 @@ r2 a4 bes2*3/2 ~ bes2*3/2 ~ bes2*5/4 ~ bes2 ~ bes2 ~ bes2*4/2 ~ bes4 c'2 bes4 \f
 bassMusic = {
 r2*23/4 g2*4/2 ~ g2 ~ g2*5/2 ees2 \divisioMaior
 f2 g2*3/2 ~ g4 ~ g2 ~ g2*3/2 ~ g2 ~ g2*3/4 ~ g2*3/2 ~ g4 \divisioMaxima
-ees2 d2 c2 besm2*3/2 c2*3/2 g2 ~ \divisioMinima
+ees2 d2 c2 bes,2*3/2 c2*3/2 g2 ~ \divisioMinima
 g2 ~ g2 f2 ees2*3/2 d2*3/2 ~ d2*4/2 ~ d2 \divisioMaxima
 bes,2*3/2 c4 ~ c2*3/2 bes,4 ~ \divisioMinima
 bes,4 c2*3/2 d2*3/2 ~ d2 ~ d2 \divisioMaior

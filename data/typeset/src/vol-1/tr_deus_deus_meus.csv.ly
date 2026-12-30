@@ -40,7 +40,7 @@ De -- us, _ _ _ _ _ _ _ _ _ _
 De -- us me -- us, ré -- spi -- ce _ in me: _ _ _ _ _ 
 qua -- re me _ _ de -- re -- li -- _ quí -- sti? _ 
 \set stanza = "℣. " 
-Lon -- _ _ _ _ _ _ _ _ _ ge a sa -- lú -- te me -- _ _ a _ _ _ _ 
+Lon -- _ _ _ _ _ _ _ _ _ _ _ _ ge a sa -- lú -- te me -- _ _ a _ _ _ _ 
 ver -- _ ba _ _ de -- li -- ctó -- _ _ rum me -- ó -- _ _ _ _ _ rum. _ 
 \set stanza = "℣. " 
 De -- us me -- _ _ us 
@@ -97,7 +97,7 @@ ju -- stí -- _ _ ti -- am e -- _ _ _ _ _ jus. _
 \set stanza = "℣. " 
 Pó -- pu -- lo _ _ _ qui na -- scé -- _ tur, 
 quem fe -- _ _ cit 
-\set stanza = " * " Dó -- _ _ mi -- nus. _ _ _ _ _ _ }
+\set stanza = " * " Dó -- _ _ mi -- nus. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

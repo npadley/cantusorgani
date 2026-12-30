@@ -41,11 +41,11 @@ a ma -- ri us -- _ _ _ _ que ad ma -- re
 et _ a flú -- mi -- ne _ 
 us -- que ad tér -- mi -- nos or -- _ bis ter -- rá -- rum. _ _ _ _ 
 \set stanza = "℣. " 
-Et ad -- o -- rá -- bunt e -- um _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Et ad -- o -- rá -- bunt e -- um _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 o -- mnes re -- ges ter -- ræ _ _ _ _ 
 om -- nes Gen -- _ _ _ tes 
 sér -- _ vi -- ent _ 
-\set stanza = " * " e -- _ i. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " e -- _ i. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

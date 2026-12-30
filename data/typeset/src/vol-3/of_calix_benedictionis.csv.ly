@@ -40,7 +40,7 @@ Ca -- _ _ lix
 cu -- i be -- ne -- dí -- ci -- mus, _ _ _ 
 non -- _ _ ne _ com -- mu -- ni -- cá -- ti -- o sán -- gui -- nis Chri -- _ sti est? _ _ 
 Et pa -- _ nis quem frán -- gi -- mus, _ _ 
-non -- _ _ ne _ par -- ti -- ci -- pá -- ti -- o cór -- po -- ris Dó -- mi -- ni _ est? _ }
+non -- _ _ ne _ _ par -- ti -- ci -- pá -- ti -- o cór -- po -- ris Dó -- mi -- ni _ est? _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -76,7 +76,7 @@ c2*3/2 d2 f2 e2*3/2 a2*6/2 ~ a2 g2*3/2 f2 a4 ~ \divisioMaior
 a4 g2*4/2 ~ g2 ~ g2*4/2 b2*3/2 d'2*3/2 ~ d'2 c'2 \divisioMinima
 b2*4/2 c'2*3/2 a2*5/2 ~ a2 ~ a2 g2 \divisioMaxima
 a2 ~ a2*9/4 f2*5/2 g2 ~ \divisioMinima
-g2 ~ g2*3/2 f2 aa2 f2*4/2 ~ f2*3/2 ~ \divisioMaior
+g2 ~ g2*3/2 f2 a2 f2*4/2 ~ f2*3/2 ~ \divisioMaior
 f4 a2*4/2 ~ a2 ~ a2*3/2 f2*3/2 ~ f2 ~ f2*4/2 ~ \divisioMinima
 f2*5/2 ~ f2*3/2 g2*5/2 ~ g2*4/2 f2*3/2 e2 f2 e4 \finalis
 }

@@ -5,7 +5,7 @@
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-12-25T00:24:33Z"
+    "timestamp": "2026-12-26T05:45:21Z"
   },
   "diagnostics": [],
   "inputs": {
@@ -17,15 +17,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "29e1cf9a435cb34a448462620b2549342152e65cb1b789989d871dcfe90d8d8a",
+    "source_sha256": "b0bbf62659ecefce9b76164aba0de19e59870c249cb2f9e52d83e18890a2671a",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": "74ce4d1c471ee8aa0046375110518bf0",
+  "render_hash": "6ce892396f871aad1984c2499904858b",
   "review": {
     "accepted_differences": [],
     "artifact_sha256": "6d7092fc8c1fd75858fe41fd541bd4b3465614fe7f5b798f34160bcda5acfdd4",
     "decision": "approve",
-    "inputs_digest": "5853ffed12ad7fbdcd5677bfa27832cb88104f6dc877bb66494637b8aa903b04",
+    "inputs_digest": "d983136dcc4f2ab55a5e57ff4b86ebe5841db96aab28c44bcc366801c04c3336",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -42,7 +42,7 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-12-25T00:24:33Z"
+    "timestamp": "2026-12-26T05:45:21Z"
   },
   "source_path": "data/typeset/src/vol-3/gr_priusquam.csv.ly",
   "state": "approved",
@@ -50,7 +50,7 @@
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "1aaafb4fc7250d9788e4cbb29cf5fec634ebad1287fdd207edc80db49adbc309",
+      "ir": "6f3ad06d6ca9e6773dd30aec48b8716ed2157860754fcdc2a7b499bb97c15e02",
       "mei": "6d7092fc8c1fd75858fe41fd541bd4b3465614fe7f5b798f34160bcda5acfdd4",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },

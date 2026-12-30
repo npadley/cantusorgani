@@ -49,7 +49,7 @@ E -- go au -- _ _ _ _ _ _ _ _ tem
 ad De -- um cla -- má -- vi: _ _ _ _ 
 et Dó -- _ mi -- nus _ _ 
 \set stanza = " * " 
-sal -- vá -- _ _ bit me. _ _ _ _ _ _ }
+sal -- vá -- _ _ bit me. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -59,7 +59,7 @@ chantMusic = {
  f'4 f'4 f'4 a'4 ( bes'4) g'4 g'4 \divisioMinima
  g'4 g'4 ( a'4) g'4 g'4 g'4 g'4 ( f'4) g'4 ( a'\prall bes'4 c''4) bes'4 ( a'4) bes'4 ( c''4) ~ c''4 ( bes'4) \divisioMaior
  g'4 ( bes'4 a'4) bes'4 c''4 bes'4 c''4 bes'4 bes'4 ( bes'4 f'4) g'4 ( a'4 g'4) \divisioMinima
- bes'4 ( a'4) bes'4 ( c''4) c''4 ( bes'4) c''4 ( d''4 g'4) ~ g'4 ( f'4) bes'4 ( bes'4) ~ bes'4 ( a'4 g'4) g'4 a'4 ( a'4 g'4) \finalis
+ bes'4 ( a'4) bes'4 ( c''4) d''4 ( c''4) ~ c''4 ( d''4 g'4) ~ g'4 ( f'4) bes'4 ( bes'4) bes'4 ( a'4 g'4) g'4 a'4 ( a'4 g'4) \finalis
  g'4 f'4 g'4 bes'4 a'4 bes'4 ( c''4) c''4 ( a'4 c''4) bes'4 ( \once \tweak #'font-size #-4 a' ) bes'4 ( \tiny a' g' 4) g'4 ( f'4) a'4 ( a'4 g'4) a'4 ( bes'4) c''4 ( g'4) ~ g'4 ( f'4) \divisioMaior
  f'4 a'4 ( bes'4) g'4 g'4 ( f'4) g'4 ( a'\prall bes'4 c''4) bes'4 ( a'4) bes'4 ( c''4) ~ c''4 ( bes'4) \divisioMaxima
  c''4 f'4 g'4 bes'4 ( bes'4) ~ bes'4 ( bes'4 bes'4) a'4 ( g'4) \divisioMinima

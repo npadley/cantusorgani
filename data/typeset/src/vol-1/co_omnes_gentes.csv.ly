@@ -39,7 +39,7 @@ O -- mnes gen -- tes
 \set stanza = " * " quas -- cúm -- que fe -- cí -- sti, vé -- ni -- _ ent, 
 et ad -- o -- _ rá -- _ bunt co -- ram te, Dó -- mi -- ne, 
 et glo -- ri -- fi -- cá -- _ bunt _ no -- men tu -- _ um: 
-quó -- _ ni -- am ma -- _ gnus es tu, 
+quó -- ni -- am ma -- _ gnus es tu, 
 et fá -- ci -- ens mi -- ra -- bí -- _ li -- a: 
 tu es _ De -- _ us so -- _ _ lus, 
 al -- le -- lú -- ia. }
@@ -56,7 +56,7 @@ c'4 ( a4) a4 \divisioMaior
 g'4 ( f'4) d'4 \divisioMaxima
  d'4 d'4 d'4 ( e'4) d'4 d'4 ( e'4) g'4 ( f'4) f'4 ( e'4) g'4 ( a'4 g'4) e'4 e'4  e'4 ( d'4) f'4 ( e'4 c'4) c'4 \divisioMaxima \forceBreak
 
- d'4 e'4 ( d'4) d'4 d'4 ( e'4 f'\prall g'4) ~ g'4 ( a'4) g'4 e'4 ( d'4) d'4 \divisioMaior
+ d'4 ( e'4) d'4 d'4 d'4 ( e'4 f'\prall g'4) ~ g'4 ( a'4) g'4 e'4 ( d'4) d'4 \divisioMaior
  d'4 ( \once \tweak #'font-size #-4 c' ) c'4 ( d'4 c'4 d'4) a4 a4 c'4 b4 ( c'4 d'4 ) \forceBreak
 d'4 ( b4) c'4 ( a4) g4 ( a4) a4 \divisioMaxima
  d'4 ( c'4 d'4) d'4 ( e'4 d'4) ~ d'4 ( c'4) c'4 ( e'4) g'4 ( d'4) d'4 ( c'4) c'4 ( e'4) g'4 ( e'4) f'4 ( d'4) d'4 \divisioMaior \forceBreak

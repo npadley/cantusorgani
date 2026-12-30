@@ -40,7 +40,7 @@ Re -- _ _ _ cor -- dá -- re,
 Vir -- _ _ _ go Ma -- ter, in con -- spé -- ctu De -- i, _ 
 ut lo -- quá -- ris pro no -- bis bo -- na, 
 et ut a -- vér -- tat in -- di -- gna -- ti -- ó -- nem su -- am 
-a _ _ _ _ _ _ _ _ _ _ _ _ no -- bis. }
+a _ _ _ _ _ _ _ _ _ _ _ _ _ no -- bis. }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
