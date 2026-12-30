@@ -5,7 +5,7 @@
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-10-13T05:38:00Z"
+    "timestamp": "2026-12-30T02:41:14Z"
   },
   "diagnostics": [
     {
@@ -53,15 +53,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "c8bab901f2b026a5cbf91e5cb874a8666f11f74e4472324df2c681959c7121cb",
+    "source_sha256": "541c6a2612d356d80e7940d0fe5a18a12c277dbb7209f00808ea7261f3d7b146",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": "bef06b59a0a93f4e46823f51ed920226",
+  "render_hash": "93ae7cdd7a45e48b26bc43d4f7f06779",
   "review": {
     "accepted_differences": [],
     "artifact_sha256": "c99e2f8889b0d277cf09d579c5f6e6a3dc1ebe3cff270b264e5640cf9ee810f5",
     "decision": "approve",
-    "inputs_digest": "32188742e9e0c132cd9a6d0763c6d83346922d0be972a35aefc2442495e3eaca",
+    "inputs_digest": "850fb71c6e6819fa72e2252c7cf8d5b5a251980846883327cb43da84687a22c8",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -78,7 +78,7 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-10-13T05:38:00Z"
+    "timestamp": "2026-12-30T02:41:14Z"
   },
   "source_path": "data/typeset/src/vol-5/credo_VI.ly",
   "state": "approved",
@@ -86,7 +86,7 @@
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "15a433be3c3637f230d6146c4b0b894a778ba8eb21697003c6607579b1bf60a5",
+      "ir": "4d7cd118b449e58709404a7ffb730f478c82fb0fb69f9197eafe5520df9837bf",
       "mei": "c99e2f8889b0d277cf09d579c5f6e6a3dc1ebe3cff270b264e5640cf9ee810f5",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },
@@ -95,9 +95,9 @@
     "semantic_differences": [],
     "tool_versions": {
       "comparer": "a4b-1",
-      "lxml": "6.1.3.0",
+      "lxml": "6.2.1.0",
       "normalizer": "a4a-1",
-      "schema_validator": "lxml-relaxng 6.1.3"
+      "schema_validator": "lxml-relaxng 6.2.1"
     }
   }
 }
