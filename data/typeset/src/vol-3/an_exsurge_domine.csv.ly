@@ -80,7 +80,7 @@ r4 e2*3/2 f2 g2 f4 ~ \divisioMinima
 f2 ~ f2 g2*4/2 f2 ~ \divisioMaior
 f2 ~ f2 g2*4/2 ~ g4 \divisioMinima
 bes2*3/2 c'2*4/2 ~ c'2*3/2 bes4 ~ \finalis
-bes4 ~ bes2 ~ bes2*4/2 c'2 d'2*3/2 ees'2 ees4 d'4 ~ \divisioMaxima
+bes4 ~ bes2 ~ bes2*4/2 c'2 d'2*3/2 ees'2 ees'4 d'4 ~ \divisioMaxima
 d'2 c'2 bes2*3/2 a2*3/2 g2*3/2 a2 bes2*3/2 ~ bes4 ~ bes2 c'2 d'2*3/2 ees'2*3/2 ~ \divisioMinima
 ees'2 d'2*4/2 c'4 d'2*3/2 ~ \divisioMaxima
 d'2 c'2 bes2*4/2 a2 g4 ~ \divisioMinima

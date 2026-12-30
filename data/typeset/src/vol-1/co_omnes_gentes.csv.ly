@@ -47,21 +47,21 @@ al -- le -- lú -- ia. }
 chantMusic = {
  % The word slots count a tied slur group as its own group.
  \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
-\tieDown   c'4 ( d'4 e'4) d'4 d'4 ( e'4) d'4 \divisioMinima
- d'4 c'4 ( \once \tweak #'font-size #-4 d' ) d'4 d'4 d'4 ( d'4 c'4 d'4) a4 \divisioMinima
- a4 ( d'4 c'4 d'4) d'4 ( b4 ) \forceBreak
-c'4 ( a4) a4 \divisioMaior
- d'4 ( c'4 d'4) c'4 c'4 ( d'4 e'4) g'4 ( f'4 g'4) g'4 ( e'4) f'4 ( d'4) d'4 \divisioMinima
- g'4 g'4 ( g'4 g'4) f'4 ( e'4) f'4 ( g'4 a'4 ) \forceBreak
-g'4 ( f'4) d'4 \divisioMaxima
- d'4 d'4 d'4 ( e'4) d'4 d'4 ( e'4) g'4 ( f'4) f'4 ( e'4) g'4 ( a'4 g'4) e'4 e'4  e'4 ( d'4) f'4 ( e'4 c'4) c'4 \divisioMaxima \forceBreak
+\tieDown   f'4 ( g'4 a'4) g'4 g'4 ( a'4) g'4 \divisioMinima
+ g'4 f'4 ( \once \tweak #'font-size #-4 g' ) g'4 g'4 g'4 ( g'4 f'4 g'4) d'4 \divisioMinima
+ d'4 ( g'4 f'4 g'4) g'4 ( e'4 ) \forceBreak
+f'4 ( d'4) d'4 \divisioMaior
+ g'4 ( f'4 g'4) f'4 f'4 ( g'4 a'4) c''4 ( b'4 c''4) c''4 ( a'4) b'4 ( g'4) g'4 \divisioMinima
+ c''4 c''4 ( c''4 c''4) b'4 ( a'4) b'4 ( c''4 d''4 ) \forceBreak
+c''4 ( b'4) g'4 \divisioMaxima
+ g'4 g'4 g'4 ( a'4) g'4 g'4 ( a'4) c''4 ( b'4) b'4 ( a'4) c''4 ( d''4 c''4) a'4 a'4  a'4 ( g'4) bes'4 ( a'4 f'4) f'4 \divisioMaxima \forceBreak
 
- d'4 ( e'4) d'4 d'4 d'4 ( e'4 f'\prall g'4) ~ g'4 ( a'4) g'4 e'4 ( d'4) d'4 \divisioMaior
- d'4 ( \once \tweak #'font-size #-4 c' ) c'4 ( d'4 c'4 d'4) a4 a4 c'4 b4 ( c'4 d'4 ) \forceBreak
-d'4 ( b4) c'4 ( a4) g4 ( a4) a4 \divisioMaxima
- d'4 ( c'4 d'4) d'4 ( e'4 d'4) ~ d'4 ( c'4) c'4 ( e'4) g'4 ( d'4) d'4 ( c'4) c'4 ( e'4) g'4 ( e'4) f'4 ( d'4) d'4 \divisioMaior \forceBreak
+ g'4 ( a'4) g'4 g'4 g'4 ( a'4 b'\prall c''4) ~ c''4 ( d''4) c''4 a'4 ( g'4) g'4 \divisioMaior
+ g'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( g'4 f'4 g'4) d'4 d'4 f'4 e'4 ( f'4 g'4 ) \forceBreak
+g'4 ( e'4) f'4 ( d'4) c'4 ( d'4) d'4 \divisioMaxima
+ g'4 ( f'4 g'4) g'4 ( a'4 g'4) ~ g'4 ( f'4) f'4 ( a'4) c''4 ( g'4) g'4 ( f'4) f'4 ( a'4) c''4 ( a'4) b'4 ( g'4) g'4 \divisioMaior \forceBreak
 
- d'4 d'4 d'4 ( c'4 d'\prall e'4 d'4) d'4 \finalis
+ g'4 g'4 g'4 ( f'4 g'\prall a'4 g'4) g'4 \finalis
 
 }
 

@@ -88,7 +88,7 @@ cis'2 ~ cis'2 d'2 e'2 ~ e'2*4/2 \divisioMinima
 fis'2 ~ fis'2*4/2 cis'2*7/4 ~ cis'2*3/2 ~ cis'2*3/4 ~ cis'2*3/2 \divisioMinima
 e'2*5/2 d'2 cis'2 \finalis
 fis'2 e'2*4/2 fis'2*3/2 ~ \divisioMinima
-fis'4 e'2 fis'2*5/2 e'2 fis'2*3/2 a'2*3/2 a4 fis'2*4/2 ~ fis'2*3/2 ~ fis'2*3/2 \divisioMaxima
+fis'4 e'2 fis'2*5/2 e'2 fis'2*3/2 a'2*3/2 a'4 fis'2*4/2 ~ fis'2*3/2 ~ fis'2*3/2 \divisioMaxima
 r2 fis'2*6/2 ~ fis'4 ~ \divisioMinima
 fis'4 ~ fis'2*3/2 e'2 ~ e'2*4/2 ~ e'2*3/2 d'2*3/2 cis'2*3/4 ~ cis'2 ~ cis'2 \divisioMinima
 e'2*5/2 ~ e'2*3/2 fis'2 ~ fis'4 \divisioMaxima

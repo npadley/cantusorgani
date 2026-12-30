@@ -60,7 +60,7 @@ b'4 ( a'4 a'4) fis'4 ( g'4 a'4 g'4 fis'4) g'4 ( fis'4 e'4) e'4 g'4 ( e'4) fis'4 
 }
 
 altoMusic = {
-a2 b2 d2*5/2 b2 c'2*3/2 b2 d'2*3/2 \divisioMaior
+a2 b2 d'2*5/2 b2 c'2*3/2 b2 d'2*3/2 \divisioMaior
 b4 ~ b2*5/2 d'2*5/2 c'2*5/2 d'2*4/2 ~ d'2*4/2 ~ d'4 \divisioMaxima
 e'2*5/2 c'2*3/2 d'2*4/2 ~ d'2*3/2 ~ \divisioMinima
 d'2*3/2 ~ d'2*3/2 ~ d'2*5/2 b2*3/2 ~ b2*3/2 d'2*3/2 ~ \divisioMaior

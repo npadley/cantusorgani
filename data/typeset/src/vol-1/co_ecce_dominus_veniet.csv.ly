@@ -49,7 +49,7 @@ g'4 ( a'4 g'4) g'4 \divisioMaxima
 }
 
 altoMusic = {
-b2 c'2*3/2 d2*4/2 \divisioMinima
+b2 c'2*3/2 d'2*4/2 \divisioMinima
 c'2*3/2 d'2*4/2 c'2*3/2 d'2 ~ d'2 e'2*5/2 d'2*3/2 ~ d'4 \divisioMaxima
 e'4 ~ e'2*6/2 d'2*5/2 e'2 ~ e'2*4/2 b2 ~ b4 \divisioMinima
 d'2 ~ d'2*3/2 ~ d'2 ~ d'2*4/2 ~ d'2 \finalis

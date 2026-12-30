@@ -100,7 +100,7 @@ r2 b2*3/4 a2 g2*4/2 ~ g2 ~ g2*3/2 ~ g2 fis4 r2*7/4 a2 g2*4/2 ~ g2 ~ g2*3/2 ~ g2 
 b2 a2 g2 fis4 \divisioMaior
 a2*4/2 g2 ~ g2*3/2 ~ g2*7/4 ~ g2*5/2 ~ g2*5/2 fis2*3/2 \divisioMinima
 a2 ~ a2*3/4 g2 a2*5/4 g2 ~ g2 ~ g2 fis4 \finalis
-r2 b'2*3/4 a2 g2*4/2 ~ g2*6/2 ~ g2 ~ g4 ~ \divisioMinima
+r2 b2*3/4 a2 g2*4/2 ~ g2*6/2 ~ g2 ~ g4 ~ \divisioMinima
 g2*4/2 ~ g2*3/2 fis4 \divisioMaior
 d'2 e'2*3/2 d'2*4/2 ~ \divisioMinima
 d'2*3/2 b2 ~ b2 c'2*5/2 a2*7/4 g2 c'2*3/2 d'2*3/2 ~ d'4 \divisioMaxima

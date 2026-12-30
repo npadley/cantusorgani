@@ -89,7 +89,7 @@ e2*3/2 ~ e2*3/2 b,2*3/2 ~ b,2*4/2 ~ b,2 ~ b,2*3/2 d2 ~ d2 ~ d4 ~ \divisioMaior
 d4 b,2*4/2 ~ b,2*3/2 ~ b,2*3/2 e2 ~ e2*3/2 d2*3/2 c2 ~ c2 g2*3/2 ~ g4 \divisioMaxima
 e,4 ~ e,2 ~ e,2*4/2 g,2*3/2 ~ g,4 ~ \divisioMinima
 g,2 b,2*4/2 c2*3/2 e2 ~ e4 ~ \divisioMinima
-e2 c'2*3/2 e2 g2*4/2 ~ g2 \finalis
+e2 c2*3/2 e2 g2*4/2 ~ g2 \finalis
 }
 
 voiceLines = {

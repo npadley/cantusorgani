@@ -101,7 +101,7 @@ tenorMusic = {
 r2 b2*4/2 a4 ~ \divisioMinima
 a2*4/2 ~ a2*6/2 fis4 ~ \divisioMaior
 fis4 g2 ~ g4 ~ g2*3/2 a2*4/2 c'2*3/2 \divisioMinima
-c4 b2*4/2 a2*3/2 g2*3/2 fis4 \divisioMaxima
+c'4 b2*4/2 a2*3/2 g2*3/2 fis4 \divisioMaxima
 r2 fis2 g2*3/2 d2 e2 fis4 \divisioMinima
 a2*6/2 fis4 b2 a2 g2*6/2 fis2 \divisioMaxima
 a2 g2*3/2 ~ g2*3/2 ~ g2*4/2 ~ g2 ~ g2*3/2 ~ g2*3/2 fis4 \divisioMaxima

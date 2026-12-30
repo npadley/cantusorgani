@@ -126,11 +126,11 @@ d4 ~ d2 ~ d4 c2 g2*3/2 ~ g4 ~ \divisioMinima
 g2 ~ g4 ~ g2 d2*3/2 ees2 d2*4/2 ~ d2 \divisioMaxima
 r2 f2 ees2*3/2 d2 ~ d4 c2*4/2 bes,2*3/2 \divisioMaior
 d2 ~ d2 c2*3/2 ~ c2*5/2 f2*6/2 ~ f2 \divisioMaxima
-ees2*3/2 d2*4/2 c2*3/2 bes4 \divisioMaior
+ees2*3/2 d2*4/2 c2*3/2 bes,4 \divisioMaior
 bes,4 ~ bes,2 ~ bes,2*3/2 ~ bes,2*6/2 ~ bes,2 \divisioMinima
 g,2*4/2 ~ g,4 ~ g,2*3/2 ~ g,2*3/2 ~ g,2 c2*3/2 ~ c4 \divisioMaxima
 d2 g2*3/4 ~ g2*4/2 ~ g2 \divisioMinima
-c2*4/2 ~ c2*3/2 bes,2*3/2 bes2*4/2 g,2 \finalis
+c2*4/2 ~ c2*3/2 bes,2*3/2 bes,2*4/2 g,2 \finalis
 r4 a2 g2*6/2 d2 ~ d4 g2 ~ g2*3/2 \divisioMaxima
 d2 ~ d2*5/2 c2*3/2 d2*3/2 ~ d4 g2 r4 a2*3/2 g2*6/2 ~ \divisioMinima
 g2 d2*3/2 g2 ~ g2*3/2 \divisioMaxima

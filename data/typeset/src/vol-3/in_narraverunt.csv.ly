@@ -124,7 +124,7 @@ b,2 ~ b,2 cis2*3/2 d2*3/2 cis4 ~ cis2 fis2*3/2 r2*11/2 \divisioMinima
 r2*4/2 cis'2 b4 fis2*3/2 ~ \divisioMaxima
 fis2 ~ fis2 ~ fis2*4/2 e2*3/2 \divisioMinima
 d2 cis2 b,4 cis2*3/2 \divisioMaxima
-b2 b,2 a,2*3/2 cis2 ~ cis2*3/2 ~ cis2 fis2 ~ fis4 \finalis
+b,2 b,2 a,2*3/2 cis2 ~ cis2*3/2 ~ cis2 fis2 ~ fis4 \finalis
 }
 
 voiceLines = {

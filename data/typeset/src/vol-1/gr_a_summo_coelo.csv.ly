@@ -95,7 +95,7 @@ f'2 ~ f'2*4/2 ~ f'2 d'2 ~ d'2 \finalis
 }
 
 tenorMusic = {
-bes4 ~ bes2*3/2 ~ bes2*6/2 c2 bes2*3/2 ~ \divisioMaior
+bes4 ~ bes2*3/2 ~ bes2*6/2 c'2 bes2*3/2 ~ \divisioMaior
 bes4 ~ bes2*8/2 ~ bes2 aes2*3/2 bes2*5/2 ~ bes2*4/2 ~ bes2*9/4 ~ bes2*3/2 ~ bes2*3/2 c'2 bes4 ~ \divisioMaxima
 bes2*3/2 ~ bes2*4/2 ~ bes2*3/2 c'2*4/2 bes2 ~ bes2*4/2 c'2*3/4 ~ c'2*4/2 bes4 ~ \divisioMaior
 bes2*4/2 ~ bes2*5/2 a2 bes2*4/2 ~ bes2 ~ bes2*4/2 ~ \divisioMinima

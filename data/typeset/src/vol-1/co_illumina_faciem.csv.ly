@@ -58,9 +58,9 @@ chantMusic = {
 altoMusic = {
 b2 ~ b2*3/2 a2*3/2 \divisioMinima
 b2*5/2 ~ b2 ~ \divisioMaior
-b2 ~ b2 c2*4/2 b4 \divisioMaxima
+b2 ~ b2 c'2*4/2 b4 \divisioMaxima
 r4 d'2 ~ d'2 ~ d'2*3/2 b4 ~ \divisioMinima
-b2 e'2 d'2*4/2 c2*4/2 d'2 ~ d'2*4/2 ~ d'2*4/2 b2 d'2*4/2 b2*4/2 ~ b2*3/2 d'2*3/2 ~ d'4 \divisioMaior
+b2 e'2 d'2*4/2 c'2*4/2 d'2 ~ d'2*4/2 ~ d'2*4/2 b2 d'2*4/2 b2*4/2 ~ b2*3/2 d'2*3/2 ~ d'4 \divisioMaior
 b2*3/2 ~ b2 d'2 ~ d'2*4/2 ~ d'2 c'2*3/2 b2*3/2 ~ b4 \finalis
 }
 

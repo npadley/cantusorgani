@@ -90,7 +90,7 @@ c4 ~ c2 bes,2*3/2 ~ bes,2 ~ bes,2*5/2 c2*5/2 ~ c2 d2 ees2*3/2 g2 f4 \divisioMaio
 ees2 ~ ees2*4/2 f4 ~ \divisioMinima
 f4 ~ f2*3/2 ees2 ~ ees2 ~ ees2 d2*3/2 ~ d2*5/2 ~ d2*3/2 c2 bes,2*3/2 c2 ~ c2*3/2 \divisioMaxima
 ees2 d2*3/2 c2 d2 ees2*3/2 g,2*4/2 \divisioMaior
-bes,2 bes2 a,2 ~ a,2*5/2 g,2 ~ g,2 ~ g,2*3/2 ~ g,4 ~ g,2*4/2 \divisioMaior
+bes,2 bes,2 a,2 ~ a,2*5/2 g,2 ~ g,2 ~ g,2*3/2 ~ g,4 ~ g,2*4/2 \divisioMaior
 c2 ~ c2*4/2 d2 ees2*3/4 c2*3/2 ~ c2*4/2 ~ c2*5/2 ~ c2 ~ c4 \divisioMaior
 d2 ees2 ~ ees2*4/2 ~ ees2*3/2 d4 c2*3/2 bes,2*5/2 c2 ~ c2*3/2 f2 \finalis
 }

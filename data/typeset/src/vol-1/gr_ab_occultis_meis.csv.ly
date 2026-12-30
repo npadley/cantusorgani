@@ -111,7 +111,7 @@ b2*5/2 ~ b2*5/2 a2*3/2 ~ a2*5/2 ~ a2 b4 \divisioMaxima
 a2*4/2 fis4 ~ fis2*4/2 gis2 a2*4/2 ~ a2 ~ a2*4/2 ~ \divisioMinima
 a2 ~ a2*4/2 ~ a2*7/4 ~ a2*3/2 ~ a2*3/4 ~ a2*3/2 ~ \divisioMinima
 a2 b2*3/2 ~ b2 a2 \finalis
-fis'2 e'2*3/2 d2*3/2 d'4 cis'2 ~ cis'2*7/2 \divisioMinima
+fis'2 e'2*3/2 d'2*3/2 d'4 cis'2 ~ cis'2*7/2 \divisioMinima
 b2*3/2 fis2 gis2*4/2 \divisioMinima
 a2 ~ a2*3/2 ~ a2 gis2*3/4 a2*5/2 ~ \divisioMinima
 a2*4/2 ~ a2*4/2 gis2 \divisioMaxima

@@ -88,7 +88,7 @@ d'2*4/2 ~ d'2*4/2 ~ d'2*3/2 ~ d'2 cis'2 d'4 \finalis
 
 tenorMusic = {
 r4 d'2*3/2 ~ d'2 e'2*4/2 d'4 ~ \divisioMinima
-d'2 ~ d'2*3/2 c2 b2*3/2 ~ \divisioMaior
+d'2 ~ d'2*3/2 c'2 b2*3/2 ~ \divisioMaior
 b2 g2 ~ g2*4/2 a2 ~ a2 g2*4/2 ~ g2*3/2 ~ \divisioMaxima
 g2 fis2 g2 ~ g4 ~ g2*3/2 ~ \divisioMinima
 g2 a4 fis2 g2 a2*4/2 ~ a2*3/2 g2*3/2 \finalis
