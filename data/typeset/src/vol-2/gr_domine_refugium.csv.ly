@@ -70,7 +70,7 @@ fis'4 ( e'4) g'4 ( fis'4 e'4) \divisioMinima
 b'4 b'4 \divisioMinima
  b'4 b'4 b'4 b'4 b'4 ( \once \tweak #'font-size #-4 cis'' ) cis''4 ( a'4) cis''4 ( b'4 a'4) ~ a'4 ( fis'4) a'4 ( a'4 fis'4) a'4. a'4 ( a'4) a'4 ( fis'4) \divisioMinima \forceBreak
 
- a'4 ( b'4 cis''4 b'4 a'4) c'4 ( b'4 fis'4) b'4 ( fis'4) fis'4 a'4 ( a'4) a'4 a'4 \divisioMaxima
+ a'4 ( b'4 cis''4 b'4 a'4) cis''4 ( b'4 a'4) b'4 ( fis'4) fis'4 a'4 ( a'4) a'4 a'4 \divisioMaxima
  a'4 ( b'4) b'4 ( a'4 gis'4 e'4) fis'4 ( a'4 gis'4 e'4) fis'4 ( a'4) \divisioMinima \forceBreak
 
  gis'4 ( b'4 cis''4 a'4 fis'4) fis'4 fis'4 ( a'4 fis'4 e'4) fis'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 gis'4 fis'4) a'4 ( e'4) ~ e'4 ( d'4) \divisioMaxima
