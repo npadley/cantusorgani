@@ -126,7 +126,7 @@ r2*14/2 \divisioMaxima
 a2*4/2 g2*3/2 fis2*5/2 e2*3/2 ~ e4 r2*18/2 b2 \divisioMaxima
 e2*4/2 ~ e2*4/2 ~ e2*3/2 ~ \divisioMinima
 e4 ~ e2*3/2 ~ e2 ~ e2 ~ \divisioMaxima
-e2*4/2 g'2*4/2 e2*3/2 ~ e2 ~ e2*3/2 ~ e4 \finalis
+e2*4/2 e2*4/2 e2*3/2 ~ e2 ~ e2*3/2 ~ e4 \finalis
 }
 
 voiceLines = {

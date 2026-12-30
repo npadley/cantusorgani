@@ -4,22 +4,10 @@ import re
 from fractions import Fraction
 from pathlib import Path
 
-from pipeline.typeset.octaves import Suspect, check, suspects, voices
+from pipeline.typeset.octaves import check, suspects, voices
 
 SRC = Path("data/typeset/src")
 GRADUAL = "vol-1/gr_universi_qui_te_exspectant.csv.ly"
-
-ALLOWED = {
-    # The chant stays in one register throughout, with no octave break.
-    ("vol-1/co_omnes_gentes.csv.ly", "chantMusic", 1,
-     ("c' d' e' d' d' e' d' d' c' d' d' d' d' d' c' d' a a d' c' d' d' b c' a a d' c' d' c' "
-     "c' d' e' g' f' g' g' e' f' d' d' g' g' g' g' f' e' f' g' a' g' f' d' d' d' d' e' d' "
-     "d' e' g' f' f' e' g' a' g' e' e' e' d' f' e' c' c' d' e' d' d' d' e' f' g' g' a' g' "
-     "e' d' d' d' c' c' d' c' d' a a c' b c' d' d' b c' a g a a d' c' d' d' e' d' d' c' c' "
-     "e' g' d' d' c' c' e' g' e' f' d' d' d' d' d' c' d' e' d' d'")),
-    # The bass returns to the same E after a single high G.
-    ("vol-3/in_dicit_dominus_sermones.csv.ly", "bassMusic", -1, "g'"),
-}
 
 
 def test_voices_spaced_chord_and_comments_preserves_pitches_and_timing() -> None:
@@ -56,18 +44,6 @@ def test_suspects_universi_verse_lowered_flags_chant() -> None:
     assert any(s.voice == "chantMusic" and s.shift == 1 and s.notes == 125 for s in found)
 
 
-def passage(text: str, suspect: Suspect) -> str:
-    notes = voices(text)[suspect.voice]
-    start = notes.index(suspect.first)
-    return " ".join(note.name for note in notes[start:start + suspect.notes])
-
-
-def test_octaves_all_sources_only_allowed_passages() -> None:
-    found = {}
-    for path, findings in check(SRC).items():
-        text = (SRC / path).read_text(encoding="utf-8")
-        for suspect in findings:
-            found[path, suspect.voice, suspect.shift, passage(text, suspect)] = f"{path} {suspect}"
-    unexpected = [found[key] for key in found.keys() - ALLOWED]
-    assert not unexpected, "check these against the scan:\n" + "\n".join(sorted(unexpected))
-    assert not ALLOWED - found.keys(), "no longer suspects; drop them from ALLOWED"
+def test_octaves_all_sources_finds_no_suspects() -> None:
+    found = [f"{path} {suspect}" for path, suspects_ in check(SRC).items() for suspect in suspects_]
+    assert not found, "check these against the scan:\n" + "\n".join(found)
