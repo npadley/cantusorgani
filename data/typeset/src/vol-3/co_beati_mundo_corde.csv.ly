@@ -37,10 +37,10 @@ global = {
 chantText = \lyricmode {
 Be -- á -- ti mun -- do cor -- de, 
 \set stanza = " * " quó -- ni -- am i -- psi De -- um vi -- dé -- bunt: 
-be -- á -- ti pa -- cí -- fi -- ci, _ 
+be -- á -- ti pa -- cí -- fi -- ci, 
 quó -- ni -- am fí -- li -- i De -- i vo -- ca -- bún -- tur: 
-be -- á -- ti qui per -- se -- cu -- ti -- ó -- nem pa -- ti -- ún -- tur pro -- pter _ ju -- stí -- ti -- am, 
-quó -- ni -- am i -- psó -- rum est _ 
+be -- á -- ti qui per -- se -- cu -- ti -- ó -- nem pa -- ti -- ún -- tur pro -- pter ju -- stí -- ti -- am, 
+quó -- ni -- am i -- psó -- rum est 
 re -- gnum cœ -- ló -- rum. }
 
 chantMusic = {
@@ -48,7 +48,7 @@ chantMusic = {
  a'4 g'4 a'4 ( g'4 e'4) f'4 ( g'4 a'4) g'4 \divisioMinima
  a'4 ( g'4 f'4) g'4 f'4 ( e'4) d'4 ( e'4 f'4 e'4 d'4 e'4) e'4 ( d'4) \divisioMaxima
  d'4 ( f'4) f'4 ( e'4 f'4) d'4 ( e'\prall f'4) f'4 ( d'4) f'4 ( a'4) g'4 ( f'4) f'4 ( g'4 a'4) ~ a'4 ( g'4) \divisioMaior
- g'4 ( a'4) g'4 ( f'4) f'4 g'4 ( a'4) a'4 a'4 c''4 a'4 a'4 a'4 ( g'4) f'4 ( g'4 a'4 \tiny g' f' 4) g'4 f'4 \divisioMaxima
+ g'4 ( a'4) g'4 ( f'4) f'4 g'4 ( a'4) a'4 a'4 c''4 a'4 a'4 a'4 ( g'4) f'4 ( g'4 a'4 \tiny g' f' 4) g'4 ( f'4) \divisioMaxima
  f'4 ( a'4 c''4) c''4 ( d''4 e''4) d''4 ( c''4) \divisioMinima
  c''4 c''4 a'4 c''4 g'4 a'4 g'4 a'4 g'4 a'4 c''4 ( a'4 b'\prall c''4 b'4) \divisioMinima
  g'4 a'4 ( g'4) ~ g'4 ( f'4) g'4 ( a'4) f'4 f'4 ( g'4 a'4 g'4 f'4 g'4) g'4 ( f'4) \divisioMaxima

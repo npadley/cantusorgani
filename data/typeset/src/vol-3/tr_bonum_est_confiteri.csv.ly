@@ -47,7 +47,7 @@ et ve -- ri -- tá -- tem tu -- _ am _ _ per no -- ctem. _
 Qui -- a de -- le -- ctá -- sti me, Dó -- mi -- _ ne, 
 in fa -- ctú -- ra tu -- _ _ a, _ _ _ _ 
 et in o -- pé -- ri -- bus _ _ _ má -- _ nu -- um tu -- á -- _ _ rum 
-\set stanza = " * " ex -- sul -- _ tá -- bo. _ _ _ _ _ _ }
+\set stanza = " * " ex -- sul -- _ tá -- bo. _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

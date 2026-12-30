@@ -42,7 +42,7 @@ _ _ _ _ _ _ _
 _ _ _ _ _ 
 \set stanza = "℣. " 
 Sa -- pi -- én -- ti -- a hu -- _ jus mun -- _ di 
-stul -- tí -- _ _ ti -- a _ est a -- pud De -- um, 
+stul -- tí -- _ _ ti -- a est a -- pud De -- um, 
 scri -- ptum est e -- nim: 
 Dó -- mi -- nus no -- _ _ vit co -- gi -- ta -- ti -- ó -- nes sa -- pi -- én -- ti -- um, 
 \set stanza = " * " 

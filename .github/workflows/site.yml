@@ -5,8 +5,9 @@
 # forks do not deploy. A push to main deploys production by direct upload.
 #
 # Python, site, build and export checks run in parallel; the browser tests then
-# run in four shards against the one build. Only their success gates deploy;
-# LilyPond and conditional scan tests also feed the aggregate check.
+# run in four shards against the one build, beside the check that every old
+# address still works. Only their success gates deploy;
+# LilyPond tests and, off main, the scan tests also feed the aggregate check.
 # The build job hands the build the shards tested to deploy as an artifact.
 #
 # Free: GitHub Actions minutes are unlimited for public repositories, and a
@@ -26,11 +27,14 @@ on:
   pull_request:
   workflow_dispatch:
 
-# Cancel superseded pull requests; main runs wait for the active run.
+# A newer commit cancels a pull request's run. On main a started run always
+# finishes, and one push waits behind it: a newer push takes the waiting one's
+# place, and deploys its changes too. What must see every push runs outside this
+# queue: scan-tests.yml and secret-scan.yml.
 concurrency:
   group: site-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
-  queue: ${{ github.event_name == 'pull_request' && 'single' || 'max' }}
+  queue: single
 
 permissions:
   contents: read
@@ -410,6 +414,23 @@ jobs:
           path: web/test-results/
           retention-days: 7
 
+  # Every address in the inventory (pages, linked anchors, redirects) still
+  # leads somewhere. Standard library only, so there is nothing to install.
+  addresses:
+    name: Old addresses
+    needs: [build]
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: site-dist-test
+          path: web/dist
+      - name: Old addresses still work
+        run: python3 -m tools.check_legacy_addresses --inventory data/identities/legacy-addresses.json --dist web/dist
+
   export:
     name: Export editor tests (${{ matrix.shard }}/4)
     needs: [typeset-render, typeset-upload]
@@ -460,18 +481,18 @@ jobs:
           retention-days: 7
 
   deploy:
-    needs: [python, site, build, browser, export]
+    needs: [python, site, build, browser, addresses, export]
     # A status function is needed here. Without one GitHub adds an implicit
     # success(), which is false when any job further up the chain was skipped,
     # and typeset-upload is skipped whenever nothing new was rendered. So name
-    # the results that gate the deploy; this is no looser than before: all four
+    # the results that gate the deploy; this is no looser than before: all
     # must have succeeded.
     if: >-
       !cancelled() && !failure() &&
       github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
       needs.python.result == 'success' && needs.site.result == 'success' &&
       needs.build.result == 'success' && needs.browser.result == 'success' &&
-      needs.export.result == 'success'
+      needs.addresses.result == 'success' && needs.export.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -552,19 +573,21 @@ jobs:
 
   # One stable required check; upload and deploy retain their skip conditions.
   check:
-    needs: [typeset-render, typeset-upload, python, site, build, browser, export, lilypond-tests, scan-tests, deploy]
+    needs: [typeset-render, typeset-upload, python, site, build, browser, addresses, export, lilypond-tests, scan-tests, deploy]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: All required jobs succeeded
         env:
           NEEDS: ${{ toJSON(needs) }}
+          EVENT: ${{ github.event_name }}
           DEPLOY_EXPECTED: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
         run: |
-          echo "$NEEDS" | jq -e --arg deploy "$DEPLOY_EXPECTED" '
+          echo "$NEEDS" | jq -e --arg event "$EVENT" --arg deploy "$DEPLOY_EXPECTED" '
             .["typeset-render"].result == "success" and
             (.["typeset-upload"].result == "success" or .["typeset-upload"].result == "skipped") and
-            ([.python, .site, .build, .browser, .export, .["lilypond-tests"], .["scan-tests"]] | all(.result == "success")) and
+            ([.python, .site, .build, .browser, .addresses, .export, .["lilypond-tests"]] | all(.result == "success")) and
+            .["scan-tests"].result == (if $event == "push" then "skipped" else "success" end) and
             .deploy.result == (if $deploy == "true" then "success" else "skipped" end)
           '
 
@@ -608,75 +631,9 @@ jobs:
       - name: LilyPond tests
         run: uv run pytest -q -m lilypond
 
-  # The slow tests: the pipeline reading the real scans (pdf-source/, in git).
+  # The slow tests that read the scans. A push to main runs them in their own
+  # run (scan-tests.yml), so they neither hold this queue nor get replaced in it.
   scan-tests:
-    name: Scan tests (slow)
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0          # to see what the push or pull request changed
-      - name: Did the code that reads the scans change?
-        id: changed
-        env:
-          EVENT: ${{ github.event_name }}
-          BEFORE: ${{ github.event.before }}
-          BASE: ${{ github.event.pull_request.base.sha }}
-        run: |
-          from="${BASE:-$BEFORE}"
-          if [ "$EVENT" = "workflow_dispatch" ] || ! git cat-file -e "${from}^{commit}" 2>/dev/null; then
-            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
-          fi
-          # The reading code, its tests and dependencies, and what it reads.
-          scan='^(pipeline/|tests/|pdf-source/|pyproject\.toml$|uv\.lock$|data/(catalog\.base\.json|index-[^/]*\.yml|volumes\.yml|derived-offsets\.json|rubrics-1962\.yml|published/|ocr/))'
-          if git diff --name-only "$from" "$GITHUB_SHA" | grep -qE "$scan"; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Nothing that reads the scans changed; the slow tests are skipped."
-          fi
-      - uses: astral-sh/setup-uv@v10.4.2
-        if: steps.changed.outputs.run == 'true'
-        with:
-          enable-cache: true
-      - name: Apt cache key
-        id: apt-key
-        if: steps.changed.outputs.run == 'true'
-        run: |
-          echo "image=$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
-          mkdir -p "$RUNNER_TEMP/apt-archives/partial"
-      - name: Restore Tesseract packages
-        id: apt-cache
-        if: steps.changed.outputs.run == 'true'
-        uses: actions/cache/restore@v6
-        with:
-          path: ${{ runner.temp }}/apt-archives/*.deb
-          key: apt-${{ runner.os }}-${{ runner.arch }}-${{ steps.apt-key.outputs.image }}-tesseract-ocr-tesseract-ocr-lat-v2
-      - name: Tesseract
-        id: tesseract
-        if: steps.changed.outputs.run == 'true'
-        timeout-minutes: 5
-        env:
-          CACHE_HIT: ${{ steps.apt-cache.outputs.cache-hit }}
-        run: |
-          for attempt in 1 2; do
-            if timeout --kill-after=10s 130s bash -e -c 'if [ "$CACHE_HIT" = "true" ] && sudo dpkg -i "$RUNNER_TEMP"/apt-archives/*.deb; then exit 0; fi; sudo dpkg --configure -a || true; A="-o Acquire::Retries=2 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"; sudo apt-get $A update && sudo apt-get $A -o Dir::Cache::archives="$RUNNER_TEMP/apt-archives" -o APT::Keep-Downloaded-Packages=true install -y tesseract-ocr tesseract-ocr-lat'; then
-              exit 0
-            fi
-            echo "::warning::Tesseract apt install failed or hung (attempt $attempt of 2)."
-          done
-          echo "::error::Tesseract apt install failed or hung after two attempts."
-          exit 1
-      - name: Save Tesseract packages
-        if: always() && steps.tesseract.outcome == 'success' && steps.apt-cache.outputs.cache-primary-key != '' && steps.apt-cache.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v6
-        with:
-          path: ${{ runner.temp }}/apt-archives/*.deb
-          key: ${{ steps.apt-cache.outputs.cache-primary-key }}
-      - name: Install
-        if: steps.changed.outputs.run == 'true'
-        run: uv sync --frozen && uv run noh gregobase-fetch
-      - name: Slow pipeline tests
-        if: steps.changed.outputs.run == 'true'
-        run: uv run pytest -q -m slow
+    name: Scan tests
+    if: github.event_name != 'push'
+    uses: ./.github/workflows/scan-tests.yml

@@ -45,7 +45,7 @@ Vi -- si sunt _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ó -- cu -- lis in -- si -- pi -- én -- ti -- um _ mo -- ri: _ _ _ 
 il -- li au -- _ _ _ _ _ tem _ _ _ 
 \set stanza = " * " 
-sunt in pa -- _ ce. _ _ _ _ _ _ _ _ _ }
+sunt in pa -- _ ce. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -54,7 +54,7 @@ chantMusic = {
  ees'4  ees'4 ( f'4) aes'4 ( g'4) aes'4  aes'4 ( aes'4) ~ aes'4 ( aes'4) ~ aes'4 ( f'4 ees'4) f'4 ( aes'4) bes'4 ( aes'4 g'4 aes'4) aes'4  aes'4. g'4 ( aes'4 bes'4) g'4 ( aes'4 f'4.) g'4 ( aes'4 g'4 aes'4 f'4) \divisioMaxima
  ees'4 ees'4 g'4 ( ees'4) f'4 ( g'4) bes'4 ( bes'4) bes'4 ( g'4) bes'4 ( f'4) ees'4 ees'4. c'4 ( ees'4 f'4.) ees'4 ( g'4) bes'4 ( f'4 ees'4) ~ ees'4 ( c'4) \divisioMinima
  ees'4 ( ees'4) f'4 ( d'4) ees'4 ( f'4 c'4) d'4 ( c'4) ~ c'4 ( bes4) \divisioMaior
- ees'4 g'4 ( ees'4 g'4)  g'4 ( aes'4 g'4 f'4) f'4 f'4 ( g'4 bes'4) bes'4 ( bes'4) ~ bes'4 ( g'4)  g'4. f'4 ( aes'4 g'4 ees'4) \finalis
+ ees'4 g'4 ( ees'4 g'4)  g'4 ( aes'4 f'4 ees'4) ees'4 ees'4 ( g'4 bes'4) bes'4 ( bes'4) ~ bes'4 ( g'4)  g'4. f'4 ( aes'4 g'4 ees'4) \finalis
   ees'4 g'4  g'4 ( bes'4) c''4 ( bes'4) c''4 ( bes'4.) c''4 ( g'4 ees'4.) g'4 ( bes'4) c''4 ( g'4 ees'4) g'4 ( bes'4 g'4 aes'4) \divisioMinima
  g'4 ( bes'4) c''4 ( bes'4) c''4 ( bes'4.) c''4 ( g'4 ees'4) f'4 ( ees'4) ~ ees'4 ( ees'4 ees'4) g'4 ( bes'4) c''4 ( d''4 bes'4) \divisioMaior
  bes'4 ( c''4) bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 bes'4 ( a'4) c''4 ( d''4) c''4 ( bes'4) bes'4 ( a'4) c''4 ( bes'4.) d''4 ( c''4 bes'4 a'4) bes'4 ( g'4) \divisioMaxima

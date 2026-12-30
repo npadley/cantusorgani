@@ -36,7 +36,7 @@ global = {
 
 chantText = \lyricmode {
 Mi -- se -- ré -- ris 
-\set stanza = " * " o -- mni -- um, Dó -- mi -- ne, 
+\set stanza = " * " ó -- mni -- um, Dó -- mi -- ne,
 et ni -- hil o -- dí -- sti e -- ó -- _ rum quæ fe -- cí -- sti, 
 dis -- sí -- mu -- lans pec -- cá -- ta hó -- mi -- _ num 
 pro -- pter pæ -- ni -- _ tén -- ti -- am, 
@@ -71,7 +71,7 @@ a'4 ( f'4 e'4 d'4) d'4 ( e'\prall f'4) g'4 ( e'4) f'4 ( e'4) d'4 ( e'4 f'4 e'4 d
  a'4 ( c''4) a'4 a'4 ( g'4) g'4 ( a'4) \divisioMaxima
  g'4 ( f'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 ( c''4 a'4) g'4 f'4 f'4 ( f'4 f'4) d'4 \finalis \forceBreak
 
-  f'4 ( g'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
+  f'4 g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
  a'4 a'4 a'4 ( c''4) a'4 a'4 a'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( a'4) \divisioMaxima \forceBreak
 
  g'4 ( f'4) g'4 ( a'4) a'4 a'4 a'4 a'4 a'4 a'4 a'4 \divisioMinima
@@ -98,10 +98,10 @@ c'2*4/2 ~ c'2*4/2 ~ c'2*3/2 ~ c'2 a2*3/2 ~ a4 \finalis
 
 tenorMusic = {
 r4 e2*3/2 f2 ~ f2*5/2 e2*4/2 d2*5/2 ~ d2*5/2 ~ d2*3/2 e2 f2*4/2 ~ f2*6/2 ~ f2 ~ f2 g2*4/2 ~ g2*3/2 f4 \divisioMaxima
-r4 a4 bes2 a2*3/2 bes2 c'2*3/2 bes2*5/2 a2*4/2 g4 f4 \divisioMaior
+r4 a4 bes2 a2*3/2 bes2 c'2*3/2 bes2*5/2 a2*4/2 g4 a4 \divisioMaior
 c'2 ~ c'2 ~ c'2*7/2 d'4 b2*6/2 c'2 \divisioMaxima
 a2*4/2 ~ a2*3/2 bes2*4/2 a2 g2*4/2 ~ g2*3/2 f4 ~ \divisioMaxima
-f2 ~ f2 ~ f2*3/2 g2*3/4 ~ g2*6/2 ~ g2 \divisioMaior
+f2 ~ f2 ~ f2*3/2 g2*3/4 ~ g2*6/2 ~ g4 f4 \divisioMaior
 a2*3/2 g2*3/2 e2 f2*9/4 ~ f2*4/2 ~ f2*5/2 g2 ~ g2*6/2 e4 f4 \finalis
 d'2*3/2 ~ d'2*4/2 c'2*4/2 ~ c'2*3/2 bes2 c'2 \divisioMaxima
 a2 g2*6/2 f2 ~ f2*3/2 g2 ~ g2*3/2 f4 d'2*4/2 ~ d'2*3/2 c'2*3/2 \divisioMinima

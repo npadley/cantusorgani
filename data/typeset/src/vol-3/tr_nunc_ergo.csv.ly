@@ -43,9 +43,9 @@ Be -- á -- ti, qui _ cus -- tó -- di -- unt vi -- as _ me -- as. _ _ _
 Au -- dí -- te dis -- ci -- plí -- nam, et es -- tó -- te sa -- pi -- én -- _ _ tes, 
 et no -- lí -- te ab -- jí -- ce -- re _ e -- am. _ _ _ 
 \set stanza = "℣. " 
-Be -- á -- tus _ ho -- _ mo qui au -- _ dit me, _ _ _ _ _ _ _ _ _ 
+Be -- á -- tus _ ho -- _ mo qui au -- _ dit me, _ _ _ _ _ _ _ _ _ _ 
 et qui ví -- gi -- lat _ ad fo -- res me -- as quo -- _ tí -- di -- e, _ _ _ 
-et ob -- sér -- _ vat ad po -- stes ó -- _ _ sti -- i me -- i. _ _ _ _ _ 
+et ob -- sér -- _ vat ad po -- stes ó -- _ _ sti -- i me -- i. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Qui me in -- vé -- ne -- rit, in -- vé -- ni -- et vi -- _ _ _ tam, 
 et háu -- _ ri -- et sa -- lú -- tem 

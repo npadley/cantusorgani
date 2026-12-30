@@ -15,7 +15,7 @@ chantText = \lyricmode {
  Dó -- mi -- ne, _ á -- ni -- mas ó -- mni -- um fi -- dé -- li -- um de -- fun -- ctó -- _ rum _ _ _ ab o -- mni vín -- _ cu -- lo de -- lí -- _ ctó -- rum. _ _ _ \set stanza = "℣."
  Et grá -- ti -- a tu -- a il -- lis suc -- cur -- rén -- _ te, _ _ _ me -- re -- án -- tur e -- vá -- de -- re ju -- dí -- ci -- um ul -- ti -- _ ó -- nis. _ _ _ \set stanza = "℣."
  Et lu -- cis ae -- tér -- _ nae _ _ _ be -- a -- ti -- tú -- _ di -- ne \set stanza = "*"
- pér -- fru -- i. _ _ _ _ _ _ _ _ _ _ 
+ pér -- fru -- i. _ _ _ _ _ _ _ _ _ 
 }
 
 chantMusic = {
@@ -65,7 +65,7 @@ e'4 e'4 e'4 fis'4( e'4) fis'4( \quil gis'4 a'4) e'4( fis'4 e'4 d'4) d'4
 \bar "" \break
 
 \divisioMinima
-d'4( fis'4)( \quil gis'4 a'4 b'4) a'4 a'4( gis'4 a'4 fis'4 e'4) e'4( e'4) fis'4( \shiftRight e'4)~ e'4 d'4 e'4 
+d'4( fis'4) ( \quil gis'4 a'4 b'4) a'4 a'4( gis'4 a'4 fis'4 e'4) e'4( e'4) fis'4( \shiftRight e'4)~ e'4 d'4 e'4 
 \divisioMinima
 a'4( a'4 a'4) b'4( a'4 gis'4 fis'4)~ fis'4( e'4) \bar "" \break
 fis'4( a'4 gis'4 fis'4 e'4)~ e'4( fis'4 d'4) 

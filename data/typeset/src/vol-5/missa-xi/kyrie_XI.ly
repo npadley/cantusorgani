@@ -23,7 +23,7 @@ Chri -- ste _ e -- _ lé -- i -- son.
 Chri -- ste _ e -- _ lé -- i -- son. 
 Ký -- ri -- e e -- _ lé -- i -- son. 
 Ký -- ri -- e e -- _ lé -- i -- son. 
-Ký -- ri -- e _ 
+Ký -- ri -- e _ _ 
 \set stanza = " * " e -- _ lé -- i -- son. }
 
 chantMusic = {

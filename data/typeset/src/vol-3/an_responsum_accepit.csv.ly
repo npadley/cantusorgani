@@ -37,13 +37,13 @@ global = {
 chantText = \lyricmode {
 Re -- spón -- sum 
 \set stanza = " * " ac -- cé -- pit Sí -- me -- on _ _ _ _ 
-a Spi -- ri -- tu San -- cto, _ _ _ _ 
+a Spí -- ri -- tu San -- cto, _ _ _ _ 
 non vi -- sú -- rum se mor -- tem, 
 ni -- si vi -- dé -- ret Chri -- stum Dó -- mi -- ni: _ _ 
 et cum in -- dú -- ce -- rent pú -- e -- rum in tem -- plum, _ _ _ _ 
 ac -- cé -- pit e -- um in ul -- nas su -- as, 
 et be -- ne -- dí -- xit _ De -- um, et di -- xit: _ _ 
-Nunc _ di -- mít -- tis, Dó -- _ _ mi -- ne, ser -- vum tu -- um in pa -- ce. _ _ _ _ _ _ _ }
+Nunc _ di -- mít -- tis, Dó -- _ _ mi -- ne, ser -- vum tu -- um in pa -- ce. _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   a'4 gis'4 ( fis'4 gis'\prall a'4) gis'4 ( fis'4 fis'4) \divisioMinima

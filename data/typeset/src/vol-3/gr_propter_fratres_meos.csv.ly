@@ -38,20 +38,20 @@ chantText = \lyricmode {
 Pro -- pter 
 \set stanza = " * " fra -- tres me -- _ _ _ os 
 et pró -- _ _ _ xi -- mos me -- os, 
-lo -- qué -- bar pa -- _ cem de _ te. _ _ _ _ _ 
+lo -- qué -- bar pa -- cem de _ te. _ _ _ _ _ _ 
 \set stanza = "℣. " 
 Cu -- stó -- di in -- no -- cén -- ti -- am, _ _ _ _ _ _ _ 
-et vi -- _ _ _ _ _ de æ -- qui -- tá -- _ _ tem: 
-quó -- ni -- am sunt re -- lí -- _ _ _ _ _ _ _ qui -- æ 
+et vi -- _ _ _ _ _ _ de æ -- qui -- tá -- _ _ tem: 
+quó -- ni -- am sunt re -- lí -- _ _ _ _ _ _ _ _ qui -- æ 
 hó -- mi -- ni 
 \set stanza = " * " pa -- cí -- _ _ _ fi -- co. _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
  \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
-\tieDown   ees'4 ( ees'4 f'4) ees'4  ees'4 f'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( ees'4) f'4 ( ees'4 d'4 c'4.) f'4 ( c'4) ees'4 ( f'4) ees'4 \divisioMaior
+\tieDown   ees'4 ( ees'4 f'4) ees'4  ees'4 f'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( ees'4) f'4 ( ees'4 d'4 c'4.) f'4 ( d'4) ees'4 ( f'4) ees'4 \divisioMaior
  ees'4 g'4 ( ees'4) f'4 ( g'4) bes'4 ( bes'4) c''4 ( bes'4 c''4) a'4 ( bes'4) g'4 ( f'4) g'4 ( a'\prall bes'4) a'4 ( g'4) \divisioMaior
- bes'4 bes'4 a'4 ( bes'4) g'4 ~ g'4 ( f'4 g'4) g'4 ( f'4) ~ f'4 ( ees'4 f'4) ees'4 ( f'4 g'4) bes'4. c''4 ( d''4 bes'4 g'4) \divisioMinima
+ bes'4 bes'4 a'4 ( bes'4) g'4 ( g'4 f'4) g'4 g'4 ( f'4) ~ f'4 ( ees'4 f'4) ees'4 ( f'4 g'4) bes'4. c''4 ( d''4 bes'4 g'4) \divisioMinima
   bes'4 ( bes'4 g'4 f'4.) g'4 ( aes'4 f'4 ees'4 f'\prall g'4 f'4) g'4 ( bes'4 g'4 g'4) ees'4 ( f'4 ees'4) \finalis
   ees'4 g'4 ( f'4) f'4 ( bes'4) bes'4 bes'4 bes'4 bes'4 bes'4 ( c''4 bes'4.) c''4 ( bes'4) d''4 ( bes'4 g'4) \divisioMinima
  bes'4 ( a'4) c''4 ( d''4 bes'4.) d''4 ( c''4 bes'4) d''4 ( c''4 bes'4) ~ bes'4 ( a'4 g'4) \divisioMaxima

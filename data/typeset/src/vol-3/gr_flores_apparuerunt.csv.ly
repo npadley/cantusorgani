@@ -41,7 +41,7 @@ tem -- pus pu -- ta -- ti -- ó -- nis ad -- vé -- _ _ nit,
 vox túr -- tu -- ris au -- dí -- ta est _ 
 in ter -- ra no -- stra. _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Sur -- ge, _ _ _ _ _ _ _ 
+Sur -- ge, _ _ _ _ _ _ _ _ 
 a -- mí -- _ ca me -- _ a, 
 spe -- ci -- ó -- _ _ _ _ sa me -- _ _ _ a, 
 et ve -- _ _ _ _ _ _ _ _ ni: 

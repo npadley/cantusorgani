@@ -39,12 +39,12 @@ Al -- le -- lú -- ia.
 \set stanza = " * " _ _ _ _ _ 
 _ _ _ _ 
 \set stanza = "℣. " 
-Tan -- to tém -- po -- re _ _ vo -- bis -- cum sum, 
-et non co -- gno -- ví -- stis me? _ _ _ 
-Phi -- líp -- pe, qui vi -- det me, _ _ 
+Tan -- to tém -- po -- re _ vo -- bis -- cum sum, 
+et non co -- gno -- ví -- stis me? _ _ 
+Phi -- líp -- pe, qui vi -- det me, _ 
 \set stanza = " * " 
 vi -- det et Pa -- trem. _ _ _ _ _ _ 
-_ _ _ _ }
+_ _ _ }
 
 chantMusic = {
 \tieDown   d'4 d'4 ( e'4) e'4 ( fis'4) d'4 \divisioMinima

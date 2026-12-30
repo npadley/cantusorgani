@@ -38,11 +38,11 @@ chantText = \lyricmode {
 Pro -- bá -- sti, 
 \set stanza = " * " Dó -- mi -- _ ne, _ _ _ _ 
 cor _ me -- _ _ _ um, _ _ _ 
-et vi -- si -- tá -- _ _ sti no -- _ _ _ _ cte. _ _ _ _ _ _ _ _ _ _ _ _ 
+et vi -- si -- tá -- _ _ sti no -- _ _ _ _ cte. _ _ _ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-I -- gne me e -- xa -- mi -- ná -- _ _ _ _ sti, 
-et non _ est in -- vén -- _ _ _ ta in me 
-\set stanza = " * " in -- í -- qui -- tas. _ _ _ _ _ _ _ _ }
+I -- gne me e -- xa -- mi -- ná -- _ _ _ _ _ sti, 
+et non _ _ est in -- vén -- _ _ _ ta in me 
+\set stanza = " * " in -- í -- qui -- tas. _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
@@ -56,7 +56,7 @@ chantMusic = {
  d'4 ( e'4 d'4) ~ d'4 ( d'4) ~ d'4 ( fis'4 e'4) fis'4 ( e'4) ~ e'4 ( d'4) \finalis
   a'4 ( b'4) a'4 ( b'4) a'4 ( gis'4 a'4) \divisioMinima
  a'4 a'4 a'4  a'4 ( b'4 a'4) ~ a'4 ( a'4 fis'4.) g'4 ( fis'4 e'4) fis'4 ( e'4 d'4) fis'4 a'4 ( a'4 fis'4 e'4 fis'4) fis'4 \divisioMaxima
- a'4 b'4 ( a'4) b'4 ( cis''\prall d''4 d''4) d''4 ( e''4 a'4) \divisioMinima
+ a'4 b'4 ( a'4) b'4 ( cis''\prall d''4) d''4 d''4 ( e''4 a'4) \divisioMinima
  b'4 ( \once \tweak #'font-size #-4 a' ) a'4 ( cis''4 d''4 b'4 gis'4) a'4 ( fis'4 e'4.) fis'4 ( gis'\prall a'4) ~ a'4 ( \once \tweak #'font-size #-4 b' ) a'4 a'4 ( a'4) a'4 ( b'4 a'4) \divisioMinima
  fis'4 fis'4 ( a'4 b'4 cis''4) a'4 ( gis'4) a'4 ( a'4) a'4 ( fis'4) a'4 ( a'4) ~ a'4 ( fis'4) a'4 ( a'4 fis'4) \divisioMinima
  d'4 ( e'4) fis'4 a'4 ( a'4) b'4 ( cis''4 gis'4 a'4 fis'4.)  e'4 ( g'4 fis'4 d'4) \finalis

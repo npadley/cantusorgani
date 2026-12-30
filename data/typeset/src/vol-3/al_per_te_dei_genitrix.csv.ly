@@ -38,14 +38,14 @@ chantText = \lyricmode {
 Al -- le -- lú -- _ _ ia, 
 \set stanza = " * " 
 al -- le -- lú -- _ _ ia. _ _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ _ 
+_ _ _ _ _ _ _ _ _ _ _ 
 \set stanza = "℣. " 
-Per _ te, _ De -- _ _ i Gé -- ni -- trix, 
+Per _ te, _ _ De -- _ _ i Gé -- ni -- trix, 
 no -- _ bis est vi -- ta pér -- di -- ta _ da -- ta: 
 quæ _ de cœ -- lo su -- sce -- pí -- sti pro -- lem, 
 et mun -- _ _ do ge -- nu -- _ í -- sti 
 \set stanza = " * " Sal -- va -- tó -- _ _ rem. _ _ _ _ _ _ 
-_ _ _ _ _ _ _ _ _ _ }
+_ _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

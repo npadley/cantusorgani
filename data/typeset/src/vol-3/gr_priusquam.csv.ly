@@ -43,7 +43,7 @@ san -- cti -- fi -- cá -- vi _ te. _ _ _
 Mi -- sit Dó -- _ _ _ mi -- nus ma -- num su -- am, _ _ _ 
 et té -- ti -- git os _ me -- um, 
 et di -- xit 
-\set stanza = " * " mi -- hi. _ _ _ _ _ _ _ _ _ }
+\set stanza = " * " mi -- hi. _ _ _ _ _ _ _ _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

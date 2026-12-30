@@ -47,7 +47,7 @@ mi -- se -- ri -- cór -- di -- æ _ _ _ _ _ _ _ _ _ _ _ _
 e -- _ _ jus: _ _ 
 et mi -- ra -- bí -- li -- a e -- _ _ _ _ _ jus 
 fí -- li -- is 
-\set stanza = " * " ho -- mi -- num. _ _ _ _ _ _ _ _ }
+\set stanza = " * " hó -- mi -- num. _ _ _ _ _ _ _ _ }
 
 chantMusic = {
 \tieDown   ees'4 ( ees'4) f'4 ( \once \tweak #'font-size #-4 g' ) g'4 ( ees'4) f'4 ( ees'4 d'4 c'4.) f'4 ( d'4) ees'4 ( f'4) ees'4 ees'4 \divisioMaior

@@ -152,9 +152,9 @@
     page: 72
     candidates:
     - target: part:s-joannis-apostoli-et-evangelist/alleluia
-      melody: 0.984
+      melody: 1.0
       words: 1.0
-    melody: 0.984
+    melody: 1.0
     words: 1.0
     name: Hic est discipulus
 - file: vol-1/al_jubilate_deo.csv.ly
@@ -260,7 +260,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle luia alle luia Vere tu es Rex
+    incipit: Alle lúia alle lúia Vere tu es Rex
     page: 106
     candidates:
     - target: part:noh1-p104/alleluia
@@ -696,7 +696,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Dominus virtú tum ipse est Rex gló riæ
+    incipit: Dóminus virtú tum ipse est Rex gló riæ
     page: 284
     candidates:
     - target: part:feria-ii-infra-hebd-passionis/communion
@@ -1186,7 +1186,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Redime me De us Israel ex ó mnibus
+    incipit: Rédime me De us Israel ex ó mnibus
     page: 286
     candidates:
     - target: part:feria-iii-infra-hebd-passionis/communion
@@ -1507,7 +1507,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Domine Deus virtú tum convér te nos et
+    incipit: Dómine Deus virtú tum convér te nos et
     page: 28
     candidates:
     - target: part:sabbato-temporum-adventus/gradual:3
@@ -1567,9 +1567,9 @@
     page: 327
     candidates:
     - target: part:feria-ii-hebdomad-sanct/gradual
-      melody: 0.952
+      melody: 1.0
       words: 1.0
-    melody: 0.952
+    melody: 1.0
     words: 1.0
     name: Exsurge
 - file: vol-1/gr_exsurge__fer_opem.csv.ly
@@ -1801,7 +1801,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Sal vos fac nos Domine Deus noster et
+    incipit: Sal vos fac nos Dómine Deus noster et
     page: 89
     candidates:
     - target: part:sanctissimi-nominis-jesu/gradual
@@ -1987,9 +1987,9 @@
     page: 146
     candidates:
     - target: part:dominica-in-quinquagesima/gradual
-      melody: 0.992
+      melody: 1.0
       words: 0.991
-    melody: 0.992
+    melody: 1.0
     words: 0.991
     name: Tu es Deus
 - file: vol-1/gr_unam_petii_v_beati.csv.ly
@@ -2663,7 +2663,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Miseréris omnium Dómine et nihil odísti eó rum
+    incipit: Miseréris ómnium Dómine et nihil odísti eó rum
     page: 156
     candidates:
     - target: part:feria-iv-cinerum/introit
@@ -2761,7 +2761,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Redime me Dómine et miseré re mei pes
+    incipit: Rédime me Dómine et miseré re mei pes
     page: 209
     candidates:
     - target: part:feria-ii-infra-hebd-ii-quadragesim/introit
@@ -3296,9 +3296,9 @@
     page: 123
     candidates:
     - target: part:dominica-ii-post-epiphaniam/offertory
-      melody: 0.928
+      melody: 0.992
       words: 1.0
-    melody: 0.928
+    melody: 0.992
     words: 1.0
     name: Jubilate Deo universa
 - file: vol-1/of_justitiae_domini.csv.ly
@@ -4459,14 +4459,14 @@
   status: matched
   evidence:
     by: page
-    incipit: Alle lúia Hic genuflectitur Ve ni Sancte Spí
+    incipit: Alle lúia Ve ni Sancte Spí ritus replé
     page: 79
     candidates:
     - target: part:dominica-pentecostes/alleluia:2
       melody: 1.0
-      words: 0.83
+      words: 1.0
     melody: 1.0
-    words: 0.83
+    words: 1.0
     name: Veni Sancte Spiritus
 - file: vol-2/al_venite_ad_me.csv.ly
   target: part:dominica-viii-post-pentecosten/alleluia
@@ -5367,9 +5367,9 @@
     page: 244
     candidates:
     - target: part:dominica-xxi-post-pentecosten/gradual
-      melody: 0.983
+      melody: 1.0
       words: 1.0
-    melody: 0.983
+    melody: 1.0
     words: 1.0
     name: Domine refugium
 - file: vol-2/gr_dulcis_et_rectus.csv.ly
@@ -7342,7 +7342,7 @@
   status: melody-differs
   evidence:
     by: page
-    incipit: Alle lúia Qui ad justí tiam erúdiunt mul
+    incipit: Alle lú ia Qui ad justí tiam erúdiunt
     page: 179
     candidates:
     - target: part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/alleluia
@@ -7369,7 +7369,7 @@
   status: melody-differs
   evidence:
     by: page
-    incipit: Allelú ia Quia factus es suscéptor meus et
+    incipit: Allelúia Quia factus es suscéptor meus et refúgium
     page: 126
     candidates:
     - target: part:s-joannis-a-capistrano-confessoris/alleluia:paschal
@@ -7639,12 +7639,12 @@
     candidates:
     - target: part:in-purificatione-beat-mari-virginis/other:1
       melody: 0.828
-      words: 0.505
+      words: 0.515
     - target: part:s-ignatii-episcopi-et-martyris/communion
       melody: 0.31
-      words: 0.248
+      words: 0.252
     melody: 0.828
-    words: 0.505
+    words: 0.515
     name: Lumen ad revelationem
 - file: vol-3/an_lumen_ad_revelationem.2.csv.ly
   target: part:s-ignatii-episcopi-et-martyris/communion
@@ -7715,7 +7715,7 @@
   status: proposed
   evidence:
     by: page
-    incipit: Respónsum accépit Símeon a Spiritu Sancto non visúrum
+    incipit: Respónsum accépit Símeon a Spíritu Sancto non visúrum
     page: 65
     candidates:
     - target: part:in-purificatione-beat-mari-virginis/other:4
@@ -7745,7 +7745,7 @@
   status: matched
   evidence:
     by: page
-    incipit: Beátam me di cent o mnes generatiónes quia
+    incipit: Beátam me dicent o mnes generatiónes quia fecit
     page: 323
     candidates:
     - target: part:in-assumptione-beat-mari-virginis/communion
@@ -8606,9 +8606,9 @@
     candidates:
     - target: part:s-bonifatii-episc-et-mart/gradual
       melody: 1.0
-      words: 1.0
+      words: 0.995
     melody: 1.0
-    words: 1.0
+    words: 0.995
     name: Communicantes
 - file: vol-3/gr_confitebuntur_caeli.csv.ly
   target: part:ss-primi-et-feliciani-martyrum/gradual
@@ -8633,9 +8633,9 @@
     page: 365
     candidates:
     - target: part:s-theresiae-a-jesu-infante-virginis/gradual
-      melody: 0.97
+      melody: 0.994
       words: 0.992
-    melody: 0.97
+    melody: 0.994
     words: 0.992
     name: Confiteor tibi
 - file: vol-3/gr_constitues_eos_6.csv.ly
@@ -8685,13 +8685,13 @@
   status: matched
   evidence:
     by: page
-    incipit: Domine spes me a a juventúte mea in
+    incipit: Dómine spes me a a juventúte mea in
     page: 216
     candidates:
     - target: part:s-aloisii-gonzag-confessoris/gradual
-      melody: 0.988
+      melody: 0.994
       words: 1.0
-    melody: 0.988
+    melody: 0.994
     words: 1.0
     name: Domine spes mea
 - file: vol-3/gr_electi_mei.csv.ly
@@ -8745,9 +8745,9 @@
     page: 38
     candidates:
     - target: part:s-marii-et-soc-mart/gradual
-      melody: 0.989
+      melody: 1.0
       words: 1.0
-    melody: 0.989
+    melody: 1.0
     words: 1.0
     name: Justorum anime
 - file: vol-3/gr_mihi_autem.csv.ly
@@ -8801,9 +8801,9 @@
     page: 230
     candidates:
     - target: part:s-irenaei-episcopi-et-martyris/gradual
-      melody: 0.988
+      melody: 1.0
       words: 1.0
-    melody: 0.988
+    melody: 1.0
     words: 1.0
     name: Propter fratres meos
 - file: vol-3/gr_quemadmodum.csv.ly
@@ -8815,9 +8815,9 @@
     page: 191
     candidates:
     - target: part:s-francisci-caracciolo-confessoris/gradual
-      melody: 0.988
+      melody: 0.994
       words: 1.0
-    melody: 0.988
+    melody: 0.994
     words: 1.0
     name: Quemadmodum
 - file: vol-3/gr_testis_mihi.csv.ly
@@ -9792,10 +9792,19 @@
     words: 1.0
     name: Benedicite Dominum omnes Angeli
 - file: vol-3/of_calix_benedictionis.csv.ly
-  target: null
-  status: broken
+  target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/offertory
+  status: matched
   evidence:
-    error: 'line 80:16: error: not a note name: aa'
+    by: page
+    incipit: Ca lix benedictió nis cui benedícimus non ne
+    page: 253
+    candidates:
+    - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/offertory
+      melody: 1.0
+      words: 1.0
+    melody: 1.0
+    words: 1.0
+    name: Calix benedictionis
 - file: vol-3/of_confessio.csv.ly
   target: part:s-laurentii-martyris/offertory
   status: matched
@@ -9853,10 +9862,19 @@
     words: 1.0
     name: Desiderium pauperum
 - file: vol-3/of_dextera_domini_alleluia.csv.ly
-  target: null
-  status: broken
+  target: part:in-inventione-s-crucis/offertory
+  status: matched
   evidence:
-    error: 'line 86:12: error: not a note name: besm'
+    by: page
+    incipit: Déxtera Dómini fe cit vir tú tem déxtera
+    page: 173
+    candidates:
+    - target: part:in-inventione-s-crucis/offertory
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Dextera Domini
 - file: vol-3/of_doctrinam.csv.ly
   target: part:s-irenaei-episcopi-et-martyris/offertory
   status: matched

@@ -39,7 +39,7 @@ Af -- fe -- rén -- tur _
 \set stanza = " * " re -- gi _ _ 
 vír -- _ gi -- nes post e -- am: 
 pró -- _ _ xi -- mæ _ e -- jus _ 
-af -- fe -- rén -- _ _ _ tur ti -- bi. _ _ }
+af -- fe -- rén -- _ _ _ tur ti -- bi. _ _ _ }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.
