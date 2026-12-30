@@ -501,6 +501,18 @@ export function movementStarts(piece: Piece): readonly MovementStart[] {
   return starts.sort((a, b) => a.index - b.index);
 }
 
+/** In-page addresses a part had under an earlier name: `<slug>#<anchor now>` to
+ * the old anchor. Links to them must keep working (data/identities/legacy-addresses.json). */
+const FORMER_ANCHORS: ReadonlyMap<string, string> = new Map([
+  // Printed as the Offertory; listed as a Paschal Alleluia until December 2026.
+  ["sabbato-in-vigilia-pentecostes#offertory", "alleluia-paschal"],
+]);
+
+/** The anchor this heading of a piece used to have, or null. */
+export function formerAnchor(slug: string, anchor: string): string | null {
+  return FORMER_ANCHORS.get(`${slug}#${anchor}`) ?? null;
+}
+
 /** A readable in-page anchor: "Creator alme siderum" -> "hymn-creator-alme-siderum". */
 export function hymnAnchor(title: string, occurrence = 0): string {
   const base = title.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()

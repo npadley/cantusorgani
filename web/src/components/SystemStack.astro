@@ -1,5 +1,5 @@
 ---
-import { jumpTargets, pagesLabel, systemUrlStem, volumeLabel, sectionName } from "../lib/catalog";
+import { formerAnchor, jumpTargets, pagesLabel, systemUrlStem, volumeLabel, sectionName } from "../lib/catalog";
 import { annotationFor, chantEntry, modeName } from "../lib/chants";
 import type { JumpTarget, Piece } from "../lib/catalog";
 import { segmentKey, segments } from "../lib/typeset";
@@ -26,8 +26,8 @@ const captionId = `${id}-caption`;
 // page — the Kyrie's half-length intonation would dwarf a full system.
 const widest = Math.max(1, ...piece.systemAspect.map(([w]) => w));
 // A heading above the first system of each movement and hymn: the jump links' targets.
-const startsAt = new Map<number, JumpTarget[]>();
-for (const t of jumpTargets(piece)) startsAt.set(t.index, [...(startsAt.get(t.index) ?? []), { ...t, anchor: `${anchorPrefix}${t.anchor}` }]);
+const startsAt = new Map<number, (JumpTarget & { readonly former: string | null })[]>();
+for (const t of jumpTargets(piece)) startsAt.set(t.index, [...(startsAt.get(t.index) ?? []), { ...t, anchor: `${anchorPrefix}${t.anchor}`, former: formerAnchor(piece.slug, t.anchor) }]);
 // Typeset music, where a transcription is matched: each segment of systems is
 // either drawn by LilyPond (with its scans behind a switch) or scanned.
 const parts = segments(piece);
@@ -93,6 +93,7 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
           return (
             <>
               <div class="part-head">
+                {start.former && <span class="former-anchor" id={`${anchorPrefix}${start.former}`}></span>}
                 {start.kind === "chant"
                   ? <span class="chant-only-label ui small muted" id={start.anchor}
                       data-pagefind-weight="6" data-pagefind-index-attrs="data-search-mode" data-search-mode={searchMode}>Chant</span>
@@ -219,7 +220,7 @@ const partName = (start: number): string => (startsAt.get(start) ?? []).at(-1)?.
   .chant-notation :global(svg use) { fill: currentColor; }
   .chant-notation :global(.chant-error) { margin: 0; }
   .chant-credit { margin: var(--s-1) 0 0; }
-  .chant-only-label { scroll-margin-top: var(--s-4); }
+  .chant-only-label, .former-anchor { scroll-margin-top: var(--s-4); }
   .chant-link {
     font-size: var(--step--1); color: var(--ink-muted);
     min-height: var(--tap-min); display: inline-flex; align-items: center;
