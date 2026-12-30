@@ -173,6 +173,7 @@ dominica-xviii-post-pentecosten:
 - {kind: introit, title: Da pacem, ref: noh2/0261/001, chant: 172}
 - {kind: gradual, borrowed_volume: noh1, borrowed_page: 252, borrowed_from: dominica-iv-in-quadragesim, borrowed_ref: noh1/0279/000,
   chant: none}
+- {kind: alleluia, label: I., title: Timebunt gentes, ref: noh2/0262/003, chant: 1097}
 - {kind: offertory, label: Offert. V, title: Sanctificavit, ref: noh2/0264/000, chant: 838}
 - {kind: communion, title: Tollite hostias, ref: noh2/0265/002, chant: 404}
 dominica-iv-post-pentecosten:
@@ -204,7 +205,11 @@ dominica-v-post-pentecosten:
 - {kind: offertory, borrowed_volume: noh1, borrowed_page: 212, borrowed_from: feria-ii-infra-hebd-ii-quadragesim,
   borrowed_ref: noh1/0239/001, chant: 143}
 - {kind: communion, label: Comm. VII, title: Unam petii, ref: noh2/0188/004, chant: 574}
+# pp. 110-114 print the Introit, Gradual and Alleluia; the Offertory and Communion are in Part I.
 noh2-p110:
+- {kind: introit, label: Intr. V, title: Domine in tua misericordia, ref: noh2/0142/004, chant: 146}
+- {kind: gradual, label: Grad. V, title: Ego dixi, ref: noh2/0144/000, chant: 399}
+- {kind: alleluia, label: II., title: Verba mea, ref: noh2/0146/000, chant: 103}
 - {kind: offertory, borrowed_volume: noh1, borrowed_page: 245, borrowed_from: feria-vi-infra-hebd-iii-quadragesim,
   borrowed_ref: noh1/0272/002, chant: none}
 - {kind: communion, borrowed_volume: noh1, borrowed_page: 215, borrowed_from: feria-iii-infra-hebd-ii-quadragesim,
@@ -219,6 +224,9 @@ sabbato-in-vigilia-pentecostes:
 - {kind: alleluia, variant: paschal, ref: noh2/0107/004, chant: none}
 - {kind: communion, title: Ultimo festivitatis, ref: noh2/0108/000, chant: 255}
 noh2-p61:
+- {kind: introit, label: Intr. IV, title: Exaudivit, ref: noh2/0093/000, chant: 939}
+- {kind: offertory, label: Offert. VI, title: Confitebor Domino, ref: noh2/0095/000, chant: 584}
+- {kind: communion, label: Comm. I, title: Petite, ref: noh2/0096/001, chant: 364}
 - {kind: gradual, borrowed_volume: noh2, borrowed_page: 256, borrowed_from: dominica-xxiii-post-pentecosten, borrowed_ref: noh2/0288/005,
   chant: none}
 - {kind: alleluia, borrowed_volume: noh4, borrowed_page: 203, borrowed_from: missa-pro-quacumque-necessitate, borrowed_ref: noh4/0236/003,

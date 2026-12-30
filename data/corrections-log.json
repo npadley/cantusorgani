@@ -2,6 +2,15 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0509",
+      "target": "typeset:vol-3/tr_bonum_est_confiteri.csv.ly",
+      "field": "match",
+      "was": "part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/tract",
+      "value": "none",
+      "date": "2026-12-30",
+      "by": "editor"
+    },
+    {
       "id": "c-0508",
       "target": "sections:ss-cyriaci-largi-et-smaragdi-martyrum",
       "field": "sections",
@@ -1928,6 +1937,14 @@
           "chant": 483
         },
         {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "I.",
+          "title": "Habet in vestimento",
+          "ref": "noh3/0456/001",
+          "chant": 270
+        },
+        {
           "kind": "offertory",
           "label": "Offert. IV",
           "title": "Postula a me",
@@ -1942,7 +1959,7 @@
           "chant": 1229
         }
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-30",
       "by": "editor"
     },
     {
@@ -5875,6 +5892,14 @@
           "chant": "none"
         },
         {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "label": "VIII.",
+          "title": "Venite ad me",
+          "ref": "noh2/0171/001",
+          "chant": 1237
+        },
+        {
           "kind": "offertory",
           "n": 1,
           "label": "Offert. VIII",
@@ -5894,9 +5919,17 @@
           "title": "Unus militum",
           "ref": "noh2/0175/001",
           "chant": 1356
+        },
+        {
+          "kind": "communion",
+          "variant": "paschal",
+          "label": "Comm. VI",
+          "title": "Si quis sitit",
+          "ref": "noh2/0175/003",
+          "chant": 154
         }
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-30",
       "by": "editor"
     },
     {

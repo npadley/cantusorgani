@@ -3944,6 +3944,12 @@
     label: Tract. II
     ref: noh2/0169/002
     chant: none
+  - kind: alleluia
+    variant: paschal
+    label: VIII.
+    title: Venite ad me
+    ref: noh2/0171/001
+    chant: 1237
   - kind: offertory
     n: 1
     label: Offert. VIII
@@ -3959,9 +3965,16 @@
     title: Unus militum
     ref: noh2/0175/001
     chant: 1356
+  - kind: communion
+    variant: paschal
+    label: Comm. VI
+    title: Si quis sitit
+    ref: noh2/0175/003
+    chant: 154
   source: editor
-  date: '2026-12-24'
-  note: 'margin label as printed on the scan: Intr. I -> Intr. V (noh2/0165/000)'
+  date: '2026-12-30'
+  note: add the Paschal Alleluia Venite ad me (p. 139) and the Paschal votive Communion Si quis sitit
+    (p. 143), as printed
 - id: c-0446
   target: sections:pretiosissimi-sanguinis-domini-nostri-jesu-christi
   field: sections
@@ -6802,6 +6815,12 @@
     title: Ipse invocabit me
     ref: noh3/0454/003
     chant: 483
+  - kind: alleluia
+    variant: paschal
+    label: I.
+    title: Habet in vestimento
+    ref: noh3/0456/001
+    chant: 270
   - kind: offertory
     label: Offert. IV
     title: Postula a me
@@ -6813,8 +6832,8 @@
     ref: noh3/0458/002
     chant: 1229
   source: editor
-  date: '2026-12-24'
-  note: 'margin label as printed on the scan: Offert. V -> Offert. IV (noh3/0457/003)'
+  date: '2026-12-30'
+  note: add the Paschal Alleluia Habet in vestimento (p. 421), as printed
 - id: c-0490
   target: sections:s-josaphat-episcopi-et-martyris
   field: sections
@@ -8163,3 +8182,12 @@
   date: '2026-12-25'
   note: 'as printed, noh3 pp. 306-309: Intr. Timete Dominum, All. Fulgebunt justi, Comm. Signa eos; Grad.
     Timete Dominum by reference'
+- id: c-0509
+  target: typeset:vol-3/tr_bonum_est_confiteri.csv.ly
+  field: match
+  was: part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/tract
+  value: none
+  source: editor
+  date: '2026-12-30'
+  note: 'Held back: shown as scans. The Offertory Mihi autem adhaerere Deo (p. 182) is printed between
+    this Tract and the Communion, and has no entry or transcription, so the typeset Tract would hide it.'
