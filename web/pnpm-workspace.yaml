@@ -5,3 +5,8 @@ overrides:
   # astro check crashes when @emnapi/core and @emnapi/runtime do not match.
   "@emnapi/core": 1.11.3
   "@emnapi/runtime": 1.11.3
+  # svgo 4.1.0 (through Astro) still asks for css-select 6 and css-what 7, which
+  # bring in vulnerable css-what and domutils. Drop both once svgo asks for the
+  # patched versions itself.
+  "svgo>css-select": ^7.0.0
+  "svgo>css-what": ^8.1.0
