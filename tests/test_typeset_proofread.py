@@ -5,6 +5,7 @@ from pipeline.typeset import events
 from pipeline.typeset import proofread as p
 from pipeline.typeset.lilypond import load_pin
 from pipeline.typeset.render import source_hash
+from pipeline.typeset.slots import scan_span
 
 
 def test_inventory_excludes_only_current_review_hashes(tmp_path):
@@ -70,8 +71,8 @@ def test_no_gabc_is_explicit_without_running_lilypond(tmp_path):
 def test_scan_span_has_all_systems_until_next_part():
     piece = {'slug': 'a', 'systems': ['noh1/0001/000', 'noh1/0001/001', 'noh1/0002/000'],
              'sections': [{'kind': 'introit', 'system': 0}, {'kind': 'gradual', 'system': 2}]}
-    assert p.scan_span(piece, 'part:a/introit') == ['noh1/0001/000', 'noh1/0001/001']
-    assert p.scan_span(piece, 'part:a/missing') == []
+    assert scan_span(piece, 'part:a/introit') == ['noh1/0001/000', 'noh1/0001/001']
+    assert scan_span(piece, 'part:a/missing') == []
 
 
 def test_html_report_escapes_source_and_writes_structured_packets(tmp_path):

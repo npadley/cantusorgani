@@ -59,6 +59,8 @@ _REVIEWS: dict[str, Any] = _SCHEMA["reviews"]
 TYPESET_FILE = re.compile(_SCHEMA["typeset_file"]["pattern"])
 #: The field that says which part a typeset file is.
 MATCH_FIELD = "match"
+#: Where a typeset file starts, and stops, in a part it is only some of.
+PLACE_FIELDS = ("start", "end")
 #: The field that records a review. It changes no data, and a review whose
 #: confirmed value has changed lapses (the item comes back) rather than
 #: stopping the build.
@@ -83,13 +85,15 @@ HEADER = """\
 #   vespers:sunday:<key>/magnificat       tone, chant, refs, note   (vespers/vespers-noh8.yml magnificat_antiphons)
 #   pairing:<slug>/<movement>             chant   (a Kyrie, Gloria... of a piece without Proper parts)
 #   review:<volume>/<kind>/<id>           reviewed   (an item of review-queue.json, by its key)
-#   typeset:<file>                        match, reviewed   (a transcription in data/typeset/src/)
+#   typeset:<file>                        match, start, end, reviewed   (a transcription in data/typeset/src/)
 # `reviewed: yes` (on a part, a review item or a typeset file) records that an
 # editor found it right; `was` is what they confirmed (for a typeset file, its
 # render hash), and when that changes the review lapses. A typeset file's match
 # is the part it is (part:..., movement:<slug>/<movement>, piece:<slug>), none
 # (not in the catalogue) or other-setting; it is applied over
-# data/typeset/parts.yml when the manifest is written.
+# data/typeset/parts.yml when the manifest is written. Its start is the system it
+# begins on when the part prints other music before it ("noh1/0137/003"), and its
+# end the first system that is not in it, when untranscribed music follows.
 # A chant is a GregoBase id, or none; refs are the systems it is printed on
 # ("noh8/0077/000 noh8/0077/001"); a note is shown in place of the music (none
 # shows the music again). A system_range is a piece's first and last system
@@ -642,7 +646,7 @@ def _typeset_entries() -> dict[str, dict[str, Any]]:
     return _PARTS_CACHE[cache]
 
 
-def _typeset_slot(target: str, catalog: dict[str, Any] | None) -> Slot:
+def _typeset_slot(target: str, name: str, catalog: dict[str, Any] | None) -> Slot:
     """Which part a transcription is. Reads and writes nothing here: the
     manifest applies it over parts.yml (pipeline/typeset/match.py with_choices).
     What it was is what the matcher settled on (a target only when matched)."""
@@ -650,6 +654,9 @@ def _typeset_slot(target: str, catalog: dict[str, Any] | None) -> Slot:
     entry = _typeset_entries().get(_typeset_file(target))
     if entry is None:
         raise CorrectionError(f"{target} is not a transcription in data/typeset/src/ (parts.yml has no entry for it)")
+
+    if name in PLACE_FIELDS:          # checked against the whole slot (_typeset_slots)
+        return Slot(get=lambda: None, put=lambda _: None)
 
     def check(value: Any) -> str | None:
         if ":" not in str(value):
@@ -671,6 +678,15 @@ def typeset_choices(entries: list[Entry]) -> dict[str, str]:
             if e.field == MATCH_FIELD and e.target.startswith("typeset:")}
 
 
+def typeset_places(entries: list[Entry]) -> dict[str, dict[str, str]]:
+    """Where each typeset file that is only some of its part starts and ends, by file."""
+    out: dict[str, dict[str, str]] = {}
+    for e in entries:
+        if e.field in PLACE_FIELDS and e.target.startswith("typeset:"):
+            out.setdefault(e.target.split(":", 1)[1], {})[e.field] = str(e.value)
+    return out
+
+
 def slot(target: str, name: str, catalog: dict[str, Any] | None, vespers: VespersData | None) -> Slot:
     """The slot a target's field names; raises CorrectionError saying why not."""
     kind = kind_of(target)
@@ -689,7 +705,7 @@ def slot(target: str, name: str, catalog: dict[str, Any] | None, vespers: Vesper
             raise CorrectionError(f"{target}: the Vespers files are not loaded")
         return _vespers_slot(target, name, vespers)
     if kind == "typeset":
-        return _typeset_slot(target, catalog)
+        return _typeset_slot(target, name, catalog)
     pieces = _pieces(catalog or {})
     if kind == "part":
         return _part_slot(target, name, pieces)
@@ -787,11 +803,24 @@ _PART_NAMES = {"introit": "Introit", "gradual": "Gradual", "alleluia": "Alleluia
                "other": "Section"}
 
 
-def _part_order(layer: dict[str, Any], entries: list[Entry], skip: set[str]) -> list[str]:
-    """Each piece's printed parts must start in the order they are printed once
-    every start_system entry is applied. Checked on the result, not entry by
-    entry: moving the Gradual down past where the Alleluia starts now is right
-    when the Alleluia moves down too. A part runs until the next one starts."""
+def _typeset_slots(layer: dict[str, Any], entries: list[Entry]) -> list[str]:
+    """What is wrong with the starts and ends of typeset files, on the parts as
+    corrected. Files that share no part and have neither are not looked at."""
+    choices, places = typeset_choices(entries), typeset_places(entries)
+    if not places:
+        return []
+    from pipeline.typeset.match import with_choices
+    from pipeline.typeset.slots import problems as slot_problems
+    catalog = _with_starts(layer, entries, set())[0]
+    known = _typeset_entries()
+    ids = {e.target.split(":", 1)[1]: e for e in entries if e.field in PLACE_FIELDS and e.target.startswith("typeset:")}
+    found = slot_problems(catalog, with_choices(list(known.values()), choices, places))
+    return [next((f"{_where(e)}: {p}" for file, e in ids.items() if file in p), p) for p in found]
+
+
+def _with_starts(layer: dict[str, Any], entries: list[Entry],
+                 skip: set[str]) -> tuple[dict[str, Any], dict[str, list[Entry]]]:
+    """The layer with every start_system entry applied, and those entries by piece."""
     catalog = copy.deepcopy(layer)
     moved: dict[str, list[Entry]] = {}
     for e in entries:
@@ -803,6 +832,15 @@ def _part_order(layer: dict[str, Any], entries: list[Entry], skip: set[str]) -> 
         except CorrectionError:
             continue
         moved.setdefault(e.target.split(":", 1)[1].split("/")[0], []).append(e)
+    return catalog, moved
+
+
+def _part_order(layer: dict[str, Any], entries: list[Entry], skip: set[str]) -> list[str]:
+    """Each piece's printed parts must start in the order they are printed once
+    every start_system entry is applied. Checked on the result, not entry by
+    entry: moving the Gradual down past where the Alleluia starts now is right
+    when the Alleluia moves down too. A part runs until the next one starts."""
+    catalog, moved = _with_starts(layer, entries, skip)
     pieces = _pieces(catalog)
     out = []
     for slug, mine in moved.items():
@@ -889,15 +927,19 @@ def _check(base: dict[str, Any] | None, entries: list[Entry], vespers: VespersDa
             out.append(f"{where}: {issue}")
     out += [problem for key, problem in failed.items() if key.startswith("sections:")]
     chosen: dict[str, Entry] = {}
-    for e in entries:
-        if e.field == MATCH_FIELD and e.target.startswith("typeset:") and ":" in str(e.value):
+    places = typeset_places(entries) if order else {}
+    for e in entries if order else []:
+        if (e.field == MATCH_FIELD and e.target.startswith("typeset:") and ":" in str(e.value)
+                and "start" not in places.get(e.target.split(":", 1)[1], {})):
             first = chosen.setdefault(str(e.value), e)
             if first is not e:
                 out.append(f"{_where(e)}: {e.target} and {first.target} ({first.id}) are both chosen as "
-                           f"{e.value}; a part shows one transcription, so keep one")
+                           f"{e.value}; keep one, or say which system the later one starts on")
     if order and layer is not None:
         bad = {e.id for e in entries if any(m.startswith(f"{_where(e)}:") for m in out)}
         out += _part_order(layer, entries, bad)
+        if not out:
+            out += _typeset_slots(layer, entries)
     return out, layer
 
 
@@ -1370,6 +1412,7 @@ __all__ = [
     "slot",
     "stale_outputs",
     "typeset_choices",
+    "typeset_places",
     "write",
     "write_all",
 ]

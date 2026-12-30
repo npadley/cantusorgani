@@ -544,6 +544,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"FAIL  {line}", file=sys.stderr)
         for line in report.failed_review:
             print(f"note  (review list only) {line}")
+        for file in report.unchecked:
+            print(f"note  {file}: melody not checked; it shares its part with the piece that chant is")
         print(f"rendered {len(report.rendered)} into {OUT}; {len(report.failed_shown)} shown part(s) failed, "
               f"{len(report.failed_review)} on the review list failed")
         return 0 if report.ok else 1

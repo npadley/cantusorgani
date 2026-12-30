@@ -54,7 +54,9 @@ def test_problems_unknown_target_status_and_double_match(tree):
     tree["parts"].write_text(
         "- {file: vol-5/missa-ix/kyrie_IX.ly, target: 'movement:ordinarium-missae-ix/kyrie', status: matched}\n"
         "- {file: vol-5/missa-ix/gloria_IX.ly, target: 'movement:ordinarium-missae-ix/kyrie', status: matched}\n")
-    assert problems(**tree) == ["parts.yml: 2 files are matched to movement:ordinarium-missae-ix/kyrie; keep one"]
+    assert problems(**tree) == [
+        ("parts.yml: vol-5/missa-ix/kyrie_IX.ly and vol-5/missa-ix/gloria_IX.ly are matched to "
+        "movement:ordinarium-missae-ix/kyrie; only one of them may leave out its start")]
     tree["parts"].write_text(
         "- {file: vol-5/missa-ix/kyrie_IX.ly, target: 'part:gone/introit', status: done}\n"
         "- {file: vol-5/missa-ix/gloria_IX.ly, target: null, status: matched}\n")
