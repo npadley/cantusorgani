@@ -14,6 +14,8 @@ export interface SelectionRun {
   readonly stems: string[];
   readonly sourceKey: string | null;
   readonly label: string | null;
+  /** "2 of 3", when several transcriptions share the part. */
+  readonly place?: string;
   readonly revision: string | null;
   readonly target: string | null;
   readonly letter: string | null;
@@ -75,7 +77,8 @@ export function parseRuns(json: string | undefined): ExportRun[] {
     const o = r as Record<string, unknown>;
     if (typeof o["count"] !== "number" || !Number.isInteger(o["count"]) || o["count"] < 0) return [];
     out.push({ count: o["count"], key: text(o["key"]), label: text(o["label"]), letter: text(o["letter"]),
-               a4: text(o["a4"]), target: text(o["target"]), hash: text(o["hash"]) });
+               a4: text(o["a4"]), target: text(o["target"]), hash: text(o["hash"]),
+               ...(typeof o["place"] === "string" ? { place: o["place"] } : {}) });
   }
   return out;
 }
@@ -126,7 +129,7 @@ export function selectionFromBoxes(boxes: readonly PartBox[], title: string,
       runs: runs.map((run, index): SelectionRun => {
         const slice = stems.slice(offset, offset + run.count);
         offset += run.count;
-        return { index, count: run.count, stems: slice, sourceKey: run.key, label: run.label,
+        return { index, count: run.count, stems: slice, sourceKey: run.key, label: run.label, ...(run.place ? { place: run.place } : {}),
           revision: run.hash, target: run.target, letter: run.letter, a4: run.a4,
           capability: run.key !== null && run.target !== null && run.hash !== null ? "mei"
             : run.key !== null && run.letter !== null && run.a4 !== null ? "fixed" : "scan",
@@ -141,7 +144,7 @@ export function toSelectionInput(sel: Selection): SelectionInput {
   return { title: sel.title, segments: sel.segments.filter(s => s.included).map(s => ({
     segmentId: s.id, label: s.label, rubric: s.rubric, rubricTranslation: s.rubricTranslation,
     credit: null, stems: s.stems, chants: s.chants,
-    runs: s.fallbackInputRuns ?? s.runs.map(r => ({ count: r.count, key: r.sourceKey, label: r.label,
+    runs: s.fallbackInputRuns ?? s.runs.map(r => ({ count: r.count, key: r.sourceKey, label: r.label, ...(r.place ? { place: r.place } : {}),
       letter: r.letter, a4: r.a4, target: r.target, hash: r.revision,
       showsScans: r.sourceKey !== null && r.representation === "scan" })),
   })) };
@@ -167,7 +170,7 @@ export function quickRequest(sel: Selection, paper: Paper): {
         const pdf = run[paper];
         if (runs.length > 1 && run.label && at !== start) headings.push({ index: at, label: run.label });
         if (pdf && run.sourceKey && run.representation === "typeset") {
-          typeset.push({ index: at, count: run.count, pdf, label: run.label ?? label });
+          typeset.push({ index: at, count: run.count, pdf, label: run.place ? `${label} (${run.place})` : run.label ?? label });
         }
         at += run.count;
       }

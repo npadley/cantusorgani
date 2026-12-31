@@ -130,10 +130,10 @@ def default_lilypond_svg(source_path: str, work: Path) -> Path | None:
 
 def default_scan_images(target: str | None) -> list[Path]:
     """Scan images (``build/systems/.../NNN@2x.webp``) for the whole matched span of ``target``,
-    through ``proofread.scan_span``; no new catalogue matching."""
+    through ``slots.scan_span``; no new catalogue matching."""
     if target is None:
         return []
-    from pipeline.typeset.proofread import scan_span
+    from pipeline.typeset.slots import scan_span
 
     slug = re.sub(r"^[a-z]+:", "", target).split("/")[0]
     catalog = json.loads((lilypond.ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))

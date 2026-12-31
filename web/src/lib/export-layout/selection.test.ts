@@ -22,6 +22,18 @@ const segment = (over: Partial<Segment> = {}): Segment => ({
 const input = (...segments: Segment[]): SelectionInput => ({ title: "x", segments });
 
 describe("snapshotSelection", () => {
+  it("should name each transcription of a shared segment, and keep breaks of the later ones apart", () => {
+    const other = "c".repeat(32);
+    const both: ConversionLookup = (_target, hash) => ({ ...conversion, sourceRevision: hash });
+    const seg = segment({ stems: ["a", "b", "c"], runs: [run({ place: "1 of 2" }), run({ place: "2 of 2", hash: other, count: 2 })] });
+    const parts = snapshotSelection(input(seg), both);
+    expect(parts.map((p) => p.label)).toEqual(["Intr (1 of 2)", "Intr (2 of 2)"]);
+    expect(parts.map((p) => (p.kind === "mei" ? p.breaksKey : "?"))).toEqual([undefined, `t/ok@${other}`]);
+    expect(parts.map((p) => p.heading?.label ?? null)).toEqual(["Intr", null]);
+    expect(snapshotSelection(input(seg), () => null).map((p) => [p.kind, p.label]))
+      .toEqual([["fixed", "Intr (1 of 2)"], ["fixed", "Intr (2 of 2)"]]);
+  });
+
   it("should keep mei, scan and fixed parts in order", () => {
     const seg = segment({ stems: ["a", "b", "c"], runs: [run(), scanRun(), run({ target: "t/other" })] });
     const parts = snapshotSelection(input(seg), lookup);

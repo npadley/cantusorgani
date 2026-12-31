@@ -15,6 +15,7 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+from pipeline.typeset import slots
 from pipeline.typeset.importer import INCLUDES
 from pipeline.typeset.lilypond import INCLUDE
 from pipeline.typeset.match import PARTS_FILE, SRC, targets
@@ -42,7 +43,6 @@ def problems(src: Path = SRC, include: Path = INCLUDE, parts: Path = PARTS_FILE,
     out += [f"parts.yml: {f} has no entry; run `uv run noh typeset-match`" for f in sorted(have - set(listed))]
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     known = {t.target for t in targets(catalog, lambda ref: None)}
-    matched: Counter[str] = Counter()
     for e in entries:
         status, target = e.get("status"), e.get("target")
         if status not in STATUSES:
@@ -50,12 +50,9 @@ def problems(src: Path = SRC, include: Path = INCLUDE, parts: Path = PARTS_FILE,
         if target is not None and target not in known:
             out.append(f"parts.yml: {e.get('file')} names {target}, which is not in the catalogue "
                        "(renamed by a rebuild?); choose its part again")
-        if status == "matched":
-            if target is None:
-                out.append(f"parts.yml: {e.get('file')} is matched to nothing")
-            else:
-                matched[str(target)] += 1
-    out += [f"parts.yml: {n} files are matched to {t}; keep one" for t, n in matched.items() if n > 1]
+        if status == "matched" and target is None:
+            out.append(f"parts.yml: {e.get('file')} is matched to nothing")
+    out += [f"parts.yml: {p}" for p in slots.problems(catalog, entries)]
     return out
 
 

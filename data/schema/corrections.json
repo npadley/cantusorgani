@@ -78,6 +78,14 @@
       "match": {
         "pattern": "^(part:[a-z0-9-]+/[a-z]+(:[a-z0-9-]+)?|movement:[a-z0-9-]+/[a-z]+|piece:[a-z0-9-]+|none|other-setting)$",
         "hint": "the part it is (part:<slug>/<part>[:<variant>], movement:<slug>/<movement> or piece:<slug>), none if it is not in the catalogue, or other-setting if it is another setting of a chant the catalogue has"
+      },
+      "start": {
+        "pattern": "^[a-z][a-z0-9-]{0,63}/\\d{4}/\\d{3}$",
+        "hint": "the system it starts on, when the part prints other music before it, e.g. noh1/0137/003 (every image on the site carries its ref)"
+      },
+      "end": {
+        "pattern": "^[a-z][a-z0-9-]{0,63}/\\d{4}/\\d{3}$",
+        "hint": "the first system that is not in it, when music nobody has transcribed follows, e.g. noh1/0332/000"
       }
     }
   },
@@ -135,7 +143,7 @@
     "pairing": "pairing:<slug>/<movement>: the chant paired with one movement of a piece without Proper parts (kyrie, gloria, credo, sanctus, agnus, ite; chant for a single-chant piece)",
     "sections": "sections:<slug>: a Proper's whole list of sections (introit, gradual, hymn, alleluia, tract, sequence, offertory, communion, other), for sections only",
     "review": "review:<volume>/<kind>/<id>: an item of data/review-queue.json (its `key`), for `reviewed` only",
-    "typeset": "typeset:<file>: a transcription in data/typeset/src/ (its path there, e.g. vol-1/al_crastina_die.csv.ly), for match or reviewed"
+    "typeset": "typeset:<file>: a transcription in data/typeset/src/ (its path there, e.g. vol-1/al_crastina_die.csv.ly), for match, start, end or reviewed"
   },
   "pairing_movements": {
     "$comment": "The chant movements each genre of piece has (\"chant\": the one chant of a single-chant piece). A Proper's chants are on its parts.",

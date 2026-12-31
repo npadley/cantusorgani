@@ -10,15 +10,14 @@ import subprocess
 from collections import Counter, defaultdict
 from dataclasses import asdict
 from pathlib import Path
-from typing import Any
 
-from pipeline import sections
 from pipeline.typeset import events, proof_notes
 from pipeline.typeset.importer import INCLUDES
 from pipeline.typeset.lilypond import INCLUDE, LilyPondError, load_pin
 from pipeline.typeset.manifest import effective
 from pipeline.typeset.match import SRC, targets
 from pipeline.typeset.render import source_hash
+from pipeline.typeset.slots import own_systems
 from pipeline.typeset.source_check import check_file
 from pipeline.volumes import DATA, ROOT
 
@@ -28,24 +27,6 @@ DEFAULT_OUT = ROOT / "build" / "typeset" / "proofread"
 
 def digest(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
-
-
-def scan_span(piece: dict[str, Any], target: str) -> list[str]:
-    """Whole matched span, including every system up to the next boundary."""
-    systems = piece.get("systems") or []
-    if target == f"piece:{piece['slug']}":
-        return list(systems)
-    boundaries = {int(s["system"]) for s in sections.printed(piece)}
-    boundaries.update(systems.index(m["ref"]) for m in piece.get("movements", []) if m["ref"] in systems)
-    start = next((int(s["system"]) for s in sections.printed(piece)
-                  if sections.target(piece["slug"], s) == target), None)
-    if start is None:
-        start = next((systems.index(m["ref"]) for m in piece.get("movements", [])
-                      if target == f"movement:{piece['slug']}/{m['movement']}" and m["ref"] in systems), None)
-    if start is None or not 0 <= start < len(systems):
-        return []
-    end = min((b for b in boundaries if b > start), default=len(systems))
-    return systems[start:end]
 
 
 def inventory(manifest: dict | None = None, reviewed: dict | None = None,
@@ -81,7 +62,7 @@ def inventory(manifest: dict | None = None, reviewed: dict | None = None,
         scans = []
         if piece:
             assets = dict(zip(piece.get("systems", []), piece.get("system_assets", [])))
-            scans = [{"ref": ref, "asset": assets.get(ref)} for ref in scan_span(piece, part["target"])]
+            scans = [{"ref": ref, "asset": assets.get(ref)} for ref in own_systems(piece, part["target"], part["file"], manifest["parts"])]
         out.append({**part, "manifest_stale": stale, "chant_id": target.chant if target else None, "gabc": gabc,
                     "historical_score": score, "stratum": stratum, "scans": scans})
     return sorted(out, key=lambda i: i["file"])

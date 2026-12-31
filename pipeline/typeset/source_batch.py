@@ -12,7 +12,7 @@ from pipeline.corrections import CorrectionError, validate_batch_sources
 from pipeline.typeset import match, render
 from pipeline.typeset.events import read
 from pipeline.typeset.manifest import effective
-from pipeline.typeset.publish import melody_problem, recorded_melodies
+from pipeline.typeset.publish import melody_problem, recorded_melodies, unscored_neighbours
 from pipeline.volumes import DATA
 
 
@@ -24,6 +24,7 @@ def refresh_sources(batch: dict, out: Path) -> None:
         raise CorrectionError("Unknown transcription source")
     shown = {r["file"]: r for r in effective()}
     scores = recorded_melodies()
+    neighbours = unscored_neighbours([r for r in shown.values() if r.get("status") == "matched"], scores)
     catalog = json.loads((DATA / "catalog.json").read_text())
     chants = json.loads((DATA / "chants.json").read_text()).get("chants", {})
     maps = {}
@@ -48,7 +49,9 @@ def refresh_sources(batch: dict, out: Path) -> None:
             if not rendered.ok:
                 raise CorrectionError(f"{file}: render failed: {str(rendered.problems[:3])[:3000]}")
             previous = shown.get(file, {})
-            if previous.get("status") == "matched":
+            if previous.get("status") == "matched" and file in neighbours:
+                print(f"{file}: melody not checked; it shares {previous['target']} with the piece that chant is")
+            elif previous.get("status") == "matched":
                 problem = melody_problem(file, previous["target"], recorded=scores.get((file, previous["target"])))
                 if problem:
                     raise CorrectionError(problem)

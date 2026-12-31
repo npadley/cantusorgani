@@ -306,6 +306,9 @@ export function checkValue(targets: Targets, info: TargetInfo, field: string, ra
   if (field === "match" && info.fixed && raw.includes(":")) {
     return { ok: false, error: `${info.fixed} Fix the file first, or choose “not in the catalogue” or “a different setting”.` };
   }
+  if (info.kind === "typeset" && (field === "start" || field === "end")) {
+    return { ok: false, error: "Where a transcription starts in a shared part is set with `noh correct`, not on this screen." };
+  }
   if (field === "sections") return checkSections(info, raw, knownSources);
   const value = normalise(field, raw, info.kind);
   const letters = [...value].filter((c) => /\p{L}/u.test(c)).length;

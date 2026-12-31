@@ -55,6 +55,9 @@ function defaultEstimate(parts: readonly ExportPart[]): BudgetInput {
   };
 }
 
+/** The key a part's breaks are remembered under: its target, unless another transcription shares that. */
+const breaksKey = (part: MeiExportPart): string => part.breaksKey ?? part.target;
+
 function isMei(part: ExportPart): part is MeiExportPart {
   return part.kind === 'mei';
 }
@@ -260,8 +263,8 @@ export function createExportController(deps: ControllerDependencies): ExportCont
     for (const part of state.parts) {
       if (!isMei(part)) continue;
       const list = state.overrides[part.id];
-      if (list !== undefined && list.length > 0) byTarget[part.target] = list;
-      else delete byTarget[part.target];
+      if (list !== undefined && list.length > 0) byTarget[breaksKey(part)] = list;
+      else delete byTarget[breaksKey(part)];
     }
     storedOverrides = byTarget;
     writePreferences(deps.storage, { version: 2, settings: state.settings, overrides: byTarget });
@@ -284,13 +287,13 @@ export function createExportController(deps: ControllerDependencies): ExportCont
       undoStack = [];
       title = exportTitle ?? 'Export';
       const revisions: Record<string, string> = {};
-      for (const p of parts) if (isMei(p)) revisions[p.target] = p.conversion.sourceRevision;
+      for (const p of parts) if (isMei(p)) revisions[breaksKey(p)] = p.conversion.sourceRevision;
       const { preferences, notices } = readPreferences(deps.storage, revisions);
       storedOverrides = { ...preferences.overrides };
       const overrides: Record<string, readonly BreakOverride[]> = {};
       for (const p of parts) {
         if (!isMei(p)) continue;
-        const list = preferences.overrides[p.target];
+        const list = preferences.overrides[breaksKey(p)];
         if (list !== undefined && list.length > 0) overrides[p.id] = list;
       }
       set({
@@ -338,7 +341,7 @@ export function createExportController(deps: ControllerDependencies): ExportCont
       // export never deletes what this browser remembers for it.
       for (const p of parts) {
         if (!isMei(p) || overrides[p.id] !== undefined) continue;
-        const saved = (storedOverrides[p.target] ?? []).filter(o => o.sourceRevision === p.conversion.sourceRevision);
+        const saved = (storedOverrides[breaksKey(p)] ?? []).filter(o => o.sourceRevision === p.conversion.sourceRevision);
         if (saved.length > 0) overrides[p.id] = saved;
       }
       // Undo retains the session's edits but cannot bring back removed or revised music's breaks.

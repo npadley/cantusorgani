@@ -94,7 +94,7 @@ export function targetLabel(target: string, piece: Piece | undefined): string {
 
 /** Where a target's music is in its piece: systems [start, end). */
 export function targetSpan(piece: Piece, target: string): readonly [number, number] | null {
-  const seg = segments(piece, () => null).find((s) => s.target === target);
+  const seg = segments(piece, () => []).find((s) => s.target === target);
   if (seg) return [seg.start, seg.end];
   // A part placed by order alone has no heading on the page: from its start
   // to the next part's.
@@ -142,10 +142,20 @@ export function parseError(text: string): NonNullable<TypesetEntry["error"]> {
 
 const pct = (x: number | null | undefined): string => (typeof x === "number" ? `${Math.round(x * 100)}%` : "no chant to compare");
 
+/** The browser tests' build only: a file LilyPond cannot draw, since the real data may have none. */
+const FIXTURE: TypesetData = {
+  ...TYPESET,
+  items: [...TYPESET.items, {
+    file: "vol-5/e2e-broken-fixture.ly", status: "broken", target: null, incipit: "A broken test file",
+    error: "line 12:6: error: not a note name: ea",
+    excerpt: { first: 10, line: 12, lines: ["tenorMusic = {", "cis2 e2 d2 cis4", "cis2 ea,2 fis2 gis4", "}"] },
+  }],
+};
+
 let cached: readonly TypesetEntry[] | null = null;
 
 /** Everything in the three queues, in queue order, then by file. */
-export function typesetEntries(data: TypesetData = TYPESET, reviewed: Reviewed = REVIEWED,
+export function typesetEntries(data: TypesetData = process.env["E2E_TEST_PAGES"] === "1" ? FIXTURE : TYPESET, reviewed: Reviewed = REVIEWED,
                                pieces: readonly Piece[] = allPieces(), scans?: Scans,
                                base: string = assetBase()): readonly TypesetEntry[] {
   const standard = data === TYPESET && reviewed === REVIEWED && scans === undefined;

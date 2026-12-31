@@ -239,6 +239,22 @@ test.describe("Review, by kind", () => {
   });
 });
 
+test.describe("Reviewing typeset errors", () => {
+  // The real data may have no file LilyPond cannot draw; the fixture build always has one.
+  test.skip(process.env["E2E_DIST"] !== "dist-e2e", "The broken file is in the isolated fixture build.");
+
+  test("should show a broken file's error with its line marked", async ({ page }) => {
+    await page.goto("/admin/typeset/");
+    await ready(page);
+    await page.getByRole("radio", { name: /^Errors/ }).check();
+    const item = page.locator('article[data-review-target="typeset:vol-5/e2e-broken-fixture.ly"]');
+    await expect(item).toBeVisible();
+    await expect(item.locator(".error")).toContainText("Line 12, column 6: not a note name: ea");
+    await expect(item.locator(".source .at")).toHaveText("cis2 ea,2 fis2 gis4");
+    await expect(item.getByRole("button", { name: "This part" })).toHaveCount(0);
+  });
+});
+
 test.describe.serial("Reviewing", () => {
   test.skip(process.env["E2E_DIST"] !== "dist-e2e", "Interactive review uses the isolated fixture build.");
 
@@ -410,16 +426,6 @@ test.describe.serial("Typeset music", () => {
     await expect(item.locator(".review-state")).toContainText(`Chosen: `);
     await page.locator("#admin-notice").getByRole("button", { name: "Undo" }).click();
     await expect(page.locator("#status")).toContainText("choice undone");
-  });
-
-  test("should show a broken file's error with its line marked", async ({ page }) => {
-    await page.goto("/admin/typeset/");
-    await ready(page);
-    await page.getByRole("radio", { name: /^Errors/ }).check();
-    const item = page.locator("[data-queue-list=errors] article:visible").first();
-    await expect(item.locator(".error")).toContainText(/Line \d+/);
-    await expect(item.locator(".source .at")).toHaveCount(1);
-    await expect(item.getByRole("button", { name: "This part" })).toHaveCount(0);
   });
 
   test("should proofread a part against its scan, and keep one with a problem listed", async ({ page }) => {

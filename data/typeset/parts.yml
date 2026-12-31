@@ -6746,10 +6746,19 @@
     words: 1.0
     name: Vir erat
 - file: vol-2/se_lauda_sion.csv.ly
-  target: null
-  status: broken
+  target: part:noh2-p114/sequence
+  status: matched
   evidence:
-    error: 'line 354:6: error: not a note name: ea'
+    by: page
+    incipit: Lauda Sion Salvatórem Lauda ducem et pastórem In
+    page: 119
+    candidates:
+    - target: part:noh2-p114/sequence
+      melody: null
+      words: null
+    melody: null
+    words: null
+    name: Lauda Sion
 - file: vol-2/se_veni_sancte_spiritus.csv.ly
   target: part:dominica-pentecostes/sequence
   status: matched

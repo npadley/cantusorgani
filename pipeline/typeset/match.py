@@ -411,17 +411,26 @@ def settled(entry: dict[str, Any]) -> str | None:
     return next((value for value, st in SETTLED.items() if st == status), None)
 
 
-def with_choices(entries: list[dict[str, Any]], choices: dict[str, str]) -> list[dict[str, Any]]:
+def with_choices(entries: list[dict[str, Any]], choices: dict[str, str],
+                 places: dict[str, dict[str, str]] | None = None) -> list[dict[str, Any]]:
     """parts.yml with the editors' choices applied: {file: a target, none or
     other-setting} (typeset:<file> `match` corrections, data/corrections.yml).
     A chosen target is the chosen file's: a file the matcher gave it to goes
-    back to proposed, with a note."""
-    chosen = {value: file for file, value in choices.items() if ":" in value}
+    back to proposed, with a note. Unless either has a start of its own
+    (`places`, {file: {start, end}}): then they share the slot
+    (pipeline/typeset/slots.py)."""
+    places = places or {}
+
+    def starts(file: str) -> bool:
+        return "start" in places.get(file, {})
+
+    chosen = {value: file for file, value in choices.items() if ":" in value and not starts(file)}
+    entries = [{**e, **places.get(str(e["file"]), {})} for e in entries]
     out: list[dict[str, Any]] = []
     for e in entries:
         value = choices.get(str(e["file"]))
         if value is None:
-            if e.get("status") == "matched" and e.get("target") in chosen:
+            if e.get("status") == "matched" and e.get("target") in chosen and not starts(str(e["file"])):
                 evidence = {**(e.get("evidence") or {}), "note": f"an editor chose {chosen[e['target']]} for {e['target']}"}
                 e = {**e, "status": "proposed", "evidence": evidence}
             out.append(e)

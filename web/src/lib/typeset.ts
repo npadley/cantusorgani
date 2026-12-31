@@ -8,6 +8,9 @@
  * parts, a single-chant piece's one chant). Each segment is either typeset or
  * scans. A part whose start is still on "Parts to check" shows its scans until
  * it is checked: the typeset music would follow the same wrong boundary.
+ *
+ * Several transcriptions can share a part, each from the system it starts on.
+ * The part is then cut at those systems, and what no file covers stays as scans.
  */
 import manifestJson from "../../../data/typeset/manifest.json";
 import reviewedJson from "../../../data/reviewed.json";
@@ -16,7 +19,15 @@ import type { Piece } from "./catalog";
 import { suspectParts } from "./admin/suspects";
 import type { Reviewed } from "./admin/suspects";
 
-interface ManifestPart { readonly target: string; readonly file: string; readonly hash: string }
+interface ManifestPart {
+  readonly target: string;
+  readonly file: string;
+  readonly hash: string;
+  /** The system the file starts on, when that is not where the part starts. */
+  readonly start?: string;
+  /** The first system that is not in the file, when untranscribed music follows it. */
+  readonly end?: string;
+}
 interface Manifest {
   readonly prefix: string;
   readonly credit: string;
@@ -39,6 +50,9 @@ export interface Render {
   readonly proofread: boolean;
   readonly file: string;
   readonly hash: string;
+  /** The systems it starts on and stops before, when it is only some of its part. */
+  readonly start?: string;
+  readonly end?: string;
 }
 
 export interface Segment {
@@ -47,32 +61,43 @@ export interface Segment {
   readonly end: number;
   readonly target: string | null;
   readonly render: Render | null;
+  /** "2 of 3": which of the part's transcriptions this is, when several share it. */
+  readonly place?: string;
 }
 
-let byTarget: Map<string, ManifestPart> | null = null;
+/** The transcriptions matched to a target, in printed order. */
+export type FindRenders = (target: string) => readonly Render[];
+
+let byTarget: ReadonlyMap<string, readonly ManifestPart[]> | null = null;
 let unchecked: Set<string> | null = null;
 
 function render(part: ManifestPart, prefix: string, reviewed: Reviewed, base: string = assetBase()): Render {
   const at = `${base}/${prefix}/${part.hash}`;
   const review = reviewed[`typeset:${part.file}`];
   return { narrow: `${at}/narrow.svg`, wide: `${at}/wide.svg`, letter: `${at}/letter.pdf`, a4: `${at}/a4.pdf`,
-           proofread: review?.was === part.hash, file: part.file, hash: part.hash };
+           proofread: review?.was === part.hash, file: part.file, hash: part.hash,
+           ...(part.start ? { start: part.start } : {}), ...(part.end ? { end: part.end } : {}) };
 }
 
-/** The render for a target, or null: none matched, or its start is still to be checked. */
-export function renderFor(target: string, manifest: Manifest = MANIFEST, reviewed: Reviewed = REVIEWED,
-                          pieces: readonly Piece[] = allPieces()): Render | null {
+function grouped(parts: readonly ManifestPart[]): ReadonlyMap<string, readonly ManifestPart[]> {
+  const out = new Map<string, ManifestPart[]>();
+  for (const p of parts) out.set(p.target, [...(out.get(p.target) ?? []), p]);
+  return out;
+}
+
+/** The renders for a target: none when nothing is matched, or its start is still to be checked. */
+export function rendersFor(target: string, manifest: Manifest = MANIFEST, reviewed: Reviewed = REVIEWED,
+                          pieces: readonly Piece[] = allPieces()): readonly Render[] {
   if (manifest === MANIFEST && reviewed === REVIEWED) {
-    byTarget ??= new Map(manifest.parts.map((p) => [p.target, p]));
+    byTarget ??= grouped(manifest.parts);
     unchecked ??= new Set(suspectParts(pieces, reviewed).flatMap((s) => s.parts.map((p) => p.target)));
   }
   const map = manifest === MANIFEST && reviewed === REVIEWED && byTarget ? byTarget
-    : new Map(manifest.parts.map((p) => [p.target, p]));
+    : grouped(manifest.parts);
   const toCheck = manifest === MANIFEST && reviewed === REVIEWED && unchecked ? unchecked
     : new Set(suspectParts(pieces, reviewed).flatMap((s) => s.parts.map((p) => p.target)));
-  const part = map.get(target);
-  if (!part || toCheck.has(target)) return null;
-  return render(part, manifest.prefix, reviewed);
+  if (toCheck.has(target)) return [];
+  return (map.get(target) ?? []).map((part) => render(part, manifest.prefix, reviewed));
 }
 
 /** Pieces that print several settings under one heading. A transcription of the
@@ -101,25 +126,64 @@ function starts(piece: Piece): { index: number; target: string | null }[] {
   }));
 }
 
+/** One part's systems [start, end), cut at the transcriptions that share it. A
+ * file whose own start or end is not among them (a page that borrows only some
+ * of the part) is left out, so its music stays as scans. */
+function cut(piece: Piece, start: number, end: number, target: string, files: readonly Render[]): Segment[] {
+  const at = (ref: string): number => {
+    const i = piece.systems.indexOf(ref);
+    return i >= start && i <= end ? i : -1;
+  };
+  const placed = files
+    .map((file) => ({ file, from: file.start ? at(file.start) : start, stop: file.end ? at(file.end) : end }))
+    .filter((p) => p.from >= 0 && p.from < end && p.stop > p.from)
+    .sort((a, b) => a.from - b.from);
+  const out: Segment[] = [];
+  let next = start;
+  const scansTo = (until: number): void => {
+    if (until > next) out.push({ start: next, end: until, target, render: null });
+  };
+  placed.forEach((p, i) => {
+    const stop = Math.min(p.stop, placed[i + 1]?.from ?? end);
+    if (stop <= p.from) return;
+    scansTo(p.from);
+    out.push({ start: p.from, end: stop, target, render: p.file,
+               ...(placed.length > 1 ? { place: `${i + 1} of ${placed.length}` } : {}) });
+    next = stop;
+  });
+  scansTo(end);
+  return out;
+}
+
+/** The music before a piece's first heading: scans, unless a whole-piece
+ * transcription says it ends there or earlier (Libera me, before the Kyrie). */
+function lead(piece: Piece, end: number, find: FindRenders): Segment[] {
+  const files = find(`piece:${piece.slug}`).filter((f) => f.end);
+  return cut(piece, 0, end, `piece:${piece.slug}`, files)
+    .map((s) => (s.render ? s : { ...s, target: null }));
+}
+
 /** The piece's systems as segments, each typeset or scans, in order. */
-export function segments(piece: Piece, find: (target: string) => Render | null = renderFor): readonly Segment[] {
+export function segments(piece: Piece, find: FindRenders = rendersFor): readonly Segment[] {
   const n = piece.systems.length;
   if (n === 0) return [];
   const heads = starts(piece).filter((s) => s.index >= 0 && s.index < n).sort((a, b) => a.index - b.index);
   // A single-chant piece with no heading at all is one segment: the piece.
   if (heads.length === 0) {
     const whole = find(`piece:${piece.slug}`);
-    return [{ start: 0, end: n, target: whole ? `piece:${piece.slug}` : null, render: whole }];
+    return whole.length > 0 ? cut(piece, 0, n, `piece:${piece.slug}`, whole) : [{ start: 0, end: n, target: null, render: null }];
   }
   const whole = wholePiece(piece);
   const out: Segment[] = [];
-  if (heads[0]!.index > 0) out.push({ start: 0, end: heads[0]!.index, target: null, render: null });
+  if (heads[0]!.index > 0) out.push(...lead(piece, heads[0]!.index, find));
   heads.forEach((h, i) => {
     const end = heads[i + 1]?.index ?? n;
     if (end <= h.index) return;                  // two headings on one system: the later one speaks
-    const found = h.target ? find(h.target) : null;
-    const instead = !found && whole ? find(whole) : null;
-    out.push({ start: h.index, end, target: instead ? whole : h.target, render: found ?? instead });
+    const found = h.target ? find(h.target) : [];
+    const instead = found.length === 0 && whole ? find(whole) : [];
+    const target = instead.length > 0 ? whole : h.target;
+    if (target === null) out.push({ start: h.index, end, target, render: null });
+    else out.push(...cut(piece, h.index, end, target, instead.length > 0 ? instead : found));
   });
   return out;
 }
@@ -145,11 +209,13 @@ export interface ExportRun {
    * export uses to find an approved conversion; null for scans. */
   readonly target: string | null;
   readonly hash: string | null;
+  /** "2 of 3", when several transcriptions share the part. */
+  readonly place?: string;
 }
 
 /** The runs of systems start..end (exclusive) of a piece, in order. */
 export function exportRuns(piece: Piece, start: number, end: number,
-                           find: (target: string) => Render | null = renderFor): readonly ExportRun[] {
+                           find: FindRenders = rendersFor): readonly ExportRun[] {
   const labels = new Map(jumpTargets(piece).map((t) => [t.index, t.label]));
   const out: ExportRun[] = [];
   let scans = 0;
@@ -163,7 +229,8 @@ export function exportRuns(piece: Piece, start: number, end: number,
     if (seg?.render && seg.end <= end) {
       flush();
       out.push({ count: seg.end - seg.start, key: segmentKey(piece, seg.start), label: labels.get(seg.start) ?? null,
-                 letter: seg.render.letter, a4: seg.render.a4, target: seg.target, hash: seg.render.hash });
+                 letter: seg.render.letter, a4: seg.render.a4, target: seg.target, hash: seg.render.hash,
+                 ...(seg.place ? { place: seg.place } : {}) });
       i = seg.end;
       continue;
     }
