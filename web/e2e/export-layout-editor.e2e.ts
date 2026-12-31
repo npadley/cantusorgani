@@ -382,6 +382,7 @@ test.describe("editor controls", () => {
     await expect(notice.locator("p")).toHaveText("Can't fit Kyrie IX: at Large music size, one system is taller than the space on a Letter portrait page.");
     await expect(notice.getByRole("button")).toHaveText(["Use Medium music", "Switch to landscape"]);
     await expect(page.locator("dialog.cx #cx-status")).toHaveText("Can't lay out Kyrie IX with these settings.");
+    expect(await page.locator("dialog.cx #cx-status").evaluate(el => getComputedStyle(el, "::before").content)).toBe('"Error: "');
     await expect(page.locator('dialog.cx [data-cx="download"]')).toBeDisabled();
     await expect(page.locator("dialog.cx .cx-page").first()).toBeVisible(); // the previous good preview stays
     expect(await page.locator("dialog.cx [role=alert]").count()).toBe(0); // a part error is not a global alert

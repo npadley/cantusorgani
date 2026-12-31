@@ -271,7 +271,7 @@ const partName = (seg: Segment): string => {
   .system-slot[data-state="error"] { background: var(--surface); }
   .system-slot[data-state="error"] img { display: none; }
   .system-slot[data-state="error"]::after {
-    content: attr(data-message);
+    content: "Error: " attr(data-message);
     position: absolute;
     inset: 0;
     display: flex;
@@ -323,7 +323,10 @@ const partName = (seg: Segment): string => {
       group().forEach(function (copy) {
         copy.setAttribute("data-state", "error");
         var note = copy.querySelector(".typeset-state");
-        if (note) note.textContent = "The typeset music could not be loaded; the scan is shown";
+        if (note) {
+          note.textContent = "The typeset music could not be loaded; the scan is shown";
+          note.classList.add("error-text");
+        }
         var control = copy.querySelector(".show-scan");
         if (control) control.hidden = true;
       });

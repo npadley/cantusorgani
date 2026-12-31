@@ -43,7 +43,7 @@ dialog.cx legend.cx-h + * { clear: both; }
 .cx-result { font-size: var(--step-0); font-weight: 600; margin: var(--s-3) 0 0; font-family: var(--font-ui); }
 .cx-result[data-pending="true"] { color: var(--ink-muted); font-weight: 400; }
 .cx-nomusic { margin: 0 0 var(--s-3); }
-.cx-err { color: var(--warn-ink); margin: var(--s-1) 0 0; }
+.cx-err { margin: var(--s-1) 0 0; }
 .cx-storage { margin: var(--s-4) 0 0; }
 dialog.cx .notice { margin: var(--s-2) 0; }
 dialog.cx .notice p { margin: 0 0 var(--s-2); }

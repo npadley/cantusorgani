@@ -156,7 +156,7 @@ const exportParts = exportLineup(day);
   .system-slot[data-state="error"] { background: var(--surface); }
   .system-slot[data-state="error"] img { display: none; }
   .system-slot[data-state="error"]::after {
-    content: attr(data-message); position: absolute; inset: 0; display: flex; align-items: center;
+    content: "Error: " attr(data-message); position: absolute; inset: 0; display: flex; align-items: center;
     justify-content: center; padding: var(--s-3); text-align: center; color: var(--warn-ink);
     font-family: var(--font-ui); font-size: var(--step--1);
   }

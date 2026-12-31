@@ -37,7 +37,7 @@ export function initChantNotation(options: { readonly always?: boolean } = {}): 
     box.querySelector(".chant-drawing")?.remove();
     if (!box.querySelector(".chant-error")) {
       const p = document.createElement("p");
-      p.className = "chant-error small muted";
+      p.className = "chant-error error-text small";
       p.textContent = "The chant could not be drawn here; the Chant link beside the heading opens it on GregoBase.";
       box.prepend(p);
     }

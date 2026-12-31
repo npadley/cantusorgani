@@ -123,6 +123,11 @@ button:disabled { color: var(--ink-muted); cursor: not-allowed; }
   font-size: var(--step--1);
 }
 
+/* An error message says so in words: its colour is close to body text. Admin notices do the same. A failed scan
+   carries the word in its own ::after (SystemStack, LineupStack). */
+.error-text { color: var(--warn-ink); }
+.error-text:not(:empty)::before { content: "Error: "; font-weight: 600; }
+
 hr { border: 0; border-top: 1px solid var(--rule); margin: var(--s-5) 0; }
 
 /* Organists print from the browser. Without this they get navigation chrome on

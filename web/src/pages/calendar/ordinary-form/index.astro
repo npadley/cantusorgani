@@ -40,7 +40,7 @@ const additionalPages = ordinaryFormOccasions().filter(row => additionalKeys.has
         <button type="button" data-step="1" aria-label="Next day">Day ›</button>
       </div>
     </form>
-    <p id="date-feedback" class="feedback"></p>
+    <p id="date-feedback" class="feedback error-text"></p>
 
     <p id="calendar-status" class="sr-only" role="status"></p>
     <article id="result">
@@ -81,7 +81,7 @@ const additionalPages = ordinaryFormOccasions().filter(row => additionalKeys.has
   .picker input { font: inherit; min-height: var(--tap-min); padding: var(--s-1) var(--s-2); background: var(--paper); color: var(--ink); border: 1px solid var(--control-border); border-radius: var(--radius); }
   .buttons { display: flex; flex-wrap: wrap; gap: var(--s-2); }
   .buttons button { min-height: var(--tap-min); }
-  .feedback { min-height: 1.5em; margin: 0; color: var(--warn-ink); }
+  .feedback { min-height: 1.5em; margin: 0; }
   .source { margin-top: var(--s-6); border-top: 1px solid var(--rule); padding-top: var(--s-3); }
   .occasion-directory { margin: var(--s-5) 0; border-top: 1px solid var(--rule); padding-top: var(--s-3); }
   .occasion-directory summary { min-height: var(--tap-min); display: flex; align-items: center; cursor: pointer; font-weight: 600; }

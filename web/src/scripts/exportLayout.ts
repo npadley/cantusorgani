@@ -372,7 +372,7 @@ class Session {
     this.closing = true;
     if (this.state?.phase === 'exporting') {
       const status = document.getElementById('export-status');
-      if (status !== null) { status.classList.remove('sr-only'); status.textContent = 'Custom PDF cancelled.'; }
+      if (status !== null) { status.classList.remove('sr-only', 'error-text'); status.textContent = 'Custom PDF cancelled.'; }
     }
     this.unsubscribe?.();
     this.breakEditor.destroy();
@@ -709,7 +709,7 @@ class Session {
     // The dialog's `close` event is queued, so focus and status are applied in onClosed.
     this.afterClose = () => {
       const status = document.getElementById('export-status');
-      if (status !== null) { status.classList.remove('sr-only'); status.textContent = 'Custom layout closed. Export PDF uses the original layout.'; }
+      if (status !== null) { status.classList.remove('sr-only', 'error-text'); status.textContent = 'Custom layout closed. Export PDF uses the original layout.'; }
       document.getElementById('export-btn')?.focus();
     };
     this.requestClose();
@@ -717,17 +717,17 @@ class Session {
 
   // ------------------------------------------------------------ live region ---
   /** One polite region, at most one announcement per 2 s; the newest pending message wins. */
-  private say(text: string, immediate = false): void {
+  private say(text: string, immediate = false, error = false): void {
     const status = document.getElementById('cx-status');
     if (status === null || text === '') return;
     const now = Date.now();
     const wait = this.lastAnnounceAt + ANNOUNCE_GAP_MS - now;
-    if (immediate || wait <= 0) { this.lastAnnounceAt = now; status.textContent = text; this.pendingAnnounce = null; return; }
+    if (immediate || wait <= 0) { this.lastAnnounceAt = now; status.classList.toggle('error-text', error); status.textContent = text; this.pendingAnnounce = null; return; }
     this.pendingAnnounce = text;
     if (this.announceTimer === null) {
       this.announceTimer = window.setTimeout(() => {
         this.announceTimer = null;
-        if (this.pendingAnnounce !== null) { this.lastAnnounceAt = Date.now(); status.textContent = this.pendingAnnounce; this.pendingAnnounce = null; }
+        if (this.pendingAnnounce !== null) { this.lastAnnounceAt = Date.now(); status.classList.remove('error-text'); status.textContent = this.pendingAnnounce; this.pendingAnnounce = null; }
       }, wait);
     }
   }
@@ -1165,7 +1165,7 @@ class Session {
     const d = s.diagnostics.find((x) => !copyFor(x, this.ctxFor(x, s)).silent && copyFor(x, this.ctxFor(x, s)).blocking);
     if (d === undefined || isGlobalDiagnostic(d)) return;
     const copy = copyFor(d, this.ctxFor(d, s));
-    this.say(d.code === 'UNSATISFIABLE_LAYOUT' ? `Can't lay out ${this.ctxFor(d, s).partLabel} with these settings.` : copy.text, true);
+    this.say(d.code === 'UNSATISFIABLE_LAYOUT' ? `Can't lay out ${this.ctxFor(d, s).partLabel} with these settings.` : copy.text, true, true);
   }
 }
 
