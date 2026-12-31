@@ -3,7 +3,9 @@ the sources alone (no LilyPond needed), so it can be committed with any change
 to them and checked in CI:
 
 data/typeset/manifest.json   the parts the site shows typeset: each `matched`
-                             entry's target, file and render hash
+                             entry's target, file and render hash, with the
+                             system it starts on, or stops before, when it is
+                             only some of the part (pipeline/typeset/slots.py)
 data/typeset/review.json     everything else, for the admin screen's queues:
                              status, candidate target, render hash (when it
                              compiles), LilyPond's error (when it does not)
@@ -43,8 +45,9 @@ if TYPE_CHECKING:
 def effective(parts: Path = PARTS_FILE, corrections: list[Entry] | None = None) -> list[dict[str, Any]]:
     """parts.yml as the site and the admin screen see it: with the editors' choices."""
     from pipeline.corrections import load as load_corrections
-    from pipeline.corrections import typeset_choices
-    return with_choices(load(parts), typeset_choices(load_corrections() if corrections is None else corrections))
+    from pipeline.corrections import typeset_choices, typeset_places
+    entries = load_corrections() if corrections is None else corrections
+    return with_choices(load(parts), typeset_choices(entries), typeset_places(entries))
 
 
 def build(src: Path = SRC, parts: Path = PARTS_FILE, include: Path = INCLUDE,
@@ -58,7 +61,8 @@ def build(src: Path = SRC, parts: Path = PARTS_FILE, include: Path = INCLUDE,
         digest = source_hash(path.read_text(encoding="utf-8"), include, version) \
             if entry["status"] != "broken" else None
         if entry["status"] == "matched":
-            shown.append({"target": entry["target"], "file": entry["file"], "hash": digest})
+            shown.append({"target": entry["target"], "file": entry["file"], "hash": digest,
+                          **{name: entry[name] for name in ("start", "end") if entry.get(name)}})
             continue
         row: dict[str, Any] = {"file": entry["file"], "status": entry["status"], "target": entry.get("target")}
         if entry.get("source") == "editor":
@@ -78,7 +82,7 @@ def build(src: Path = SRC, parts: Path = PARTS_FILE, include: Path = INCLUDE,
         others.append(row)
     head = {"schema_version": 1, "lilypond": version, "prefix": PREFIX, "files": list(FILES),
             "credit": CREDIT, "source": f"https://github.com/{REPO}"}
-    manifest = {**head, "parts": sorted(shown, key=lambda r: r["target"])}
+    manifest = {**head, "parts": sorted(shown, key=lambda r: (r["target"], r.get("start", "")))}
     review = {**head, "files": list(FILES), "items": others}
     return manifest, review
 

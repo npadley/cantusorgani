@@ -24,6 +24,7 @@ import json
 import time
 import urllib.error
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -86,6 +87,8 @@ class RenderReport:
     failed_review: list[str] = field(default_factory=list)
     #: Each failed file's problems, by file.
     failures: dict[str, str] = field(default_factory=dict)
+    #: Shown files whose melody has no chant of its own to be checked against.
+    unchecked: list[str] = field(default_factory=list)
 
     @property
     def ok(self) -> bool:
@@ -139,6 +142,15 @@ def recorded_melodies(path: Path = PARTS_FILE) -> dict[tuple[str, str], float | 
     return scores
 
 
+def unscored_neighbours(parts: list[dict[str, Any]], recorded: dict[tuple[str, str], Any]) -> set[str]:
+    """Files that share their slot and were never compared with its chant. The
+    slot has one chant, which is another file's music, so their melody cannot be
+    checked against it."""
+    sharing = Counter(str(p["target"]) for p in parts)
+    return {str(p["file"]) for p in parts
+            if sharing[str(p["target"])] > 1 and (str(p["file"]), str(p["target"])) not in recorded}
+
+
 class StaleManifest(RuntimeError):
     """The manifest does not name the renders the sources make now."""
 
@@ -157,6 +169,8 @@ def render_missing(base: str | None, out: Path = OUT, src: Path = SRC, workers: 
     todo = missing(base, wanted) if base else wanted
     report = RenderReport()
     melodies = recorded_melodies()
+    neighbours = unscored_neighbours(list(shown.values()), melodies)
+    report.unchecked = sorted(neighbours & set(todo.values()))
 
     def one(item: tuple[str, str]) -> tuple[str, str, list[str]]:
         digest, file = item
@@ -164,7 +178,7 @@ def render_missing(base: str | None, out: Path = OUT, src: Path = SRC, workers: 
         problems = list(result.problems)
         if result.ok and result.hash != digest:
             problems.append(f"rendered as {result.hash}, but the manifest says {digest}: run `uv run noh typeset-manifest`")
-        if result.ok and digest in shown:
+        if result.ok and digest in shown and file not in neighbours:
             problem = melody_problem(file, shown[digest]["target"], src, recorded=melodies.get((file, shown[digest]["target"])))
             if problem:
                 problems.append(problem)

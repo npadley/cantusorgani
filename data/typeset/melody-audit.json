@@ -1,7 +1,7 @@
 {
   "algorithm": "melody-audit-1",
-  "algorithm_hash": "83dec6fe8378f73647f0acfe4ccaf8bf33a7e9def632d864353bba9856a31a6f",
-  "source_commit": "94417a33f076aa471db434b743075aabe0660c10",
+  "algorithm_hash": "ef4faa2d212c46d9b7accb8a47c16b751b6614e390182f964ad2824786203318",
+  "source_commit": "04de6efead6a34ecb2db7bf5864ab65a2b3c827d",
   "lilypond": "2.26.0",
   "items": [
     {
@@ -243,6 +243,13 @@
       "chant_id": 901,
       "gabc_hash": "edaeef1aeeed0be98990f436bdd6df118f3beaf30cb1be42f0463f54f3392afb",
       "status": "melody-agrees"
+    },
+    {
+      "file": "vol-1/an_cum_angelis.csv.ly",
+      "target": "part:noh1-p302/other:2",
+      "hash": "a362cbd3626c158adad7ddd8c5d02d2c",
+      "chant_id": null,
+      "status": "no-reference"
     },
     {
       "file": "vol-1/an_exaudi_nos_domine.csv.ly",
@@ -2624,6 +2631,13 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-1/tr_domine_deus.csv.ly",
+      "target": "part:sanctissimi-nominis-jesu/tract",
+      "hash": "8021dd54fdecff52d326385f3e21661c",
+      "chant_id": null,
+      "status": "no-reference"
+    },
+    {
       "file": "vol-1/tr_domine_exaudi.csv.ly",
       "target": "part:feria-iv-hebdomad-sanct/tract",
       "hash": "b6337ee83e15b9c8ac2e071bdc85ea46",
@@ -4776,6 +4790,17 @@
       "event_key": "708affba1bf518e80bec1ca7d69366d6f61cee0aaa3e4d613035b11f369f6414",
       "chant_id": 993,
       "gabc_hash": "ed508f31411701652c1b1c6114259a39a71384fc4d5bdd6afeda1160f238f4b9",
+      "status": "differences",
+      "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-2/of_emitte_spiritum.csv.ly",
+      "target": "part:sabbato-in-vigilia-pentecostes/offertory",
+      "hash": "d2823582d9b00ff7418fdbb423baf040",
+      "source_hash": "d86ff151170cbcd96e8dc3b4abb49a4de74698bb8f434a99e64f2dac072ca2f0",
+      "event_key": "86bd917753b542c8c0fa97f4b0569ce2ca5f10e1703b5febd4491ede03e53660",
+      "chant_id": 1176,
+      "gabc_hash": "b0c3379b71851f43e4a5d357e57320b6f9800fb65783888d50e67fdba2bf929f",
       "status": "differences",
       "difference_kind": "repeated-attacks"
     },
@@ -7393,6 +7418,17 @@
       "difference_kind": "repeated-attacks"
     },
     {
+      "file": "vol-3/of_venite_filii.csv.ly",
+      "target": "part:s-pii-x-papae-et-confessoris/offertory",
+      "hash": "6802dfce9f8b8fde6c5ca1174e38dc36",
+      "source_hash": "b9c2a2b44b4a14d23bdc49a2e3d25a6ab18dee754fa1e65af8a9dff862c027bd",
+      "event_key": "516bf62d438a2856cad3566266f759483af9e2a4fffdf0e3ff6eb2ab7293731b",
+      "chant_id": 805,
+      "gabc_hash": "62bf36361a96b9b906af03c365f0b94a2a16b19fce7d27465706abeee2e0cb4e",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
       "file": "vol-3/re_obtulerunt.csv.ly",
       "target": "part:in-purificatione-beat-mari-virginis/other:4",
       "hash": "ccb893964609a7ed4e3bd8c37c31c344",
@@ -7423,6 +7459,13 @@
       "gabc_hash": "06565d7c6b84f893a8c0ac69c79225056eaa608a183810401f21c30ccefc8db3",
       "status": "differences",
       "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-3/tr_contristatus_sum.csv.ly",
+      "target": "part:s-joannis-leonardi-confessoris/tract",
+      "hash": "a5c0c3086e3a1d9f046ac425fd40f33c",
+      "chant_id": null,
+      "status": "no-reference"
     },
     {
       "file": "vol-3/tr_cor_meum.csv.ly",
@@ -8506,6 +8549,13 @@
       "status": "melody-agrees"
     },
     {
+      "file": "vol-5/pro-defunctis/agnus_pro_defunctis.ly",
+      "target": "part:missa-pro-defunctis-i/other:agnus",
+      "hash": "fd58441a874160f48773dbbb6bea3a4e",
+      "chant_id": null,
+      "status": "no-reference"
+    },
+    {
       "file": "vol-5/pro-defunctis/co_lux_aeterna.ly",
       "target": "part:missa-pro-defunctis-i/communion",
       "hash": "2cf8d712b9361f738712871c499a37c4",
@@ -8538,6 +8588,13 @@
       "difference_kind": "pitch-or-order"
     },
     {
+      "file": "vol-5/pro-defunctis/kyrie_pro_defunctis.ly",
+      "target": "part:missa-pro-defunctis-i/other:kyrie",
+      "hash": "16de1cdac3a94bd991ec76be90b3f569",
+      "chant_id": null,
+      "status": "no-reference"
+    },
+    {
       "file": "vol-5/pro-defunctis/of_domine_jesu_christe.ly",
       "target": "part:missa-pro-defunctis-i/offertory",
       "hash": "d37ae4a04580f1d66ff855289dbf23e6",
@@ -8547,6 +8604,13 @@
       "gabc_hash": "629c298acb2ed79f8001759d8044835a4dd9f3988da417e8941c918150e05778",
       "status": "differences",
       "difference_kind": "repeated-attacks"
+    },
+    {
+      "file": "vol-5/pro-defunctis/sanctus_pro_defunctis.ly",
+      "target": "part:missa-pro-defunctis-i/other:sanctus",
+      "hash": "1217dbbee36f77ea8824084b67bcea4d",
+      "chant_id": null,
+      "status": "no-reference"
     },
     {
       "file": "vol-5/pro-defunctis/se_dies_irae.ly",

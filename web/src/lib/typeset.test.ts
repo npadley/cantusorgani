@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { allPieces } from "./catalog";
 import type { Piece, PrintedPart } from "./catalog";
-import { MANIFEST, exportRuns, hasTypeset, renderFor, segments } from "./typeset";
+import { MANIFEST, exportRuns, hasTypeset, rendersFor, segments } from "./typeset";
 import type { Render } from "./typeset";
 
 function part(name: PrintedPart["part"], system: number, placed: PrintedPart["placed"] = "label"): PrintedPart {
@@ -23,7 +23,7 @@ const drawn = (file: string): Render => ({ narrow: `n/${file}`, wide: `w/${file}
 describe("segments", () => {
   it("should split a Proper at its parts and show typeset only where a part has a render", () => {
     const piece = proper("dominica-x", 10, [part("introit", 0), part("gradual", 4), part("communion", 8)]);
-    const found = segments(piece, (t) => (t === "part:dominica-x/gradual" ? drawn("gr.ly") : null));
+    const found = segments(piece, (t) => (t === "part:dominica-x/gradual" ? [drawn("gr.ly")] : []));
     expect(found.map((s) => [s.start, s.end, s.target, s.render?.file ?? null])).toEqual([
       [0, 4, "part:dominica-x/introit", null],
       [4, 8, "part:dominica-x/gradual", "gr.ly"],
@@ -33,13 +33,13 @@ describe("segments", () => {
 
   it("should keep systems before the first heading as scans, and cover every system once", () => {
     const piece = proper("dominica-y", 6, [part("gradual", 2)]);
-    const found = segments(piece, () => drawn("x.ly"));
+    const found = segments(piece, () => [drawn("x.ly")]);
     expect(found.map((s) => [s.start, s.end, s.render !== null])).toEqual([[0, 2, false], [2, 6, true]]);
   });
 
   it("should treat a piece with no heading as one segment, typeset when the piece is matched", () => {
     const piece = { ...proper("credo-z", 3, []), genre: "credo" as Piece["genre"] };
-    expect(segments(piece, (t) => (t === "piece:credo-z" ? drawn("credo.ly") : null)))
+    expect(segments(piece, (t) => (t === "piece:credo-z" ? [drawn("credo.ly")] : [])))
       .toEqual([{ start: 0, end: 3, target: "piece:credo-z", render: drawn("credo.ly") }]);
     expect(segments({ ...piece, systems: [] })).toEqual([]);
   });
@@ -55,12 +55,12 @@ describe("segments", () => {
   });
 });
 
-describe("renderFor", () => {
+describe("rendersFor", () => {
   const manifest = { ...MANIFEST, prefix: "typeset",
                      parts: [{ target: "part:dominica-i-adventus/introit", file: "vol-1/in_ad_te_levavi.csv.ly", hash: "ab12" }] };
 
   it("should give the render's three addresses, not yet proofread", () => {
-    const found = renderFor("part:dominica-i-adventus/introit", manifest, {}, []);
+    const [found] = rendersFor("part:dominica-i-adventus/introit", manifest, {}, []);
     expect(found).toMatchObject({ proofread: false, file: "vol-1/in_ad_te_levavi.csv.ly" });
     expect(found!.narrow).toMatch(/\/typeset\/ab12\/narrow\.svg$/);
     expect(found!.letter).toMatch(/\/typeset\/ab12\/letter\.pdf$/);
@@ -69,21 +69,21 @@ describe("renderFor", () => {
 
   it("should call it proofread only when the review confirmed this very render", () => {
     const reviewed = { "typeset:vol-1/in_ad_te_levavi.csv.ly": { was: "ab12", date: "2026-09-29" } };
-    expect(renderFor("part:dominica-i-adventus/introit", manifest, reviewed, [])!.proofread).toBe(true);
+    expect(rendersFor("part:dominica-i-adventus/introit", manifest, reviewed, [])[0]!.proofread).toBe(true);
     const older = { "typeset:vol-1/in_ad_te_levavi.csv.ly": { was: "0000", date: "2026-09-29" } };
-    expect(renderFor("part:dominica-i-adventus/introit", manifest, older, [])!.proofread).toBe(false);
+    expect(rendersFor("part:dominica-i-adventus/introit", manifest, older, [])[0]!.proofread).toBe(false);
   });
 
   it("should hold back a part still on Parts to check, and one with no render", () => {
     const short = proper("dominica-i-adventus", 28, [part("introit", 0), part("gradual", 3)]);
-    expect(renderFor("part:dominica-i-adventus/introit", manifest, {}, [short])).toBeNull();
-    expect(renderFor("part:elsewhere/introit", manifest, {}, [])).toBeNull();
+    expect(rendersFor("part:dominica-i-adventus/introit", manifest, {}, [short])).toEqual([]);
+    expect(rendersFor("part:elsewhere/introit", manifest, {}, [])).toEqual([]);
   });
 });
 
 describe("exportRuns", () => {
   const piece = proper("dominica-x", 10, [part("introit", 0), part("gradual", 4), part("communion", 8)]);
-  const find = (t: string) => (t === "part:dominica-x/gradual" ? drawn("gr.ly") : null);
+  const find = (t: string) => (t === "part:dominica-x/gradual" ? [drawn("gr.ly")] : []);
 
   it("should give a typeset part's whole run its PDFs, and scans around it", () => {
     expect(exportRuns(piece, 0, 10, find).map((r) => [r.count, r.key, r.letter])).toEqual([
@@ -135,7 +135,7 @@ it("keeps the scans of a piece whose heading covers several settings", () => {
 
 it("does not lend a whole-piece transcription to a movement that starts after other music", () => {
   const absolution = allPieces().find((p) => p.slug === "missa-pro-defunctis-ii")!;
-  expect(segments(absolution, (t) => (t.startsWith("piece:") ? drawn("libera.ly") : null)).some((s) => s.render)).toBe(false);
+  expect(segments(absolution, (t) => (t.startsWith("piece:") ? [drawn("libera.ly")] : [])).some((s) => s.render)).toBe(false);
 });
 
 it("starts the Requiem Mass's Kyrie at its first system, not inside the Introit", () => {
@@ -143,4 +143,60 @@ it("starts the Requiem Mass's Kyrie at its first system, not inside the Introit"
   const kyrie = found.find((s) => s.target === "part:missa-pro-defunctis-i/other:kyrie")!;
   expect(kyrie.end - kyrie.start).toBe(5);
   expect(kyrie.render?.file).toBe("vol-5/pro-defunctis/kyrie_pro_defunctis.ly");
+});
+
+describe("several transcriptions in one part", () => {
+  const ref = (n: number): string => `noh1/0029/${String(n).padStart(3, "0")}`;
+  const piece = proper("dominica-x", 12, [part("introit", 0), part("alleluia", 2), part("communion", 10)]);
+  const files = (...list: Render[]) => (t: string) => (t === "part:dominica-x/alleluia" ? list : []);
+  const from = (file: string, start?: number, end?: number): Render =>
+    ({ ...drawn(file), ...(start === undefined ? {} : { start: ref(start) }), ...(end === undefined ? {} : { end: ref(end) }) });
+  const shape = (find: (t: string) => readonly Render[], of = piece) =>
+    segments(of, find).map((s) => [s.start, s.end, s.render?.file ?? null, s.place ?? null]);
+
+  it("should show each from its own start, in printed order, whatever order they come in", () => {
+    expect(shape(files(from("b.ly", 6), from("a.ly")))).toEqual([
+      [0, 2, null, null], [2, 6, "a.ly", "1 of 2"], [6, 10, "b.ly", "2 of 2"], [10, 12, null, null]]);
+  });
+
+  it("should keep the scans before, between and after them, and cover every system once", () => {
+    const found = segments(piece, files(from("a.ly", 3, 5), from("b.ly", 6, 9)));
+    expect(found.map((s) => [s.start, s.end, s.render?.file ?? null])).toEqual([
+      [0, 2, null], [2, 3, null], [3, 5, "a.ly"], [5, 6, null], [6, 9, "b.ly"], [9, 10, null], [10, 12, null]]);
+    expect(found.flatMap((s) => Array.from({ length: s.end - s.start }, (_, i) => s.start + i))).toEqual([...Array(12).keys()]);
+  });
+
+  it("should keep the scans after a file alone in its part that ends early, and give it no number", () => {
+    expect(shape(files(from("a.ly", undefined, 7)))).toEqual([
+      [0, 2, null, null], [2, 7, "a.ly", null], [7, 10, null, null], [10, 12, null, null]]);
+  });
+
+  it("should leave as scans a file that starts or ends outside the systems the page borrows", () => {
+    const borrowed = { ...piece, systems: piece.systems.slice(0, 6), systemAspect: piece.systemAspect.slice(0, 6), parts: piece.parts.slice(0, 2) };
+    expect(shape(files(from("a.ly"), from("b.ly", 6)), borrowed)).toEqual([[0, 2, null, null], [2, 6, "a.ly", null]]);
+    expect(shape(files(from("a.ly", undefined, 8)), borrowed)).toEqual([[0, 2, null, null], [2, 6, null, null]]);
+  });
+
+  it("should show a whole-piece file before the first heading only when it says where it ends", () => {
+    const mass = proper("missa-x", 8, [part("communion", 5)]);
+    const whole = (r: Render) => (t: string) => (t === "piece:missa-x" ? [r] : []);
+    expect(shape(whole(from("libera.ly")), mass)).toEqual([[0, 5, null, null], [5, 8, null, null]]);
+    expect(shape(whole(from("libera.ly", undefined, 5)), mass)).toEqual([[0, 5, "libera.ly", null], [5, 8, null, null]]);
+    expect(shape(whole(from("libera.ly", undefined, 7)), mass)).toEqual([[0, 5, null, null], [5, 8, null, null]]);
+  });
+
+  it("should give the export a run for each, and scans for one only partly taken", () => {
+    const find = files(from("a.ly"), from("b.ly", 6));
+    expect(exportRuns(piece, 2, 10, find)).toMatchObject([
+      { count: 4, key: "dominica-x:2", label: "Alleluia", letter: "l/a.ly", place: "1 of 2" },
+      { count: 4, key: "dominica-x:6", label: null, letter: "l/b.ly", place: "2 of 2" }]);
+    expect(exportRuns(piece, 2, 8, find).map((r) => [r.count, r.letter])).toEqual([[4, "l/a.ly"], [2, null]]);
+  });
+
+  it("should read the starts and ends the manifest gives", () => {
+    const manifest = { ...MANIFEST, parts: [{ target: "part:x/alleluia", file: "a.ly", hash: "aa", end: ref(5) },
+                                            { target: "part:x/alleluia", file: "b.ly", hash: "bb", start: ref(6) }] };
+    expect(rendersFor("part:x/alleluia", manifest, {}, []).map((r) => [r.file, r.start, r.end]))
+      .toEqual([["a.ly", undefined, ref(5)], ["b.ly", ref(6), undefined]]);
+  });
 });
