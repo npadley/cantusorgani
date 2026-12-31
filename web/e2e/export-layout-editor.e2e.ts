@@ -3,11 +3,13 @@
 // Needs the gated test page:
 //   E2E_TEST_PAGES=1 PUBLIC_ASSET_BASE=/systems pnpm exec astro build
 // A normal build does not emit it and these tests skip. Screenshots go to <repo>/build/b8b/.
+import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import { PDFDocument } from "pdf-lib";
+import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 
 const FIXTURES = "src/lib/export-layout/__fixtures__";
 const PAGE = "/e2e/export-layout-worker/";
@@ -38,22 +40,22 @@ interface Win {
 
 test.setTimeout(240_000);
 
-async function openEditor(page: Page): Promise<void> {
+async function openEditor(page: Page, part: object = meiPart): Promise<void> {
   const probe = await page.request.get(PAGE);
   test.skip(probe.status() === 404, "dist was built without E2E_TEST_PAGES=1");
   await page.route(`**${MEI_URL}`, (route) => route.fulfill({ contentType: "application/xml", body: readFileSync(`${FIXTURES}/kyrie-ix.mei`) }));
   await page.goto(PAGE);
   await expect(page.locator("#state")).toHaveAttribute("data-state", "ready");
-  await launch(page);
+  await launch(page, part);
   await ready(page);
 }
 
-async function launch(page: Page): Promise<void> {
+async function launch(page: Page, target: object = meiPart): Promise<void> {
   await page.locator("#export-customize").focus();
   await page.evaluate(async (part) => {
     const w = window as unknown as Win;
     w.__editor = await w.__openEditor([part], "Missa IX · Kyrie");
-  }, meiPart);
+  }, target);
 }
 
 /** The preview inside the dialog has drawn pages and the controller is ready. */
@@ -365,6 +367,25 @@ test.describe("editor controls", () => {
     expect(Math.abs(box.height - (227.1 * 72) / 25.4)).toBeLessThanOrEqual(0.5);
     await expect(page.locator("dialog.cx #cx-status")).toContainText(`PDF downloaded: ${n} page`);
     await expect(button).toBeEnabled();
+  });
+
+  test("Download PDF prints the versicle sign", async ({ page }) => {
+    const catalogue = `${FIXTURES}/catalogue/al-crastina-die`;
+    const mei = readFileSync(`${catalogue}.mei`);
+    const hash = createHash("sha256").update(mei).digest("hex");
+    const url = "/__e2e__/crastina.mei";
+    await page.route(`**${url}`, (route) => route.fulfill({ contentType: "application/xml", body: mei }));
+    await openEditor(page, {
+      ...meiPart, id: "alleluia:0", label: "Alleluia", target: "part:crastina/alleluia",
+      heading: { ...meiPart.heading, label: "Alleluia", rubric: "Alleluia, alleluia. ℣. Crástina die, ut supra" },
+      conversion: { ...entry, meiUrl: url, meiSha256: hash, digest: hash, target: "part:crastina/alleluia", boundaries: JSON.parse(readFileSync(`${catalogue}.boundaries.json`, "utf8")) as unknown },
+    });
+    const [download] = await Promise.all([page.waitForEvent("download", { timeout: 120_000 }), page.locator('dialog.cx [data-cx="download"]').click()]);
+    const doc = await getDocument({ data: new Uint8Array(readFileSync(await download.path())), useSystemFonts: false, disableFontFace: true }).promise;
+    let text = "";
+    for (let n = 1; n <= doc.numPages; n++) text += (await (await doc.getPage(n)).getTextContent()).items.map(i => "str" in i ? i.str : "").join("");
+    // The sign is a V with a stroke through it; pdf.js reads the letter. Once in the rubric, once over the music.
+    expect(text.match(/V\./g), text).toHaveLength(2);
   });
 
   test("an injected layout error shows the deck copy and actions, never the diagnostic detail", async ({ page }) => {

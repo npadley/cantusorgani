@@ -147,6 +147,12 @@ describe('exportCanonicalPdf', () => {
     return composeExport(parts, layouts, s, composeDeps(), 3);
   }
 
+  it('prints the versicle sign in a rubric above the music', async () => {
+    const result = await compose(LETTER, true, heading('Alleluia', { rubric: 'Alleluia, alleluia. ℣. Laudem Domini, ut supra' }));
+    const out = await exportCanonicalPdf(result, { assets, fonts });
+    expect((await pageText(out.bytes, 0)).replace(/\s+/g, ' ')).toContain('alleluia. V. Laudem Domini');
+  });
+
   it('fetches HTTPS scan PNGs with the CORS-only export cache key', async () => {
     const result = await composeExport([scanPart('s:0', ['https://images.example/s1'])], new Map(), IPAD, {
       ...composeDeps(), assets: { async bytes() { return png; } },
