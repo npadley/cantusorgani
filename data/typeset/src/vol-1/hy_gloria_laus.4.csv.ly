@@ -49,7 +49,7 @@ chantMusic = {
 
 altoMusic = {
 f'2 e'4 ~ e'2*3/2 g'2*4/2 \divisioMinima
-e'2 ~ e'4 ~ e'2 g'2*4/2 ~ g'4 f'4 \divisioMaxima
+e'2 ~ e'4 f'2 g'2*4/2 ~ g'4 f'4 \divisioMaxima
 e'4 f'2 e'4 ~ e'2*3/2 f'2 r2 \divisioMinima
 g'2 ~ g'4 f'2 g'2*3/2 ~ g'4 a'4 e'4 \finalis
 }
