@@ -66,7 +66,7 @@ a4 d'2 c'2*3/4 ~ c'2*5/2 ~ c'2*3/2 a2*9/4 c'2 a2 ~ a4 \finalis
 tenorMusic = {
 a2 ~ a2*4/2 b2 c'2*3/4 \divisioMinima
 g2*5/2 f2*3/2 ~ f2*9/4 g2 ~ g2 f4 \finalis
-a2*6/2 b2 c'2*3/4 ~ c'2*4/2 ~ c'2 ~ \divisioMinima
+a2 ~ a2*4/2 b2 c'2*3/4 ~ c'2*4/2 ~ c'2 ~ \divisioMinima
 c'2 b2 a2*4/2 ~ a2*3/2 g2 e2 f4 \divisioMaior
 g2 ~ g2 f2*3/2 e4 ~ \divisioMinima
 e4 ~ e2 ~ e2*3/4 g2*5/2 f2*3/2 ~ f2*9/4 g2 ~ g2 f4 \finalis
@@ -75,10 +75,10 @@ e4 ~ e2 ~ e2*3/4 g2*5/2 f2*3/2 ~ f2*9/4 g2 ~ g2 f4 \finalis
 bassMusic = {
 f2 a2*4/2 ~ a2 ~ a2*3/4 \divisioMinima
 e2*5/2 ~ e2*3/2 d2*9/4 a,2 d2 ~ d4 \finalis
-f2*6/2 a2 ~ a2*3/4 ~ a2*4/2 c'2 \divisioMinima
+f2 a2*4/2 ~ a2 ~ a2*3/4 b2*4/2 c'2 \divisioMinima
 a2 ~ a2 ~ a2*4/2 d2*3/2 ~ d2 ~ d2 ~ d4 \divisioMaior
 e2 d2 ~ d2*3/2 c4 ~ \divisioMinima
-c4 b,2 a,2*3/4 e2*5/2 ~ e2*3/2 d2*9/4 a,2 d2 ~ d4 \finalis
+c4 b,2 a,2*3/4 e2*5/2 ~ e2*3/2 d2*9/4 a,2 d2 d4 \finalis
 }
 
 voiceLines = {

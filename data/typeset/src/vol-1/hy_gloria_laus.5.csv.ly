@@ -63,7 +63,7 @@ e2*3/2 f2 g2*3/2 e2 ~ e4 \finalis
 
 bassMusic = {
 a4 ~ a2 ~ a2*3/2 e2 ~ e2 \divisioMinima
-c2 ~ c4 ~ c2 d2 e2 f2 ~ \divisioMaxima
+c2 ~ c4 ~ c2 d2 e2 f2 \divisioMaxima
 f4 c2 ~ c2*3/2 d2 e2 \divisioMinima
 c2*3/2 ~ c2 ~ c2*3/2 b,2 a,4 \finalis
 }

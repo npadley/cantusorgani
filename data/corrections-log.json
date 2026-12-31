@@ -2,6 +2,15 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0569",
+      "target": "part:noh1-p302/other:6",
+      "field": "chant",
+      "was": 532,
+      "value": 1092,
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
       "id": "c-0568",
       "target": "typeset:vol-3/an_lumen_ad_revelationem.5.csv.ly",
       "field": "start",

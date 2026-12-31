@@ -49,7 +49,7 @@ chantMusic = {
 
 altoMusic = {
 e'4 d'2 ~ d'4 c'2*3/2 d'2 ~ d'2 \divisioMinima
-e'2*3/2 g'2*3/2 f'2 e'2 ~ e'2 ~ \divisioMaxima
+e'2*3/2 g'2*3/2 f'2 e'2 ~ e'2 \divisioMaxima
 e'4 d'2 c'2*3/2 d'2 c'2 \divisioMinima
 g'2 ~ g'4 f'2 e'2*3/2 d'2 c'4 \finalis
 }
@@ -63,7 +63,7 @@ b2 a4 ~ a2 g2*3/2 d2 e4 \finalis
 
 bassMusic = {
 c4 b,2 a,4 ~ a,2*3/2 g,2 b,2 \divisioMinima
-c2*3/2 e2*3/2 d2 e2 c2 ~ \divisioMaxima
+c2*3/2 e2*3/2 d2 e2 c2 \divisioMaxima
 c4 b,2 a,2*3/2 c2 ~ c2 \divisioMinima
 e2 ~ e4 f2 c2*3/2 b,2 a,4 \finalis
 }

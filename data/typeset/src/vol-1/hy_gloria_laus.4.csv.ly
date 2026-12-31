@@ -40,7 +40,8 @@ Cum pre -- ce, vo -- to, hym -- nis, ád -- su -- mus ec -- ce ti -- bi. }
 
 chantMusic = {
 \tieDown     a'4 g'4 a'4 a'4 ( b'\prall c''4) c''4 ( b'4) a'4 ( g'4) \divisioMinima
- g'4 ( a'4) c''4 c''4 ( d''4) c''4 ( \once \tweak #'font-size #-4 b' ) a'4 g'4 a'4 a'4 \divisioMaxima
+ g'4 ( a'4) c''4 c''4 ( d''4) c''4 ( \once \tweak #'font-size #-4 b' ) a'4 g'4 a'4 a'4 \divisioMaxima \forceBreak
+
  a'4 a'4 g'4 a'4 a'4 ( b'\prall c''4) c''4 ( b'4) a'4 ( g'4) \divisioMinima
  g'4 ( a'4) c''4 c''4 ( d''4) c''4 ( b'4) a'4 g'4 ( a'4) a'4 \finalis
 
@@ -55,7 +56,7 @@ g'2 ~ g'4 f'2 g'2*3/2 ~ g'4 a'4 e'4 \finalis
 
 tenorMusic = {
 d'2 ~ d'4 c'2*3/2 d'2 ~ d'2 \divisioMinima
-c'2 ~ c'4 ~ c'2 ~ c'2*4/2 ~ c'2 ~ \divisioMaxima
+c'2 ~ c'4 ~ c'2 ~ c'2*4/2 ~ c'2 \divisioMaxima
 c'4 d'2 ~ d'4 c'2*3/2 d'2 e'2 \divisioMinima
 d'2 c'4 ~ c'2 d'2*3/2 ~ d'2 c'4 \finalis
 }

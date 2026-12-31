@@ -21,7 +21,7 @@ Lau -- dá -- mus te.
 Be -- ne -- dí -- ci -- mus te. 
 Ad -- o -- rá -- mus te. 
 Glo -- ri -- fi -- cá -- mus te. _ _ _ 
-Grá -- ti -- as _ á -- gi -- mus ti -- bi _ _ 
+Grá -- ti -- as á -- gi -- mus ti -- _ bi _ _ 
 pro -- pter ma -- gnam gló -- ri -- am tu -- _ am. 
 Dó -- mi -- ne De -- us, Rex cœ -- lé -- stis, 
 De -- us Pa -- ter o -- mní -- po -- tens. 
@@ -47,7 +47,7 @@ chantMusic = {
  c'4 d'4 e'4 f'4 ( g'4) \forceBreak
  g'4 ( f'4) g'4 a'4 f'4 ( g'4) g'4 \divisioMinima
  g'4 g'4 ( f'4) g'4 ( a'4) a'4 g'4 ( a'4 g'4) g'4 \finalis
- g'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( a'4) a'4 ( bes'4 a'4 f'4) g'4 ( a'4 g'4) \finalis
+ g'4 ( \once \tweak #'font-size #-4 f' ) f'4 ( a'4) a'4 ( bes'4 a'4 g'4) g'4 ( a'4 g'4) \finalis
  \forceBreak
  g'4 g'4 g'4 ( f'4) f'4 ( a'4) a'4 ( bes'4 a'4 g'4) g'4 ( a'4 g'4) \finalis
  g'4 g'4 ( f'4) f'4 ( a'4) a'4 ( bes'4 a'4 g'4) g'4 ( a'4 g'4) \finalis
