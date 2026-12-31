@@ -2,6 +2,474 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0569",
+      "target": "part:noh1-p302/other:6",
+      "field": "chant",
+      "was": 532,
+      "value": 1092,
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0568",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.5.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh3/0095/004",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0567",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.5.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:in-purificatione-beat-mari-virginis/other:1",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0566",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.4.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh3/0095/003",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0565",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.4.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:in-purificatione-beat-mari-virginis/other:1",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0564",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.3.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh3/0095/002",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0563",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.3.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:in-purificatione-beat-mari-virginis/other:1",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0562",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.2.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh3/0095/001",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0561",
+      "target": "typeset:vol-3/an_lumen_ad_revelationem.2.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:in-purificatione-beat-mari-virginis/other:1",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0560",
+      "target": "typeset:vol-5/pro-defunctis/re_libera_me_domine_de_morte.ly",
+      "field": "end",
+      "was": null,
+      "value": "noh5/0226/000",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0559",
+      "target": "typeset:vol-5/pro-defunctis/re_libera_me_domine_de_morte.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:missa-pro-defunctis-ii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0558",
+      "target": "typeset:vol-1/an_omnes_collaudant_b.csv.ly",
+      "field": "end",
+      "was": null,
+      "value": "noh1/0335/004",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0557",
+      "target": "typeset:vol-1/an_omnes_collaudant_b.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p302/other:6",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0556",
+      "target": "typeset:vol-3/al_laetamini.csv.ly",
+      "field": "end",
+      "was": null,
+      "value": "noh3/0233/000",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0555",
+      "target": "typeset:vol-3/al_laetamini.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:s-bonifatii-episc-et-mart/alleluia:paschal",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0554",
+      "target": "typeset:vol-5/pro-defunctis/an_ego_sum_resurrectio.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0230/001",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0553",
+      "target": "typeset:vol-5/pro-defunctis/an_ego_sum_resurrectio.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:missa-pro-defunctis-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0552",
+      "target": "typeset:vol-5/pro-defunctis/ca_benedictus_dominus.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0229/003",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0551",
+      "target": "typeset:vol-5/pro-defunctis/ca_benedictus_dominus.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:missa-pro-defunctis-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0550",
+      "target": "typeset:vol-5/pro-defunctis/an_in_paradisum.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0228/003",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0549",
+      "target": "typeset:vol-5/pro-defunctis/an_in_paradisum.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:missa-pro-defunctis-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0548",
+      "target": "typeset:vol-5/pro-defunctis/re_subvenite.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:missa-pro-defunctis-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0547",
+      "target": "typeset:vol-5/ad-libitum/agnus_dei_ad_libitum_II.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0197/001",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0546",
+      "target": "typeset:vol-5/ad-libitum/agnus_dei_ad_libitum_II.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:cantus-ad-libitum-agnus-dei-i-ii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0545",
+      "target": "typeset:vol-5/ad-libitum/sanctus_ad_libitum_III.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0195/001",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0544",
+      "target": "typeset:vol-5/ad-libitum/sanctus_ad_libitum_III.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:cantus-ad-libitum-sanctus-i-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0543",
+      "target": "typeset:vol-5/ad-libitum/sanctus_ad_libitum_II.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0194/003",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0542",
+      "target": "typeset:vol-5/ad-libitum/sanctus_ad_libitum_II.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:cantus-ad-libitum-sanctus-i-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0541",
+      "target": "typeset:vol-5/ad-libitum/gloria_ad_libitum_III.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0190/003",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0540",
+      "target": "typeset:vol-5/ad-libitum/gloria_ad_libitum_III.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:cantus-ad-libitum-gloria-i-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0539",
+      "target": "typeset:vol-5/ad-libitum/gloria_ad_libitum_II.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0187/005",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0538",
+      "target": "typeset:vol-5/ad-libitum/gloria_ad_libitum_II.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:cantus-ad-libitum-gloria-i-iii",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0537",
+      "target": "typeset:vol-5/ad-libitum/an_asperges_me__ad_lib4.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0050/002",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0536",
+      "target": "typeset:vol-5/ad-libitum/an_asperges_me__ad_lib4.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:ordinarium-missae-asperges-p4",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0535",
+      "target": "typeset:vol-5/ad-libitum/an_asperges_me__ad_lib3.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:ordinarium-missae-asperges-p4",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0534",
+      "target": "typeset:vol-1/hy_gloria_laus.6.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh1/0334/002",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0533",
+      "target": "typeset:vol-1/hy_gloria_laus.6.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p302/other:4",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0532",
+      "target": "typeset:vol-1/hy_gloria_laus.5.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh1/0334/000",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0531",
+      "target": "typeset:vol-1/hy_gloria_laus.5.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p302/other:4",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0530",
+      "target": "typeset:vol-1/hy_gloria_laus.4.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh1/0333/004",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0529",
+      "target": "typeset:vol-1/hy_gloria_laus.4.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p302/other:4",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0528",
+      "target": "typeset:vol-1/hy_gloria_laus.3.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh1/0333/002",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0527",
+      "target": "typeset:vol-1/hy_gloria_laus.3.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p302/other:4",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0526",
+      "target": "typeset:vol-1/an_coeperunt_omnes_turbae.csv.ly",
+      "field": "end",
+      "was": null,
+      "value": "noh1/0332/000",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0525",
+      "target": "typeset:vol-3/al_nunc_cum_eo.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh3/0484/001",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0524",
+      "target": "typeset:vol-3/al_beata_es.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:b-mariae-virginis-reginae/alleluia:paschal",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0523",
+      "target": "typeset:vol-3/al_missus_est_angelus.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh3/0448/003",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0522",
+      "target": "typeset:vol-3/al_missus_est_angelus.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:s-raph-lis-archangeli/alleluia:paschal",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0521",
+      "target": "typeset:vol-3/al_sicut_oliva.csv.ly",
+      "field": "end",
+      "was": null,
+      "value": "noh3/0420/000",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0520",
+      "target": "typeset:vol-3/al_ego_autem_cantabo.csv.ly",
+      "field": "end",
+      "was": null,
+      "value": "noh3/0159/005",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0519",
+      "target": "typeset:vol-1/al_vita_nostra.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh1/0137/003",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
+      "id": "c-0518",
+      "target": "typeset:vol-1/al_vita_nostra.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p104/alleluia:paschal",
+      "date": "2026-12-31",
+      "by": "editor"
+    },
+    {
       "id": "c-0517",
       "target": "piece:cantus-ad-libitum-kyrie-xi",
       "field": "system_range",

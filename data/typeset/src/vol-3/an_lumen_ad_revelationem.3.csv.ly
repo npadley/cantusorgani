@@ -47,12 +47,12 @@ chantMusic = {
 }
 
 altoMusic = {
-g'2 f'2 ~ \divisioMaxima
+g'2 f'2 \divisioMaxima
 f'2 ~ f'2*3/2 ~ f'2*3/2 ees'2 c'2 \finalis
 }
 
 tenorMusic = {
-ees'2 d'2 ~ \divisioMaxima
+ees'2 d'2 \divisioMaxima
 d'2 c'2*3/2 bes2*3/2 ~ bes2 ~ bes4 a4 \finalis
 }
 

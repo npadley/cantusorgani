@@ -127,10 +127,28 @@ it("shows each single ad libitum Kyrie and Gloria IV, whose transcriptions name 
   }
 });
 
-it("keeps the scans of a piece whose heading covers several settings", () => {
-  for (const slug of ["cantus-ad-libitum-gloria-i-iii", "cantus-ad-libitum-sanctus-i-iii", "cantus-ad-libitum-agnus-dei-i-ii"]) {
-    expect(hasTypeset(allPieces().find((p) => p.slug === slug)!), slug).toBe(false);
+it("shows every ad libitum setting printed under one heading, in printed order", () => {
+  const expected: Readonly<Record<string, readonly string[]>> = {
+    "cantus-ad-libitum-gloria-i-iii": ["gloria_ad_libitum_I", "gloria_ad_libitum_II", "gloria_ad_libitum_III"],
+    "cantus-ad-libitum-sanctus-i-iii": ["sanctus_ad_libitum_I", "sanctus_ad_libitum_II", "sanctus_ad_libitum_III"],
+    "cantus-ad-libitum-agnus-dei-i-ii": ["agnus_dei_ad_libitum_I", "agnus_dei_ad_libitum_II"],
+  };
+  for (const [slug, files] of Object.entries(expected)) {
+    const piece = allPieces().find((p) => p.slug === slug)!;
+    const found = segments(piece);
+    expect(found.map((s) => s.render?.file), slug).toEqual(files.map((f) => `vol-5/ad-libitum/${f}.ly`));
+    expect(found.map((s) => s.end - s.start).reduce((a, b) => a + b, 0), slug).toBe(piece.systems.length);
   }
+});
+
+it("keeps the scans of printed music that no transcription covers", () => {
+  const scans = (slug: string, target: string): readonly number[] =>
+    segments(allPieces().find((p) => p.slug === slug)!).filter((s) => s.target === target && !s.render).map((s) => s.end - s.start);
+  expect(scans("noh1-p302", "part:noh1-p302/other:4"), "Gloria laus, refrain and verse 1").toEqual([7]);
+  expect(scans("s-raph-lis-archangeli", "part:s-raph-lis-archangeli/alleluia:paschal"), "Benedic anima mea").toEqual([6]);
+  expect(scans("s-bonifatii-episc-et-mart", "part:s-bonifatii-episc-et-mart/alleluia:paschal"), "Videbitis").toEqual([6]);
+  expect(scans("s-joannis-a-capistrano-confessoris", "part:s-joannis-a-capistrano-confessoris/alleluia:paschal"), "Quia factus es").toEqual([5]);
+  expect(scans("s-joannis-leonardi-confessoris", "part:s-joannis-leonardi-confessoris/alleluia:paschal"), "In Deo salutare").toEqual([6]);
 });
 
 it("does not lend a whole-piece transcription to a movement that starts after other music", () => {

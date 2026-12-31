@@ -100,18 +100,11 @@ export function rendersFor(target: string, manifest: Manifest = MANIFEST, review
   return (map.get(target) ?? []).map((part) => render(part, manifest.prefix, reviewed));
 }
 
-/** Pieces that print several settings under one heading. A transcription of the
- * first alone would hide the scans of the settings after it. */
-const SEVERAL_SETTINGS: ReadonlySet<string> = new Set([
-  "cantus-ad-libitum-gloria-i-iii", "cantus-ad-libitum-sanctus-i-iii", "cantus-ad-libitum-agnus-dei-i-ii",
-]);
-
 /** The whole-piece target of a piece that is one movement and nothing else (an
  * ad libitum Kyrie): its page heads the movement, its transcription names the piece. */
 function wholePiece(piece: Piece): string | null {
   const heads = jumpTargets(piece);
-  return heads.length === 1 && heads[0]!.kind === "movement" && heads[0]!.index === 0
-    && !SEVERAL_SETTINGS.has(piece.slug) ? `piece:${piece.slug}` : null;
+  return heads.length === 1 && heads[0]!.kind === "movement" && heads[0]!.index === 0 ? `piece:${piece.slug}` : null;
 }
 
 /** Where each heading's music begins, with what a transcription would be matched to. */

@@ -51,7 +51,7 @@ d'2 ~ d'2 ~ d'4 ~ d'2 \finalis
 }
 
 tenorMusic = {
-d'2*3/2 ees'2*3/2 d'2*3/2 ~ \divisioMaxima
+d'2*3/2 ees'2*3/2 d'2*3/2 \divisioMaxima
 d'2 c'2 bes4 a2 \finalis
 }
 

@@ -465,7 +465,7 @@
   status: proposed
   evidence:
     by: page
-    incipit: O mnes colláudant nomen tuum et dicunt <<Benedíctus
+    incipit: O mnes colláudant nomen tuum et dicunt «Benedíctus
     page: 307
     candidates:
     - target: part:noh1-p302/other:5
@@ -6824,18 +6824,18 @@
     page: 450
     candidates:
     - target: part:pretiosissimi-sanguinis-domini-nostri-jesu-christi/alleluia
-      melody: 0.914
+      melody: 0.941
       words: 0.532
     - target: part:in-purificatione-beat-mari-virginis/alleluia
-      melody: 0.678
+      melody: 0.664
       words: 0.419
     - target: part:s-andre-apostoli/alleluia
-      melody: 0.671
+      melody: 0.658
       words: 0.419
-    - target: part:s-barnab-apostoli/alleluia
-      melody: 0.612
-      words: 0.484
-    melody: 0.914
+    - target: part:s-roberti-bellarmino-episcopi-confessoris-et-ecclesi-doctoris/alleluia
+      melody: 0.618
+      words: 0.468
+    melody: 0.941
     words: 0.532
 - file: vol-3/al_beatam_me_dicent.csv.ly
   target: part:immaculati-cordis-b-mariae-virginis/alleluia:paschal
@@ -10266,26 +10266,26 @@
     melody: 1.0
     words: 0.998
 - file: vol-5/ad-libitum/gloria_ad_libitum_II.ly
-  target: movement:ordinarium-missae-xii/gloria
+  target: movement:ordinarium-missae-i/gloria
   status: proposed
   evidence:
     by: kind
     incipit: Glória in excélsis Deo Et in terra pax
     page: 141
     candidates:
-    - target: movement:ordinarium-missae-xii/gloria
-      melody: 0.474
-      words: 0.998
     - target: movement:ordinarium-missae-i/gloria
-      melody: 0.471
+      melody: 0.472
+      words: 0.998
+    - target: movement:ordinarium-missae-xii/gloria
+      melody: 0.466
       words: 0.998
     - target: movement:ordinarium-missae-iv/gloria
-      melody: 0.452
+      melody: 0.45
       words: 0.998
     - target: movement:ordinarium-missae-iii/gloria
-      melody: 0.371
+      melody: 0.372
       words: 0.998
-    melody: 0.474
+    melody: 0.472
     words: 0.998
 - file: vol-5/ad-libitum/gloria_ad_libitum_III.ly
   target: movement:ordinarium-missae-iii/gloria
@@ -11980,7 +11980,7 @@
   status: proposed
   evidence:
     by: none
-    incipit: Ego som Benedíctus Dóminus Deus Israël quia visitávit
+    incipit: Ego sum Benedíctus Dóminus Deus Israël quia visitávit
     candidates: []
 - file: vol-5/pro-defunctis/co_lux_aeterna.ly
   target: part:missa-pro-defunctis-i/communion

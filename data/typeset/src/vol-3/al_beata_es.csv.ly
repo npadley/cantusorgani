@@ -48,8 +48,8 @@ _ _ _ _ _ _ _ _ _ _ _ }
 chantMusic = {
  % The word slots count a tied slur group as its own group.
  \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
-\tieDown   d'4 d'4 ( f'4 ees'4) d'4 ( ees'4 d'4 c'4) ees'4 ( ees'4 d'4) f'4 ( g'\prall a'4 bes'4) a'4 ( g'4) \divisioMinima
-  d'4 d'4 ( f'4 ees'4) d'4 ( ees'4 d'4 c'4) ees'4 ( ees'4 d'4) f'4 ( g'\prall a'4 bes'4) a'4 ( g'4) \divisioMinima
+\tieDown   d'4 d'4 ( f'4 ees'4) d'4 ( ees'4 d'4 c'4) d'4 ( d'4 c'4) f'4 ( g'\prall a'4 bes'4) a'4 ( g'4) \divisioMinima
+  d'4 d'4 ( f'4 ees'4) d'4 ( ees'4 d'4 c'4) d'4 ( d'4 c'4) f'4 ( g'\prall a'4 bes'4) a'4 ( g'4) \divisioMinima
  bes'4 ( a'4 g'4) bes'4 ( bes'4 a'4.) f'4 ( g'4) a'4 ( g'4) ~ g'4 ( f'4) \divisioMaior
  f'4 ( g'4) bes'4 ( bes'4 a'4 f'4) g'4 ( g'4) f'4 ( g'4) a'4 ( f'4) \divisioMinima
  f'4 ( g'4) bes'4 ( bes'4 a'4 f'4) g'4 ( g'4 f'4 ees'4.) f'4 ( g'4 f'4) g'4 ( f'4) ~ f'4 ( d'4) \finalis
@@ -81,7 +81,7 @@ bes2*3/2 c'2*7/4 bes2*3/2 a2*3/2 \divisioMaior
 bes2 c'2*4/2 bes2*4/2 a2 \divisioMinima
 g2 f2*4/2 ees2*9/4 ~ ees2*4/2 d2 f4 \finalis
 bes2*4/2 ~ bes4 ~ bes2 c'2 bes2*5/2 r2*3/2 \divisioMinima
-bes2 ~ bes2*3/2 c'2*3/2 a4 bes2*6/2 c'2*3/2 ~ \divisioMaior
+bes2 ~ bes2*3/2 c'2*3/2 a2*1/2 bes2*6/2 c'2*3/2 ~ \divisioMaior
 c'2*3/2 bes2*4/2 f2 ees2*3/2 d2*4/2 g2*5/2 f4 \divisioMaior
 g2*3/2 ~ g2*3/2 a2*4/2 bes2*5/2 ~ bes2*3/2 ~ bes2*6/2 a2*3/2 \divisioMaior
 c'2 bes2*4/2 ~ bes2*4/2 ~ bes4 a4 \divisioMinima
@@ -94,7 +94,7 @@ g2*3/2 f2*7/4 ~ f2*3/2 ~ f2*3/2 \divisioMaior
 d2 ~ d2*4/2 ~ d2*4/2 ~ d2 ~ \divisioMinima
 d2 ~ d2*4/2 ees2*9/4 bes,2*4/2 ~ bes,2 ~ bes,4 \finalis
 r2*14/2 a2*3/2 ~ \divisioMinima
-a2 g2*3/2 f2*3/2 ~ f4 ~ f2*6/2 ~ f2*3/2 \divisioMaior
+a2 g2*3/2 f2*3/2 ~ f2*1/2 ~ f2*6/2 ~ f2*3/2 \divisioMaior
 d2*3/2 ~ d2*4/2 ~ d2 ees2*3/2 bes,2*4/2 ~ bes,2*5/2 ~ bes,4 ~ \divisioMaior
 bes,2*3/2 ~ bes,2*3/2 ~ bes,2*4/2 ~ bes,2*5/2 c2*3/2 d2*6/2 ~ d2*3/2 ~ \divisioMaior
 d2 ~ d2*4/2 f2*4/2 ~ f2 \divisioMinima

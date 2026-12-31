@@ -46,17 +46,17 @@ chantMusic = {
 }
 
 altoMusic = {
-d'2 ~ d'2*4/2 ~ d'2*4/2 ~ d'2 ~ d'2 ~ \divisioMaxima
+d'2 ~ d'2*4/2 ~ d'2*4/2 ~ d'2 ~ d'2 \divisioMaxima
 d'2 ~ d'2*5/2 ~ d'2 ~ d'2 \finalis
 }
 
 tenorMusic = {
-bes2 ~ bes2*4/2 ~ bes2*4/2 a2 g2 ~ \divisioMaxima
+bes2 ~ bes2*4/2 ~ bes2*4/2 a2 g2 \divisioMaxima
 g2 a2*5/2 bes2 a2 \finalis
 }
 
 bassMusic = {
-r2 a2*4/2 g2*4/2 ~ g2 ~ g2 ~ \divisioMaxima
+r2 a2*4/2 g2*4/2 ~ g2 ~ g2 \divisioMaxima
 g2 ~ g2*5/2 ~ g2 d2 \finalis
 }
 

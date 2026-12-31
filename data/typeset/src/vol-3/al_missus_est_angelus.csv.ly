@@ -50,7 +50,7 @@ _ _ _ _ _ _ _ _ _ _ }
 chantMusic = {
  % The word slots count a tied slur group as its own group.
  \set melismaBusyProperties = #'(melismaBusy slurMelismaBusy beamMelismaBusy completionBusy)
-\tieDown   g'4 ( \once \tweak #'font-size #-4 bes' ) bes'4 ( bes'4 a'4 g'4) bes'4 ( bes'4) ~ bes'4 ( a'4 g'4) a'4 ( f'4) g'4 ( bes'4 a'4) g'4 ( a'4 f'4) d'4 ( ees'4 d'4) ~ d'4 ( \once \tweak #'font-size #-4 c' ) c'4 \divisioMaior
+\tieDown   g'4 ( \once \tweak #'font-size #-4 bes' ) bes'4 ( bes'4 a'4 g'4) bes'4 ( bes'4) bes'4 ( a'4 g'4) a'4 ( f'4) g'4 ( bes'4 a'4) g'4 ( a'4 f'4) d'4 ( ees'4 d'4) ~ d'4 ( \once \tweak #'font-size #-4 c' ) c'4 \divisioMaior
  g'4 ( bes'4 a'4) g'4 ( a'4 f'4) d'4 ( ees'4 d'4) ~ d'4 ( c'4) \divisioMinima
  g'4 ( g'4 f'4 ees'4) f'4 ( f'4 ees'4 d'4) ees'4 ( c'4 d'4) ees'4 ( f'4 f'4.) ees'4 ( g'4 f'4 ees'4) f'4 ( ees'4 d'4) \finalis
  d'4 ( ees'4) d'4 ( c'4) c'4 ( f'4) f'4 ( g'4) f'4 ( ees'4) ees'4 f'4 f'4 ( ees'4) g'4 \divisioMinima
@@ -68,7 +68,7 @@ chantMusic = {
 altoMusic = {
 r2 d'2*4/2 ~ d'2 c'2*5/2 d'2*6/2 g2 ~ g2*3/2 ~ g4 \divisioMaior
 d'2*3/2 ~ d'2*3/2 bes2 g2*3/2 \divisioMinima
-bes2*4/2 ~ bes2*4/2 ~ bes2*3/2 ~ bes2*7/4 ~ bes2*4/2 ~ bes2 ~ bes4 ~ \finalis
+bes2*4/2 ~ bes2*4/2 ~ bes2*3/2 ~ bes2*7/4 ~ bes2*4/2 ~ bes2 ~ bes4 \finalis
 bes2*4/2 ~ bes2 ~ bes2*5/2 ~ bes4 ~ bes2 ~ bes4 \divisioMinima
 d'2 ~ d'2*3/2 c'2*5/2 ~ c'2*4/2 bes2*3/2 ~ \divisioMaior
 bes2*3/2 ~ bes2*6/2 ~ bes2*4/2 a4 \divisioMaxima
@@ -83,8 +83,8 @@ bes2*4/2 ~ bes2*4/2 ~ bes2*3/2 ~ bes2*7/4 ~ bes2*4/2 ~ bes2 ~ bes4 \finalis
 tenorMusic = {
 r2 f2*4/2 g2 ees2*5/2 f2*6/2 ~ f2 ~ f2*3/2 ees4 \divisioMaior
 bes2*3/2 ~ bes2*3/2 ~ bes2 g2*3/2 \divisioMinima
-ees2*4/2 d2*4/2 c2*3/2 d2*7/4 ees2*4/2 d2 f4 ~ \finalis
-f2*4/2 ees2 d2*5/2 ~ d4 ees2 d4 \divisioMinima
+ees2*4/2 d2*4/2 c2*3/2 d2*7/4 ees2*4/2 d2 f4 \finalis
+f2*4/2 ees2 d2*5/2 ~ d4 c2 d4 \divisioMinima
 g2 f2*3/2 ees2*5/2 d2*4/2 ~ d2*3/2 \divisioMaior
 g2*3/2 c2*6/2 ~ c2*4/2 ~ c4 \divisioMaxima
 bes2*4/2 ~ bes2*7/4 a2*3/2 g2*4/2 f2 bes2*4/2 ~ bes2 a4 \divisioMaior
@@ -98,7 +98,7 @@ ees2*4/2 d2*4/2 c2*3/2 d2*7/4 ees2*4/2 d2 f4 \finalis
 bassMusic = {
 r2 bes,2*4/2 ~ bes,2 ~ bes,2*5/2 ~ bes,2*6/2 ~ bes,2 c2*3/2 ~ c4 \divisioMaior
 r2*3/2 a2*3/2 g2 ees2*3/2 \divisioMinima
-g,2*4/2 ~ g,2*4/2 ~ g,2*3/2 ~ g,2*7/4 ~ g,2*4/2 bes,2 ~ bes,4 ~ \finalis
+g,2*4/2 ~ g,2*4/2 ~ g,2*3/2 ~ g,2*7/4 ~ g,2*4/2 bes,2 ~ bes,4 \finalis
 bes,2*4/2 ~ bes,2 ~ bes,2*5/2 g,2*3/2 ~ g,4 ~ \divisioMinima
 g,2 ~ g,2*3/2 ~ g,2*5/2 ~ g,2*4/2 ~ g,2*3/2 ~ \divisioMaior
 g,2*3/2 ~ g,2*6/2 f,2*4/2 ~ f,4 \divisioMaxima
