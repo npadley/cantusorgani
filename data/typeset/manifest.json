@@ -383,8 +383,14 @@
   },
   {
    "target": "part:b-mariae-virginis-reginae/alleluia:paschal",
+   "file": "vol-3/al_beata_es.csv.ly",
+   "hash": "07e5f04e3c2eb4a0e06fcde2b9aa8149"
+  },
+  {
+   "target": "part:b-mariae-virginis-reginae/alleluia:paschal",
    "file": "vol-3/al_nunc_cum_eo.csv.ly",
-   "hash": "d542464ec8c13d29cd8aaa23e4edd5c7"
+   "hash": "d542464ec8c13d29cd8aaa23e4edd5c7",
+   "start": "noh3/0484/001"
   },
   {
    "target": "part:b-mariae-virginis-reginae/introit",
@@ -2302,6 +2308,30 @@
    "hash": "3c639e8ff3285f5379de33655ef58520"
   },
   {
+   "target": "part:in-purificatione-beat-mari-virginis/other:1",
+   "file": "vol-3/an_lumen_ad_revelationem.2.csv.ly",
+   "hash": "7577bf3bc2c86987e87f5e8247cea0c1",
+   "start": "noh3/0095/001"
+  },
+  {
+   "target": "part:in-purificatione-beat-mari-virginis/other:1",
+   "file": "vol-3/an_lumen_ad_revelationem.3.csv.ly",
+   "hash": "e7d11bdb44d9bd22bbd930847f15bbfc",
+   "start": "noh3/0095/002"
+  },
+  {
+   "target": "part:in-purificatione-beat-mari-virginis/other:1",
+   "file": "vol-3/an_lumen_ad_revelationem.4.csv.ly",
+   "hash": "12e8a8f0424657c8ff5301a34980012f",
+   "start": "noh3/0095/003"
+  },
+  {
+   "target": "part:in-purificatione-beat-mari-virginis/other:1",
+   "file": "vol-3/an_lumen_ad_revelationem.5.csv.ly",
+   "hash": "fbf7acfa0cf94550d2837acff5f1dc31",
+   "start": "noh3/0095/004"
+  },
+  {
    "target": "part:in-purificatione-beat-mari-virginis/other:2",
    "file": "vol-3/an_exsurge_domine.csv.ly",
    "hash": "d75112a286a2228c06928077f3ce82eb"
@@ -2502,6 +2532,12 @@
    "hash": "51d3771f5e28f0e1487830ccd1a6cb7b"
   },
   {
+   "target": "part:noh1-p104/alleluia:paschal",
+   "file": "vol-1/al_vita_nostra.csv.ly",
+   "hash": "0849acc6f2f2acd0f5f8122761e03b09",
+   "start": "noh1/0137/003"
+  },
+  {
    "target": "part:noh1-p104/communion",
    "file": "vol-1/co_descendit_jesus.csv.ly",
    "hash": "a7e64aac94fa1d44b5a3821cf0b2c9f0"
@@ -2594,12 +2630,43 @@
   {
    "target": "part:noh1-p302/other:4",
    "file": "vol-1/an_coeperunt_omnes_turbae.csv.ly",
-   "hash": "7e7da634124b9605a2f97978dff40555"
+   "hash": "7e7da634124b9605a2f97978dff40555",
+   "end": "noh1/0332/000"
+  },
+  {
+   "target": "part:noh1-p302/other:4",
+   "file": "vol-1/hy_gloria_laus.3.csv.ly",
+   "hash": "e5a23b5d27f2e97656b49d22f95c7c81",
+   "start": "noh1/0333/002"
+  },
+  {
+   "target": "part:noh1-p302/other:4",
+   "file": "vol-1/hy_gloria_laus.4.csv.ly",
+   "hash": "18d2b71bb4e83789910be041a857bb85",
+   "start": "noh1/0333/004"
+  },
+  {
+   "target": "part:noh1-p302/other:4",
+   "file": "vol-1/hy_gloria_laus.5.csv.ly",
+   "hash": "71d0f141738532ca8de3b457166ca613",
+   "start": "noh1/0334/000"
+  },
+  {
+   "target": "part:noh1-p302/other:4",
+   "file": "vol-1/hy_gloria_laus.6.csv.ly",
+   "hash": "9fa63e5b3d59f36796111cc141ab9c54",
+   "start": "noh1/0334/002"
   },
   {
    "target": "part:noh1-p302/other:5",
    "file": "vol-1/an_omnes_collaudant.csv.ly",
    "hash": "78fe715e669285ed3594c28178b60d1b"
+  },
+  {
+   "target": "part:noh1-p302/other:6",
+   "file": "vol-1/an_omnes_collaudant_b.csv.ly",
+   "hash": "17b782f4d37a2c314e20d81b2208c811",
+   "end": "noh1/0335/004"
   },
   {
    "target": "part:noh1-p302/other:7",
@@ -3122,6 +3189,12 @@
    "hash": "be6b6649f6f1b1db50bd3cf455396e86"
   },
   {
+   "target": "part:s-bonifatii-episc-et-mart/alleluia:paschal",
+   "file": "vol-3/al_laetamini.csv.ly",
+   "hash": "274a55fb7cba937630e9283c56d4cfa2",
+   "end": "noh3/0233/000"
+  },
+  {
    "target": "part:s-bonifatii-episc-et-mart/communion",
    "file": "vol-3/co_qui_vicerit.csv.ly",
    "hash": "410534d5f9c03422759433748c6dfb7c"
@@ -3254,7 +3327,8 @@
   {
    "target": "part:s-joannis-a-capistrano-confessoris/alleluia:paschal",
    "file": "vol-3/al_ego_autem_cantabo.csv.ly",
-   "hash": "2063d0ae9a970f06cdb15a8ff75897d7"
+   "hash": "2063d0ae9a970f06cdb15a8ff75897d7",
+   "end": "noh3/0159/005"
   },
   {
    "target": "part:s-joannis-a-capistrano-confessoris/communion",
@@ -3339,7 +3413,8 @@
   {
    "target": "part:s-joannis-leonardi-confessoris/alleluia:paschal",
    "file": "vol-3/al_sicut_oliva.csv.ly",
-   "hash": "72264f3f8a6553347bc8e85cd66be48e"
+   "hash": "72264f3f8a6553347bc8e85cd66be48e",
+   "end": "noh3/0420/000"
   },
   {
    "target": "part:s-joannis-leonardi-confessoris/communion",
@@ -3540,6 +3615,12 @@
    "target": "part:s-pii-x-papae-et-confessoris/offertory",
    "file": "vol-3/of_venite_filii.csv.ly",
    "hash": "6802dfce9f8b8fde6c5ca1174e38dc36"
+  },
+  {
+   "target": "part:s-raph-lis-archangeli/alleluia:paschal",
+   "file": "vol-3/al_missus_est_angelus.csv.ly",
+   "hash": "0c25239f8701abb6ac24e068d7b58f23",
+   "start": "noh3/0448/003"
   },
   {
    "target": "part:s-raph-lis-archangeli/tract",
@@ -4067,9 +4148,27 @@
    "hash": "154adb3ba554f17ccb2c7906b1c32ee7"
   },
   {
+   "target": "piece:cantus-ad-libitum-agnus-dei-i-ii",
+   "file": "vol-5/ad-libitum/agnus_dei_ad_libitum_II.ly",
+   "hash": "d1281fdea62bb9aea0b6a402d1b7ac2d",
+   "start": "noh5/0197/001"
+  },
+  {
    "target": "piece:cantus-ad-libitum-gloria-i-iii",
    "file": "vol-5/ad-libitum/gloria_ad_libitum_I.ly",
    "hash": "0b856d5aafd46f6f1a1fd97438115a78"
+  },
+  {
+   "target": "piece:cantus-ad-libitum-gloria-i-iii",
+   "file": "vol-5/ad-libitum/gloria_ad_libitum_II.ly",
+   "hash": "fdaae249aeb8b58cb0ad8e1fc5ef4e55",
+   "start": "noh5/0187/005"
+  },
+  {
+   "target": "piece:cantus-ad-libitum-gloria-i-iii",
+   "file": "vol-5/ad-libitum/gloria_ad_libitum_III.ly",
+   "hash": "ecfd5f8b188e6e5ef97eecbe6cc77b6d",
+   "start": "noh5/0190/003"
   },
   {
    "target": "piece:cantus-ad-libitum-kyrie-i",
@@ -4132,6 +4231,47 @@
    "hash": "c28de5007397ca18fb6a51f743aa989f"
   },
   {
+   "target": "piece:cantus-ad-libitum-sanctus-i-iii",
+   "file": "vol-5/ad-libitum/sanctus_ad_libitum_II.ly",
+   "hash": "a8e3aeee7d73fbe4df3088d8d5c3f06d",
+   "start": "noh5/0194/003"
+  },
+  {
+   "target": "piece:cantus-ad-libitum-sanctus-i-iii",
+   "file": "vol-5/ad-libitum/sanctus_ad_libitum_III.ly",
+   "hash": "d674a30973469e18ea684a91eb2e8809",
+   "start": "noh5/0195/001"
+  },
+  {
+   "target": "piece:missa-pro-defunctis-ii",
+   "file": "vol-5/pro-defunctis/re_libera_me_domine_de_morte.ly",
+   "hash": "ff301ea2307826d979f080e8e1314058",
+   "end": "noh5/0226/000"
+  },
+  {
+   "target": "piece:missa-pro-defunctis-iii",
+   "file": "vol-5/pro-defunctis/re_subvenite.ly",
+   "hash": "f9fa50609c9149ac354cfe03b785e8a2"
+  },
+  {
+   "target": "piece:missa-pro-defunctis-iii",
+   "file": "vol-5/pro-defunctis/an_in_paradisum.ly",
+   "hash": "73719e33e5278b8fcae19ad887b415a3",
+   "start": "noh5/0228/003"
+  },
+  {
+   "target": "piece:missa-pro-defunctis-iii",
+   "file": "vol-5/pro-defunctis/ca_benedictus_dominus.ly",
+   "hash": "fb48b882b098b09a5e81baa988d13c9d",
+   "start": "noh5/0229/003"
+  },
+  {
+   "target": "piece:missa-pro-defunctis-iii",
+   "file": "vol-5/pro-defunctis/an_ego_sum_resurrectio.ly",
+   "hash": "fcc76dcb6f53ba2bbd656402e698feb5",
+   "start": "noh5/0230/001"
+  },
+  {
    "target": "piece:ordinarium-missae-asperges",
    "file": "vol-5/an_asperges_me.ly",
    "hash": "115121be878435923b7fb61b9aeceb19"
@@ -4140,6 +4280,17 @@
    "target": "piece:ordinarium-missae-asperges-p2",
    "file": "vol-5/an_vidi_aquam.ly",
    "hash": "649a42f2099590d036eddd096a5cf05b"
+  },
+  {
+   "target": "piece:ordinarium-missae-asperges-p4",
+   "file": "vol-5/ad-libitum/an_asperges_me__ad_lib3.ly",
+   "hash": "2003a883dee445a8f15164bd3e039038"
+  },
+  {
+   "target": "piece:ordinarium-missae-asperges-p4",
+   "file": "vol-5/ad-libitum/an_asperges_me__ad_lib4.ly",
+   "hash": "2529d53b94bfd8110a2d2dae8f8fbbe6",
+   "start": "noh5/0050/002"
   },
   {
    "target": "piece:ordinarium-missae-credo-i",

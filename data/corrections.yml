@@ -13,13 +13,15 @@
 #   vespers:sunday:<key>/magnificat       tone, chant, refs, note   (vespers/vespers-noh8.yml magnificat_antiphons)
 #   pairing:<slug>/<movement>             chant   (a Kyrie, Gloria... of a piece without Proper parts)
 #   review:<volume>/<kind>/<id>           reviewed   (an item of review-queue.json, by its key)
-#   typeset:<file>                        match, reviewed   (a transcription in data/typeset/src/)
+#   typeset:<file>                        match, start, end, reviewed   (a transcription in data/typeset/src/)
 # `reviewed: yes` (on a part, a review item or a typeset file) records that an
 # editor found it right; `was` is what they confirmed (for a typeset file, its
 # render hash), and when that changes the review lapses. A typeset file's match
 # is the part it is (part:..., movement:<slug>/<movement>, piece:<slug>), none
 # (not in the catalogue) or other-setting; it is applied over
-# data/typeset/parts.yml when the manifest is written.
+# data/typeset/parts.yml when the manifest is written. Its start is the system it
+# begins on when the part prints other music before it ("noh1/0137/003"), and its
+# end the first system that is not in it, when untranscribed music follows.
 # A chant is a GregoBase id, or none; refs are the systems it is printed on
 # ("noh8/0077/000 noh8/0077/001"); a note is shown in place of the music (none
 # shows the music again). A system_range is a piece's first and last system
@@ -8274,3 +8276,411 @@
   source: editor
   date: '2026-12-30'
   note: the last Kyrie ends at the top of NOH V, p. 139
+- id: c-0518
+  target: typeset:vol-1/al_vita_nostra.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p104/alleluia:paschal
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0519
+  target: typeset:vol-1/al_vita_nostra.csv.ly
+  field: start
+  was: null
+  value: noh1/0137/003
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH I, scan 137, system 4
+- id: c-0520
+  target: typeset:vol-3/al_ego_autem_cantabo.csv.ly
+  field: end
+  was: null
+  value: noh3/0159/005
+  source: editor
+  date: '2026-12-31'
+  note: other music follows from NOH III, scan 159, system 6
+- id: c-0521
+  target: typeset:vol-3/al_sicut_oliva.csv.ly
+  field: end
+  was: null
+  value: noh3/0420/000
+  source: editor
+  date: '2026-12-31'
+  note: other music follows from NOH III, scan 420, system 1
+- id: c-0522
+  target: typeset:vol-3/al_missus_est_angelus.csv.ly
+  field: match
+  was: null
+  value: part:s-raph-lis-archangeli/alleluia:paschal
+  source: editor
+  date: '2026-12-31'
+  note: printed in this part
+- id: c-0523
+  target: typeset:vol-3/al_missus_est_angelus.csv.ly
+  field: start
+  was: null
+  value: noh3/0448/003
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 448, system 4
+- id: c-0524
+  target: typeset:vol-3/al_beata_es.csv.ly
+  field: match
+  was: null
+  value: part:b-mariae-virginis-reginae/alleluia:paschal
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0525
+  target: typeset:vol-3/al_nunc_cum_eo.csv.ly
+  field: start
+  was: null
+  value: noh3/0484/001
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 484, system 2
+- id: c-0526
+  target: typeset:vol-1/an_coeperunt_omnes_turbae.csv.ly
+  field: end
+  was: null
+  value: noh1/0332/000
+  source: editor
+  date: '2026-12-31'
+  note: other music follows from NOH I, scan 332, system 1
+- id: c-0527
+  target: typeset:vol-1/hy_gloria_laus.3.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p302/other:4
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0528
+  target: typeset:vol-1/hy_gloria_laus.3.csv.ly
+  field: start
+  was: null
+  value: noh1/0333/002
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH I, scan 333, system 3
+- id: c-0529
+  target: typeset:vol-1/hy_gloria_laus.4.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p302/other:4
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0530
+  target: typeset:vol-1/hy_gloria_laus.4.csv.ly
+  field: start
+  was: null
+  value: noh1/0333/004
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH I, scan 333, system 5
+- id: c-0531
+  target: typeset:vol-1/hy_gloria_laus.5.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p302/other:4
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0532
+  target: typeset:vol-1/hy_gloria_laus.5.csv.ly
+  field: start
+  was: null
+  value: noh1/0334/000
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH I, scan 334, system 1
+- id: c-0533
+  target: typeset:vol-1/hy_gloria_laus.6.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p302/other:4
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0534
+  target: typeset:vol-1/hy_gloria_laus.6.csv.ly
+  field: start
+  was: null
+  value: noh1/0334/002
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH I, scan 334, system 3
+- id: c-0535
+  target: typeset:vol-5/ad-libitum/an_asperges_me__ad_lib3.ly
+  field: match
+  was: null
+  value: piece:ordinarium-missae-asperges-p4
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0536
+  target: typeset:vol-5/ad-libitum/an_asperges_me__ad_lib4.ly
+  field: match
+  was: null
+  value: piece:ordinarium-missae-asperges-p4
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0537
+  target: typeset:vol-5/ad-libitum/an_asperges_me__ad_lib4.ly
+  field: start
+  was: null
+  value: noh5/0050/002
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 50, system 3
+- id: c-0538
+  target: typeset:vol-5/ad-libitum/gloria_ad_libitum_II.ly
+  field: match
+  was: null
+  value: piece:cantus-ad-libitum-gloria-i-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0539
+  target: typeset:vol-5/ad-libitum/gloria_ad_libitum_II.ly
+  field: start
+  was: null
+  value: noh5/0187/005
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 187, system 6
+- id: c-0540
+  target: typeset:vol-5/ad-libitum/gloria_ad_libitum_III.ly
+  field: match
+  was: null
+  value: piece:cantus-ad-libitum-gloria-i-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0541
+  target: typeset:vol-5/ad-libitum/gloria_ad_libitum_III.ly
+  field: start
+  was: null
+  value: noh5/0190/003
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 190, system 4
+- id: c-0542
+  target: typeset:vol-5/ad-libitum/sanctus_ad_libitum_II.ly
+  field: match
+  was: null
+  value: piece:cantus-ad-libitum-sanctus-i-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0543
+  target: typeset:vol-5/ad-libitum/sanctus_ad_libitum_II.ly
+  field: start
+  was: null
+  value: noh5/0194/003
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 194, system 4
+- id: c-0544
+  target: typeset:vol-5/ad-libitum/sanctus_ad_libitum_III.ly
+  field: match
+  was: null
+  value: piece:cantus-ad-libitum-sanctus-i-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0545
+  target: typeset:vol-5/ad-libitum/sanctus_ad_libitum_III.ly
+  field: start
+  was: null
+  value: noh5/0195/001
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 195, system 2
+- id: c-0546
+  target: typeset:vol-5/ad-libitum/agnus_dei_ad_libitum_II.ly
+  field: match
+  was: null
+  value: piece:cantus-ad-libitum-agnus-dei-i-ii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0547
+  target: typeset:vol-5/ad-libitum/agnus_dei_ad_libitum_II.ly
+  field: start
+  was: null
+  value: noh5/0197/001
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 197, system 2
+- id: c-0548
+  target: typeset:vol-5/pro-defunctis/re_subvenite.ly
+  field: match
+  was: null
+  value: piece:missa-pro-defunctis-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0549
+  target: typeset:vol-5/pro-defunctis/an_in_paradisum.ly
+  field: match
+  was: null
+  value: piece:missa-pro-defunctis-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0550
+  target: typeset:vol-5/pro-defunctis/an_in_paradisum.ly
+  field: start
+  was: null
+  value: noh5/0228/003
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 228, system 4
+- id: c-0551
+  target: typeset:vol-5/pro-defunctis/ca_benedictus_dominus.ly
+  field: match
+  was: null
+  value: piece:missa-pro-defunctis-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0552
+  target: typeset:vol-5/pro-defunctis/ca_benedictus_dominus.ly
+  field: start
+  was: null
+  value: noh5/0229/003
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 229, system 4
+- id: c-0553
+  target: typeset:vol-5/pro-defunctis/an_ego_sum_resurrectio.ly
+  field: match
+  was: null
+  value: piece:missa-pro-defunctis-iii
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0554
+  target: typeset:vol-5/pro-defunctis/an_ego_sum_resurrectio.ly
+  field: start
+  was: null
+  value: noh5/0230/001
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH V, scan 230, system 2
+- id: c-0555
+  target: typeset:vol-3/al_laetamini.csv.ly
+  field: match
+  was: null
+  value: part:s-bonifatii-episc-et-mart/alleluia:paschal
+  source: editor
+  date: '2026-12-31'
+  note: printed in this part
+- id: c-0556
+  target: typeset:vol-3/al_laetamini.csv.ly
+  field: end
+  was: null
+  value: noh3/0233/000
+  source: editor
+  date: '2026-12-31'
+  note: other music follows from NOH III, scan 233, system 1
+- id: c-0557
+  target: typeset:vol-1/an_omnes_collaudant_b.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p302/other:6
+  source: editor
+  date: '2026-12-31'
+  note: printed in this part
+- id: c-0558
+  target: typeset:vol-1/an_omnes_collaudant_b.csv.ly
+  field: end
+  was: null
+  value: noh1/0335/004
+  source: editor
+  date: '2026-12-31'
+  note: other music follows from NOH I, scan 335, system 5
+- id: c-0559
+  target: typeset:vol-5/pro-defunctis/re_libera_me_domine_de_morte.ly
+  field: match
+  was: null
+  value: piece:missa-pro-defunctis-ii
+  source: editor
+  date: '2026-12-31'
+  note: printed in this part
+- id: c-0560
+  target: typeset:vol-5/pro-defunctis/re_libera_me_domine_de_morte.ly
+  field: end
+  was: null
+  value: noh5/0226/000
+  source: editor
+  date: '2026-12-31'
+  note: other music follows from NOH V, scan 226, system 1
+- id: c-0561
+  target: typeset:vol-3/an_lumen_ad_revelationem.2.csv.ly
+  field: match
+  was: null
+  value: part:in-purificatione-beat-mari-virginis/other:1
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0562
+  target: typeset:vol-3/an_lumen_ad_revelationem.2.csv.ly
+  field: start
+  was: null
+  value: noh3/0095/001
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 95, system 2
+- id: c-0563
+  target: typeset:vol-3/an_lumen_ad_revelationem.3.csv.ly
+  field: match
+  was: null
+  value: part:in-purificatione-beat-mari-virginis/other:1
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0564
+  target: typeset:vol-3/an_lumen_ad_revelationem.3.csv.ly
+  field: start
+  was: null
+  value: noh3/0095/002
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 95, system 3
+- id: c-0565
+  target: typeset:vol-3/an_lumen_ad_revelationem.4.csv.ly
+  field: match
+  was: null
+  value: part:in-purificatione-beat-mari-virginis/other:1
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0566
+  target: typeset:vol-3/an_lumen_ad_revelationem.4.csv.ly
+  field: start
+  was: null
+  value: noh3/0095/003
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 95, system 4
+- id: c-0567
+  target: typeset:vol-3/an_lumen_ad_revelationem.5.csv.ly
+  field: match
+  was: null
+  value: part:in-purificatione-beat-mari-virginis/other:1
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the pieces printed beside it
+- id: c-0568
+  target: typeset:vol-3/an_lumen_ad_revelationem.5.csv.ly
+  field: start
+  was: null
+  value: noh3/0095/004
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 95, system 5

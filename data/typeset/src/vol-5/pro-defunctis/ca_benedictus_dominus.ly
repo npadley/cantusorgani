@@ -11,7 +11,7 @@ global = {
 }
 
 chantText = \lyricmode {
-  E -- go som. Be -- ne -- dí -- ctus Dó -- mi -- nus
+  E -- go sum. Be -- ne -- dí -- ctus Dó -- mi -- nus
   De -- us Is -- ra -- ël: \set stanza = "*"
   qui -- a vi -- si -- tá -- vit et fe -- cit re -- dem -- pti -- ó -- nem ple -- bis su -- ae.
   Et e -- ré -- xit cor -- nu sa -- lú -- tis no -- bis, \set stanza = "*"
