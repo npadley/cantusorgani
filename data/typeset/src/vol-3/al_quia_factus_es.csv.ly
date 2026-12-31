@@ -62,8 +62,8 @@ b2*3/2 c'2*3/2 d'2*3/2 ~ d'2*3/2 e'4 d'2*5/2 c'2 \divisioMaior
 c'2 d'2*3/2 ~ d'2*5/4 ~ d'2 ~ d'2*3/2 b2 ~ b2 \finalis
 e'2*3/2 d'2*3/2 c'2 ~ c'2*4/2 d'2*5/2 ~ d'2 \divisioMinima
 b2 ~ b2*4/2 c'2*4/2 d'4 \divisioMaior
-e'2 d'2*5/2 ~ d'4 ~ d'2*3/4 ~ d'2*4/2 b2*4/2 ~ b4 \divisioMaxima
-c'4 ~ c'2*3/2 b2 ~ b2*3/2 d'2*3/4 ~ d'2*3/2 r2 b2*3/2 ~ b4 \divisioMinima
+e'2 d'2*5/2 ~ d'2*1/2 ~ d'4. ~ d'2*4/2 b2*4/2 ~ b4 \divisioMaxima
+c'4 ~ c'2*3/2 b2 ~ b2*3/2 d'2*3/4 ~ d'2*3/2 ~ d'4 r4 b2*3/2 ~ b4 \divisioMinima
 e'2*3/2 d'2*3/2 ~ d'2*3/2 c'4 d'2*5/2 c'2 ~ \divisioMaior
 c'2 d'2*3/2 ~ d'2*5/4 ~ d'2 ~ d'2*3/2 b2 ~ b2 \finalis
 }

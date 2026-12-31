@@ -78,7 +78,7 @@ g'2 a'2 ~ a'2*4/2 fis'2*3/4 d'2 ~ d'2*3/2 ~ d'2*4/2 ~ d'2 b2*3/2 \divisioMaxima
 r2 e'2*4/2 g'2 fis'2 ~ fis'2*3/2 ~ fis'2*4/2 ~ fis'2 \divisioMaior
 g'2 ~ g'2 e'2*9/4 ~ e'2 b2*3/2 ~ b4 ~ \divisioMaior
 b2 ~ b2 e'2*3/2 fis'2*3/2 e'2*3/2 ~ e'2*4/2 d'4 \divisioMinima
-e'2*3/2 ~ e'2*3/2 ~ e'2 ~ e'4 ~ e'2*5/2 ~ e'2*5/4 d'2 ~ d'2*5/4 ~ d'2*3/2 ~ d'2 \divisioMaior
+e'2*3/2 ~ e'2*3/2 ~ e'2 ~ e'4 ~ e'2*5/2 ~ e'2*5/4 d'2 ~ d'2*5/4 ~ d'2*3/2 ~ d'4 r4 \divisioMaior
 d'2*3/2 c'2*3/2 ~ c'2 d'2 b2 ~ b2 \finalis
 }
 
