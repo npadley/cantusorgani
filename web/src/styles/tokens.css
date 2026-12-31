@@ -145,8 +145,7 @@
   --day-black: #8e9490; /* on --paper: 5.58:1 */
 }
 
-:is(.system, .typeset-music) { filter: var(--score-filter); }
-/* Inverting turns white paper black, and so do the white patches typesetting puts behind the words. Screen leaves
-   the page showing through anything black and keeps white ink white. Images only: the Customize export preview
-   draws its own .system groups on white paper. */
-img:is(.system, .typeset-music) { mix-blend-mode: var(--score-blend); }
+/* Images only: the Customize export preview draws its own .system groups, black on white paper in every theme.
+   Inverting turns white paper black, and so do the white patches typesetting puts behind the words. Screen leaves
+   the page showing through anything black and keeps white ink white. */
+img:is(.system, .typeset-music) { filter: var(--score-filter); mix-blend-mode: var(--score-blend); }
