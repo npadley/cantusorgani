@@ -164,7 +164,6 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
     min-height: var(--tap-min); cursor: pointer;
   }
   .part input { width: 1.25rem; height: 1.25rem; margin: 0; }
-  #export-status[data-state="error"] { color: var(--warn-ink); }
 
   .export--rail { margin: 0; padding: 0; border: 0; align-items: stretch; }
   .rail-choice-title { margin: 0 0 var(--s-2); font-weight: 600; }
@@ -371,6 +370,7 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
           list.querySelector<HTMLInputElement>('input[name="export-part"]:not(:disabled)')?.focus({ preventScroll: true });
           list.closest<HTMLElement>(".service-rail")?.scrollTo(0, 0);
         } else openSheet();
+        status.classList.remove("error-text");
         status.textContent = selectionStatus.textContent;
       });
       root.addEventListener("cx-selector-close", event => {
@@ -400,6 +400,7 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
       root.addEventListener("cx-choose-parts", event => {
         suspended = true;
         if (returnButton) returnButton.hidden = false;
+        status.classList.remove("error-text");
         status.textContent = (event as CustomEvent<string>).detail;
         const list = root.querySelector<HTMLDetailsElement>(".parts");
         if (list) { list.hidden = false; list.open = true; }
@@ -472,10 +473,11 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
       daySummary();
       const summary = `${ticked} of ${selected.segments.length} parts, ${refs.length} systems${problem ? `. ${problem}` : ""}`;
       document.getElementById("selection-status")!.textContent = summary;
-      if (!live) { status!.textContent = ''; return; }
+      if (!live) { status!.classList.remove("error-text"); status!.textContent = ''; return; }
       if (key === announcedSelection) return;
       announcedSelection = key;
       status!.classList.add("sr-only");
+      status!.classList.remove("error-text");
       status!.textContent = summary;
     }
     root.querySelector("[data-select-all]")?.addEventListener("click", () => setAll(true));
@@ -513,6 +515,7 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
         ? "Tick at least one part"
         : `Export PDF (${refs.length} system${refs.length === 1 ? "" : "s"}, ~${estimatePages(refs.length)} page${estimatePages(refs.length) === 1 ? "" : "s"})`;
       status!.removeAttribute("data-state");
+      status!.classList.remove("error-text");
       if (!rail) status!.textContent = problem ?? "";
     }
     if (rail) { renderCapabilities(selection); announce(selection, false); }
@@ -557,6 +560,7 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
       } catch {
         status.classList.remove("sr-only");
         status.setAttribute("data-state", "error");
+        status.classList.add("error-text");
         status.textContent = "Can't open the layout editor. Try again, or use Export PDF.";
       } finally {
         customize.removeAttribute("aria-busy");
@@ -573,6 +577,7 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
       const idleLabel = button.textContent ?? "Export PDF";
       button.disabled = true;
       status.removeAttribute("data-state");
+      status.classList.remove("error-text");
       status.classList.remove("sr-only");
       status.textContent = "Preparing…";
       progress.max = refs.length;
@@ -600,6 +605,7 @@ const label = (n: number) => `Export PDF (${n} system${n === 1 ? "" : "s"}, ~${e
 
         if (message.kind === "error") {
           status.setAttribute("data-state", "error");
+          status.classList.add("error-text");
           status.textContent = message.message;
           worker.terminate();
           return;

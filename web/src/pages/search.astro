@@ -58,7 +58,7 @@ const masses = ordinaryMasses();
     font-family: var(--font-ui); font-size: var(--step--1);
     background: var(--paper); color: var(--ink); margin-top: var(--s-3);
   }
-  #results :global(.empty) { color: var(--ink-muted); }
+  #results :global(.empty:not(.error-text)) { color: var(--ink-muted); }
   h2 { margin-top: var(--s-5); padding-bottom: var(--s-2); border-bottom: 1px solid var(--rule); }
 </style>
 
@@ -186,7 +186,7 @@ const masses = ordinaryMasses();
           const failed = "Search could not load these results. Try again.";
           if (shown === 0) {
             const message = document.createElement("p");
-            message.className = "empty";
+            message.className = "empty error-text";
             message.textContent = failed;
             results?.replaceChildren(message);
           }

@@ -127,7 +127,6 @@ const configured = CORRECTIONS_ENDPOINT.length > 0 && TURNSTILE_SITE_KEY.length 
   textarea { min-height: 5rem; resize: vertical; }
   .field p { margin: var(--s-1) 0 0; }
   #form-status { margin-top: var(--s-2); min-height: 1.4em; }
-  #form-status[data-state="error"] { color: var(--warn-ink); }
   #form-status[data-state="ok"] { color: var(--accent); }
   .cf-turnstile { margin-bottom: var(--s-3); }
 
@@ -160,6 +159,7 @@ const configured = CORRECTIONS_ENDPOINT.length > 0 && TURNSTILE_SITE_KEY.length 
     status.textContent = message;
     if (state) status.setAttribute("data-state", state);
     else status.removeAttribute("data-state");
+    status.classList.toggle("error-text", state === "error");
   }
 
   const pieceSelect = document.getElementById("pieceId") as HTMLSelectElement | null;
@@ -356,6 +356,7 @@ const configured = CORRECTIONS_ENDPOINT.length > 0 && TURNSTILE_SITE_KEY.length 
       });
     } catch {
       queue.textContent = "The corrections queue could not be loaded just now.";
+      queue.classList.add("error-text");
     }
   }
   void loadQueue();

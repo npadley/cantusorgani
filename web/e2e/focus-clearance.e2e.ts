@@ -7,6 +7,7 @@ const SUBPIXEL = 1;
 
 for (const viewport of [
   { name: "phone", width: 390, height: 600, sticky: true },
+  { name: "tablet", width: 768, height: 1024, sticky: true },
   { name: "desktop", width: 1280, height: 900, sticky: false },
 ]) {
   test(`focus stays clear of the export bar while tabbing the whole piece page (${viewport.name})`, async ({ page }) => {
@@ -90,7 +91,7 @@ for (const viewport of [
     expect(reachedExport, "Tab traversal must reach the export controls").toBe(true);
     if (!viewport.sticky) expect(railChecks, "The desktop viewport must exercise focus inside the sticky rail").toBeGreaterThan(0);
     if (viewport.sticky) {
-      expect(clearanceChecks, "The phone viewport must exercise sticky-bar clearance").toBeGreaterThan(0);
+      expect(clearanceChecks, "A narrow viewport must exercise sticky-bar clearance").toBeGreaterThan(0);
     }
   });
 }
