@@ -42,7 +42,7 @@ _ _ _ _ _
 \set stanza = "℣. " 
 In De -- o _ _ sa -- lu -- tá -- re me -- _ um, 
 et gló -- ri -- a me -- _ _ _ a: _ 
-De -- us au -- xí -- li -- i me -- i, 
+De -- us au -- xí -- li -- i me -- i. 
 et spes me -- _ _ a 
 \set stanza = " * " 
 in De -- _ _ o est. _ _ _ _ 
@@ -71,14 +71,14 @@ chantMusic = {
 altoMusic = {
 b2*3/2 ~ b2*3/4 d'2*4/2 ~ d'2 ~ d'2 b2*3/2 ~ b2 ~ \divisioMinima
 b2*3/2 ~ b2*3/2 ~ b2*3/2 e'2*5/2 ~ e'2*5/4 d'2 ~ d'2*5/4 ~ d'2*3/2 ~ d'4 e'4 ~ \divisioMaior
-e'2*3/2 ~ e'2*3/2 d'2 ~ d'2 b2*3/2 ~ b4 ~ \finalis
+e'2*3/2 ~ e'2*3/2 d'2 ~ d'2 b2*3/2 ~ b4 \finalis
 b2*3/2 ~ b2*3/2 ~ b2*4/2 ~ b2 \divisioMinima
-d'2*4/2 ~ d'2 ~ d'2*3/2 e'2*3/2 ~ e'2*4/2 ~ e'2 \divisioMaior
+d'2*4/2 ~ d'2 ~ d'2*3/2 e'2*3/2 ~ e'2*4/2 e'2 \divisioMaior
 g'2 a'2 ~ a'2*4/2 fis'2*3/4 d'2 ~ d'2*3/2 ~ d'2*4/2 ~ d'2 b2*3/2 \divisioMaxima
 r2 e'2*4/2 g'2 fis'2 ~ fis'2*3/2 ~ fis'2*4/2 ~ fis'2 \divisioMaior
 g'2 ~ g'2 e'2*9/4 ~ e'2 b2*3/2 ~ b4 ~ \divisioMaior
 b2 ~ b2 e'2*3/2 fis'2*3/2 e'2*3/2 ~ e'2*4/2 d'4 \divisioMinima
-e'2*3/2 ~ e'2*3/2 ~ e'2 ~ e'4 ~ e'2*5/2 ~ e'2*5/4 d'2 ~ d'2*5/4 ~ d'2*3/2 ~ d'2 ~ \divisioMaior
+e'2*3/2 ~ e'2*3/2 ~ e'2 ~ e'4 ~ e'2*5/2 ~ e'2*5/4 d'2 ~ d'2*5/4 ~ d'2*3/2 ~ d'2 \divisioMaior
 d'2*3/2 c'2*3/2 ~ c'2 d'2 b2 ~ b2 \finalis
 }
 
@@ -86,10 +86,10 @@ tenorMusic = {
 g2*3/2 ~ g2*3/4 ~ g2*4/2 fis2 a2 ~ a2*3/2 fis4 g4 ~ \divisioMinima
 g2*3/2 ~ g2*3/2 ~ g2*3/2 ~ g2*5/2 ~ g2*5/4 ~ g2 fis2*5/4 a2*4/2 g4 \divisioMaior
 a2*3/2 e2*3/2 fis2 a2 ~ a2*3/2 g4 \finalis
-b4 a2 g2*3/2 fis2*4/2 a2 \divisioMinima
+b4 a2 g2*3/2 fis2*4/2 a4 g4 ~ \divisioMinima
 g2*4/2 e2 fis2*3/2 e2*3/2 a2*4/2 b2 \divisioMaior
 d'2 ~ d'2 e'2*4/2 d'2*7/4 b2*3/2 a2*4/2 g2 fis2*3/2 \divisioMaxima
-b2 ~ b2*4/2 e'2 ~ e'2 d'2*3/2 c'2*4/2 e'4 d'4 \divisioMaior
+b2 ~ b2*4/2 e'2 ~ e'2 d'2*3/2 cis'2*4/2 e'4 d'4 \divisioMaior
 e'2 b2 c'2*9/4 b2 a2*3/2 g4 ~ \divisioMaior
 g2 ~ g2 ~ g2*3/2 b2*3/2 ~ b2*3/2 fis2*4/2 ~ fis4 \divisioMinima
 b2*3/2 a2*3/2 ~ a2 g4 ~ g2*5/2 ~ g2*5/4 ~ g2 fis2*5/4 a2*4/2 g4 \divisioMaior
@@ -99,7 +99,7 @@ e2*3/2 ~ e2*3/2 g2 a2 ~ a2 ~ a4 g4 \finalis
 bassMusic = {
 r2*3/2 e2*3/4 b,2*4/2 ~ b,2 ~ b,2 e2*3/2 ~ e2 \divisioMinima
 g2*3/2 fis2*3/2 e2*3/2 d2*5/2 c2*5/4 b,2 ~ b,2*5/4 ~ b,2*4/2 c4 ~ \divisioMaior
-c2*3/2 ~ c2*3/2 b,2 ~ b,2 e2*3/2 ~ e4 ~ \finalis
+c2*3/2 ~ c2*3/2 b,2 ~ b,2 e2*3/2 ~ e4 \finalis
 e4 ~ e2 ~ e2*3/2 ~ e2*4/2 ~ e2 \divisioMinima
 b,2*4/2 ~ b,2 ~ b,2*3/2 c2*3/2 ~ c2*4/2 e2 ~ \divisioMaior
 e2 fis2 ~ fis2*4/2 b2*7/4 b,2*3/2 ~ b,2*4/2 ~ b,2 ~ b,2*3/2 \divisioMaxima

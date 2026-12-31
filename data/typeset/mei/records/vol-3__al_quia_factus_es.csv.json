@@ -1,11 +1,11 @@
 {
-  "artifact_sha256": "e91d65e9125c8eb6aa8f98e74051a1de20abfba4ed43e0b056e7f9466df2610e",
+  "artifact_sha256": "da6a61e7474a3f6c9473f596bd578ddadc458eb7b13096b9dd92106a48d7643a",
   "auto_review": {
     "criteria_failed": [],
     "oracle_version": "a4b-1+a4a-1",
     "precheck_version": "precheck/8",
     "profile_version": 3,
-    "timestamp": "2026-12-26T05:43:22Z"
+    "timestamp": "2026-12-31T05:35:12Z"
   },
   "diagnostics": [],
   "inputs": {
@@ -17,15 +17,15 @@
     "profile_id": "accompaniment-v1",
     "profile_sha256": "cd1130bc5567cada2ca71059086b483dbb4784c9b5ac153c65d97fe3de913cba",
     "schema_sha256": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c",
-    "source_sha256": "6fb751395534bba08023911a125657b30f1ab2578bc5961bbc6e270e3034e7f0",
+    "source_sha256": "670693474340d4dfc7ffc38db0e8198c45b026fa3222be26f78720dad07ddaa6",
     "verovio_version": "6.3.0-425dd7b"
   },
-  "render_hash": null,
+  "render_hash": "c99fb76096efb364a902914a6eebb1fc",
   "review": {
     "accepted_differences": [],
-    "artifact_sha256": "e91d65e9125c8eb6aa8f98e74051a1de20abfba4ed43e0b056e7f9466df2610e",
+    "artifact_sha256": "da6a61e7474a3f6c9473f596bd578ddadc458eb7b13096b9dd92106a48d7643a",
     "decision": "approve",
-    "inputs_digest": "f893161143f054c754fd6571b4e638df82faa901ca976c609db843bf8a6b6f98",
+    "inputs_digest": "4bcd1168b2caa9f35a96ca462323597b457c99878d872054c9e5c92751d961ae",
     "matrix_results": {
       "a4-l-auto": "pass",
       "a4-p-orig": "pass",
@@ -42,16 +42,16 @@
       "letter-p-small-cap2": "pass"
     },
     "reviewer": "auto (D22)",
-    "timestamp": "2026-12-26T05:43:22Z"
+    "timestamp": "2026-12-31T05:35:12Z"
   },
   "source_path": "data/typeset/src/vol-3/al_quia_factus_es.csv.ly",
   "state": "approved",
-  "target": null,
+  "target": "part:s-joannis-a-capistrano-confessoris/alleluia:paschal",
   "validation": {
     "eligible": true,
     "hashes": {
-      "ir": "7ea7c28270ee2a267b8f504b151cbfb88e190b5a363a4db814e8fbe0cd892312",
-      "mei": "e91d65e9125c8eb6aa8f98e74051a1de20abfba4ed43e0b056e7f9466df2610e",
+      "ir": "dc3c9d2a235a83a1be5466efd35822f45edb3137ac962ca2c38197fb09d3821e",
+      "mei": "da6a61e7474a3f6c9473f596bd578ddadc458eb7b13096b9dd92106a48d7643a",
       "schema": "fa2081b4e0c858e1dcde339b1b733b8e6350212a46c0db50b94cc71bbe68ca4c"
     },
     "schema_diagnostics": [],

@@ -8692,3 +8692,35 @@
   source: editor
   date: '2026-12-31'
   note: the second setting, the ad libitum melody, NOH I, p. 307
+- id: c-0570
+  target: typeset:vol-3/al_quia_factus_es.csv.ly
+  field: match
+  was: null
+  value: part:s-joannis-a-capistrano-confessoris/alleluia:paschal
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the Alleluia printed before it
+- id: c-0571
+  target: typeset:vol-3/al_quia_factus_es.csv.ly
+  field: start
+  was: null
+  value: noh3/0159/005
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 159, system 6
+- id: c-0572
+  target: typeset:vol-3/al_in_deo_salutare.csv.ly
+  field: match
+  was: null
+  value: part:s-joannis-leonardi-confessoris/alleluia:paschal
+  source: editor
+  date: '2026-12-31'
+  note: shares its part with the Alleluia printed before it
+- id: c-0573
+  target: typeset:vol-3/al_in_deo_salutare.csv.ly
+  field: start
+  was: null
+  value: noh3/0420/000
+  source: editor
+  date: '2026-12-31'
+  note: its music begins at NOH III, scan 420, system 1

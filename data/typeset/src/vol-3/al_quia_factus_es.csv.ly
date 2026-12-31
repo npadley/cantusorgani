@@ -48,7 +48,7 @@ _ _ _ _ _ _ }
 chantMusic = {
 \tieDown   e'4 ( \once \tweak #'font-size #-4 fis' ) e'4 e'4 ( fis'4 g'4 a'4) ~ a'4 ( g'4 fis'4 g'\prall a'4) a'4 ( g'4 a'\prall b'4 a'4 g'4) a'4 ( e'4) \divisioMaior
  e'4 ( fis'4) g'4 ( b'4 g'4) a'4 ( fis'4.) d'4 ( e'4) g'4 ( g'4 fis'4) a'4 ( g'4 fis'4 e'4) \finalis
- e'4 ( g'4 fis'4) g'4 ( a'4) a'4  a'4 ( a'4) b'4 ( cis''4 a'4 g'4 f'4 g'\prall a'4 g'4 a'4) g'4 ( fis'4) \divisioMinima
+ e'4 ( g'4 fis'4) g'4 ( a'4) a'4  a'4 ( a'4) b'4 ( c''4 a'4 g'4 fis'4 g'\prall a'4 g'4 a'4) g'4 ( fis'4) \divisioMinima
  fis'4 ( e'4) g'4 ( b'4 a'4) g'4 fis'4 ( e'4 fis'4 g'4) fis'4 \divisioMaior
  e'4 e'4 g'4 ( fis'4) g'4 ( a'4) a'4 a'4 ( d'4.) fis'4 ( a'4 g'4 fis'4 e'4 fis'\prall g'4 e'4) e'4 \divisioMaxima
  e'4 e'4 ( fis'4) e'4 e'4 e'4 e'4 ( fis'\prall g'4 a'4.) fis'4 ( g'4 fis'4) d'4 ( e'4) e'4 ( fis'4 d'4) e'4 \divisioMinima
@@ -58,7 +58,7 @@ chantMusic = {
 }
 
 altoMusic = {
-b2*3/2 c'2*3/2 d'2*3/2 ~ d'2*3/2 e'4 d'2*5/2 c'2 ~ \divisioMaior
+b2*3/2 c'2*3/2 d'2*3/2 ~ d'2*3/2 e'4 d'2*5/2 c'2 \divisioMaior
 c'2 d'2*3/2 ~ d'2*5/4 ~ d'2 ~ d'2*3/2 b2 ~ b2 \finalis
 e'2*3/2 d'2*3/2 c'2 ~ c'2*4/2 d'2*5/2 ~ d'2 \divisioMinima
 b2 ~ b2*4/2 c'2*4/2 d'4 \divisioMaior
@@ -69,8 +69,8 @@ c'2 d'2*3/2 ~ d'2*5/4 ~ d'2 ~ d'2*3/2 b2 ~ b2 \finalis
 }
 
 tenorMusic = {
-g2*3/2 a2*3/2 b2*3/2 ~ b2*3/2 c'4 b2*5/2 a2 ~ \divisioMaior
-a2 g2*3/2 fis2*5/4 g2 b2*3/2 ~ b2 a4 g4 ~ \finalis
+g2*3/2 a2*3/2 b2*3/2 ~ b2*3/2 c'4 b2*5/2 a2 \divisioMaior
+a2 g2*3/2 fis2*5/4 g2 b2*3/2 ~ b2 a4 g4 \finalis
 g2*3/2 e2*3/2 ~ e2 g2*4/2 a2*5/2 b2 \divisioMinima
 a2 g2*4/2 a2*4/2 b4 \divisioMaior
 g2 ~ g2*5/2 fis2*5/4 a2*4/2 ~ a2*4/2 g4 \divisioMaxima
