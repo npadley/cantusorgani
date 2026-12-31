@@ -136,7 +136,7 @@ chantMusic = {
  gis'4 fis'4 a'4 e'4 cis'4 d'4 cis'4 b4 \divisioMaior
  fis'4 gis'4 fis'4 e'4 d'4 e'4 e'4 \finalis \forceBreak
 
- d'4 b'4 cis''4 a'4 b'4 gis'4 ( fis'4) a'4 b'4 \divisioMaior
+ e'4 b'4 cis''4 a'4 b'4 gis'4 ( fis'4) a'4 b'4 \divisioMaior
  b'4 a'4 gis'4 fis'4 a'4 b'4 b'4 e'4 \divisioMaior \forceBreak
 
  fis'4 gis'4 fis'4 e'4 d'4 e'4 e'4 \finalis
@@ -309,10 +309,10 @@ e'2 ~ e'2 d'2 b4 cis'4 ~ \divisioMaior
 cis'2 fis'2 d'4 fis'4 ~ fis'4 e'4 \divisioMaior
 gis'2 fis'2 ~ fis'2*3/2 ~ fis'2 \divisioMaior
 e'2 ~ e'4 cis'2 b2 ~ b4 \finalis
-<e' b>2 ~ <e' b>2 <c' a>2 a4 gis4 \divisioMaior
-cis'2 d'2 <f' d'>2 e'2 \divisioMaior
-fis'2 ~ fis'2 ~ fis'2*3/2 <f' b>2 \divisioMaior
-<e' b>2 <d' a>2*3/2 <b a>2 <b g>4 \finalis
+<e' b>2 ~ <e' b>2 <cis' a>2 a4 gis4 \divisioMaior
+cis'2 d'2 <fis' d'>2 e'2 \divisioMaior
+fis'2 ~ fis'2 ~ fis'2*3/2 <fis' b>2 \divisioMaior
+<e' b>2 <d' a>2*3/2 <b a>2 <b gis>4 \finalis
 r2*6/2 fis'2 ~ fis'4 ~ \divisioMaior
 fis'2 ~ fis'2*4/2 ~ fis'4 ~ fis'2 \divisioMaior
 e'2 ~ e'2 ~ e'2 fis'2 \divisioMaior
@@ -350,7 +350,7 @@ e2 fis2*3/2 e2*3/2 ~ e4 ~ \divisioMaior
 e2 ~ e2 ~ e2 ~ e2 ~ \divisioMaior
 e2 d2 b,2 b,4 \finalis
 cis2 e2*3/2 d2*3/2 cis4 ~ \divisioMaior
-cis2 ea,2*3/2 fis2*3/2 gis4 \divisioMaior
+cis2 e2*3/2 fis2*3/2 gis4 \divisioMaior
 fis2 cis2 fis2 e4 \finalis
 e'2 ~ e'4 d'2 cis'2 d'2 \divisioMaior
 fis'2 d'2 b2 ~ b2 ~ \divisioMaior
@@ -367,8 +367,8 @@ r2 cis'2*4/2 ~ cis'2 b2 ~ b4 \divisioMaior
 cis'2 a2 cis'2 ~ cis'2 \divisioMaior
 fis'2 b2 ~ b2 ~ b4 ~ \finalis
 b2 cis'2 a2 fis2 a2 gis4 \divisioMaior
-fis2 <a f>2 <b g>2 <c' a>2 \divisioMaior
-<b f>2 <c' g>2 <b a>2 <b g>4 \finalis
+fis2 <a fis>2 <b gis>2 <cis' a>2 \divisioMaior
+<b fis>2 <cis' gis>2 <b a>2 <b gis>4 \finalis
 r2*7/2 d'2 \divisioMaior
 fis'2 ~ fis'2 ~ fis'2 e'2 \divisioMaior
 cis'2 ~ cis'4 ~ cis'2 b2 ~ b4 ~ \finalis
@@ -392,11 +392,11 @@ e2 ~ e4 d2 b,2 ~ b,4 \finalis
 r2*4/2 fis2 a4 gis4 ~ \divisioMaior
 gis2 a2 fis2 gis2 \divisioMaior
 a2 b2 e'2*3/2 d'2 \divisioMaior
-cis'2 ~ cis'4 a2 <a f>2 gis4 ~ \finalis
+cis'2 ~ cis'4 a2 <a fis>2 gis4 ~ \finalis
 gis2 ~ gis2 fis2 ~ fis4 e4 \divisioMaior
 gis2 fis2 a2 gis2 \divisioMaior
 a2 ~ a2 ~ a2*3/2 ~ a2 \divisioMaior
-gis2 fis4 b, b,2 b,2 ~ b,4 \finalis
+gis2 fis4 b,2 b,2 ~ b,4 \finalis
 r2 d'2 e'2 ~ e'2 d'4 \divisioMaior
 r2 cis'2*3/2 e'2 ~ e'4 d'4 \divisioMaior
 cis'2 b2 a2 ~ a2 ~ \divisioMaior
@@ -404,7 +404,7 @@ a2 fis2 ~ fis2 gis2 \divisioMaior
 a2 fis2 gis4 a2 gis4 \finalis
 a2 ~ a2 e2 fis2*3/2 \divisioMaior
 a2 fis2*3/2 e2 fis2 \divisioMaior
-e2 e g,2 fis2 gis2 \divisioMaior
+e2 ~ e2 fis2 gis2 \divisioMaior
 a2 fis2 ~ fis2 gis2 \divisioMaior
 fis2 ~ fis2 gis4 a2 gis4 ~ \finalis
 gis2*3/2 fis4 e4 \divisioMinima
@@ -489,7 +489,7 @@ b,2 cis2 d2 b,2 ~ \divisioMaior
 b,2 ~ b,2 ~ b,4 a,2 cis4 ~ \finalis
 cis2 d2 cis2 b,2*3/2 \divisioMaior
 b,2 a,2*3/2 ~ a,2 ~ a,2 ~ \divisioMaior
-a,2*4/2 ~ a,2 e2 \divisioMaior
+a,2 gis,2 a,2 e2 \divisioMaior
 d2 cis2 b,2 cis2 ~ \divisioMaior
 cis2 b,2 ~ b,4 ~ b,2 e4 ~ \finalis
 e2*3/2 ~ e2 \divisioMinima
