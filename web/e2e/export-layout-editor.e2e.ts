@@ -97,6 +97,76 @@ const VIEWPORTS = [
   { name: "390", width: 390, height: 844 },
 ] as const;
 
+for (const viewport of [{ width: 744, height: 1133 }, { width: 1440, height: 900 }]) {
+  test(`music size ticks clear the text at ${viewport.width}x${viewport.height}`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    await openEditor(page);
+    await page.evaluate(() => document.fonts.ready);
+    const fit = page.locator('dialog.cx .cx-fit');
+    const sizes = [
+      ['small', 'Small', '5.6 mm'],
+      ['medium', 'Medium', '7.2 mm'],
+      ['large', 'Large', '9.6 mm'],
+    ] as const;
+    for (const [size, name, mm] of sizes) {
+      await choose(page, 'cx-staff', size);
+      const radio = input(page, 'cx-staff', size);
+      await expect(radio).toBeChecked();
+      const boxes = await radio.locator('xpath=..').evaluate((label) => {
+        const control = label.querySelector<HTMLElement>(':scope > span')!;
+        const pseudo = getComputedStyle(control, '::after');
+        const tick = document.createElement('span');
+        // Materialize the pseudo-element to measure its box in either absolute or grid layout.
+        for (const property of pseudo) tick.style.setProperty(property, pseudo.getPropertyValue(property));
+        tick.textContent = JSON.parse(pseudo.content);
+        const visibility = pseudo.visibility;
+        const sheet = document.createElement('style');
+        sheet.textContent = 'dialog.cx input[name="cx-staff"]:checked + span::after { content: none !important; }';
+        document.head.append(sheet);
+        control.append(tick);
+        try {
+          const text = ['.nm', '.mm'].map((selector) => {
+            const el = control.querySelector(selector)!;
+            const range = document.createRange();
+            range.selectNodeContents(el);
+            return { content: el.textContent!.trim(), rects: Array.from(range.getClientRects(), (r) => r.toJSON()) };
+          });
+          return {
+            tick: tick.getBoundingClientRect().toJSON(),
+            control: control.getBoundingClientRect().toJSON(),
+            text, visibility, content: tick.textContent,
+          };
+        } finally {
+          tick.remove();
+          sheet.remove();
+        }
+      });
+      expect(boxes.visibility).toBe('visible');
+      expect(boxes.content).toBe('✓');
+      expect(boxes.control.width).toBeGreaterThanOrEqual(44);
+      expect(boxes.control.height).toBeGreaterThanOrEqual(44);
+      expect(boxes.tick.width).toBeGreaterThan(0);
+      expect(boxes.tick.height).toBeGreaterThan(0);
+      expect(boxes.text.map((text) => text.content)).toEqual([name, mm]);
+      expect(boxes.tick.left).toBeGreaterThanOrEqual(boxes.control.left);
+      expect(boxes.tick.right).toBeLessThanOrEqual(boxes.control.right);
+      for (const text of boxes.text) {
+        expect(text.rects.length).toBeGreaterThan(0);
+        for (const rect of text.rects) {
+          const overlaps = rect.left < boxes.tick.right && rect.right > boxes.tick.left
+            && rect.top < boxes.tick.bottom && rect.bottom > boxes.tick.top;
+          expect(overlaps, `${size}: tick overlaps ${text.content}`).toBe(false);
+          expect(rect.left).toBeGreaterThanOrEqual(boxes.control.left);
+          expect(rect.right).toBeLessThanOrEqual(boxes.control.right);
+        }
+      }
+      if (viewport.width === 744) {
+        expect((await fit.boundingBox())!.height).toBeLessThanOrEqual(120);
+      }
+    }
+  });
+}
+
 for (const vp of VIEWPORTS) {
   test.describe(`editor at ${vp.width}x${vp.height}`, () => {
     test.use({ viewport: { width: vp.width, height: vp.height } });
