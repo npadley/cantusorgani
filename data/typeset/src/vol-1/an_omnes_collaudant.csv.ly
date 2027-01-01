@@ -37,8 +37,8 @@ global = {
 chantText = \lyricmode {
 O -- mnes 
 \set stanza = " * " col -- láu -- dant no -- men tu -- um, et di -- cunt: 
-<<Be -- ne -- dí -- ctus qui ve -- nit in nó -- mi -- ne Dó -- mi -- ni: 
-Ho -- _ sán -- na in ex -- cél -- sis>>. 
+«Be -- ne -- dí -- ctus qui ve -- nit in nó -- mi -- ne Dó -- mi -- ni: 
+Ho -- _ sán -- na in ex -- cél -- sis». 
 E u o u a e. }
 
 chantMusic = {

@@ -137,7 +137,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: var(--s-5) 0; }
   body { font-size: 11pt; }
   nav, .no-print, .skip-link, button { display: none !important; }
   .page { max-width: none; padding: 0; }
-  .system, .typeset-music { break-inside: avoid; filter: none !important; }
+  .system, .typeset-music { break-inside: avoid; filter: none !important; mix-blend-mode: normal !important; }
   .systems figure, figure { break-inside: avoid; }
   a[href]::after { content: ""; }
 }
