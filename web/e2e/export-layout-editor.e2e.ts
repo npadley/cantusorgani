@@ -367,6 +367,55 @@ test.describe("editor controls", () => {
     await expect(button).toBeEnabled();
   });
 
+  for (const theme of [
+    { name: "light system theme", colorScheme: "light", invert: false },
+    { name: "dark system theme", colorScheme: "dark", invert: false },
+    { name: "Invert", colorScheme: "light", invert: true },
+  ] as const) {
+    test(`the preview is dark notes on white paper (${theme.name})`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: theme.colorScheme });
+      // The choice the Invert button saves; the page applies it before it draws.
+      if (theme.invert) await page.addInitScript(() => localStorage.setItem("scan-polarity", "inverted"));
+      await openEditor(page);
+      const system = page.locator("dialog.cx .cx-page g.system").first();
+      await expect(system).toBeVisible();
+      const shot = (await system.screenshot()).toString("base64");
+      const shares = await page.evaluate(async (data) => {
+        const bytes = Uint8Array.from(atob(data), c => c.charCodeAt(0));
+        const image = await createImageBitmap(new Blob([bytes], { type: "image/png" }));
+        const canvas = new OffscreenCanvas(image.width, image.height);
+        const ctx = canvas.getContext("2d");
+        if (!ctx) throw new Error("no canvas");
+        ctx.drawImage(image, 0, 0);
+        const { data: px } = ctx.getImageData(0, 0, image.width, image.height);
+        let dark = 0, white = 0;
+        for (let i = 0; i < px.length; i += 4) {
+          const v = Math.max(px[i] ?? 0, px[i + 1] ?? 0, px[i + 2] ?? 0);
+          if (v < 90) dark++;
+          if (Math.min(px[i] ?? 0, px[i + 1] ?? 0, px[i + 2] ?? 0) > 250) white++;
+        }
+        return { dark: dark / (px.length / 4), white: white / (px.length / 4) };
+      }, shot);
+      expect(shares.dark, "share of dark pixels: the notes and staff lines").toBeGreaterThan(0.02);
+      expect(shares.white, "share of white pixels: the paper").toBeGreaterThan(0.5);
+    });
+  }
+
+  test("the PDF downloaded in the dark theme matches the light one", async ({ page }) => {
+    const drawn: string[] = [];
+    for (const colorScheme of ["light", "dark"] as const) {
+      await page.emulateMedia({ colorScheme });
+      await openEditor(page);
+      const button = page.locator('dialog.cx [data-cx="download"]');
+      const [download] = await Promise.all([page.waitForEvent("download", { timeout: 120_000 }), button.click()]);
+      const bytes = readFileSync(await download.path()).toString("latin1");
+      // The time it was made is the only thing that may differ.
+      drawn.push(bytes.replace(/D:\d{14}[^)>\s]*/g, "D:"));
+    }
+    expect(drawn[0]?.length).toBeGreaterThan(1000);
+    expect(drawn[1] === drawn[0], "same PDF bytes").toBe(true);
+  });
+
   test("an injected layout error shows the deck copy and actions, never the diagnostic detail", async ({ page }) => {
     await openEditor(page);
     const s0 = await summary(page);

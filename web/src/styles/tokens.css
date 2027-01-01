@@ -46,6 +46,7 @@
 :root, :root[data-scan-polarity="normal"] {
   color-scheme: light;
   --score-filter: none;
+  --score-blend: normal;
 
   /* Ink. The scans are pure #000 on #FFF; never tint the ground behind them. */
   --paper: #f7f7f4;
@@ -99,6 +100,7 @@
   :root:not([data-scan-polarity="normal"]) {
     color-scheme: dark;
     --score-filter: invert(1);
+    --score-blend: screen;
     --paper: #171c19;
     --ink: #eeefe9; /* on --paper: 14.93:1 */
     --ink-muted: #b8c1b9; /* on --paper: 9.34:1 */
@@ -123,6 +125,7 @@
 :root[data-scan-polarity="inverted"] {
   color-scheme: dark;
   --score-filter: invert(1);
+  --score-blend: screen;
   --paper: #171c19;
   --ink: #eeefe9; /* on --paper: 14.93:1 */
   --ink-muted: #b8c1b9; /* on --paper: 9.34:1 */
@@ -142,4 +145,7 @@
   --day-black: #8e9490; /* on --paper: 5.58:1 */
 }
 
-:is(.system, .typeset-music) { filter: var(--score-filter); }
+/* Images only: the Customize export preview draws its own .system groups, black on white paper in every theme.
+   Inverting turns white paper black, and so do the white patches typesetting puts behind the words. Screen leaves
+   the page showing through anything black and keeps white ink white. */
+img:is(.system, .typeset-music) { filter: var(--score-filter); mix-blend-mode: var(--score-blend); }
