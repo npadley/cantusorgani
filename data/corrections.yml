@@ -418,15 +418,6 @@
   date: '2026-10-03'
   note: 'chant confirmed: scan words and mode, and melody against the typeset transcription where there
     is one'
-- id: c-0051
-  target: review:noh4/unverified_pairing/0d458583
-  field: reviewed
-  was: 1d90374cbe25
-  value: 'yes'
-  source: editor
-  date: '2026-10-03'
-  note: 'chant confirmed: scan words and mode, and melody against the typeset transcription where there
-    is one'
 - id: c-0052
   target: review:noh5/unverified_pairing/ceeddd9c
   field: reviewed
@@ -7521,6 +7512,11 @@
     title: Vere languores
     ref: noh4/0202/003
     chant: 978
+  - kind: alleluia
+    variant: paschal
+    title: Tibi gloria
+    ref: noh4/0204/004
+    chant: 3456
   - kind: offertory
     label: Offert. V
     title: Insurrexerunt
@@ -7532,8 +7528,8 @@
     ref: noh4/0206/005
     chant: 84
   source: editor
-  date: '2026-12-24'
-  note: 'margin label as printed on the scan: Tract. I -> Tract. II (noh4/0202/003)'
+  date: '2027-01-01'
+  note: 'as printed on p. 171: in Paschaltide, after Ave Rex noster, Alleluia Tibi gloria'
 - id: c-0500
   target: sections:missa-de-sancta-maria-in-sabbato-a-nativitate-usque-ad-purificat
   field: sections
@@ -8724,3 +8720,43 @@
   source: editor
   date: '2026-12-31'
   note: its music begins at NOH III, scan 420, system 1
+- id: c-0574
+  target: typeset:vol-5/tonus-solemnis.ly
+  field: match
+  was: null
+  value: piece:ordinarium-missae-toni
+  source: editor
+  date: '2027-01-01'
+  note: the solemn tone at its first printed pitch, V p. 114-115; every response compared with the scan
+- id: c-0575
+  target: typeset:vol-5/tonus-solemnis.ly
+  field: start
+  was: null
+  value: noh5/0160/003
+  source: editor
+  date: '2027-01-01'
+- id: c-0576
+  target: typeset:vol-5/tonus-solemnis.ly
+  field: end
+  was: null
+  value: noh5/0161/002
+  source: editor
+  date: '2027-01-01'
+- id: c-0577
+  target: review:noh7/page_out_of_range/469ff38f
+  field: reviewed
+  was: e33d088a28f4
+  value: 'yes'
+  source: editor
+  date: '2027-01-01'
+  note: 'scan checked 2027-01-01: the scan goes from printed p. 70 to p. 73; p. 71 is missing and only
+    a cut-off piece of p. 72 survives on PDF 101, as the source note says'
+- id: c-0578
+  target: review:noh7/page_out_of_range/871faa3e
+  field: reviewed
+  was: 5c950fdbbf47
+  value: 'yes'
+  source: editor
+  date: '2027-01-01'
+  note: 'scan checked 2027-01-01: the scan goes from printed p. 70 to p. 73; p. 71 is missing and only
+    a cut-off piece of p. 72 survives on PDF 101, as the source note says'

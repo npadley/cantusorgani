@@ -229,6 +229,22 @@ def test_borrowed_parts_reads_each_part_and_ibid():
                                            ("offertory", "noh4", 80), ("communion", "noh4", 81)]
 
 
+def test_borrowed_parts_omitted_gradual_is_not_borrowed():
+    # Each reference as printed: the page cited is an Alleluia's, not the Gradual's.
+    eligendo = ("Tempore Paschali omittitur Graduale, et ejus loco dicitur: Alleluia, alleluia. V. Sacerdos, "
+                "ut supra; deinde: Alleluia. V. Ego sum pastor, Pars II, p. 43.")
+    non_virgin = ("Tempore Paschali omittitur Graduale, et ejus loco dicitur: Alleluia, alleluia. V. Specie tua, "
+                  "ut supra; deinde Alleluia. V. Propter veritatem, p. 119. Offertorium. Diffusa est, p. 105.")
+    assert borrowed_parts(eligendo, "noh4") == []
+    assert borrowed_parts(non_virgin, "noh4") == [("offertory", "noh4", 105)]
+
+
+def test_borrowed_parts_gradual_cited_beside_an_omitted_one_is_kept():
+    ref = ("Graduale. Sacerdotes ejus, p. 67. Tempore autem Paschali omittitur Graduale, et ejus loco dicitur: "
+           "Alleluia, alleluia. V. Juravit Dominus, p. 69. Offertorium. Inveni David, p. 64.")
+    assert borrowed_parts(ref, "noh4") == [("gradual", "noh4", 67), ("offertory", "noh4", 64)]
+
+
 def test_borrowed_parts_whole_mass_reference_borrows_nothing_part_by_part():
     assert borrowed_parts("Missa. Os justi, Pars IV, p. 76.", "noh3") == []
     assert borrowed_parts("", "noh3") == []
@@ -433,3 +449,16 @@ def test_link_parts_prefers_matching_chant_when_repeated_on_same_page():
     borrower = borrowed_piece("borrower", 8, [citation("alleluia", 1, gid=200)])
     assert link_parts(lending_catalog([lender, borrower])) == []
     assert borrower["sections"][0]["borrowed_ref"] == "noh1/0011/001"
+
+
+def test_link_parts_matching_chant_outranks_the_lenders_own_paschal_part():
+    """NOH4 p. 345 cites "Juravit, p. 69" for Paschaltide too. The Mass printing
+    it there borrows another Alleluia for its own Paschaltide; that one is not meant."""
+    other = borrowed_piece("doctors", 5, [
+        {"kind": "alleluia", "variant": "", "ref": "noh1/0015/000", "system": 0, "gregobase_id": 300}])
+    lender = borrowed_piece("bishops", 1, [
+        {"kind": "alleluia", "variant": "", "ref": "noh1/0011/000", "system": 0, "gregobase_id": 100},
+        citation("alleluia", 5, "paschal", gid=300)])
+    borrower = borrowed_piece("popes", 20, [citation("alleluia", 1, "paschal", gid=100)])
+    assert link_parts(lending_catalog([other, lender, borrower])) == []
+    assert borrower["sections"][0]["borrowed_ref"] == "noh1/0011/000"

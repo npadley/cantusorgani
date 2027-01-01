@@ -605,12 +605,15 @@ def borrowed_parts(reference: str, volume: str) -> list[tuple[str, str, int]]:
     """(part, volume, printed page) for each part a piece prints by reference:
     "Introitus. Mihi autem, ut supra, p. 4. Graduale. ..., ibid., p. 62."
     A whole-Mass reference ("Missa. Os justi, Pars IV, p. 76") is a rubric's,
-    handled by link_rubrics, not here."""
+    handled by link_rubrics, not here. "Omittitur Graduale, et ejus loco
+    dicitur: Alleluia ..., p. 43" cites the Alleluia, so it lends no Gradual."""
     out: list[tuple[str, str, int]] = []
     pieces = _PART_SPLIT.split(reference or "")
     previous_volume = volume
-    for word, chunk in zip(pieces[1::2], pieces[2::2], strict=False):
+    for before, word, chunk in zip(pieces[0::2], pieces[1::2], pieces[2::2], strict=False):
         part = _PART_WORDS[word.lower()]
+        if part == "gradual" and re.search(r"\bomittitur\s*$", before, re.IGNORECASE):
+            continue
         where = parse_reference(chunk, previous_volume if "ibid" in chunk.lower() else volume)
         if where is None:
             continue
@@ -654,7 +657,7 @@ def link_one(part: dict[str, object], piece: dict[str, object], pieces: list[dic
 
     A cited page can finish one Proper and start another. Only a section whose
     own systems occupy that page lends its music. Repeated parts use their
-    variant and chant when known. A Paschal rubric may repeat the same piece's
+    chant when known, then their variant. A Paschal rubric may repeat the same piece's
     regular Alleluia; borrowed lenders may point onwards, with cycles guarded.
     """
     page_maps = volumes or {}
@@ -690,7 +693,7 @@ def link_one(part: dict[str, object], piece: dict[str, object], pieces: list[dic
                 starts = bool(pages) and pages[0] == page
                 explicit = (lender["slug"] == current.get("borrowed_from")
                             and section.get("ref") == current.get("borrowed_ref"))
-                candidates.append(((variant, chant, not starts, not explicit,
+                candidates.append(((chant, variant, not starts, not explicit,
                                     lender["printed_pages"][0] != page), lender, section))
         candidates.sort(key=lambda candidate: candidate[0])
         for _, lender, section in candidates:
