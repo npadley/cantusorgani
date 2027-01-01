@@ -7,7 +7,7 @@
  */
 
 import { parseCorrection } from "./schema";
-import { toPublicRows } from "./status";
+import { PUBLIC_ROWS, toPublicRows } from "./status";
 import type { StoredRow } from "./status";
 
 export interface Env {
@@ -98,10 +98,7 @@ async function verifyTurnstile(env: Env, token: string, ip: string): Promise<boo
 }
 
 async function handleGet(env: Env, cors: Record<string, string>): Promise<Response> {
-  const { results } = await env.DB.prepare(
-    "SELECT id, piece_id, target, field, proposed, note, status, created_at, resolved_by, duplicate_of, commit_sha, seen " +
-      "FROM corrections ORDER BY created_at DESC LIMIT ?1",
-  )
+  const { results } = await env.DB.prepare(PUBLIC_ROWS)
     .bind(PAGE_SIZE)
     .all<StoredRow>();
   // Structural fields only. The submitter's note is deliberately absent.

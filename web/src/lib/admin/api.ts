@@ -17,15 +17,17 @@ import { authenticate } from "./auth";
 import type { AuthEnv, Editor } from "./auth";
 import { verifyHmac } from "./crypto";
 import { closePullRequest, dispatchBatch, githubConfigured, newBatchId } from "./github";
-import type { Batch, GithubEnv } from "./github";
+import type { Batch } from "./github";
+import { findFix, parseFix } from "./fixes";
+import type { FixEnv, FixRef, FoundFix } from "./fixes";
 import type { ReviewIndex } from "./reviews";
 import { summarize } from "./summary";
-import { d1Store } from "./store";
+import { d1Store, isAlreadyFixed } from "./store";
 import type { D1Like, Row, Store } from "./store";
 import { FIELDS_OF, checkValue, describeTarget, isField, plannedOrder, readerField, sectionsSummary } from "./targets";
 import type { Kind, PlannedStart, Targets } from "./targets";
 
-export interface AdminEnv extends AuthEnv, GithubEnv {
+export interface AdminEnv extends AuthEnv, FixEnv {
   readonly DB: D1Like;
   readonly PUBLIC_ASSET_BASE?: string;
   readonly ASSETS?: { fetch(input: Request | string): Promise<Response> };
@@ -41,6 +43,8 @@ export interface Deps {
   /** What can be reviewed, and what each review confirms (/admin/review.json). */
   readonly reviews: () => Promise<ReviewIndex>;
   readonly dispatch: (batch: Batch) => Promise<void>;
+  /** Asks GitHub for the change that fixed a report, and whether main contains it. */
+  readonly findFix: (fix: FixRef) => Promise<FoundFix>;
   readonly authenticate: (request: Request) => ReturnType<typeof authenticate>;
 }
 
@@ -83,6 +87,7 @@ export function defaultDeps(request: Request, env: AdminEnv): Deps {
     targets: () => (cached ??= builtJson<Targets>(request, env, "/corrections/targets.json")),
     reviews: () => (reviews ??= builtJson<ReviewIndex>(request, env, "/admin/review.json")),
     dispatch: (batch) => dispatchBatch(env, batch),
+    findFix: (fix) => findFix(env, fix),
     authenticate: (req) => authenticate(req, env),
   };
 }
@@ -261,8 +266,8 @@ async function route(request: Request, env: AdminEnv, deps: Deps): Promise<Respo
   if (input instanceof Response) return input;
 
   if (path.startsWith("/typeset/")) return typesetApi(request,env,deps,editor,path,input);
-  const rowAction = /^\/rows\/(\d{1,9})\/(approve|reject|duplicate|unapprove|resolve|reopen)$/.exec(path);
-  if (rowAction) return actOnRow(deps, editor, Number(rowAction[1]), rowAction[2] as RowVerb, input);
+  const rowAction = /^\/rows\/(\d{1,9})\/(approve|reject|duplicate|unapprove|resolve|fixed|reopen)$/.exec(path);
+  if (rowAction) return actOnRow(deps, env, editor, Number(rowAction[1]), rowAction[2] as RowVerb, input);
   if (path === "/edits") return createEdit(deps, editor, input);
   if (path === "/reviews") return createReview(deps, editor, input);
   if (path === "/skips") return skipReview(deps, editor, input);
@@ -316,16 +321,29 @@ async function recentBatches(store: Store, max = 3): Promise<RecentBatch[]> {
   return [...out.values()].sort((a, b) => b.mergedAt.localeCompare(a.mergedAt)).slice(0, max);
 }
 
-type RowVerb = "approve" | "reject" | "duplicate" | "unapprove" | "resolve" | "reopen";
+type RowVerb = "approve" | "reject" | "duplicate" | "unapprove" | "resolve" | "fixed" | "reopen";
 
-async function actOnRow(deps: Deps, editor: Editor, id: number, verb: RowVerb, input: Record<string, unknown>): Promise<Response> {
+async function actOnRow(deps: Deps, env: AdminEnv, editor: Editor, id: number, verb: RowVerb, input: Record<string, unknown>): Promise<Response> {
   const store = deps.store;
   const row = await store.get(id);
   if (!row) return problem(404, "No such correction.");
-  // Undo of a Reject or Duplicate: the reader's report goes back to be answered.
+  // Undo of a Reject, Duplicate or Already fixed: the reader's report goes back to be answered.
   if (verb === "reopen") {
+    // Undoing Already fixed names the closure it undoes, so an old Undo cannot reopen what was decided since.
+    const closedAt = text(input["closedAt"], 30);
+    if (isAlreadyFixed(row) || closedAt) {
+      if (!isAlreadyFixed(row) || row.updated_at !== closedAt) return conflict(store, id, row);
+      if (!(await store.unmarkFixed(id, closedAt))) {
+        const now = await store.get(id);
+        return now && isAlreadyFixed(now) && now.updated_at === closedAt
+          ? problem(409, "The same report was sent again since, and is waiting under Readers' reports. Answer that one.")
+          : conflict(store, id, now);
+      }
+      await store.log(editor.email, "reopen", id, `was fixed by commit ${row.commit_sha}`);
+      return json({ ok: true, status: "pending" });
+    }
     if (row.source !== "reader" || (row.status !== "rejected" && row.status !== "duplicate")) {
-      return problem(409, "Only a reader's report that was rejected or marked a duplicate can be reopened.");
+      return problem(409, "Only a reader's report that was rejected, marked a duplicate or closed as already fixed can be reopened.");
     }
     if (!(await store.move(id, row.status, "pending", { reason: null }))) return conflict(store, id, await store.get(id));
     await store.log(editor.email, "reopen", id, "");
@@ -347,6 +365,22 @@ async function actOnRow(deps: Deps, editor: Editor, id: number, verb: RowVerb, i
     return json({ ok: true, status: "pending", resolvedBy: fix.id });
   }
   if (row.resolved_by) return problem(409, "This report is waiting for its linked correction to publish. Withdraw that correction to reopen it.");
+  if (verb === "fixed") {
+    if (row.source !== "reader") return problem(422, "Only a reader's report can be closed as already fixed.");
+    const fix = parseFix(text(input["fix"], 300), env.GITHUB_REPO ?? "");
+    if (!fix) return problem(400, "Give the commit (at least 7 characters) or the number of the pull request that fixed it.");
+    const found = await deps.findFix(fix);
+    if (!found.ok) return problem(found.status, found.error);
+    const closedAt = await store.markFixed(row, { commitSha: found.commitSha, pr: found.pr, email: editor.email });
+    if (!closedAt) {
+      const now = await store.get(id);
+      return now?.status === "pending" && !now.resolved_by
+        ? problem(409, "This report changed while its fix was being checked. Reload the page and read it again.")
+        : conflict(store, id, now);
+    }
+    await store.log(editor.email, "fixed", id, `commit ${found.commitSha}${found.pr ? ` (PR #${found.pr})` : ""}`);
+    return json({ ok: true, status: "accepted", commit: found.commitSha, closedAt });
+  }
   if (verb === "reject" || verb === "duplicate") {
     const reason = text(input["reason"], 300);
     if (verb === "reject" && !reason) return problem(400, "Say briefly why it is rejected.");

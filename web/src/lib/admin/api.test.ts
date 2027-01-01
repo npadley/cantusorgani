@@ -9,10 +9,11 @@ import { d1Store } from "./store";
 import { keyPair, piece, readerReport, targets, testDb } from "./testing";
 import type { KeyPair } from "./testing";
 import { base64UrlDecode } from "./crypto";
-import { toPublicRow } from "../../../../workers/corrections/src/status";
+import { PUBLIC_ROWS, toPublicRow } from "../../../../workers/corrections/src/status";
 import type { StoredRow } from "../../../../workers/corrections/src/status";
 
 const ORIGIN = "http://localhost:8788";
+const FIXED = "00d2e8e516f357497955c545d1dd5f0f2b2b5146";
 let db: ReturnType<typeof testDb>;
 let env: AdminEnv;
 let sent: Batch[];
@@ -20,6 +21,7 @@ let failDispatch: boolean;
 let keys: KeyPair;
 let closed: { pr: number; why: string }[];
 let failReviews: boolean;
+let onMain: Deps["findFix"];
 
 const REVIEW_KEY = "review:noh1/part_by_order/1a2b3c4d";
 const REVIEW_INDEX = {
@@ -44,6 +46,7 @@ beforeEach(() => {
   failDispatch = false;
   closed = [];
   failReviews = false;
+  onMain = async (fix) => ({ ok: true, commitSha: FIXED, pr: "pr" in fix ? fix.pr : null });
   failClose = false;
   env = { DB: db.d1, EDITORS: "owner@example.org,ed@example.org", ADMIN_DEV_EMAIL: "ed@example.org",
           GITHUB_REPO: "npadley/cantusorgani", GITHUB_APP_ID: "1", GITHUB_INSTALLATION_ID: "2",
@@ -72,6 +75,7 @@ function deps(e: AdminEnv = env): Deps {
     }),
     reviews: async () => { if (failReviews) throw new Error("review.json: HTTP 500"); return REVIEW_INDEX; },
     dispatch: async (batch) => { if (failDispatch) throw new Error("GitHub is down"); sent.push(batch); },
+    findFix: (fix) => onMain(fix),
     authenticate: (req) => authenticate(req, e),
   };
 }
@@ -473,6 +477,163 @@ describe("reopen", () => {
     expect(statusOf(id)).toBe("pending");
     // Pending already, or an editor's own fix: nothing to reopen.
     expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(409);
+  });
+});
+
+describe("already fixed", () => {
+  const rowOf = (id: number) => db.sqlite.prepare("SELECT * FROM corrections WHERE id = ?").get(id) as unknown as StoredRow & Record<string, unknown>;
+  const musicReport = () => {
+    const id = readerReport(db.sqlite, "typeset", "issue", "lyrics", "private evidence");
+    db.sqlite.prepare("UPDATE corrections SET target = 'typeset:vol-5/missa-ix/kyrie_IX.ly', seen = ? WHERE id = ?").run("a".repeat(32), id);
+    return id;
+  };
+
+  it.each([
+    ["a music report", musicReport],
+    ["a piece's title", () => readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I")],
+    ["a missing section", () => readerReport(db.sqlite, "dominica-i-adventus", "sections", "system 4: the Tract starts here")],
+    ["a report whose piece is gone", () => readerReport(db.sqlite, "retired-piece", "title", "Kyrie I")],
+  ])("should close %s with the commit that fixed it, and say who did", async (_, report) => {
+    const id = report();
+    expect(await call("POST", `/rows/${id}/fixed`, { fix: "#222" })).toMatchObject({ status: 200, body: { ok: true, commit: FIXED } });
+    expect(rowOf(id)).toMatchObject({ status: "accepted", commit_sha: FIXED, pr_number: 222, editor_email: "ed@example.org",
+                                      batch_id: null, resolved_by: null });
+    expect(db.sqlite.prepare("SELECT email, action, detail FROM admin_log WHERE correction_id = ?").get(id))
+      .toMatchObject({ email: "ed@example.org", action: "fixed", detail: `commit ${FIXED} (PR #222)` });
+    expect((await call("GET", "/queue")).body).toMatchObject({ pending: [], recent: [] });
+    expect((await call("GET", "/history")).body["items"]).toMatchObject([{ id, status: "accepted", commit_sha: FIXED }]);
+  });
+
+  it("should ask for the fix, and change nothing when it is not a commit or a pull request", async () => {
+    const id = musicReport();
+    onMain = async () => { throw new Error("GitHub must not be asked"); };
+    for (const fix of [undefined, "", "main", 222, "https://evil.example/pull/1"]) {
+      expect((await call("POST", `/rows/${id}/fixed`, { fix })).status).toBe(400);
+    }
+    expect(statusOf(id)).toBe("pending");
+  });
+
+  it("should refuse a commit that is not on main, in the words the check gave", async () => {
+    const id = musicReport();
+    onMain = async () => ({ ok: false, status: 422, error: "That commit is not on main." });
+    expect(await call("POST", `/rows/${id}/fixed`, { fix: "deadbeef" })).toMatchObject({ status: 422, body: { error: "That commit is not on main." } });
+    expect(rowOf(id)).toMatchObject({ status: "pending", commit_sha: null, editor_email: null });
+    expect(db.sqlite.prepare("SELECT COUNT(*) AS n FROM admin_log").get()).toMatchObject({ n: 0 });
+  });
+
+  it("should tell the second of two editors acting at once who got there first", async () => {
+    const id = musicReport();
+    // The other editor rejects it while GitHub is being asked.
+    onMain = async () => {
+      await call("POST", `/rows/${id}/reject`, { reason: "Not so" }, {}, { ...env, ADMIN_DEV_EMAIL: "owner@example.org" });
+      return { ok: true, commitSha: FIXED, pr: null };
+    };
+    expect(await call("POST", `/rows/${id}/fixed`, { fix: FIXED })).toMatchObject({ status: 409,
+      body: { status: "rejected", error: expect.stringContaining("owner@example.org") } });
+    expect(rowOf(id)).toMatchObject({ status: "rejected", commit_sha: null });
+    expect((await call("POST", `/rows/${id}/fixed`, { fix: FIXED })).status).toBe(409);
+  });
+
+  it("should leave a report waiting for its linked correction, and an editor's own row, alone", async () => {
+    const report = readerReport(db.sqlite, "dominica-i-adventus", "sections", "system 4: the Tract starts here");
+    const edit = await call("POST", "/edits", { target: "sections:dominica-i-adventus", field: "sections",
+      value: JSON.stringify([{ kind: "introit", system: 1, chant: 132 }]) });
+    await call("POST", `/rows/${report}/resolve`, { correctionId: edit.body["id"] });
+    expect((await call("POST", `/rows/${report}/fixed`, { fix: FIXED })).status).toBe(409);
+    expect((await call("POST", `/rows/${edit.body["id"] as number}/fixed`, { fix: FIXED })).status).toBe(409);
+    expect(rowOf(report)).toMatchObject({ status: "pending", commit_sha: null });
+  });
+
+  it("should be undone by Reopen, leaving nothing of the fix behind", async () => {
+    const id = musicReport();
+    const { closedAt } = (await call("POST", `/rows/${id}/fixed`, { fix: "222" })).body;
+    expect(await call("POST", `/rows/${id}/reopen`, { closedAt })).toMatchObject({ status: 200, body: { status: "pending" } });
+    expect(rowOf(id)).toMatchObject({ status: "pending", commit_sha: null, pr_number: null, editor_email: null });
+    expect((await call("GET", "/queue")).body["pending"]).toMatchObject([{ id }]);
+    expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(409);
+  });
+
+  it("should not reopen a report a published batch answered", async () => {
+    const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+    await call("POST", `/rows/${id}/approve`, {});
+    await call("POST", "/publish", {});
+    await d1Store(db.d1).acceptBatch(sent[0]!.batch, "abc1234");
+    expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(409);
+    expect(statusOf(id)).toBe("accepted");
+  });
+
+  it("should not take a report accepted in the terminal for one closed here", async () => {
+    // tools/triage accepts a pending row and stamps its commit; the editor of an earlier Reject is still on it.
+    const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+    await call("POST", `/rows/${id}/reject`, { reason: "already fixed" });
+    await call("POST", `/rows/${id}/reopen`, {});
+    db.sqlite.prepare("UPDATE corrections SET status = 'accepted', commit_sha = ? WHERE id = ?").run(FIXED, id);
+    expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(409);
+    expect(rowOf(id)).toMatchObject({ status: "accepted", commit_sha: FIXED });
+    expect(toPublicRow(db.sqlite.prepare(PUBLIC_ROWS).get(10) as unknown as StoredRow)?.status).toBe("accepted");
+  });
+
+  it("should not let an old Undo reopen what an editor has decided since", async () => {
+    const id = musicReport();
+    const close = async () => (await call("POST", `/rows/${id}/fixed`, { fix: FIXED })).body["closedAt"];
+    const first = await close();
+    // As if it was closed a minute ago: times are kept to the second.
+    db.sqlite.prepare("UPDATE corrections SET updated_at = datetime(updated_at, '-1 minute') WHERE id = ?").run(id);
+    const old = rowOf(id)["updated_at"];
+    expect(first).toMatch(/^\d{4}-\d\d-\d\d \d\d:\d\d:\d\d$/);
+    expect((await call("POST", `/rows/${id}/reopen`, { closedAt: old })).status).toBe(200);
+    // Closed again, by the very same commit.
+    await close();
+    expect(await call("POST", `/rows/${id}/reopen`, { closedAt: old })).toMatchObject({ status: 409,
+      body: { error: expect.stringContaining("ed@example.org") } });
+    // An old Undo of a Reject names no closure.
+    expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(409);
+    expect(rowOf(id)).toMatchObject({ status: "accepted", commit_sha: FIXED });
+    // Rejected since: the old Undo leaves that alone too.
+    await call("POST", `/rows/${id}/reopen`, { closedAt: rowOf(id)["updated_at"] });
+    await call("POST", `/rows/${id}/reject`, { reason: "Not so" });
+    expect((await call("POST", `/rows/${id}/reopen`, { closedAt: old })).status).toBe(409);
+    expect(statusOf(id)).toBe("rejected");
+  });
+
+  it("should not close a report that was changed while GitHub was being asked", async () => {
+    const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+    onMain = async () => {
+      await call("POST", `/rows/${id}/approve`, { field: "title", value: "Kyrie fons bonitatis" });
+      await call("POST", `/rows/${id}/unapprove`, {});
+      return { ok: true, commitSha: FIXED, pr: null };
+    };
+    expect(await call("POST", `/rows/${id}/fixed`, { fix: FIXED })).toMatchObject({ status: 409,
+      body: { error: expect.stringMatching(/changed while/) } });
+    expect(rowOf(id)).toMatchObject({ status: "pending", commit_sha: null });
+  });
+
+  it("should not close a report again that another editor closed and reopened meanwhile", async () => {
+    const id = musicReport();
+    onMain = async () => {
+      // Decided and undone by the other editor, a minute after this one asked.
+      db.sqlite.prepare("UPDATE corrections SET updated_at = datetime('now', '+1 minute') WHERE id = ?").run(id);
+      return { ok: true, commitSha: FIXED, pr: null };
+    };
+    expect(await call("POST", `/rows/${id}/fixed`, { fix: FIXED })).toMatchObject({ status: 409,
+      body: { error: expect.stringMatching(/changed while/) } });
+    expect(rowOf(id)).toMatchObject({ status: "pending", commit_sha: null });
+  });
+
+  it("should say so, not fail, when the same report was sent again before the undo", async () => {
+    const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+    const { closedAt } = (await call("POST", `/rows/${id}/fixed`, { fix: FIXED })).body;
+    readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+    expect(await call("POST", `/rows/${id}/reopen`, { closedAt })).toMatchObject({ status: 409, body: { error: expect.stringMatching(/sent again/) } });
+    expect(statusOf(id)).toBe("accepted");
+  });
+
+  it("should show the public a resolved report with its commit, and nothing private", async () => {
+    const id = musicReport();
+    await call("POST", `/rows/${id}/fixed`, { fix: FIXED });
+    const shown = toPublicRow(db.sqlite.prepare(PUBLIC_ROWS).get(10) as unknown as StoredRow);
+    expect(shown).toMatchObject({ id, status: "resolved", commitSha: FIXED });
+    expect(JSON.stringify(shown)).not.toMatch(/private evidence|example\.org/);
   });
 });
 

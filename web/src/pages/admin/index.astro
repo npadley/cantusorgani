@@ -165,6 +165,7 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
   @media (min-width: 60rem) {
     :global(.item.has-scan) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--s-4); }
     :global(.item.has-scan .scan) { grid-column: 2; grid-row: 1 / span 4; }
+    :global(.item.has-scan .own-row) { grid-column: 1 / -1; }
   }
   :global(.item h3) { margin: 0; font-size: var(--step-0); }
   :global(.item h3:focus) { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -198,6 +199,7 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
   import type { Scans } from "../../lib/admin/scans";
   import { FIELD_LABELS, describeTarget, notFor, sectionsSummary, startNote } from "../../lib/admin/targets";
   import type { Targets } from "../../lib/admin/targets";
+  import { isAlreadyFixed } from "../../lib/admin/store";
   import type { Count, Summary } from "../../lib/admin/summary";
   import { onSummary, refreshSummary } from "../../lib/admin/summaryClient";
 
@@ -317,7 +319,7 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
     const actions = h("div", { class: "actions" });
     const act = async (verb: string, body: Record<string, string>, done: string) => {
       actions.querySelectorAll("button").forEach((b) => { (b as HTMLButtonElement).disabled = true; });
-      const result = await api<{ warning?: string; fix?: Fix }>(`/rows/${item.id}/${verb}`, body);
+      const result = await api<{ warning?: string; fix?: Fix; closedAt?: string }>(`/rows/${item.id}/${verb}`, body);
       if (!result.ok) {
         fail(result);
         actions.querySelectorAll("button").forEach((b) => { (b as HTMLButtonElement).disabled = result.status === 409; });
@@ -331,9 +333,10 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
       say(status, `${label(item)}: ${done}.${result.data.warning ? ` ${result.data.warning}` : ""}`,
           result.data.warning ? "error" : "ok");
       if (result.data.fix) status?.append(" ", fixLink(result.data.fix));
-      // Accepted goes back by withdrawing it; rejected or a duplicate by reopening it.
+      // Accepted goes back by withdrawing it; rejected, a duplicate or already fixed by reopening it.
       offerUndo(async () => {
-        const back = await api(`/rows/${item.id}/${verb === "approve" ? "unapprove" : "reopen"}`, {});
+        const back = await api(`/rows/${item.id}/${verb === "approve" ? "unapprove" : "reopen"}`,
+                               result.data.closedAt ? { closedAt: result.data.closedAt } : {});
         if (!back.ok) { fail(back); return false; }
         say(status, `${label(item)}: undone; it is back under Readers' reports.`, "ok");
         await load();
@@ -366,12 +369,35 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
       delete duplicate.dataset["confirm"];
       duplicate.textContent = "Duplicate";
     });
-    actions.append(reject, duplicate);
+    const fixed = h("button", { type: "button", "aria-expanded": "false" }, "Already fixed");
+    actions.append(fixed, reject, duplicate);
     article.append(actions);
 
+    /** One question at a time: false when this button's own is already open. */
+    const openQuestion = (button: HTMLElement): boolean => {
+      if (button.getAttribute("aria-expanded") === "true") return false;
+      article.querySelector(".reason")?.remove();
+      for (const b of [fixed, reject]) b.setAttribute("aria-expanded", String(b === button));
+      return true;
+    };
+    fixed.addEventListener("click", () => {
+      if (!openQuestion(fixed)) return;
+      const change = h("input", { type: "text", id: `fix-${item.id}`, maxlength: "300", required: true, autocomplete: "off",
+                                  autocapitalize: "none", spellcheck: "false" }) as HTMLInputElement;
+      const confirm = h("button", { type: "button" }, "Close as already fixed") as HTMLButtonElement;
+      confirm.addEventListener("click", async () => {
+        if (!change.value.trim()) { say(status, "Give the commit or the pull request that fixed it.", "error"); change.focus(); return; }
+        confirm.disabled = true;
+        say(status, "Checking the change on GitHub…");
+        await act("fixed", { fix: change.value }, "closed as already fixed");
+        confirm.disabled = false;
+      });
+      article.append(h("div", { class: "reason own-row" },
+        h("label", { for: `fix-${item.id}` }, "Which change fixed it? A commit, or a pull request's number"), change, confirm));
+      change.focus();
+    });
     reject.addEventListener("click", () => {
-      if (article.querySelector(".reason")) return;
-      reject.setAttribute("aria-expanded", "true");
+      if (!openQuestion(reject)) return;
       const why = h("input", { type: "text", id: `reason-${item.id}`, maxlength: "300", required: true }) as HTMLInputElement;
       const confirm = h("button", { type: "button" }, "Reject with this reason");
       const form = h("div", { class: "reason" }, h("label", { for: `reason-${item.id}` }, "Why? (kept in the log)"), why, confirm);
@@ -523,7 +549,7 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
     if (result.data.items.length === 0) { box?.replaceChildren(h("p", { class: "muted small" }, "Nothing yet.")); return; }
     const rows = result.data.items.map((i) => h("tr", {},
       h("td", {}, i.updated_at ?? i.created_at), h("td", {}, label(i)), h("td", {}, valueText(i)),
-      h("td", {}, i.status), h("td", {}, i.editor_email ?? ""),
+      h("td", {}, isAlreadyFixed(i) ? "already fixed" : i.status), h("td", {}, i.editor_email ?? ""),
       h("td", {}, i.commit_sha ? h("a", { href: `${REPO}/commit/${i.commit_sha}` }, i.commit_sha.slice(0, 7)) : (i.reason ?? ""))));
     box?.replaceChildren(h("div", { class: "scroll" }, h("table", { class: "history-table" },
       h("thead", {}, h("tr", {}, ...["When (UTC)", "What", "Value", "Outcome", "Editor", "Commit or reason"].map((t) => h("th", { scope: "col" }, t)))),

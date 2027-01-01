@@ -49,6 +49,45 @@ test.describe.serial("The corrections queue", () => {
     await expect(page.getByRole("button", { name: "Publish changes" })).toBeDisabled();
   });
 
+  test("should close a report that is already fixed, only with a change that is on main, and undo it", async ({ page, context }) => {
+    await page.goto("/admin/");
+    const report = (p: typeof page) => p.locator("#pending article", { hasText: "Dominica II Adventus" });
+    const name = "Which change fixed it? A commit, or a pull request's number";
+    await report(page).getByRole("button", { name: "Already fixed", exact: true }).click();
+    await expect(report(page).getByLabel(name)).toBeFocused();
+    await report(page).getByRole("button", { name: "Close as already fixed" }).click();
+    await expect(page.locator("#status")).toHaveText("Give the commit or the pull request that fixed it.");
+    // e2e/github-stub.ts: this commit exists, on a branch that was never merged.
+    await report(page).getByLabel(name).fill("bbbbbbbb");
+    await report(page).getByRole("button", { name: "Close as already fixed" }).click();
+    await expect(report(page).locator(".item-error")).toContainText("not on main");
+    await expect(page.locator("#pending-h")).toHaveText("Readers' reports (2)");
+
+    // A second editor has the same list open.
+    const other = await context.newPage();
+    await other.goto("/admin/");
+    await expect(report(other)).toBeVisible();
+
+    await report(page).getByLabel(name).fill("aaaaaaaa");
+    await report(page).getByRole("button", { name: "Close as already fixed" }).click();
+    await expect(page.locator("#pending-h")).toHaveText("Readers' reports (1)");
+    await expect(page.locator("#status")).toContainText("closed as already fixed");
+    await page.getByRole("button", { name: "Show the last 100" }).click();
+    const row = page.locator(".history-table tr", { hasText: "Dominica II Adventus" });
+    await expect(row).toContainText("already fixed");
+    await expect(row.getByRole("link", { name: "aaaaaaa" })).toHaveAttribute("href", `https://github.com/npadley/cantusorgani/commit/${"a".repeat(40)}`);
+
+    await report(other).getByRole("button", { name: "Already fixed", exact: true }).click();
+    await report(other).getByLabel(name).fill("#222");
+    await report(other).getByRole("button", { name: "Close as already fixed" }).click();
+    await expect(report(other).locator(".item-error")).toContainText("Already accepted by editor@example.org");
+    await other.close();
+
+    await page.locator("#admin-notice").getByRole("button", { name: "Undo" }).click();
+    await expect(page.locator("#pending-h")).toHaveText("Readers' reports (2)");
+    await expect(report(page)).toBeVisible();
+  });
+
   test("should ask why before rejecting", async ({ page }) => {
     await page.goto("/admin/");
     const item = page.locator("#pending article", { hasText: "Dominica II Adventus" });

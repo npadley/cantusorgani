@@ -64,6 +64,19 @@ describe("toPublicRow with the admin statuses", () => {
   });
 });
 
+describe("toPublicRow for a report marked already fixed", () => {
+  const sha = "a".repeat(40);
+  it("is resolved, with its commit, whatever kind of report it is", () => {
+    expect(toPublicRow({ ...ROW, status: "accepted", commit_sha: sha, already_fixed: 1 })).toMatchObject({ status: "resolved", commitSha: sha });
+  });
+  it("leaves an ordinary accepted report accepted, and never upgrades another status", () => {
+    expect(toPublicRow({ ...ROW, status: "accepted", commit_sha: sha, already_fixed: 0 })?.status).toBe("accepted");
+    for (const status of ["pending", "rejected", "duplicate"]) {
+      expect(toPublicRow({ ...ROW, status, already_fixed: 1 })?.status).toBe(status);
+    }
+  });
+});
+
 describe("toPublicRows", () => {
   it("filters out unpublishable rows without failing the whole page", () => {
     const rows = toPublicRows([

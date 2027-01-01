@@ -11,6 +11,7 @@ beforeEach(() => {
   db = testDb(); current = { text: "c4", blobSha: "a".repeat(40) };
   deps = { reviews: async () => ({items:{}}), store: d1Store(db.d1), targets: async () => ({ ...targets(), typeset: { [file]: { label: "Kyrie", match: "", broken: null } } }),
     authenticate: async () => ({ ok: true, editor: { email: "ed@example.org", owner: false } }), dispatch: async () => {},
+    findFix: async () => ({ ok: false, status: 503, error: "not used here" }),
     source: { readMain: async () => ({ commitSha: "b".repeat(40), treeSha: "c".repeat(40) }), readSource: async () => current } };
 });
 async function call(path: string, input?: unknown, requestOrigin = origin) {
