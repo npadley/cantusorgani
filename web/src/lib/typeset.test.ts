@@ -141,14 +141,23 @@ it("shows every ad libitum setting printed under one heading, in printed order",
   }
 });
 
+it("shows both paschal Alleluias of a feast, each from its own first system", () => {
+  const expected: Readonly<Record<string, readonly (readonly [string, number])[]>> = {
+    "s-joannis-a-capistrano-confessoris": [["al_ego_autem_cantabo", 5], ["al_quia_factus_es", 5]],
+    "s-joannis-leonardi-confessoris": [["al_sicut_oliva", 6], ["al_in_deo_salutare", 6]],
+  };
+  for (const [slug, files] of Object.entries(expected)) {
+    const found = segments(allPieces().find((p) => p.slug === slug)!).filter((s) => s.target === `part:${slug}/alleluia:paschal`);
+    expect(found.map((s) => [s.render?.file, s.end - s.start]), slug).toEqual(files.map(([f, n]) => [`vol-3/${f}.csv.ly`, n]));
+  }
+});
+
 it("keeps the scans of printed music that no transcription covers", () => {
   const scans = (slug: string, target: string): readonly number[] =>
     segments(allPieces().find((p) => p.slug === slug)!).filter((s) => s.target === target && !s.render).map((s) => s.end - s.start);
   expect(scans("noh1-p302", "part:noh1-p302/other:4"), "Gloria laus, refrain and verse 1").toEqual([7]);
   expect(scans("s-raph-lis-archangeli", "part:s-raph-lis-archangeli/alleluia:paschal"), "Benedic anima mea").toEqual([6]);
   expect(scans("s-bonifatii-episc-et-mart", "part:s-bonifatii-episc-et-mart/alleluia:paschal"), "Videbitis").toEqual([6]);
-  expect(scans("s-joannis-a-capistrano-confessoris", "part:s-joannis-a-capistrano-confessoris/alleluia:paschal"), "Quia factus es").toEqual([5]);
-  expect(scans("s-joannis-leonardi-confessoris", "part:s-joannis-leonardi-confessoris/alleluia:paschal"), "In Deo salutare").toEqual([6]);
 });
 
 it("does not lend a whole-piece transcription to a movement that starts after other music", () => {

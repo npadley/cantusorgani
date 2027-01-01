@@ -39,7 +39,7 @@ Ful -- gén -- ti -- bus pal -- mis
 \set stanza = " * " pro -- stér -- ni -- mur _ ad -- ve -- ni -- én -- ti Dó -- mi -- no: 
 hu -- ic o -- mnes oc -- cur -- rá -- mus cum hym -- nis et cán -- ti -- cis, 
 glo -- ri -- fi -- cán -- tes et di -- cén -- tes: 
-<<Be -- ne -- dí -- ctus Dó -- mi -- nus>>. }
+«Be -- ne -- dí -- ctus Dó -- mi -- nus». }
 
 chantMusic = {
  % The word slots count a tied slur group as its own group.

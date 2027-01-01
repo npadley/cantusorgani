@@ -21,6 +21,7 @@ import {
   rgb,
   setLineJoin,
 } from 'pdf-lib';
+import { drawTextWithSigns, widthWithSigns } from './pdfText';
 import type { FontProfile, PhysicalPage, SanitizedSvg } from './types';
 
 const MM_TO_PT = 72 / 25.4;
@@ -509,7 +510,7 @@ export async function drawSvgOnPage(
       const f = resolved[k];
       if (r === undefined) return 0;
       if (f === null || f === undefined) return 0;
-      return f.font.widthOfTextAtSize(r.text, r.ctx.fontSize);
+      return widthWithSigns(f.font, r.text, r.ctx.fontSize);
     };
     const total = runs.reduce((w, _r, k) => w + widthOf(k), 0);
     let penX = num(el, 'x') - (ctx.anchor === 'middle' ? total / 2 : ctx.anchor === 'end' ? total : 0);
@@ -533,7 +534,7 @@ export async function drawSvgOnPage(
         // Glyph space is y-up; flip it back into the y-down SVG space.
         const m = multiply(r.ctx.ctm, multiply(translate(penX, penY), FLIP_Y));
         pdfPage.pushOperators(pushGraphicsState(), concatTransformationMatrix(m[0], m[1], m[2], m[3], m[4], m[5]));
-        pdfPage.drawText(r.text, { x: 0, y: 0, size: r.ctx.fontSize, font: f.font, color: fill });
+        drawTextWithSigns(pdfPage, r.text, { x: 0, y: 0, size: r.ctx.fontSize, font: f.font, color: fill });
         pdfPage.pushOperators(popGraphicsState());
         stats.textRuns.push(r.text);
         note(f.face);

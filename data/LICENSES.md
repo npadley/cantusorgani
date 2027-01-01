@@ -80,6 +80,14 @@ The Cantus Organi wordmark uses the Latin subset of Manufacturing Consent
 licence are at `web/public/fonts/v1/manufacturing-consent/`. It is used only
 for the wordmark, with `font-display: swap`, and is not preloaded.
 
+## Liberation Serif 2.1.5 — SIL Open Font License 1.1
+
+PDFs from Customize export embed subsets of Liberation Serif Regular, Italic and
+Bold. The unmodified fonts and their OFL licence are at `web/public/fonts/export/`.
+They have no versicle or response sign, so `web/src/lib/export-layout/pdfText.ts`
+draws ℣ and ℟ as the font's own V or R with a stroke. The stroke is this project's
+own work; no other font or outline is used.
+
 ## Woodcut art — CC0 (public domain)
 
 Albrecht Dürer, *The Mass of Saint Gregory* (1511), The Metropolitan Museum

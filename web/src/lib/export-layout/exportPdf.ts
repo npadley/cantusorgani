@@ -21,6 +21,7 @@ import type {
   ScanCanonicalPage,
 } from './types';
 import { measureSvgBounds } from './svg';
+import { drawTextWithSigns } from './pdfText';
 import { createEmbeddedFonts, drawSvgOnPage } from './vectorPdf';
 import type { EmbeddedFonts, FaceName } from './vectorPdf';
 
@@ -66,7 +67,7 @@ const FACE: Readonly<Record<HeadingBlock['lines'][number]['role'], FaceName>> = 
 async function drawBlock(page: PDFPage, block: HeadingBlock, pageHeightMm: number, embedded: EmbeddedFonts): Promise<void> {
   for (const line of block.lines) {
     const font = await embedded.get(FACE[line.role]);
-    page.drawText(line.text, {
+    drawTextWithSigns(page, line.text, {
       x: block.rect.xMm * MM_TO_PT,
       y: baselineToPdfPt(line.baselineMm, pageHeightMm),
       size: line.sizePt,
