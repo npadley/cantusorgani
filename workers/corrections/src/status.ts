@@ -31,7 +31,20 @@ export interface StoredRow {
   readonly resolved_by?: number | null;
   readonly duplicate_of?: number | null;
   readonly commit_sha?: string | null;
+  /** 1 when an editor closed it by naming the change that fixed it (PUBLIC_ROWS). */
+  readonly already_fixed?: number | null;
 }
+
+/**
+ * The rows the public list reads. A report an editor closed as already fixed is
+ * accepted with a commit, but through no batch and no linked correction; only
+ * that fact leaves the database, never the editor or a reason (markFixed in
+ * web/src/lib/admin/store.ts).
+ */
+export const PUBLIC_ROWS =
+  "SELECT id, piece_id, target, field, proposed, note, status, created_at, resolved_by, duplicate_of, commit_sha, seen, " +
+  "(source = 'reader' AND batch_id IS NULL AND resolved_by IS NULL AND commit_sha IS NOT NULL AND reason = 'already fixed') AS already_fixed " +
+  "FROM corrections ORDER BY created_at DESC LIMIT ?1";
 
 export interface PublicRow {
   readonly id: number;
@@ -93,7 +106,7 @@ export function toPublicRow(row: StoredRow): PublicRow | null {
     target: check.value.target,
     field: check.value.field,
     proposedValue: check.value.proposedValue,
-    status: status === "accepted" && resolvedBy ? "resolved" : status,
+    status: status === "accepted" && (resolvedBy || row.already_fixed === 1) ? "resolved" : status,
     createdAt: row.created_at,
     ...(check.value.field === "issue" && check.value.seen ? { renderHash: check.value.seen } : {}),
     ...(resolvedBy ? { resolvedBy } : {}),

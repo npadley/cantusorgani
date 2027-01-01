@@ -42,6 +42,15 @@ export interface Row {
   readonly updated_at: string | null;
 }
 
+/** Marks a reader's report closed by naming the change that fixed it. Only
+ * markFixed leaves this reason on an accepted row; the public Worker reads it
+ * too (PUBLIC_ROWS, workers/corrections/src/status.ts). */
+const ALREADY_FIXED = "already fixed";
+export function isAlreadyFixed(row: Row): boolean {
+  return row.source === "reader" && row.status === "accepted" && row.batch_id === null && row.resolved_by === null &&
+    row.commit_sha !== null && row.reason === ALREADY_FIXED;
+}
+
 const COLUMNS = "id, piece_id, target, field, proposed, note, status, source, commit_sha, editor_email, " +
   "reason, batch_id, pr_number, seen, created_at, updated_at, resolved_by, duplicate_of";
 
@@ -57,6 +66,11 @@ export interface Store {
     "editor_email" | "reason">>): Promise<boolean>;
   withdraw(id: number): Promise<boolean>;
   resolveReport(id: number, fix: number, email: string): Promise<boolean>;
+  /** Closes a reader's pending report as fixed by a commit already on main;
+   * when it was closed (UTC), or null when it is no longer pending, or has changed since `row` was read. */
+  markFixed(row: Row, fix: { commitSha: string; pr: number | null; email: string }): Promise<string | null>;
+  /** Undoes the markFixed made at that time; false when the row has been decided again since, or the same report is pending again. */
+  unmarkFixed(id: number, closedAt: string): Promise<boolean>;
   insertEdit(edit: { target: string; pieceId: string; field: string; proposed: string; note: string; email: string;
                      seen?: string }): Promise<number>;
   queueBatch(batchId: string, ids: readonly number[]): Promise<number>;
@@ -123,6 +137,23 @@ export function d1Store(db: D1Like): Store {
         "(corrections.field='issue' AND f.field='source' AND f.target=corrections.target " +
         "AND EXISTS(SELECT 1 FROM typeset_snapshots s WHERE s.correction_id=f.id))))",
       ).bind(id, fix, email).run();
+      return (result.meta?.changes ?? 0) === 1;
+    },
+    async markFixed(row, fix) {
+      const closed = await db.prepare(
+        "UPDATE corrections SET status = 'accepted', commit_sha = ?2, pr_number = ?3, editor_email = ?4, reason = ?5, " +
+        "updated_at = datetime('now') WHERE id = ?1 AND status = 'pending' AND source = 'reader' AND resolved_by IS NULL AND batch_id IS NULL " +
+        "AND field = ?6 AND proposed = ?7 AND target IS ?8 AND updated_at IS ?9 RETURNING updated_at",
+      ).bind(row.id, fix.commitSha, fix.pr, fix.email, ALREADY_FIXED, row.field, row.proposed, row.target, row.updated_at)
+        .first<{ updated_at: string }>();
+      return closed?.updated_at ?? null;
+    },
+    async unmarkFixed(id, closedAt) {
+      const result = await db.prepare(
+        "UPDATE corrections SET status = 'pending', commit_sha = NULL, pr_number = NULL, editor_email = NULL, reason = NULL, " +
+        "updated_at = datetime('now') WHERE id = ?1 AND status = 'accepted' AND source = 'reader' AND resolved_by IS NULL " +
+        `AND batch_id IS NULL AND updated_at = ?2 AND reason = ?3 AND ${pendingTwin} IS NULL`,
+      ).bind(id, closedAt, ALREADY_FIXED).run();
       return (result.meta?.changes ?? 0) === 1;
     },
     async insertEdit(edit) {
