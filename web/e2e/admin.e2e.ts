@@ -359,6 +359,14 @@ async function ready(page: import("@playwright/test").Page): Promise<void> {
   await expect(page.locator("#filters[data-ready]")).toBeAttached();
 }
 
+/** Takes a choice back, so the next test finds the file still to do: the real list may hold only one. */
+async function undoChoice(page: import("@playwright/test").Page, target: string): Promise<void> {
+  const item = page.locator(`article[data-review-target="${target}"]`);
+  await item.locator(".review-state").getByRole("button", { name: "Undo" }).click();
+  await expect(page.locator("#status")).toContainText("choice undone");
+  await expect(item).not.toHaveAttribute("data-done");
+}
+
 test.describe.serial("Typeset music", () => {
   test.beforeEach(async ({ page }) => {
     // Only R2's typeset/<hash>/ files: not this page, /admin/typeset/.
@@ -388,6 +396,11 @@ test.describe.serial("Typeset music", () => {
       .toContainText(`Chosen: ${label} · by editor@example.org`);
     await page.goto("/admin/");
     await expect(page.locator("#approved")).toContainText(target.slice("typeset:".length));
+    await page.goto("/admin/typeset/");
+    await ready(page);
+    await page.getByLabel("Show what is already done").check();
+    await undoChoice(page, target);
+    await expect(page.locator("[data-count=matches]")).toHaveText(String(before));
   });
 
   test("should settle a file as not in the catalogue", async ({ page }) => {
@@ -399,6 +412,7 @@ test.describe.serial("Typeset music", () => {
     await item.getByRole("button", { name: "Not in the catalogue" }).click();
     await page.getByLabel("Show what is already done").check();
     await expect(item.locator(".review-state")).toContainText("Chosen: not in the catalogue · by you");
+    await undoChoice(page, target);
   });
 
   test("should find another part by its name, and open a tall drawing whole", async ({ page }) => {

@@ -40,8 +40,8 @@ Cœ -- pé -- runt
 gau -- dén -- tes lau -- dá -- re De -- um vo -- ce mag -- na, 
 su -- per ó -- _ _ mni -- bus 
 quas ví -- de -- rant vir -- tú -- ti -- bus, di -- cén -- tes: 
-<<Be -- ne -- dí -- ctus qui ve -- nit Rex, in nó -- mi -- ne Dó -- mi -- ni; 
-pax in ter -- ra, et gló -- ri -- a in ex -- cél -- sis>>. }
+«Be -- ne -- dí -- ctus qui ve -- nit Rex, in nó -- mi -- ne Dó -- mi -- ni; 
+pax in ter -- ra, et gló -- ri -- a in ex -- cél -- sis». }
 
 chantMusic = {
 \tieDown   ees'4 ees'4 ( f'4) f'4  f'4 f'4 aes'4 f'4 ( ees'4 f'4) ees'4 f'4 ( aes'4) aes'4 aes'4 ( g'4) f'4 ( ees'4) f'4 ( f'4 ees'4) \divisioMaior \forceBreak
@@ -69,9 +69,9 @@ c'2 ~ c'4 ees'2*3/2 f'2 ees'2 ~ ees'2*3/2 ~ ees'2 c'2 ~ c'4 \finalis
 
 tenorMusic = {
 aes4 ~ aes2*3/2 ~ aes2*3/2 g2*4/2 f2 ees4 ~ ees2 aes2 ~ aes2 g4 \divisioMaior
-aes4 f2*5/2 g2*3/2 ~ g4 bes2*3/2 c'2 bes2*4/2 ~ bes2 aes4 ~ \divisioMaxima
+aes4 f2*5/2 g2*3/2 ~ g4 bes2*3/2 c'2 bes2*4/2 ~ bes2 aes4 \divisioMaxima
 aes2 g2*3/2 c'2*3/2 d'2*3/2 ~ d'2*3/2 ees'2 \divisioMaior
-aes2 g4 f2*4/2 ees4 aes2 ~ aes2 bes2 ~ bes2 aes4 ~ \divisioMaxima
+aes2 g4 f2*4/2 ees4 aes2 g2 bes2 ~ bes2 aes4 \divisioMaxima
 aes2 bes2*3/2 aes2*3/2 g2 bes2 aes2 ~ aes2 ~ aes2 bes4 aes2 g4 \divisioMaior
 aes2 f4 g2*3/2 ~ g2 aes2 bes2*3/2 ~ bes2 ~ bes2 aes4 \finalis
 }
