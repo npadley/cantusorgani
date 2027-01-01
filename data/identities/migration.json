@@ -1,31 +1,31 @@
 {
   "adapter_version": "identities/1",
   "alias_counts": {
-    "addresses": 12746,
+    "addresses": 12828,
     "legacy_ids": 577,
     "legacy_slugs": 577,
     "of_lenders": 1016,
     "redirects": 2,
-    "targets": 7662
+    "targets": 7741
   },
   "entity_counts": {
-    "relations": 728,
+    "relations": 740,
     "representations": {
       "lilypond": 859,
       "mei": 798,
-      "scan": 2040
+      "scan": 2110
     },
-    "settings": 1665,
-    "source_items": 2750,
-    "works": 1665
+    "settings": 1735,
+    "source_items": 2832,
+    "works": 1735
   },
   "input_sha256": {
-    "data/catalog.json": "f8480b2bdd7756ad8a106d73f9e3a0c73aaf3f7318d1c54376cac8eb039b6e20",
-    "data/corrections.yml": "5b4aa66a420953949b581eebbd90fe1e4193cd5648f5545c0156435f2afec7fd",
+    "data/catalog.json": "9c3ed22c58abbffbeb021d2ca0fe6e9de3ba9e68671d83e414d7bf2cc6fe5311",
+    "data/corrections.yml": "96370733a303a7ec80b383d08f44c2da6ba8d87753a776ba00bd638715af8985",
     "data/good-friday.json": "12bc7c317bb22c81a9e12e6230332f0c24de61555ff047236bb5cfbf3e6e6a9c",
     "data/hymn-pairings.yml": "0ba6636862adf3253a0b4bff5502759a87bf7b4ecd01a6a94232f0bcfa9d59d2",
     "data/identities/aliases.yml": "4af67d5a5ad088d8f43393c732574e27c1fe274a666f367ed04c494f852ae3c2",
-    "data/identities/ledger.json": "824fcd36df761adb9e03ccb02bbd111812dd7d3bda40b80ffb670e36ddcffee6",
+    "data/identities/ledger.json": "8f4ea5dc35f1ead5e910c944ace6feed655845d131895f1649f9d83ee99499c7",
     "data/identities/legacy-addresses.json": "c8da871b7a6c2875fb102c8930a0615aa5aa6a72da861e4f2708d24344a6afc6",
     "data/identities/sources.json": "07647ab7adee9c6392bee1a19028220bb8fa04979d38c5439b9754bab7872c8a",
     "data/index-noh1.yml": "d26ab7b677136b36a0706451ae15e67f81dff463e81f72c157eb754dbab675d4",
@@ -36,14 +36,14 @@
     "data/index-noh7.yml": "fea8ced7b6ac0800113313bb1f854d159aa6ba65d6fc15bd83b9d9c33eaaf25d",
     "data/index-noh8.yml": "10e6c5937ee5600622be635c174cf6df5c7cc772f7cab6d5dbc02292a354c696",
     "data/ordinary-form/occasions.yml": "6696331f8733801e01f8e91fa69f5ebec8f9b6719c498e4be1eb08fe1f3df842",
-    "data/ordinary-form/overrides.yml": "df42cdf1ea3508a998e0ba3dc73d483145d0faa48354716e390f2327e67e021d",
+    "data/ordinary-form/overrides.yml": "acf9a9d0bce345790b71257a56e853376c3e34b72c49233163d79b6a7f75db37",
     "data/ordinary-form/review-manifest.yml": "27e44de9950470f27790ff7a587c3272775a2114d4d89c5f7e15833e4dbfe51c",
     "data/rubrics-1962.yml": "6218e460702fde2753b15de2ba646383b6502ec9c4d7c3dfa6782e939c21af4b",
     "data/schema/identities.json": "4d4de6c10720fd792f478f2fe798e33387632dbdb97b29a6ad23f0786bd8c5e3",
     "data/sections/noh1.yml": "9535a624e6d617befc4057804347b338b64572f0e1d0aac8a3eaca5194930373",
     "data/sections/noh2.yml": "4095ae414a7daa2c63182fc03291bdd043ba2c53a51a52b0cf69e877347c9372",
     "data/sections/noh3.yml": "fb8a276decd8e363dfe0f459b57e0b8f24fb5e43df649b41f0bb0fa06745991a",
-    "data/sections/noh4.yml": "164a938196b128a8eff7a0a67723f57fb51c03aabdad2df323ff124d379d76d3",
+    "data/sections/noh4.yml": "facb0eaf5c39f4b6e6837d45cefca4476bfd1e3397a5b34f41fbb29516a30d11",
     "data/sections/noh5.yml": "086c8413a3d97a8d433329ee16334b891e286b272ff0c691aad94441ddeb71cb",
     "data/sections/noh8.yml": "f69eefd6b47ccaf9de46e95c3a188f406425e4f67813a54c56edec360d624621",
     "data/typeset/mei/records/agnus_IX.json": "d428cf52fc4a2c3576422b74d1ed197bf7aa6738311f9a5c61d83d4a5e1ed470",
@@ -1721,20 +1721,20 @@
     "web/public/_redirects": "1c6d45a36654e8d81945375a9992a9ee63ef9684cf9c9dc8d16f8d4128b3b910"
   },
   "of_lender_counts": {
-    "missing": 61,
-    "resolved": 955
+    "missing": 60,
+    "resolved": 956
   },
   "reference_counts": {
     "chants.json": 2,
-    "corrections-log.json": 197,
-    "corrections.yml": 554,
+    "corrections-log.json": 200,
+    "corrections.yml": 558,
     "good-friday.json": 3,
     "hymn-pairings": 130,
     "ordinary-form": 1016,
     "ordinary-form-coverage.json": 13,
-    "review-queue.json": 1202,
-    "reviewed.json": 357,
-    "typeset/manifest.json": 857,
+    "review-queue.json": 1198,
+    "reviewed.json": 358,
+    "typeset/manifest.json": 858,
     "typeset/mei/manifest.json": 797,
     "typeset/parts.yml": 1769,
     "typeset/review.json": 2,
@@ -2147,18 +2147,6 @@
         }
       ],
       "legacy_target": "of:holy-tuesday/graduale",
-      "reason": "existing missing lender; external chant only",
-      "state": "external"
-    },
-    {
-      "evidence": [
-        {
-          "legacy_target": "of:immaculate-conception/introitus",
-          "path": "data/ordinary-form-propers.json",
-          "selector": "/occasions/30/parts/0"
-        }
-      ],
-      "legacy_target": "of:immaculate-conception/introitus",
       "reason": "existing missing lender; external chant only",
       "state": "external"
     },

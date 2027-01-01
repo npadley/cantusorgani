@@ -605,12 +605,15 @@ def borrowed_parts(reference: str, volume: str) -> list[tuple[str, str, int]]:
     """(part, volume, printed page) for each part a piece prints by reference:
     "Introitus. Mihi autem, ut supra, p. 4. Graduale. ..., ibid., p. 62."
     A whole-Mass reference ("Missa. Os justi, Pars IV, p. 76") is a rubric's,
-    handled by link_rubrics, not here."""
+    handled by link_rubrics, not here. "Omittitur Graduale, et ejus loco
+    dicitur: Alleluia ..., p. 43" cites the Alleluia, so it lends no Gradual."""
     out: list[tuple[str, str, int]] = []
     pieces = _PART_SPLIT.split(reference or "")
     previous_volume = volume
-    for word, chunk in zip(pieces[1::2], pieces[2::2], strict=False):
+    for before, word, chunk in zip(pieces[0::2], pieces[1::2], pieces[2::2], strict=False):
         part = _PART_WORDS[word.lower()]
+        if part == "gradual" and re.search(r"\bomittitur\s*$", before, re.IGNORECASE):
+            continue
         where = parse_reference(chunk, previous_volume if "ibid" in chunk.lower() else volume)
         if where is None:
             continue

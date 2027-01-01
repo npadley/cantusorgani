@@ -2,6 +2,33 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0576",
+      "target": "typeset:vol-5/tonus-solemnis.ly",
+      "field": "end",
+      "was": null,
+      "value": "noh5/0161/002",
+      "date": "2027-01-01",
+      "by": "editor"
+    },
+    {
+      "id": "c-0575",
+      "target": "typeset:vol-5/tonus-solemnis.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh5/0160/003",
+      "date": "2027-01-01",
+      "by": "editor"
+    },
+    {
+      "id": "c-0574",
+      "target": "typeset:vol-5/tonus-solemnis.ly",
+      "field": "match",
+      "was": null,
+      "value": "piece:ordinarium-missae-toni",
+      "date": "2027-01-01",
+      "by": "editor"
+    },
+    {
       "id": "c-0573",
       "target": "typeset:vol-3/al_in_deo_salutare.csv.ly",
       "field": "start",
@@ -1579,6 +1606,13 @@
           "chant": 978
         },
         {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Tibi gloria",
+          "ref": "noh4/0204/004",
+          "chant": 3456
+        },
+        {
           "kind": "offertory",
           "label": "Offert. V",
           "title": "Insurrexerunt",
@@ -1593,7 +1627,7 @@
           "chant": 84
         }
       ],
-      "date": "2026-12-24",
+      "date": "2027-01-01",
       "by": "editor"
     },
     {

@@ -3604,9 +3604,14 @@
       "key": "immaculate-conception",
       "parts": [
         {
-          "gregobase_id": 655,
+          "gregobase_id": 622,
           "incipit": "Gaudens gaudebo",
-          "lender": null,
+          "lender": {
+            "part": "introit",
+            "ref": "noh3/0050/000",
+            "slug": "in-conceptione-immaculata-beat-mari-virginis",
+            "variant": ""
+          },
           "slot": "introitus",
           "variant": "",
           "years": [

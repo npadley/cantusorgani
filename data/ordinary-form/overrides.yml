@@ -95,6 +95,21 @@ occasions:
     - C
     seasons:
     - easter
+- occasion: immaculate-conception
+  slot: introitus
+  reviewed: Claude source inspection, 2027-01-01
+  source:
+    url: https://media.churchmusicassociation.org/books/graduale-romanum-1974.pdf
+    page: 628
+    note: Printed GR1974 proper, mode III, Ps. 29; GregoBase 655 is the mode V Introit of the Most Holy
+      Redeemer.
+  assignments:
+  - id: 622
+    incipit: Gaudens gaudebo
+    years:
+    - A
+    - B
+    - C
 - occasion: christmas-vigil
   slot: introitus
   reviewed: Codex source inspection, 2026-10-11
