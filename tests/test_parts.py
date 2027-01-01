@@ -449,3 +449,16 @@ def test_link_parts_prefers_matching_chant_when_repeated_on_same_page():
     borrower = borrowed_piece("borrower", 8, [citation("alleluia", 1, gid=200)])
     assert link_parts(lending_catalog([lender, borrower])) == []
     assert borrower["sections"][0]["borrowed_ref"] == "noh1/0011/001"
+
+
+def test_link_parts_matching_chant_outranks_the_lenders_own_paschal_part():
+    """NOH4 p. 345 cites "Juravit, p. 69" for Paschaltide too. The Mass printing
+    it there borrows another Alleluia for its own Paschaltide; that one is not meant."""
+    other = borrowed_piece("doctors", 5, [
+        {"kind": "alleluia", "variant": "", "ref": "noh1/0015/000", "system": 0, "gregobase_id": 300}])
+    lender = borrowed_piece("bishops", 1, [
+        {"kind": "alleluia", "variant": "", "ref": "noh1/0011/000", "system": 0, "gregobase_id": 100},
+        citation("alleluia", 5, "paschal", gid=300)])
+    borrower = borrowed_piece("popes", 20, [citation("alleluia", 1, "paschal", gid=100)])
+    assert link_parts(lending_catalog([other, lender, borrower])) == []
+    assert borrower["sections"][0]["borrowed_ref"] == "noh1/0011/000"
