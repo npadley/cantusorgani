@@ -6,7 +6,7 @@ import { resolveBreaks } from './breaks';
 import { hideSplitContinuations, materialiseBreaks, revealSplitSustainsAfter } from './meiDoc';
 import { paginate } from './paginate';
 import { paperDimensions, verovioOptions } from './settings';
-import { lyricCollisions } from './lyricGeometry';
+import { lyricCollisions, slideWordlessLabels } from './lyricGeometry';
 import { measureSvgPage } from './svgGeometry';
 import type { MeasuredPage, MeasuredSystem } from './svgGeometry';
 import { STAFF_SIZES } from './types';
@@ -717,7 +717,7 @@ async function layoutOnce(
     // ----------------------------------------------------------- results ---
     let nextIndex = 0;
     const pages: MeiPageLayout[] = rendered.map((r) => ({
-      svg: r.svg,
+      svg: lyricFont === null ? r.svg : slideWordlessLabels(r.svg, lyricFont, MIN_SYLLABLE_GAP_MM),
       systems: r.measured.systems.map((s): SystemGeometry => ({
         index: nextIndex++,
         firstBoundaryId: boundaryBeforeMeasure(s.firstMeasureId),
