@@ -40,8 +40,28 @@ export const TYPESET: TypesetData = {
 };
 export const REVIEWED = (reviewedJson as { reviewed: Reviewed }).reviewed;
 
+/** The browser tests' build only: a file LilyPond cannot draw and one still to be matched, since the real data may
+ *  have neither. */
+const FIXTURE: TypesetData = {
+  ...TYPESET,
+  items: [...TYPESET.items, {
+    file: "vol-5/e2e-broken-fixture.ly", status: "broken", target: null, incipit: "A broken test file",
+    error: "line 12:6: error: not a note name: ea",
+    excerpt: { first: 10, line: 12, lines: ["tenorMusic = {", "cis2 e2 d2 cis4", "cis2 ea,2 fis2 gis4", "}"] },
+  }, {
+    file: "vol-5/e2e-match-fixture.ly", status: "proposed", target: "movement:ordinarium-missae-ix/kyrie",
+    hash: "e2e0".repeat(8), melody: 0.5, incipit: "An unmatched test file",
+    candidates: [{ target: "movement:ordinarium-missae-ix/kyrie", melody: 0.5 }],
+  }],
+};
+
+/** What this build of the site lists: the committed data, with the two test files in the browser tests' build. */
+export function builtTypeset(): TypesetData {
+  return process.env["E2E_TEST_PAGES"] === "1" ? FIXTURE : TYPESET;
+}
+
 /** Each file's current answer and whether it can be shown, for the admin API's checks. */
-export function typesetTargets(data: TypesetData = TYPESET): Record<string, TargetTypeset> {
+export function typesetTargets(data: TypesetData = builtTypeset()): Record<string, TargetTypeset> {
   const out: Record<string, TargetTypeset> = {};
   for (const part of data.parts) out[part.file] = { label: part.target, match: part.target, broken: null, hash: part.hash };
   for (const item of data.items) {
