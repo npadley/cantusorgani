@@ -465,18 +465,55 @@ describe("reviews", () => {
 });
 
 describe("reopen", () => {
-  it("should put a rejected or duplicate reader's report back to be answered, and refuse anything else", async () => {
+  const decisions = ["reject", "duplicate"] as const;
+  const decisionBody = { reason: "Not so in the book" };
+  const undoBody = (body: Record<string, unknown>) => ({ decidedAt: body["decidedAt"], decisionId: body["decisionId"] });
+
+  it.each(decisions)("should undo a prompt %s and refuse a second Undo", async (verb) => {
     const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
-    await call("POST", `/rows/${id}/reject`, { reason: "Not so in the book" });
-    expect(statusOf(id)).toBe("rejected");
-    expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(200);
+    const closed = await call("POST", `/rows/${id}/${verb}`, decisionBody);
+    expect(closed).toMatchObject({ status: 200, body: { decidedAt: expect.any(String), decisionId: expect.any(Number) } });
+    expect((await call("POST", `/rows/${id}/reopen`, undoBody(closed.body))).status).toBe(200);
     expect(statusOf(id)).toBe("pending");
     expect(db.sqlite.prepare("SELECT reason FROM corrections WHERE id = ?").get(id)).toMatchObject({ reason: null });
-    await call("POST", `/rows/${id}/duplicate`, {});
-    expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(200);
-    expect(statusOf(id)).toBe("pending");
-    // Pending already, or an editor's own fix: nothing to reopen.
-    expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(409);
+    expect((await call("POST", `/rows/${id}/reopen`, undoBody(closed.body))).status).toBe(409);
+  });
+
+  it.each(decisions.flatMap((old) => decisions.map((next) => [old, next] as const)))(
+    "should refuse an old %s Undo after a later %s by another editor", async (old, next) => {
+      const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+      const first = await call("POST", `/rows/${id}/${old}`, decisionBody);
+      expect((await call("POST", `/rows/${id}/reopen`, undoBody(first.body))).status).toBe(200);
+      const latest = await call("POST", `/rows/${id}/${next}`, decisionBody, {}, { ...env, ADMIN_DEV_EMAIL: "owner@example.org" });
+      const before = db.sqlite.prepare("SELECT * FROM corrections WHERE id = ?").get(id);
+      expect(await call("POST", `/rows/${id}/reopen`, undoBody(first.body))).toMatchObject({ status: 409,
+        body: { error: expect.stringContaining("owner@example.org") } });
+      expect(db.sqlite.prepare("SELECT * FROM corrections WHERE id = ?").get(id)).toEqual(before);
+      expect((await call("POST", `/rows/${id}/reopen`, undoBody(latest.body))).status).toBe(200);
+    });
+
+  it.each(decisions)("should distinguish two %s decisions in the same second, even by the same editor", async (verb) => {
+    const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+    const first = await call("POST", `/rows/${id}/${verb}`, decisionBody);
+    expect((await call("POST", `/rows/${id}/reopen`, undoBody(first.body))).status).toBe(200);
+    const latest = await call("POST", `/rows/${id}/${verb}`, decisionBody);
+    // Force equal timestamps even if the test crosses a clock second.
+    db.sqlite.prepare("UPDATE corrections SET updated_at = ? WHERE id = ?").run(first.body["decidedAt"] as string, id);
+    const current = { ...undoBody(latest.body), decidedAt: first.body["decidedAt"] };
+    expect(first.body["decisionId"]).not.toBe(latest.body["decisionId"]);
+    expect((await call("POST", `/rows/${id}/reopen`, undoBody(first.body))).status).toBe(409);
+    expect(statusOf(id)).toBe(verb === "reject" ? "rejected" : "duplicate");
+    expect((await call("POST", `/rows/${id}/reopen`, current)).status).toBe(200);
+  });
+
+  it.each(decisions)("should ask an old page to reload before undoing %s without a timestamp", async (verb) => {
+    const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
+    const closed = await call("POST", `/rows/${id}/${verb}`, decisionBody);
+    for (const body of [{}, { decisionId: closed.body["decisionId"] }, { decidedAt: closed.body["decidedAt"] }]) {
+      expect(await call("POST", `/rows/${id}/reopen`, body)).toMatchObject({ status: 409,
+        body: { error: expect.stringMatching(/reload/i) } });
+    }
+    expect(statusOf(id)).toBe(verb === "reject" ? "rejected" : "duplicate");
   });
 });
 
@@ -565,8 +602,8 @@ describe("already fixed", () => {
   it("should not take a report accepted in the terminal for one closed here", async () => {
     // tools/triage accepts a pending row and stamps its commit; the editor of an earlier Reject is still on it.
     const id = readerReport(db.sqlite, "kyrie-i", "title", "Kyrie I");
-    await call("POST", `/rows/${id}/reject`, { reason: "already fixed" });
-    await call("POST", `/rows/${id}/reopen`, {});
+    const rejected = await call("POST", `/rows/${id}/reject`, { reason: "already fixed" });
+    await call("POST", `/rows/${id}/reopen`, { decidedAt: rejected.body["decidedAt"], decisionId: rejected.body["decisionId"] });
     db.sqlite.prepare("UPDATE corrections SET status = 'accepted', commit_sha = ? WHERE id = ?").run(FIXED, id);
     expect((await call("POST", `/rows/${id}/reopen`, {})).status).toBe(409);
     expect(rowOf(id)).toMatchObject({ status: "accepted", commit_sha: FIXED });

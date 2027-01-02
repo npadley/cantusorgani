@@ -342,10 +342,16 @@ async function actOnRow(deps: Deps, env: AdminEnv, editor: Editor, id: number, v
       await store.log(editor.email, "reopen", id, `was fixed by commit ${row.commit_sha}`);
       return json({ ok: true, status: "pending" });
     }
+    const decidedAt = input["decidedAt"];
+    const decisionId = input["decisionId"];
+    if (typeof decidedAt !== "string" || !decidedAt.trim() ||
+        typeof decisionId !== "number" || !Number.isSafeInteger(decisionId) || decisionId < 1) {
+      return problem(409, "Reload the page before undoing a decision on this report.");
+    }
     if (row.source !== "reader" || (row.status !== "rejected" && row.status !== "duplicate")) {
       return problem(409, "Only a reader's report that was rejected, marked a duplicate or closed as already fixed can be reopened.");
     }
-    if (!(await store.move(id, row.status, "pending", { reason: null }))) return conflict(store, id, await store.get(id));
+    if (!await store.undoDecision(id, decidedAt, decisionId)) return conflict(store, id, await store.get(id));
     await store.log(editor.email, "reopen", id, "");
     return json({ ok: true, status: "pending" });
   }
@@ -384,11 +390,9 @@ async function actOnRow(deps: Deps, env: AdminEnv, editor: Editor, id: number, v
   if (verb === "reject" || verb === "duplicate") {
     const reason = text(input["reason"], 300);
     if (verb === "reject" && !reason) return problem(400, "Say briefly why it is rejected.");
-    const moved = await store.move(id, "pending", verb === "reject" ? "rejected" : "duplicate",
-                                   { reason: reason || null, editor_email: editor.email });
-    if (!moved) return conflict(store, id, await store.get(id));
-    await store.log(editor.email, verb, id, reason);
-    return json({ ok: true, status: verb === "reject" ? "rejected" : "duplicate" });
+    const decision = await store.decide(id, verb, reason, editor.email);
+    if (!decision) return conflict(store, id, await store.get(id));
+    return json({ ok: true, status: verb === "reject" ? "rejected" : "duplicate", ...decision });
   }
   if (verb === "unapprove") {
     const moved = await store.withdraw(id);
