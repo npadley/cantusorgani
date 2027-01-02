@@ -506,6 +506,8 @@ export function movementStarts(piece: Piece): readonly MovementStart[] {
 const FORMER_ANCHORS: ReadonlyMap<string, string> = new Map([
   // Printed as the Offertory; listed as a Paschal Alleluia until December 2026.
   ["sabbato-in-vigilia-pentecostes#offertory", "alleluia-paschal"],
+  // The Alleluia of 4 July (III p. 256), listed here until January 2027; it has a page of its own now.
+  ["in-visitatione-b-mariae-virginis#alleluia", "alleluia-paschal"],
 ]);
 
 /** The anchor this heading of a piece used to have, or null. */

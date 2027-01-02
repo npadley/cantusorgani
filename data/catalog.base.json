@@ -18975,11 +18975,11 @@
       "mass": null,
       "printed_pages": [
         12,
-        16
+        17
       ],
       "pdf_pages": [
         44,
-        48
+        49
       ],
       "systems": [
         "noh2/0044/000",
@@ -19011,7 +19011,10 @@
         "noh2/0048/002",
         "noh2/0048/003",
         "noh2/0048/004",
-        "noh2/0048/005"
+        "noh2/0048/005",
+        "noh2/0049/000",
+        "noh2/0049/001",
+        "noh2/0049/002"
       ],
       "system_assets": [
         "systems/noh2/0044/000-2d92cb3d3c9e",
@@ -19043,7 +19046,10 @@
         "systems/noh2/0048/002-8809ba363287",
         "systems/noh2/0048/003-903f53fbb796",
         "systems/noh2/0048/004-86fbd7521782",
-        "systems/noh2/0048/005-ccbe584ea8b0"
+        "systems/noh2/0048/005-ccbe584ea8b0",
+        "systems/noh2/0049/000-0f7f251ebea7",
+        "systems/noh2/0049/001-05a1953869b4",
+        "systems/noh2/0049/002-0f165f44e9a9"
       ],
       "system_aspect": [
         [
@@ -19165,6 +19171,18 @@
         [
           2029,
           420
+        ],
+        [
+          2042,
+          419
+        ],
+        [
+          2232,
+          408
+        ],
+        [
+          2034,
+          414
         ]
       ],
       "movements": [],
@@ -19239,8 +19257,8 @@
       "days": [
         "tempora:Pasc0-3"
       ],
-      "label": "Die VI infra octavam Pasch\u00e6",
-      "title": "Die VI infra octavam Pasch\u00e6",
+      "label": "Die IV infra octavam Pasch\u00e6",
+      "title": "Die IV infra octavam Pasch\u00e6",
       "incipit": null,
       "reference": null,
       "genre": "proper",
@@ -19255,9 +19273,6 @@
         53
       ],
       "systems": [
-        "noh2/0049/000",
-        "noh2/0049/001",
-        "noh2/0049/002",
         "noh2/0049/003",
         "noh2/0049/004",
         "noh2/0049/005",
@@ -19287,9 +19302,6 @@
         "noh2/0053/005"
       ],
       "system_assets": [
-        "systems/noh2/0049/000-0f7f251ebea7",
-        "systems/noh2/0049/001-05a1953869b4",
-        "systems/noh2/0049/002-0f165f44e9a9",
         "systems/noh2/0049/003-3b32f9361daf",
         "systems/noh2/0049/004-7dd4046c5f8a",
         "systems/noh2/0049/005-3b4f6453415c",
@@ -19319,18 +19331,6 @@
         "systems/noh2/0053/005-e2594969fccf"
       ],
       "system_aspect": [
-        [
-          2042,
-          419
-        ],
-        [
-          2232,
-          408
-        ],
-        [
-          2034,
-          414
-        ],
         [
           2030,
           431
@@ -19445,7 +19445,7 @@
         {
           "kind": "introit",
           "variant": "",
-          "system": 3,
+          "system": 0,
           "ref": "noh2/0049/003",
           "gregobase_id": 997,
           "placed": "label",
@@ -19456,7 +19456,7 @@
         {
           "kind": "alleluia",
           "variant": "",
-          "system": 6,
+          "system": 3,
           "ref": "noh2/0050/000",
           "gregobase_id": 1217,
           "placed": "text",
@@ -19466,7 +19466,7 @@
         {
           "kind": "alleluia",
           "variant": "paschal",
-          "system": 18,
+          "system": 15,
           "ref": "noh2/0052/000",
           "gregobase_id": null,
           "placed": "text",
@@ -19475,7 +19475,7 @@
         {
           "kind": "communion",
           "variant": "",
-          "system": 27,
+          "system": 24,
           "ref": "noh2/0053/003",
           "gregobase_id": 593,
           "placed": "label",
@@ -19508,11 +19508,11 @@
       "mass": null,
       "printed_pages": [
         22,
-        26
+        27
       ],
       "pdf_pages": [
         54,
-        58
+        59
       ],
       "systems": [
         "noh2/0054/000",
@@ -19544,7 +19544,8 @@
         "noh2/0058/002",
         "noh2/0058/003",
         "noh2/0058/004",
-        "noh2/0058/005"
+        "noh2/0058/005",
+        "noh2/0059/000"
       ],
       "system_assets": [
         "systems/noh2/0054/000-fbdac3944449",
@@ -19576,7 +19577,8 @@
         "systems/noh2/0058/002-9784e4838404",
         "systems/noh2/0058/003-4619b8e4dc91",
         "systems/noh2/0058/004-7442231a4814",
-        "systems/noh2/0058/005-15afe711a7af"
+        "systems/noh2/0058/005-15afe711a7af",
+        "systems/noh2/0059/000-48c17110f9e5"
       ],
       "system_aspect": [
         [
@@ -19698,6 +19700,10 @@
         [
           1872,
           420
+        ],
+        [
+          1523,
+          400
         ]
       ],
       "movements": [],
@@ -19787,7 +19793,6 @@
         64
       ],
       "systems": [
-        "noh2/0059/000",
         "noh2/0059/001",
         "noh2/0059/002",
         "noh2/0059/003",
@@ -19822,7 +19827,6 @@
         "noh2/0064/002"
       ],
       "system_assets": [
-        "systems/noh2/0059/000-48c17110f9e5",
         "systems/noh2/0059/001-9d7f43e6e958",
         "systems/noh2/0059/002-79068b32367f",
         "systems/noh2/0059/003-44a5ad068b83",
@@ -19857,10 +19861,6 @@
         "systems/noh2/0064/002-a2b082b62eb0"
       ],
       "system_aspect": [
-        [
-          1523,
-          400
-        ],
         [
           1952,
           438
@@ -19995,7 +19995,7 @@
         {
           "kind": "introit",
           "variant": "",
-          "system": 1,
+          "system": 0,
           "ref": "noh2/0059/001",
           "gregobase_id": 758,
           "placed": "label",
@@ -20006,7 +20006,7 @@
         {
           "kind": "alleluia",
           "variant": "",
-          "system": 15,
+          "system": 14,
           "ref": "noh2/0061/003",
           "gregobase_id": 627,
           "placed": "text",
@@ -20016,7 +20016,7 @@
         {
           "kind": "offertory",
           "variant": "",
-          "system": 20,
+          "system": 19,
           "ref": "noh2/0062/002",
           "gregobase_id": 151,
           "placed": "label",
@@ -45719,11 +45719,11 @@
       "mass": null,
       "printed_pages": [
         254,
-        257
+        255
       ],
       "pdf_pages": [
         287,
-        290
+        288
       ],
       "systems": [
         "noh3/0287/003",
@@ -45732,14 +45732,7 @@
         "noh3/0288/001",
         "noh3/0288/002",
         "noh3/0288/003",
-        "noh3/0288/004",
-        "noh3/0289/000",
-        "noh3/0289/001",
-        "noh3/0289/002",
-        "noh3/0289/003",
-        "noh3/0289/004",
-        "noh3/0289/005",
-        "noh3/0290/000"
+        "noh3/0288/004"
       ],
       "system_assets": [
         "systems/noh3/0287/003-0c4bc6dec0f4",
@@ -45748,14 +45741,7 @@
         "systems/noh3/0288/001-1824bdfb339b",
         "systems/noh3/0288/002-f11d198c8446",
         "systems/noh3/0288/003-37cfcb4e44e0",
-        "systems/noh3/0288/004-ac04c40095ee",
-        "systems/noh3/0289/000-46a418600732",
-        "systems/noh3/0289/001-3fe044834618",
-        "systems/noh3/0289/002-f4e8b16b66c5",
-        "systems/noh3/0289/003-09e7ffeeaf0e",
-        "systems/noh3/0289/004-f27fbc77bb68",
-        "systems/noh3/0289/005-5551ade78582",
-        "systems/noh3/0290/000-238569cdc0ac"
+        "systems/noh3/0288/004-ac04c40095ee"
       ],
       "system_aspect": [
         [
@@ -45785,34 +45771,6 @@
         [
           1840,
           400
-        ],
-        [
-          1743,
-          392
-        ],
-        [
-          1834,
-          399
-        ],
-        [
-          1988,
-          397
-        ],
-        [
-          1838,
-          381
-        ],
-        [
-          1839,
-          403
-        ],
-        [
-          1984,
-          382
-        ],
-        [
-          1835,
-          402
         ]
       ],
       "movements": [],
@@ -45846,15 +45804,6 @@
           "title": "Felix es sacra"
         },
         {
-          "kind": "alleluia",
-          "variant": "paschal",
-          "system": 7,
-          "ref": "noh3/0289/000",
-          "gregobase_id": null,
-          "placed": "text",
-          "score": 0.8
-        },
-        {
           "kind": "offertory",
           "variant": "",
           "gregobase_id": 567,
@@ -45874,6 +45823,84 @@
         }
       ],
       "jgabc_url": "https://bbloomf.github.io/jgabc/propers.html#saint=Jul2",
+      "chant": [],
+      "review_status": "verified",
+      "hymns": [],
+      "linked_days": []
+    },
+    {
+      "id": "noh3-infra-octavam-ss-petri-et-pauli",
+      "volume": "noh3",
+      "slug": "infra-octavam-ss-petri-et-pauli",
+      "section": "Proprium Sanctorum",
+      "division": "sanctorale",
+      "days": [],
+      "label": "Infra Octavam Ss. Apostolorum Petri et Pauli, 4 Julii",
+      "title": "Infra Octavam Ss. Apostolorum Petri et Pauli, 4 Julii",
+      "incipit": null,
+      "reference": null,
+      "genre": "proper",
+      "mode": null,
+      "mass": null,
+      "printed_pages": [
+        256,
+        257
+      ],
+      "pdf_pages": [
+        289,
+        290
+      ],
+      "systems": [
+        "noh3/0289/000",
+        "noh3/0289/001",
+        "noh3/0289/002",
+        "noh3/0289/003",
+        "noh3/0289/004",
+        "noh3/0289/005",
+        "noh3/0290/000"
+      ],
+      "system_assets": [
+        "systems/noh3/0289/000-46a418600732",
+        "systems/noh3/0289/001-3fe044834618",
+        "systems/noh3/0289/002-f4e8b16b66c5",
+        "systems/noh3/0289/003-09e7ffeeaf0e",
+        "systems/noh3/0289/004-f27fbc77bb68",
+        "systems/noh3/0289/005-5551ade78582",
+        "systems/noh3/0290/000-238569cdc0ac"
+      ],
+      "system_aspect": [
+        [
+          1743,
+          392
+        ],
+        [
+          1834,
+          399
+        ],
+        [
+          1988,
+          397
+        ],
+        [
+          1838,
+          381
+        ],
+        [
+          1839,
+          403
+        ],
+        [
+          1984,
+          382
+        ],
+        [
+          1835,
+          402
+        ]
+      ],
+      "movements": [],
+      "sections": [],
+      "jgabc_url": null,
       "chant": [],
       "review_status": "verified",
       "hymns": [],

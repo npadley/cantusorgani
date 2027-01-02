@@ -19784,11 +19784,11 @@
       "mass": null,
       "printed_pages": [
         12,
-        16
+        17
       ],
       "pdf_pages": [
         44,
-        48
+        49
       ],
       "systems": [
         "noh2/0044/004",
@@ -19816,7 +19816,10 @@
         "noh2/0048/002",
         "noh2/0048/003",
         "noh2/0048/004",
-        "noh2/0048/005"
+        "noh2/0048/005",
+        "noh2/0049/000",
+        "noh2/0049/001",
+        "noh2/0049/002"
       ],
       "system_assets": [
         "systems/noh2/0044/004-dee1b3cbe079",
@@ -19844,7 +19847,10 @@
         "systems/noh2/0048/002-8809ba363287",
         "systems/noh2/0048/003-903f53fbb796",
         "systems/noh2/0048/004-86fbd7521782",
-        "systems/noh2/0048/005-ccbe584ea8b0"
+        "systems/noh2/0048/005-ccbe584ea8b0",
+        "systems/noh2/0049/000-0f7f251ebea7",
+        "systems/noh2/0049/001-05a1953869b4",
+        "systems/noh2/0049/002-0f165f44e9a9"
       ],
       "system_aspect": [
         [
@@ -19950,6 +19956,18 @@
         [
           2029,
           420
+        ],
+        [
+          2042,
+          419
+        ],
+        [
+          2232,
+          408
+        ],
+        [
+          2034,
+          414
         ]
       ],
       "movements": [],
@@ -20029,8 +20047,8 @@
       "days": [
         "tempora:Pasc0-3"
       ],
-      "label": "Die VI infra octavam Pasch\u00e6",
-      "title": "Die VI infra octavam Pasch\u00e6",
+      "label": "Die IV infra octavam Pasch\u00e6",
+      "title": "Die IV infra octavam Pasch\u00e6",
       "incipit": null,
       "reference": null,
       "genre": "proper",
@@ -20045,9 +20063,6 @@
         53
       ],
       "systems": [
-        "noh2/0049/000",
-        "noh2/0049/001",
-        "noh2/0049/002",
         "noh2/0049/003",
         "noh2/0049/004",
         "noh2/0049/005",
@@ -20077,9 +20092,6 @@
         "noh2/0053/005"
       ],
       "system_assets": [
-        "systems/noh2/0049/000-0f7f251ebea7",
-        "systems/noh2/0049/001-05a1953869b4",
-        "systems/noh2/0049/002-0f165f44e9a9",
         "systems/noh2/0049/003-3b32f9361daf",
         "systems/noh2/0049/004-7dd4046c5f8a",
         "systems/noh2/0049/005-3b4f6453415c",
@@ -20109,18 +20121,6 @@
         "systems/noh2/0053/005-e2594969fccf"
       ],
       "system_aspect": [
-        [
-          2042,
-          419
-        ],
-        [
-          2232,
-          408
-        ],
-        [
-          2034,
-          414
-        ],
         [
           2030,
           431
@@ -20238,7 +20238,7 @@
           "label": "Intr. VII",
           "title": "Venite benedicti",
           "gregobase_id": 997,
-          "system": 3,
+          "system": 0,
           "ref": "noh2/0049/003",
           "placed": "reviewed"
         },
@@ -20248,7 +20248,7 @@
           "label": "Grad. II",
           "title": "Haec dies",
           "gregobase_id": 416,
-          "system": 11,
+          "system": 8,
           "ref": "noh2/0050/005",
           "placed": "reviewed"
         },
@@ -20257,7 +20257,7 @@
           "variant": "",
           "title": "Surrexit Dominus vere",
           "gregobase_id": 1217,
-          "system": 18,
+          "system": 15,
           "ref": "noh2/0052/000",
           "placed": "reviewed"
         },
@@ -20267,7 +20267,7 @@
           "label": "Offert. VIII",
           "title": "Portas caeli",
           "gregobase_id": 1361,
-          "system": 22,
+          "system": 19,
           "ref": "noh2/0052/004",
           "placed": "reviewed"
         },
@@ -20277,7 +20277,7 @@
           "label": "Comm. VIII",
           "title": "Christus resurgens",
           "gregobase_id": 593,
-          "system": 27,
+          "system": 24,
           "ref": "noh2/0053/003",
           "placed": "reviewed"
         },
@@ -20316,11 +20316,11 @@
       "mass": null,
       "printed_pages": [
         22,
-        26
+        27
       ],
       "pdf_pages": [
         54,
-        58
+        59
       ],
       "systems": [
         "noh2/0054/000",
@@ -20352,7 +20352,8 @@
         "noh2/0058/002",
         "noh2/0058/003",
         "noh2/0058/004",
-        "noh2/0058/005"
+        "noh2/0058/005",
+        "noh2/0059/000"
       ],
       "system_assets": [
         "systems/noh2/0054/000-fbdac3944449",
@@ -20384,7 +20385,8 @@
         "systems/noh2/0058/002-9784e4838404",
         "systems/noh2/0058/003-4619b8e4dc91",
         "systems/noh2/0058/004-7442231a4814",
-        "systems/noh2/0058/005-15afe711a7af"
+        "systems/noh2/0058/005-15afe711a7af",
+        "systems/noh2/0059/000-48c17110f9e5"
       ],
       "system_aspect": [
         [
@@ -20506,6 +20508,10 @@
         [
           1872,
           420
+        ],
+        [
+          1523,
+          400
         ]
       ],
       "movements": [],
@@ -20599,7 +20605,6 @@
         64
       ],
       "systems": [
-        "noh2/0059/000",
         "noh2/0059/001",
         "noh2/0059/002",
         "noh2/0059/003",
@@ -20634,7 +20639,6 @@
         "noh2/0064/002"
       ],
       "system_assets": [
-        "systems/noh2/0059/000-48c17110f9e5",
         "systems/noh2/0059/001-9d7f43e6e958",
         "systems/noh2/0059/002-79068b32367f",
         "systems/noh2/0059/003-44a5ad068b83",
@@ -20669,10 +20673,6 @@
         "systems/noh2/0064/002-a2b082b62eb0"
       ],
       "system_aspect": [
-        [
-          1523,
-          400
-        ],
         [
           1952,
           438
@@ -20810,7 +20810,7 @@
           "label": "Intr. IV",
           "title": "Eduxit eos",
           "gregobase_id": 758,
-          "system": 1,
+          "system": 0,
           "ref": "noh2/0059/001",
           "placed": "reviewed"
         },
@@ -20820,7 +20820,7 @@
           "label": "Grad. II",
           "title": "Haec dies",
           "gregobase_id": null,
-          "system": 9,
+          "system": 8,
           "ref": "noh2/0060/003",
           "placed": "reviewed"
         },
@@ -20829,7 +20829,7 @@
           "variant": "",
           "title": "Dicite in gentibus",
           "gregobase_id": 627,
-          "system": 15,
+          "system": 14,
           "ref": "noh2/0061/003",
           "placed": "reviewed"
         },
@@ -20839,7 +20839,7 @@
           "label": "Offert.",
           "title": "Erit vobis",
           "gregobase_id": 151,
-          "system": 20,
+          "system": 19,
           "ref": "noh2/0062/002",
           "placed": "reviewed"
         },
@@ -20849,7 +20849,7 @@
           "label": "Comm. I",
           "title": "Data est mihi",
           "gregobase_id": null,
-          "system": 28,
+          "system": 27,
           "ref": "noh2/0063/004",
           "placed": "reviewed"
         },
@@ -22431,7 +22431,7 @@
       "division": "temporale",
       "days": [],
       "label": "In Litaniis majorilJUs et minoribus",
-      "title": "In Litaniis majorilJUs et minoribus",
+      "title": "In Litaniis majoribus et minoribus",
       "incipit": null,
       "reference": "Tempore paschali dicitur Alleluia, alleluia. V. Propitius esto, Domine, Pars IV, p. 203. Extra tempus paschale, Graduale. Liberasti nos, Domine, ut infra, p. 256; deinde Alleluia, alleluia. V. Propitius esto, Pars IV, p. 203. Post Septuagesimam, omissis Alleluia et V. sequenti, dicitur Tractus. De necessitatibus meis, Pars I, p. 185.",
       "genre": "proper",
@@ -48194,11 +48194,11 @@
       "mass": null,
       "printed_pages": [
         254,
-        257
+        255
       ],
       "pdf_pages": [
         287,
-        290
+        288
       ],
       "systems": [
         "noh3/0287/003",
@@ -48207,14 +48207,7 @@
         "noh3/0288/001",
         "noh3/0288/002",
         "noh3/0288/003",
-        "noh3/0288/004",
-        "noh3/0289/000",
-        "noh3/0289/001",
-        "noh3/0289/002",
-        "noh3/0289/003",
-        "noh3/0289/004",
-        "noh3/0289/005",
-        "noh3/0290/000"
+        "noh3/0288/004"
       ],
       "system_assets": [
         "systems/noh3/0287/003-0c4bc6dec0f4",
@@ -48223,14 +48216,7 @@
         "systems/noh3/0288/001-1824bdfb339b",
         "systems/noh3/0288/002-f11d198c8446",
         "systems/noh3/0288/003-37cfcb4e44e0",
-        "systems/noh3/0288/004-ac04c40095ee",
-        "systems/noh3/0289/000-46a418600732",
-        "systems/noh3/0289/001-3fe044834618",
-        "systems/noh3/0289/002-f4e8b16b66c5",
-        "systems/noh3/0289/003-09e7ffeeaf0e",
-        "systems/noh3/0289/004-f27fbc77bb68",
-        "systems/noh3/0289/005-5551ade78582",
-        "systems/noh3/0290/000-238569cdc0ac"
+        "systems/noh3/0288/004-ac04c40095ee"
       ],
       "system_aspect": [
         [
@@ -48260,7 +48246,103 @@
         [
           1840,
           400
-        ],
+        ]
+      ],
+      "movements": [],
+      "sections": [
+        {
+          "kind": "introit",
+          "variant": "",
+          "gregobase_id": 1140,
+          "borrowed_volume": "noh4",
+          "borrowed_page": 182,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
+          "borrowed_ref": "noh4/0215/004"
+        },
+        {
+          "kind": "gradual",
+          "variant": "",
+          "gregobase_id": 392,
+          "borrowed_volume": "noh4",
+          "borrowed_page": 184,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
+          "borrowed_ref": "noh4/0217/000"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "",
+          "title": "Felix es sacra",
+          "gregobase_id": 481,
+          "system": 0,
+          "ref": "noh3/0287/003",
+          "placed": "reviewed"
+        },
+        {
+          "kind": "offertory",
+          "variant": "",
+          "gregobase_id": 567,
+          "borrowed_volume": "noh4",
+          "borrowed_page": 181,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pascha-usque-ad-pentecosten",
+          "borrowed_ref": "noh4/0214/001"
+        },
+        {
+          "kind": "communion",
+          "variant": "",
+          "gregobase_id": 160,
+          "borrowed_volume": "noh4",
+          "borrowed_page": 187,
+          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
+          "borrowed_ref": "noh4/0220/005"
+        }
+      ],
+      "jgabc_url": "https://bbloomf.github.io/jgabc/propers.html#saint=Jul2",
+      "chant": [],
+      "review_status": "verified",
+      "hymns": [],
+      "linked_days": []
+    },
+    {
+      "id": "noh3-infra-octavam-ss-petri-et-pauli",
+      "volume": "noh3",
+      "slug": "infra-octavam-ss-petri-et-pauli",
+      "section": "Proprium Sanctorum",
+      "division": "sanctorale",
+      "days": [],
+      "label": "Infra Octavam Ss. Apostolorum Petri et Pauli, 4 Julii",
+      "title": "Infra Octavam Ss. Apostolorum Petri et Pauli, 4 Julii",
+      "incipit": null,
+      "reference": null,
+      "genre": "proper",
+      "mode": null,
+      "mass": null,
+      "printed_pages": [
+        256,
+        257
+      ],
+      "pdf_pages": [
+        289,
+        290
+      ],
+      "systems": [
+        "noh3/0289/000",
+        "noh3/0289/001",
+        "noh3/0289/002",
+        "noh3/0289/003",
+        "noh3/0289/004",
+        "noh3/0289/005",
+        "noh3/0290/000"
+      ],
+      "system_assets": [
+        "systems/noh3/0289/000-46a418600732",
+        "systems/noh3/0289/001-3fe044834618",
+        "systems/noh3/0289/002-f4e8b16b66c5",
+        "systems/noh3/0289/003-09e7ffeeaf0e",
+        "systems/noh3/0289/004-f27fbc77bb68",
+        "systems/noh3/0289/005-5551ade78582",
+        "systems/noh3/0290/000-238569cdc0ac"
+      ],
+      "system_aspect": [
         [
           1743,
           392
@@ -48295,58 +48377,55 @@
         {
           "kind": "introit",
           "variant": "",
-          "gregobase_id": 1140,
-          "borrowed_volume": "noh4",
-          "borrowed_page": 182,
-          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
-          "borrowed_ref": "noh4/0215/004"
+          "title": "Mihi autem",
+          "gregobase_id": 475,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 4,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0037/003"
         },
         {
           "kind": "gradual",
           "variant": "",
-          "gregobase_id": 392,
-          "borrowed_volume": "noh4",
-          "borrowed_page": 184,
-          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
-          "borrowed_ref": "noh4/0217/000"
+          "title": "Constitues eos",
+          "gregobase_id": 307,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 6,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0039/000"
         },
         {
           "kind": "alleluia",
           "variant": "",
-          "title": "Felix es sacra",
-          "gregobase_id": 481,
+          "label": "I",
+          "title": "Rogavi pro te, Petre",
+          "gregobase_id": 8252,
           "system": 0,
-          "ref": "noh3/0287/003",
-          "placed": "reviewed"
-        },
-        {
-          "kind": "alleluia",
-          "variant": "paschal",
-          "gregobase_id": null,
-          "system": 7,
           "ref": "noh3/0289/000",
           "placed": "reviewed"
         },
         {
           "kind": "offertory",
           "variant": "",
-          "gregobase_id": 567,
-          "borrowed_volume": "noh4",
-          "borrowed_page": 181,
-          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pascha-usque-ad-pentecosten",
-          "borrowed_ref": "noh4/0214/001"
+          "title": "In omnem terram",
+          "gregobase_id": 570,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 28,
+          "borrowed_from": "s-thomae-apostoli",
+          "borrowed_ref": "noh3/0061/000"
         },
         {
           "kind": "communion",
           "variant": "",
-          "gregobase_id": 160,
-          "borrowed_volume": "noh4",
-          "borrowed_page": 187,
-          "borrowed_from": "missa-de-sancta-maria-in-sabbato-a-pentecoste-usque-ad-adventum",
-          "borrowed_ref": "noh4/0220/005"
+          "title": "Vos qui secuti estis me",
+          "gregobase_id": 1028,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 96,
+          "borrowed_from": "s-matthi-apostoli",
+          "borrowed_ref": "noh3/0129/000"
         }
       ],
-      "jgabc_url": "https://bbloomf.github.io/jgabc/propers.html#saint=Jul2",
+      "jgabc_url": null,
       "chant": [],
       "review_status": "verified",
       "hymns": [],
@@ -68757,32 +68836,114 @@
       "movements": [],
       "sections": [
         {
+          "kind": "introit",
+          "variant": "",
+          "title": "Mihi autem",
+          "gregobase_id": 475,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 4,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0037/003"
+        },
+        {
+          "kind": "gradual",
+          "variant": "",
+          "title": "Constitues eos",
+          "gregobase_id": 307,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 6,
+          "borrowed_from": "s-andre-apostoli",
+          "borrowed_ref": "noh3/0039/000"
+        },
+        {
           "kind": "alleluia",
           "variant": "",
           "title": "Nimis honorati sunt",
           "gregobase_id": 130,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 424,
+          "borrowed_from": "ss-simonis-et-jud-apostolorum",
+          "borrowed_ref": "noh3/0459/000"
+        },
+        {
+          "kind": "tract",
+          "variant": "",
+          "title": "Qui seminant",
+          "gregobase_id": 305,
+          "borrowed_volume": "noh4",
+          "borrowed_page": 45,
+          "borrowed_from": "commune-plurimorum-martyrum",
+          "borrowed_ref": "noh4/0076/002"
+        },
+        {
+          "kind": "offertory",
+          "variant": "",
+          "title": "In omnem terram",
+          "gregobase_id": 570,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 28,
+          "borrowed_from": "s-thomae-apostoli",
+          "borrowed_ref": "noh3/0061/000"
+        },
+        {
+          "kind": "communion",
+          "variant": "",
+          "title": "Vos qui secuti estis me",
+          "gregobase_id": 1028,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 96,
+          "borrowed_from": "s-matthi-apostoli",
+          "borrowed_ref": "noh3/0129/000"
+        },
+        {
+          "kind": "introit",
+          "variant": "paschal",
+          "title": "Protexisti me",
+          "gregobase_id": 340,
+          "borrowed_volume": "noh4",
+          "borrowed_page": 29,
+          "borrowed_from": "commune-martyrum-tempore-paschali-de-uno-martyre",
+          "borrowed_ref": "noh4/0060/002"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal",
+          "title": "Confitebuntur",
+          "gregobase_id": 762,
+          "borrowed_volume": "noh4",
+          "borrowed_page": 30,
+          "borrowed_from": "commune-martyrum-tempore-paschali-de-uno-martyre",
+          "borrowed_ref": "noh4/0061/005"
+        },
+        {
+          "kind": "alleluia",
+          "variant": "paschal-2",
+          "label": "I",
+          "title": "Ego vos elegi",
+          "gregobase_id": 1030,
           "system": 0,
           "ref": "noh4/0175/000",
           "placed": "reviewed"
         },
         {
-          "kind": "alleluia",
+          "kind": "offertory",
           "variant": "paschal",
-          "title": "Ego vos elegi",
-          "gregobase_id": 1030,
-          "system": 11,
-          "ref": "noh4/0177/002",
-          "placed": "reviewed"
+          "title": "Constitues eos",
+          "gregobase_id": 1319,
+          "borrowed_volume": "noh3",
+          "borrowed_page": 95,
+          "borrowed_from": "s-matthi-apostoli",
+          "borrowed_ref": "noh3/0128/000"
         },
         {
-          "kind": "introit",
-          "variant": "",
-          "title": "Mihi autem",
-          "gregobase_id": null,
-          "borrowed_volume": "noh3",
-          "borrowed_page": 4,
-          "borrowed_from": "s-andre-apostoli",
-          "borrowed_ref": "noh3/0037/003"
+          "kind": "communion",
+          "variant": "paschal",
+          "label": "Comm. VIII",
+          "title": "In omnem terram",
+          "gregobase_id": 212,
+          "system": 9,
+          "ref": "noh4/0177/000",
+          "placed": "reviewed"
         }
       ],
       "jgabc_url": "https://bbloomf.github.io/jgabc/propers.html#mass=votiveOA",

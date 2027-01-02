@@ -444,10 +444,26 @@ feria-ii-missa-de-sanctissima-trinitate:
 - {kind: offertory, title: Benedictus sit, borrowed_volume: noh2, borrowed_page: 109, borrowed_from: noh2-p105,
   borrowed_ref: noh2/0141/000, chant: none}
 feria-iv-missa-de-omnibus-ss-apostolis:
-- {kind: alleluia, title: Nimis honorati sunt, ref: noh4/0175/000, chant: 130}
-- {kind: alleluia, variant: paschal, title: Ego vos elegi, ref: noh4/0177/002, chant: 1030}
-- {kind: introit, title: Mihi autem, borrowed_volume: noh3, borrowed_page: 4, borrowed_from: s-andre-apostoli, borrowed_ref: noh3/0037/003,
-  chant: none}
+- {kind: introit, title: Mihi autem, borrowed_volume: noh3, borrowed_page: 4,
+  borrowed_from: s-andre-apostoli, borrowed_ref: noh3/0037/003, chant: 475}
+- {kind: gradual, title: Constitues eos, borrowed_volume: noh3, borrowed_page: 6,
+  borrowed_from: s-andre-apostoli, borrowed_ref: noh3/0039/000, chant: 307}
+- {kind: alleluia, title: Nimis honorati sunt, borrowed_volume: noh3, borrowed_page: 424,
+  borrowed_from: ss-simonis-et-jud-apostolorum, borrowed_ref: noh3/0459/000, chant: 130}
+- {kind: tract, title: Qui seminant, borrowed_volume: noh4, borrowed_page: 45,
+  borrowed_from: commune-plurimorum-martyrum, borrowed_ref: noh4/0076/002, chant: 305}
+- {kind: offertory, title: In omnem terram, borrowed_volume: noh3, borrowed_page: 28,
+  borrowed_from: s-thomae-apostoli, borrowed_ref: noh3/0061/000, chant: 570}
+- {kind: communion, title: Vos qui secuti estis me, borrowed_volume: noh3, borrowed_page: 96,
+  borrowed_from: s-matthi-apostoli, borrowed_ref: noh3/0129/000, chant: 1028}
+- {kind: introit, variant: paschal, title: Protexisti me, borrowed_volume: noh4, borrowed_page: 29,
+  borrowed_from: commune-martyrum-tempore-paschali-de-uno-martyre, borrowed_ref: noh4/0060/002, chant: 340}
+- {kind: alleluia, variant: paschal, title: Confitebuntur, borrowed_volume: noh4, borrowed_page: 30,
+  borrowed_from: commune-martyrum-tempore-paschali-de-uno-martyre, borrowed_ref: noh4/0061/005, chant: 762}
+- {kind: alleluia, variant: paschal-2, label: I, title: Ego vos elegi, ref: noh4/0175/000, chant: 1030}
+- {kind: offertory, variant: paschal, title: Constitues eos, borrowed_volume: noh3, borrowed_page: 95,
+  borrowed_from: s-matthi-apostoli, borrowed_ref: noh3/0128/000, chant: 1319}
+- {kind: communion, variant: paschal, label: Comm. VIII, title: In omnem terram, ref: noh4/0177/000, chant: 212}
 missa-de-sancta-maria-in-sabbato-a-nativitate-usque-ad-purificat:
 - {kind: tract, label: Tract., title: Gaude Maria, ref: noh4/0210/000, chant: 18}
 - {kind: offertory, label: Offert. II, title: Felix namque es, ref: noh4/0212/000, chant: 280}
