@@ -8760,3 +8760,20 @@
   date: '2027-01-01'
   note: 'scan checked 2027-01-01: the scan goes from printed p. 70 to p. 73; p. 71 is missing and only
     a cut-off piece of p. 72 survives on PDF 101, as the source note says'
+- id: c-0579
+  target: typeset:vol-1/hy_gloria_laus.2.csv.ly
+  field: match
+  was: null
+  value: part:noh1-p302/other:4
+  source: editor
+  date: '2027-01-01'
+  note: the refrain, in both printed settings, and verse 1; shares its part with the pieces printed beside
+    it
+- id: c-0580
+  target: typeset:vol-1/hy_gloria_laus.2.csv.ly
+  field: start
+  was: null
+  value: noh1/0332/000
+  source: editor
+  date: '2027-01-01'
+  note: its music begins at NOH I, scan 332, system 1

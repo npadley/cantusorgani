@@ -2063,17 +2063,17 @@
     name: Benedictus es
 - file: vol-1/hy_gloria_laus.2.csv.ly
   target: part:noh1-p302/other:4
-  status: proposed
+  status: melody-differs
   evidence:
     by: page
-    incipit: 1 Israel es tu Rex Davídis et ínclyta
+    incipit: Glória laus et honor tibi sit Rex Christe
     page: 305
     candidates:
     - target: part:noh1-p302/other:4
-      melody: 0.767
-      words: 0.464
-    melody: 0.767
-    words: 0.464
+      melody: 0.455
+      words: 0.175
+    melody: 0.455
+    words: 0.175
 - file: vol-1/hy_gloria_laus.3.csv.ly
   target: part:noh1-p302/other:4
   status: proposed

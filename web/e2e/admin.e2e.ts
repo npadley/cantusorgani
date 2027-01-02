@@ -424,7 +424,7 @@ async function ready(page: import("@playwright/test").Page): Promise<void> {
   await expect(page.locator("#filters[data-ready]")).toBeAttached();
 }
 
-/** Takes a choice back, so the next test finds the file still to do: the real list may hold only one. */
+/** Takes a choice back, so the next test finds the file still to do: the fixture build holds only one. */
 async function undoChoice(page: import("@playwright/test").Page, target: string): Promise<void> {
   const item = page.locator(`article[data-review-target="${target}"]`);
   await item.locator(".review-state").getByRole("button", { name: "Undo" }).click();
@@ -432,12 +432,16 @@ async function undoChoice(page: import("@playwright/test").Page, target: string)
   await expect(item).not.toHaveAttribute("data-done");
 }
 
-test.describe.serial("Typeset music", () => {
-  test.beforeEach(async ({ page }) => {
-    // Only R2's typeset/<hash>/ files: not this page, /admin/typeset/.
-    await page.route((url) => url.pathname.startsWith("/typeset/"), (route) =>
-      route.fulfill({ status: 200, contentType: "image/svg+xml", body: DRAWING }));
-  });
+/** Serves the stand-in for every drawing: only R2's typeset/<hash>/ files, not this page, /admin/typeset/. */
+async function standInDrawings(page: import("@playwright/test").Page): Promise<void> {
+  await page.route((url) => url.pathname.startsWith("/typeset/"), (route) =>
+    route.fulfill({ status: 200, contentType: "image/svg+xml", body: DRAWING }));
+}
+
+test.describe.serial("Reviewing typeset matches", () => {
+  // The real data may have no file left to match; the fixture build always has one.
+  test.skip(process.env["E2E_DIST"] !== "dist-e2e", "The unmatched file is in the isolated fixture build.");
+  test.beforeEach(({ page }) => standInDrawings(page));
 
   test("should choose which part a file is, count it done, and keep it after a reload", async ({ page }) => {
     await page.goto("/admin/");
@@ -506,6 +510,10 @@ test.describe.serial("Typeset music", () => {
     await page.locator("#admin-notice").getByRole("button", { name: "Undo" }).click();
     await expect(page.locator("#status")).toContainText("choice undone");
   });
+});
+
+test.describe.serial("Typeset music", () => {
+  test.beforeEach(({ page }) => standInDrawings(page));
 
   test("should proofread a part against its scan, and keep one with a problem listed", async ({ page }) => {
     await page.goto("/admin/typeset/");

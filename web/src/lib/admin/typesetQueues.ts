@@ -22,7 +22,7 @@ import { type Scans, type Shown, pieceSystems, shown } from "./scans";
 import type { Reviewed } from "./suspects";
 import { buildScans } from "./targetIndex";
 import { MOVEMENT_LABELS } from "./targets";
-import { REVIEWED, TYPESET, type TypesetData } from "./typesetData";
+import { REVIEWED, TYPESET, type TypesetData, builtTypeset } from "./typesetData";
 
 export type TypesetQueue = "matches" | "errors" | "proofreading";
 export const QUEUE_ORDER: readonly TypesetQueue[] = ["matches", "errors", "proofreading"];
@@ -142,20 +142,10 @@ export function parseError(text: string): NonNullable<TypesetEntry["error"]> {
 
 const pct = (x: number | null | undefined): string => (typeof x === "number" ? `${Math.round(x * 100)}%` : "no chant to compare");
 
-/** The browser tests' build only: a file LilyPond cannot draw, since the real data may have none. */
-const FIXTURE: TypesetData = {
-  ...TYPESET,
-  items: [...TYPESET.items, {
-    file: "vol-5/e2e-broken-fixture.ly", status: "broken", target: null, incipit: "A broken test file",
-    error: "line 12:6: error: not a note name: ea",
-    excerpt: { first: 10, line: 12, lines: ["tenorMusic = {", "cis2 e2 d2 cis4", "cis2 ea,2 fis2 gis4", "}"] },
-  }],
-};
-
 let cached: readonly TypesetEntry[] | null = null;
 
 /** Everything in the three queues, in queue order, then by file. */
-export function typesetEntries(data: TypesetData = process.env["E2E_TEST_PAGES"] === "1" ? FIXTURE : TYPESET, reviewed: Reviewed = REVIEWED,
+export function typesetEntries(data: TypesetData = builtTypeset(), reviewed: Reviewed = REVIEWED,
                                pieces: readonly Piece[] = allPieces(), scans?: Scans,
                                base: string = assetBase()): readonly TypesetEntry[] {
   const standard = data === TYPESET && reviewed === REVIEWED && scans === undefined;

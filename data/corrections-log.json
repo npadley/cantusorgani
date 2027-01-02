@@ -2,6 +2,24 @@
   "schema_version": 1,
   "corrections": [
     {
+      "id": "c-0580",
+      "target": "typeset:vol-1/hy_gloria_laus.2.csv.ly",
+      "field": "start",
+      "was": null,
+      "value": "noh1/0332/000",
+      "date": "2027-01-01",
+      "by": "editor"
+    },
+    {
+      "id": "c-0579",
+      "target": "typeset:vol-1/hy_gloria_laus.2.csv.ly",
+      "field": "match",
+      "was": null,
+      "value": "part:noh1-p302/other:4",
+      "date": "2027-01-01",
+      "by": "editor"
+    },
+    {
       "id": "c-0576",
       "target": "typeset:vol-5/tonus-solemnis.ly",
       "field": "end",

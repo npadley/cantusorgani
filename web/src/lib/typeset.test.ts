@@ -152,10 +152,22 @@ it("shows both paschal Alleluias of a feast, each from its own first system", ()
   }
 });
 
+it("shows the whole Gloria laus in printed order, from the refrain to verse 5", () => {
+  const found = segments(allPieces().find((p) => p.slug === "noh1-p302")!).filter((s) => s.target === "part:noh1-p302/other:4");
+  expect(found.map((s) => [s.render?.file, s.end - s.start])).toEqual([
+    ["vol-1/an_coeperunt_omnes_turbae.csv.ly", 5],
+    ["vol-1/hy_gloria_laus.2.csv.ly", 7],
+    ["vol-1/hy_gloria_laus.3.csv.ly", 2],
+    ["vol-1/hy_gloria_laus.4.csv.ly", 2],
+    ["vol-1/hy_gloria_laus.5.csv.ly", 2],
+    ["vol-1/hy_gloria_laus.6.csv.ly", 2],
+  ]);
+  for (const [i, s] of found.entries()) if (i) expect(s.start).toBe(found[i - 1]!.end);
+});
+
 it("keeps the scans of printed music that no transcription covers", () => {
   const scans = (slug: string, target: string): readonly number[] =>
     segments(allPieces().find((p) => p.slug === slug)!).filter((s) => s.target === target && !s.render).map((s) => s.end - s.start);
-  expect(scans("noh1-p302", "part:noh1-p302/other:4"), "Gloria laus, refrain and verse 1").toEqual([7]);
   expect(scans("s-raph-lis-archangeli", "part:s-raph-lis-archangeli/alleluia:paschal"), "Benedic anima mea").toEqual([6]);
   expect(scans("s-bonifatii-episc-et-mart", "part:s-bonifatii-episc-et-mart/alleluia:paschal"), "Videbitis").toEqual([6]);
 });

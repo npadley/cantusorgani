@@ -1,7 +1,7 @@
 {
   "algorithm": "melody-audit-1",
   "algorithm_hash": "ef4faa2d212c46d9b7accb8a47c16b751b6614e390182f964ad2824786203318",
-  "source_commit": "fc229f0e4f9ebc0033b7635e5d041fcdc54123ce",
+  "source_commit": "56f3b7dd34b2d15e5c95e579d494c5d0b67ff708",
   "lilypond": "2.26.0",
   "items": [
     {
@@ -1540,6 +1540,17 @@
       "event_key": "71004d642cec45890e562be3388cf185decfb875b9778fcae5ff112b9ad50b03",
       "chant_id": 1589,
       "gabc_hash": "724acbf41da0e2bdf6ac2acfe319e94b72f6301816bc192d1e7532eec7f78c3e",
+      "status": "differences",
+      "difference_kind": "pitch-or-order"
+    },
+    {
+      "file": "vol-1/hy_gloria_laus.2.csv.ly",
+      "target": "part:noh1-p302/other:4",
+      "hash": "eff82dcdcefeff776998fc24b79e059e",
+      "source_hash": "325a2ba686e191bdaf4a32a8bfb31fcd095d4f3b8e3c9df30d1e458086e93781",
+      "event_key": "5cf9de1afa5e19a73ef6d9ef45274fd4f3ff17cd673e544412a0aa0f74b22f61",
+      "chant_id": 901,
+      "gabc_hash": "edaeef1aeeed0be98990f436bdd6df118f3beaf30cb1be42f0463f54f3392afb",
       "status": "differences",
       "difference_kind": "pitch-or-order"
     },
@@ -8895,6 +8906,13 @@
       "file": "vol-5/pro-defunctis/tr_absolve.ly",
       "target": "part:missa-pro-defunctis-i/tract",
       "hash": "f03dfc6dcd4b13a0639f3732043ae63c",
+      "chant_id": null,
+      "status": "no-reference"
+    },
+    {
+      "file": "vol-5/tonus-solemnis.ly",
+      "target": "piece:ordinarium-missae-toni",
+      "hash": "df259871d0abb7f5bf0d7b86add45e8a",
       "chant_id": null,
       "status": "no-reference"
     }
