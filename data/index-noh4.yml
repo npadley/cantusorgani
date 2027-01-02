@@ -707,6 +707,19 @@ sections:
     token: ''
     index_title: S. Joannis Francisci Regis Conr, 16 Junii
     calendar_note: no 1962 observance on 06-16
+  - slug: b-m-v-sub-titulo-de-perpetuo-succursu
+    label: B.M.V. sub titulo de Perpetuo Succursu, 27 Junii
+    title: B.M.V. sub titulo de Perpetuo Succursu, 27 Junii
+    genre: proper
+    page: 340
+    status: verified
+    score: 1.0
+    token: ''
+    index_title: B.M.V. sub titulo de Perpetuo Succursu, 27 Junii
+    calendar_note: no 1962 observance of this feast on 06-27
+    # p. 340, checked against the scan 2027-01-01: its heading stands below the
+    # three systems of the Communion before it.
+    first_system: 3
   - slug: commemoratio-omnium-ss-summorum-pontificum
     label: Commemoratio omnium SS. Summorum Pontificum, 3 Julii
     title: Commemoratio omnium SS. Summorum Pontificum, 3 Julii
@@ -737,6 +750,20 @@ sections:
     token: ''
     index_title: S. Philumenz/e Virginis et Martyris, 11 Augusti
     calendar_note: no 1962 observance of this feast on 08-11
+    # p. 346, checked against the scan 2027-01-01: only this rubric is hers; the
+    # music below it is headed "Eadem die 13. — S. Joannis Berchmans Conf."
+    no_music: true
+    reference: 'Missa. Loquebar, p. 90.'
+  - slug: s-joannis-berchmans-conf
+    label: S. Joannis Berchmans Conf., 13 Augusti
+    title: S. Joannis Berchmans Conf., 13 Augusti
+    genre: proper
+    page: 346
+    status: verified
+    score: 1.0
+    token: ''
+    index_title: S. Joannis Berchmans Conf., 13 Augusti
+    calendar_note: no 1962 observance of this feast on 08-13
   - slug: s-gregorii-episcopi-majoris-armeniae-et-martyris
     label: S. Gregorii Episcopi Majoris Armeniae et Martyris, 1 Octobris
     title: S. Gregorii Episcopi Majoris Armeniae et Martyris, 1 Octobris
@@ -797,6 +824,16 @@ sections:
     token: ''
     index_title: S. Stanislai Kostk/e . Confessoris, 13 Novembris
     calendar_note: no 1962 observance of this feast on 11-13
+  - slug: b-mariae-v-immaculatae-a-sacro-numismate
+    label: B. Mariae V. Immaculatae a Sacro Numismate, 27 Novembris
+    title: B. Mariae V. Immaculatae a Sacro Numismate, 27 Novembris
+    genre: proper
+    page: 371
+    status: verified
+    score: 1.0
+    token: ''
+    index_title: B. Mariae V. Immaculatae a Sacro Numismate, 27 Novembris
+    calendar_note: no 1962 observance of this feast on 11-27
 - name: Commune Summorum Pontificum
   division: commune
   entries:

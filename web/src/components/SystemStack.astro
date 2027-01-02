@@ -1,5 +1,5 @@
 ---
-import { formerAnchor, jumpTargets, pagesLabel, systemUrlStem, volumeLabel, sectionName } from "../lib/catalog";
+import { partAnchor, formerAnchor, jumpTargets, pagesLabel, systemUrlStem, volumeLabel, sectionName } from "../lib/catalog";
 import { annotationFor, chantEntry, modeName } from "../lib/chants";
 import type { JumpTarget, Piece } from "../lib/catalog";
 import { segmentKey, segments } from "../lib/typeset";
@@ -91,7 +91,9 @@ const partName = (seg: Segment): string => {
           // systems. Match the original source position, as typeset switches do.
           const source = piece.systemSources?.[start.index] ?? { slug: piece.slug, index: start.index };
           // Movement and part headings can share a system: the first carries the box.
-          const exportPart = k > 0 ? undefined : exportParts.find(s => s.pieceSlug === piece.slug && s.source?.slug === source.slug && s.source.start === source.index);
+          const sameMusic = k > 0 ? [] : exportParts.filter(s => s.pieceSlug === piece.slug && s.source?.slug === source.slug && s.source.start === source.index);
+          // A Mass may print a part once and cite it again for Paschaltide: each heading has its own box.
+          const exportPart = sameMusic.find(s => s.part && `${anchorPrefix}${partAnchor(s.part, s.variant)}` === start.anchor) ?? sameMusic[0];
           const entry = chantEntry(start.chantId);
           const [annotation, mode] = entry ? annotationFor(entry.part, entry.mode) : ["", ""];
           // Indexed with the heading, so a search for "mode II" finds it.

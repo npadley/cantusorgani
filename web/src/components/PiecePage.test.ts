@@ -17,10 +17,13 @@ describe("a Mass printed wholly by reference", () => {
     expect(html).toContain("Pars IV, p. 71");
     expect(html).toContain("pp. 71–76");
     expect([...html.matchAll(/data-ref="([^"]+)"/g)].map((m) => m[1])).toEqual([
-      ...[102, 103, 104, 105, 106].flatMap((page) =>
-        Array.from({ length: 6 }, (_, i) => `noh4/0${page}/00${i}`)),
+      ...[102, 103, 104, 105].flatMap((page) =>
+        Array.from({ length: 6 }, (_, i) => `noh4/0${page}/00${i}`)).slice(0, 23),
       "noh4/0045/004", "noh4/0046/000", "noh4/0046/001", "noh4/0046/002", "noh4/0046/003",
       "noh4/0046/004", "noh4/0046/005", "noh4/0047/000", "noh4/0047/001", "noh4/0047/002", "noh4/0047/003",
+      // Paschaltide: Amavit eum again, then Justus germinabit.
+      "noh4/0104/004", "noh4/0104/005", ...Array.from({ length: 5 }, (_, i) => `noh4/0105/00${i}`),
+      "noh4/0105/005", ...Array.from({ length: 6 }, (_, i) => `noh4/0106/00${i}`),
       ...Array.from({ length: 5 }, (_, i) => `noh4/0107/00${i}`),
       // The Communion, Fidelis servus, is cited from p. 65.
       ...Array.from({ length: 4 }, (_, i) => `noh4/0096/00${i + 2}`),
