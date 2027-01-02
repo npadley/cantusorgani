@@ -97,7 +97,8 @@ describe("ServiceRail", () => {
     const original = pieceBySlug("commune-doctorum")!;
     const parts = exportSegments([original]);
     const html = await (await AstroContainer.create()).renderToString(SystemStack, { props: { piece: musicView(original), exportParts: parts } });
-    for (const part of parts) expect(html).toContain(`data-inline-part="${part.id}"`);
+    // Once each: the Paschal Alleluia repeats the music of the Alleluia, under a box of its own.
+    expect([...html.matchAll(/data-inline-part="([^"]+)"/g)].map((m) => m[1]).sort()).toEqual(parts.map((p) => p.id).sort());
   });
   it("matches inline controls by piece and starting system without export input duplicates", async () => {
     const html = await (await AstroContainer.create()).renderToString(SystemStack, { props: { piece, exportParts: exportSegments([piece]) } });
