@@ -88,6 +88,32 @@ test.describe.serial("The corrections queue", () => {
     await expect(report(page)).toBeVisible();
   });
 
+  test("should undo a duplicate and refuse an old Undo after a second decision", async ({ page }) => {
+    await page.goto("/admin/");
+    const item = page.locator("#pending article", { hasText: "Dominica II Adventus" });
+    const undo = page.locator("#admin-notice").getByRole("button", { name: "Undo" });
+    const markDuplicate = async () => {
+      await item.getByRole("button", { name: "Duplicate", exact: true }).click();
+      const response = page.waitForResponse(/\/rows\/\d+\/duplicate$/);
+      await item.getByRole("button", { name: "Yes, it repeats another report" }).click();
+      await expect(item).toHaveCount(0);
+      return response;
+    };
+    await markDuplicate();
+    await undo.click();
+    await expect(item).toBeVisible();
+
+    const decision = await markDuplicate();
+    const reopen = decision.url().replace(/duplicate$/, "reopen");
+    const headers = { origin: new URL(page.url()).origin };
+    expect((await page.request.post(reopen, { headers, data: await decision.json() })).status()).toBe(200);
+    const latest = await page.request.post(decision.url(), { headers, data: {} });
+    expect(latest.status()).toBe(200);
+    await undo.click();
+    await expect(page.locator("#status")).toContainText("Already duplicate by editor@example.org");
+    expect((await page.request.post(reopen, { headers, data: await latest.json() })).status()).toBe(200);
+  });
+
   test("should ask why before rejecting", async ({ page }) => {
     await page.goto("/admin/");
     const item = page.locator("#pending article", { hasText: "Dominica II Adventus" });

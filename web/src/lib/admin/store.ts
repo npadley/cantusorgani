@@ -65,6 +65,9 @@ export interface Store {
   move(id: number, from: RowStatus, to: RowStatus, set: Partial<Pick<Row, "target" | "field" | "proposed" |
     "editor_email" | "reason">>): Promise<boolean>;
   withdraw(id: number): Promise<boolean>;
+  decide(id: number, verb: "reject" | "duplicate", reason: string, email: string):
+    Promise<{ decidedAt: string; decisionId: number } | null>;
+  undoDecision(id: number, decidedAt: string, decisionId: number): Promise<boolean>;
   resolveReport(id: number, fix: number, email: string): Promise<boolean>;
   /** Closes a reader's pending report as fixed by a commit already on main;
    * when it was closed (UTC), or null when it is no longer pending, or has changed since `row` was read. */
@@ -118,6 +121,32 @@ export function d1Store(db: D1Like): Store {
       const sql = `UPDATE corrections SET status = ?1, updated_at = datetime('now')` +
         (assignments.length ? `, ${assignments.join(", ")}` : "") + " WHERE id = ?2 AND status = ?3 AND (status <> 'pending' OR resolved_by IS NULL)";
       const result = await db.prepare(sql).bind(to, id, from, ...names.map((n) => set[n] ?? null)).run();
+      return (result.meta?.changes ?? 0) === 1;
+    },
+    async decide(id, verb, reason, email) {
+      // Keep the decision and its audit ID together. Two decisions can share a timestamp.
+      const [closed, logged] = await db.batch<{ decidedAt: string; decisionId: number }>([
+        db.prepare(
+          "UPDATE corrections SET status = ?1, reason = ?2, editor_email = ?3, updated_at = datetime('now') " +
+          "WHERE id = ?4 AND status = 'pending' AND resolved_by IS NULL RETURNING updated_at AS decidedAt",
+        ).bind(verb === "reject" ? "rejected" : "duplicate", reason || null, email, id),
+        db.prepare(
+          "INSERT INTO admin_log (email, action, correction_id, detail) " +
+          "SELECT ?1, ?2, ?3, ?4 WHERE changes() = 1 RETURNING id AS decisionId",
+        ).bind(email, verb, id, reason),
+      ]);
+      const decision = closed?.results?.[0];
+      if (!decision) return null;
+      const log = logged?.results?.[0];
+      if (!log) throw new Error("Missing decision log entry");
+      return { decidedAt: decision.decidedAt, decisionId: log.decisionId };
+    },
+    async undoDecision(id, decidedAt, decisionId) {
+      const result = await db.prepare(
+        "UPDATE corrections SET status = 'pending', reason = NULL, updated_at = datetime('now') " +
+        "WHERE id = ?1 AND source = 'reader' AND status IN ('rejected', 'duplicate') AND updated_at = ?2 " +
+        "AND ?3 = (SELECT MAX(id) FROM admin_log WHERE correction_id = ?1 AND action IN ('reject', 'duplicate'))",
+      ).bind(id, decidedAt, decisionId).run();
       return (result.meta?.changes ?? 0) === 1;
     },
     async withdraw(id) {

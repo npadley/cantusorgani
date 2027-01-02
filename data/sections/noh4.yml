@@ -409,6 +409,9 @@ commune-doctorum:
 - {kind: introit, label: Intr. VI, title: In medio Ecclesiae, ref: noh4/0102/000, chant: 233}
 - {kind: gradual, label: Grad. I, title: Os justi, ref: noh4/0103/002, chant: 511}
 - {kind: alleluia, title: Amavit eum Dominus, ref: noh4/0104/004, chant: 14}
+- {kind: alleluia, variant: paschal, title: Amavit eum Dominus, borrowed_volume: noh4, borrowed_page: 73, borrowed_from: commune-doctorum,
+  borrowed_ref: noh4/0104/004, chant: 14}
+- {kind: alleluia, variant: paschal-2, title: Justus germinabit, ref: noh4/0105/005, chant: 1207}
 - {kind: offertory, label: Offert. IV, title: Justus ut palma, ref: noh4/0107/000, chant: 777}
 - {kind: tract, borrowed_volume: noh4, borrowed_page: 14, borrowed_from: commune-unius-martyris-pontificis-alia-missa,
   borrowed_ref: noh4/0045/004, chant: 7670}
@@ -602,3 +605,47 @@ sanctissimi-redemptoris:
   borrowed_ref: noh4/0204/004, chant: 3456}
 - {kind: offertory, label: Offert. V, title: Salus populi, ref: noh4/0396/005, chant: 379}
 - {kind: communion, label: Comm. VII, title: Confiteantur Domino, ref: noh4/0398/000, chant: none}
+s-joannis-francisci-regis-conf:
+- {kind: introit, label: Intr. II, title: Spiritus Domini super me, ref: noh4/0370/000, chant: 3577}
+- {kind: gradual, title: Justus ut palma, borrowed_volume: noh4, borrowed_page: 78, borrowed_from: commune-confessoris-non-pontificis, borrowed_ref: noh4/0109/000, chant: 34}
+- {kind: alleluia, label: VI, title: Dominus dabit, ref: noh4/0371/003, chant: 1146}
+- {kind: tract, title: Beatus vir qui timet, borrowed_volume: noh4, borrowed_page: 14, borrowed_from: commune-unius-martyris-pontificis-alia-missa, borrowed_ref: noh4/0045/004, chant: 7670}
+- {kind: alleluia, variant: paschal, title: Dominus dabit, borrowed_volume: noh4, borrowed_page: 338, borrowed_from: s-joannis-francisci-regis-conf, borrowed_ref: noh4/0371/003, chant: 1146}
+- {kind: alleluia, variant: paschal-2, title: Justus germinabit, borrowed_volume: noh4, borrowed_page: 74, borrowed_from: commune-doctorum, borrowed_ref: noh4/0105/005, chant: 1207}
+- {kind: offertory, label: Offert. VI, title: Benedictio perituri, ref: noh4/0372/001, chant: 3783}
+- {kind: communion, label: Comm. IV, title: Quam pulchri, ref: noh4/0373/000, chant: 3883}
+b-m-v-sub-titulo-de-perpetuo-succursu:
+- {kind: introit, title: Gaudeamus, borrowed_volume: noh3, borrowed_page: 270, borrowed_from: in-commemoratione-beat-mari-virgine-de-monte-carmelo, borrowed_ref: noh3/0303/000, chant: 246}
+- {kind: gradual, label: Grad. I, title: Tota formosa, ref: noh4/0373/003, chant: 3505}
+- {kind: alleluia, title: Ave Maria, borrowed_volume: noh4, borrowed_page: 175, borrowed_from: missa-de-sancta-maria-in-sabbato-ab-adventu-usque-ad-nativitatem, borrowed_ref: noh4/0208/004, chant: 1209}
+- {kind: tract, label: Tract. VIII, title: Ego diligentes me, ref: noh4/0375/002, chant: 3381}
+- {kind: alleluia, variant: paschal, title: Ave Maria, borrowed_volume: noh4, borrowed_page: 175, borrowed_from: missa-de-sancta-maria-in-sabbato-ab-adventu-usque-ad-nativitatem, borrowed_ref: noh4/0208/004, chant: 1209}
+- {kind: alleluia, variant: paschal-2, title: Beatus homo, borrowed_volume: noh1, borrowed_page: 109, borrowed_from: noh1-p104, borrowed_ref: noh1/0136/002, chant: 116}
+- {kind: offertory, title: Recordare Virgo, borrowed_volume: noh3, borrowed_page: 140, borrowed_from: septem-dolorum-b-mariae-virginis-in-quadragesima, borrowed_ref: noh3/0173/000, chant: 787}
+- {kind: communion, title: Regina mundi, borrowed_volume: noh3, borrowed_page: 272, borrowed_from: in-commemoratione-beat-mari-virgine-de-monte-carmelo, borrowed_ref: noh3/0305/002, chant: 1053}
+s-joannis-berchmans-conf:
+- {kind: introit, label: Intr. VIII, title: Custodivit anima mea, ref: noh4/0379/000, chant: none}
+- {kind: gradual, label: Grad. I, title: Consummatus in brevi, ref: noh4/0380/003, chant: none}
+- {kind: alleluia, label: VI, title: Condemnat autem, ref: noh4/0382/000, chant: none}
+- {kind: tract, label: Tract. VIII, title: Deus docuisti me, ref: noh4/0383/000, chant: none}
+- {kind: alleluia, variant: paschal, label: VIII, title: Juravi et statui, ref: noh4/0385/000, chant: none}
+- {kind: alleluia, variant: paschal-2, label: III, title: Qui timent te, ref: noh4/0385/004, chant: none}
+- {kind: offertory, label: Offert. VIII, title: O Domine quia ego, ref: noh4/0386/004, chant: none}
+- {kind: communion, label: Comm. VIII, title: Ego dilecto meo, ref: noh4/0387/005, chant: none}
+s-stanislai-kostkae-confessoris:
+- {kind: introit, label: Intr. I, title: Consummatus in brevi, ref: noh4/0399/000, chant: 3693}
+- {kind: gradual, label: Grad. I, title: Desiderium cordis, ref: noh4/0400/002, chant: 3591}
+- {kind: alleluia, label: II, title: Initio cognovi, ref: noh4/0402/000, chant: 3919}
+- {kind: tract, title: Beatus vir qui timet, borrowed_volume: noh4, borrowed_page: 14, borrowed_from: commune-unius-martyris-pontificis-alia-missa, borrowed_ref: noh4/0045/004, chant: 7670}
+- {kind: alleluia, variant: paschal, title: Beatus vir qui suffert, borrowed_volume: noh4, borrowed_page: 79, borrowed_from: commune-confessoris-non-pontificis, borrowed_ref: noh4/0110/004, chant: 724}
+- {kind: offertory, label: Offert. IV, title: Introibo ad altare, ref: noh4/0403/000, chant: 3384}
+- {kind: communion, label: Comm. I, title: Cibavit illum, ref: noh4/0403/003, chant: 3651}
+b-mariae-v-immaculatae-a-sacro-numismate:
+- {kind: introit, label: Intr. VII, title: Erit quasi signum, ref: noh4/0404/000, chant: 3428}
+- {kind: gradual, label: Grad. V, title: Mementote mirabilium, ref: noh4/0405/002, chant: 3808}
+- {kind: alleluia, label: VII, title: A summo caelo, ref: noh4/0407/000, chant: 3564}
+- {kind: tract, title: Fundamenta ejus, borrowed_volume: noh3, borrowed_page: 21, borrowed_from: in-conceptione-immaculata-beat-mari-virginis, borrowed_ref: noh3/0054/001, chant: 3873}
+- {kind: alleluia, variant: paschal, title: Tu gloria Jerusalem, borrowed_volume: noh3, borrowed_page: 22, borrowed_from: in-conceptione-immaculata-beat-mari-virginis, borrowed_ref: noh3/0055/004, chant: 1023}
+- {kind: alleluia, variant: paschal-2, title: Tota pulchra es, borrowed_volume: noh3, borrowed_page: 20, borrowed_from: in-conceptione-immaculata-beat-mari-virginis, borrowed_ref: noh3/0053/000, chant: 1057}
+- {kind: offertory, label: Offert. VI, title: Dixit Jesus, ref: noh4/0408/002, chant: 3579}
+- {kind: communion, label: Comm. VIII, title: Innova signa, ref: noh4/0409/000, chant: 3356}

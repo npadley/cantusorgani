@@ -220,8 +220,8 @@ the other model family checks.**
 
 | Role | Who | Does |
 |---|---|---|
-| Coordinator | One strong session (Claude Opus, or Codex `gpt-6.1-sol` at medium effort) | Holds the conversation with the maintainer, splits the work into cards, reviews every diff, pushes and opens PRs |
-| Executor | Claude Sonnet or Haiku subagents; Codex at low or medium effort | One card each, in its own worktree; commits locally, never pushes |
+| Coordinator | One strong session (Claude Opus, or Codex `gpt-6.2-sol` at medium effort) | Holds the conversation with the maintainer, splits the work into cards, reviews every diff, pushes and opens PRs |
+| Executor | Claude Sonnet or Haiku subagents; Codex at medium effort (Luna at low) | One card each, in its own worktree; commits locally, never pushes |
 | Cross-checker | The *other* model family from the one that wrote the change | Reviews the diff or re-checks the facts before it reaches the maintainer |
 
 **Pick the cheapest model that can do the card**
@@ -229,15 +229,17 @@ the other model family checks.**
 | Card | Use |
 |---|---|
 | Find files, list references, inventory, mechanical sweeps, apply a listed set of fixes | Haiku, or Codex `gpt-6-luna` at low effort |
-| A bounded change with clear done criteria (a script fix, a doc section, tests) | Sonnet, or Codex `gpt-6.1-sol` at medium effort |
-| Design, hard debugging, risky reviews, anything touching the data model or the export pipeline | Opus, or Codex `gpt-6.1-sol` at medium effort; `gpt-6-astra` at medium only when Sol isn't enough |
+| A bounded change with clear done criteria (a script fix, a doc section, tests) | Sonnet, or Codex `gpt-6.2-sol` at medium effort |
+| Design, hard debugging, risky reviews, anything touching the data model or the export pipeline | Opus, or Codex `gpt-6.2-sol` at medium effort; `gpt-6.3-astra` at medium only when Sol isn't enough |
 
 The Codex models by role: `gpt-6-luna` is fast and affordable, for easier
-tasks (mechanical work). `gpt-6.1-sol` is the workhorse for coding and everyday
-work, and the default: most cards, reviews included. `gpt-6-astra` is the
+tasks (mechanical work). `gpt-6.2-sol` is the workhorse for coding and everyday
+work, and the default: most cards, reviews included. `gpt-6.3-astra` is the
 frontier model for the most demanding work: rare, for hard debugging, design
 and risky reviews. By position, Astra is the top tier, Sol the flagship
-workhorse and Luna the light tier.
+workhorse and Luna the light tier. New versions replace these names: before the
+first card of a session, check `~/.codex/models_cache.json` for the current ones,
+and update this section when they change.
 
 **Never run Codex above medium effort.** On 2026-10-23, `gpt-6-astra` at high
 effort on three design tasks used up the maintainer's whole weekly ChatGPT
@@ -257,7 +259,7 @@ Then route:
 
 | Situation | Executors | Cross-checker |
 |---|---|---|
-| Codex has more weekly limit left (the usual case) | Codex, at low or medium effort | Claude Haiku or Sonnet, read-only |
+| Codex has more weekly limit left (the usual case) | Codex, at medium effort (Luna at low) | Claude Haiku or Sonnet, read-only |
 | Claude has more left | Claude Sonnet or Haiku subagents | Codex, read-only |
 | Either is above 80% of its weekly limit | The other one only; defer non-urgent cards | The other one too, or the coordinator spot-checks |
 
@@ -309,12 +311,12 @@ check.
 
 ```bash
 # Claude → Codex: a card in a worktree. Close stdin, or it waits forever.
-codex exec -m gpt-6-luna -s workspace-write -c model_reasoning_effort=low \
+codex exec -m gpt-6.2-sol --effort medium -s workspace-write \
   -C .claude/worktrees/<card> -o /tmp/<card>.md "<card text>" < /dev/null
 # Claude → Codex: a second-opinion review of a branch (no custom prompt allowed)
-codex exec review --base main < /dev/null
+codex exec review -m gpt-6.2-sol --effort medium --base main < /dev/null
 # … or a focused review with your own instructions
-codex exec -s read-only -C .claude/worktrees/<card> \
+codex exec -m gpt-6.2-sol --effort medium -s read-only -C .claude/worktrees/<card> \
   "Review git diff origin/main...HEAD for <what to check>. Report only problems." < /dev/null
 # Codex → Claude: a read-only review or check, on a cheaper model
 claude -p "<card text>" --model sonnet --tools Read,Grep,Glob

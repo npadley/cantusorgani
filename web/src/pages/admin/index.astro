@@ -319,7 +319,8 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
     const actions = h("div", { class: "actions" });
     const act = async (verb: string, body: Record<string, string>, done: string) => {
       actions.querySelectorAll("button").forEach((b) => { (b as HTMLButtonElement).disabled = true; });
-      const result = await api<{ warning?: string; fix?: Fix; closedAt?: string }>(`/rows/${item.id}/${verb}`, body);
+      const result = await api<{ warning?: string; fix?: Fix; closedAt?: string; decidedAt?: string; decisionId?: number }>(
+        `/rows/${item.id}/${verb}`, body);
       if (!result.ok) {
         fail(result);
         actions.querySelectorAll("button").forEach((b) => { (b as HTMLButtonElement).disabled = result.status === 409; });
@@ -335,8 +336,9 @@ import { EXPORT_PAUSED } from "../../lib/admin/exportPaused";
       if (result.data.fix) status?.append(" ", fixLink(result.data.fix));
       // Accepted goes back by withdrawing it; rejected, a duplicate or already fixed by reopening it.
       offerUndo(async () => {
+        const { closedAt, decidedAt, decisionId } = result.data;
         const back = await api(`/rows/${item.id}/${verb === "approve" ? "unapprove" : "reopen"}`,
-                               result.data.closedAt ? { closedAt: result.data.closedAt } : {});
+                               closedAt ? { closedAt } : { decidedAt, decisionId });
         if (!back.ok) { fail(back); return false; }
         say(status, `${label(item)}: undone; it is back under Readers' reports.`, "ok");
         await load();

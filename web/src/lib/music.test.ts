@@ -9,21 +9,24 @@ describe("inline borrowed music", () => {
   it("places the Common of Doctors' borrowed Tract before its Offertory", () => {
     const original = pieceBySlug("commune-doctorum")!;
     const view = musicView(original);
-    expect(view.systems).toHaveLength(50);
-    expect(view.systems.slice(30, 41)).toEqual([
+    expect(view.systems).toHaveLength(57);
+    expect(view.systems.slice(23, 34)).toEqual([
       "noh4/0045/004", "noh4/0046/000", "noh4/0046/001", "noh4/0046/002", "noh4/0046/003",
       "noh4/0046/004", "noh4/0046/005", "noh4/0047/000", "noh4/0047/001", "noh4/0047/002", "noh4/0047/003",
     ]);
-    expect(view.systems[41]).toBe("noh4/0107/000");
+    // In Paschaltide the book repeats Amavit eum, then gives Justus germinabit.
+    expect(view.systems[34]).toBe("noh4/0104/004");
+    expect(view.systems[41]).toBe("noh4/0105/005");
+    expect(view.systems[48]).toBe("noh4/0107/000");
     // The Communion is cited too: Fidelis servus, p. 65.
-    expect(view.systems.slice(46)).toEqual(["noh4/0096/002", "noh4/0096/003", "noh4/0096/004", "noh4/0096/005"]);
+    expect(view.systems.slice(53)).toEqual(["noh4/0096/002", "noh4/0096/003", "noh4/0096/004", "noh4/0096/005"]);
     const tract = jumpTargets(view).find((t) => t.anchor === "tract")!;
-    expect(tract.index).toBe(30);
+    expect(tract.index).toBe(23);
     expect(tract.target).toBe("part:commune-unius-martyris-pontificis-alia-missa/tract");
     expect(tract.source).toContain("part IV");
     expect(tract.source).toContain("p. 14");
-    expect(systemUrlStem(view, 30)).toMatch(/systems\/noh4\/0045\/004-[a-f0-9]{12}$/);
-    expect(segmentKey(view, 30)).toBe("commune-unius-martyris-pontificis-alia-missa:20");
+    expect(systemUrlStem(view, 23)).toMatch(/systems\/noh4\/0045\/004-[a-f0-9]{12}$/);
+    expect(segmentKey(view, 23)).toBe("commune-unius-martyris-pontificis-alia-missa:20");
     expect(original.systems).toHaveLength(35);
   });
 
@@ -35,7 +38,7 @@ describe("inline borrowed music", () => {
 
 it("keeps repeated source systems at their own headings for separate alternatives", () => {
   const original = pieceBySlug("commune-doctorum")!;
-  const loan = original.parts.find((p) => p.kind === "borrowed")!;
+  const loan = original.parts.find((p) => p.kind === "borrowed" && p.part === "tract")!;
   const view = musicView({ ...original, systems: [], systemAssets: [], systemAspect: [],
     parts: [{ ...loan, variant: "1" }, { ...loan, variant: "2" }] });
   expect(jumpTargets(view).map((p) => [p.anchor, p.index])).toEqual([["tract-1", 0], ["tract-2", 11]]);
