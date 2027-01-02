@@ -1,2 +1,11 @@
 schema_version: 1
-aliases: []
+aliases:
+- legacy_target: part:in-visitatione-b-mariae-virginis/alleluia:paschal
+  entity_id: itm_aae264ae-ac99-401d-b8b5-8174db0851ba
+  state: active
+  reason: NOH III p. 256 prints this music, Rogavi pro te Petre, as the Alleluia of 4 July. It was listed as
+    a Paschal Alleluia of the Visitation until January 2027.
+  evidence:
+  - path: data/sections/noh3.yml
+    selector: /infra-octavam-ss-petri-et-pauli/2
+    legacy_target: part:infra-octavam-ss-petri-et-pauli/alleluia

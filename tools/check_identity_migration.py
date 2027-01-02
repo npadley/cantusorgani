@@ -49,7 +49,9 @@ def export_fixture(destination):
                     ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
     (destination / 'web/public').mkdir(parents=True)
     shutil.copy(ROOT / 'web/public/_redirects', destination / 'web/public/_redirects')
-    for name in ['identities/sources.json', 'schema/identities.json', 'identities/aliases.yml']:
+    # Not aliases.yml: it names later permanent IDs, which this first ledger does
+    # not have. check(DATA) below still checks it against the real ledger.
+    for name in ['identities/sources.json', 'schema/identities.json']:
         path = DATA / name
         if path.exists():
             dest = destination / 'data' / name

@@ -196,7 +196,8 @@ def test_bootstrap_matches_active_allocations_without_cleanup_tombstones(tmp_pat
     target = tmp_path / 'data'
     def ignore(path, names):
         if Path(path).name == 'identities':
-            return {'ledger.json', 'snapshot.json', 'aliases.json', 'migration.json'} & set(names)
+            # aliases.yml names permanent IDs, which a fresh ledger does not have.
+            return {'ledger.json', 'snapshot.json', 'aliases.json', 'migration.json', 'aliases.yml'} & set(names)
         return set()
     shutil.copytree(DATA, target, ignore=ignore)
     (tmp_path / 'web/public').mkdir(parents=True)
@@ -256,3 +257,11 @@ def test_replay_guard_catches_graph_reads_during_initial_loads(tmp_path, monkeyp
     monkeypatch.setattr(corrections, 'load_base', injected_read)
     with pytest.raises(AssertionError, match='legacy replay tried reading'):
         test_replay_never_reads_identity_graph_and_preserves_bytes(tmp_path, monkeypatch)
+
+
+def test_visitation_paschal_alleluia_old_name_resolves_to_the_fourth_of_july():
+    from pipeline.identities import resolve_target
+
+    old = resolve_target('part:in-visitatione-b-mariae-virginis/alleluia:paschal', DATA)
+    now = resolve_target('part:infra-octavam-ss-petri-et-pauli/alleluia', DATA)
+    assert old['entity_id'] == now['entity_id']

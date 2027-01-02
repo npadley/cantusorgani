@@ -389,6 +389,9 @@ describe("formerAnchor", () => {
   it("should name the anchor a renamed part had, on its own piece only", () => {
     const vigil = allPieces().find((p) => p.slug === "sabbato-in-vigilia-pentecostes")!;
     expect(jumpTargets(vigil).map((t) => formerAnchor(vigil.slug, t.anchor)).filter(Boolean)).toEqual(["alleluia-paschal"]);
+    const visitation = allPieces().find((p) => p.slug === "in-visitatione-b-mariae-virginis")!;
+    expect(jumpTargets(visitation).map((t) => [t.anchor, formerAnchor(visitation.slug, t.anchor)]).filter(([, f]) => f))
+      .toEqual([["alleluia", "alleluia-paschal"]]);
     expect(formerAnchor("dominica-pentecostes", "offertory")).toBeNull();
   });
 });
